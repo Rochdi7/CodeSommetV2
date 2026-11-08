@@ -8,19 +8,19 @@
 
 @section('tool_form')
     <div class="space-y-2"><label for="km-seeds" class="block text-sm font-medium text-black">{{ $t('label_seeds') }}<span class="text-[#00AEEF] ml-1">*</span></label>
-        <textarea id="km-seeds" rows="3" required maxlength="500" placeholder="création site web&#10;agence seo"
+        <textarea id="km-seeds" rows="3" required maxlength="500" placeholder="{{ $t('x_creation_site_web_agence_seo') }}"
             class="{{ $field }} py-3 resize-y"></textarea>
     </div>
     <div class="grid sm:grid-cols-2 gap-4">
         <div class="space-y-2"><label for="km-lang" class="block text-sm font-medium text-black">{{ $t('label_lang') }}</label>
-            <select id="km-lang" class="h-12 {{ $field }}"><option value="fr" selected>Français</option><option value="en">English</option></select></div>
+            <select id="km-lang" class="h-12 {{ $field }}"><option value="fr" @selected(app()->getLocale() !== 'en')>{{ $t('x_francais') }}</option><option value="en" @selected(app()->getLocale() === 'en')>English</option></select></div>
         <div class="space-y-2"><label for="km-cities" class="block text-sm font-medium text-black">{{ $t('label_cities') }}</label>
             <textarea id="km-cities" rows="2" maxlength="500" placeholder="Casablanca&#10;Rabat" class="{{ $field }} py-2 resize-y"></textarea></div>
     </div>
     <fieldset class="space-y-3">
-        <legend class="block text-sm font-medium text-black mb-1">Familles de variantes</legend>
+        <legend class="block text-sm font-medium text-black mb-1">{{ $t('x_familles_variantes') }}</legend>
         <div class="grid sm:grid-cols-3 gap-3">
-            @foreach (['questions' => 'Questions', 'informational' => 'Information', 'commercial' => 'Comparaison & avis', 'transactional' => 'Achat & prix', 'prepositions' => 'Prépositions', 'local' => 'Local'] as $key => $label)
+            @foreach (['questions' => $t('x_questions'), 'informational' => $t('x_information'), 'commercial' => $t('x_comparaison_avis'), 'transactional' => $t('x_achat_prix'), 'prepositions' => $t('x_prepositions'), 'local' => $t('x_local')] as $key => $label)
                 <label class="{{ $check }}"><input type="checkbox" name="km-family" value="{{ $key }}" checked class="{{ $box }}" /><span>{{ $label }}</span></label>
             @endforeach
         </div>
@@ -31,10 +31,10 @@
 
 @section('tool_results')
     <div class="p-4 mb-6 rounded-lg bg-orange-50 border border-orange-200 text-sm text-orange-800">
-        Variantes générées par combinaison de modificateurs : aucun volume de recherche n'est affiché ni estimé. Vérifiez les idées retenues dans la Search Console ou le planificateur de mots-clés.
+        {{ $t('x_variantes_generees_par_combinaison_modif') }}
     </div>
     <div class="grid grid-cols-2 md:grid-cols-3 gap-3 mb-6">
-        @foreach (['total' => 'Variantes', 'seeds' => 'Mots-clés de départ', 'groups' => 'Familles'] as $key => $label)
+        @foreach (['total' => $t('x_variantes'), 'seeds' => $t('x_mots_cles_depart'), 'groups' => $t('x_familles')] as $key => $label)
             <div class="bg-white rounded-xl border border-gray-200 p-4"><div id="km-stat-{{ $key }}" class="text-2xl md:text-3xl font-bold text-black">0</div><div class="text-xs md:text-sm text-gray-500 mt-1">{{ $label }}</div></div>
         @endforeach
     </div>

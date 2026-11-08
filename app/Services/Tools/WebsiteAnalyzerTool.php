@@ -5,6 +5,8 @@ namespace App\Services\Tools;
 use App\Models\AnalysisRun;
 use App\Services\Analysis\AnalysisPipeline;
 use App\Services\Analysis\SiteAnalysis;
+use App\Services\Audit\AuditChecks;
+use App\Services\Audit\SiteAudit;
 use App\Services\SafeUrlValidator;
 use App\Services\ScoringEngine;
 use App\Services\UnsafeUrlException;
@@ -23,6 +25,7 @@ class WebsiteAnalyzerTool implements AnalysisTool
     public function __construct(
         private AnalysisPipeline $pipeline,
         private SafeUrlValidator $validator,
+        private SiteAudit $audit,
     ) {
     }
 
@@ -70,7 +73,7 @@ class WebsiteAnalyzerTool implements AnalysisTool
     {
         // The pipeline does not expose per-step progress: report the stage
         // honestly and leave the percentage null.
-        $progress(null, 'Analyse de la page');
+        $progress(null, 'Analyse complète du site');
 
         return $this->analyzeUrl($input['url']);
     }
@@ -98,6 +101,8 @@ class WebsiteAnalyzerTool implements AnalysisTool
     {
         $engine = ScoringEngine::start();
         $meta = $analysis->meta;
+
+        $engine->section('onpage');
 
         // ── Title ────────────────────────────────────────────────────────
         $titleLen = $meta['titleLength'] ?? 0;
@@ -138,6 +143,7 @@ class WebsiteAnalyzerTool implements AnalysisTool
         }
 
         // ── Open Graph ───────────────────────────────────────────────────
+        $engine->section('social');
         if ($meta['hasOpenGraph'] ?? false) {
             $engine->pass('Open Graph Tags', 'Balises Open Graph présentes', 5, 5);
         } else {
@@ -145,6 +151,7 @@ class WebsiteAnalyzerTool implements AnalysisTool
         }
 
         // ── Canonical ────────────────────────────────────────────────────
+        $engine->section('technical');
         $canonicalCount = $meta['canonicalCount'] ?? 0;
         if ($canonicalCount === 1) {
             $engine->pass('Canonical Tag', 'URL canonique définie', 5, 5);
@@ -155,6 +162,7 @@ class WebsiteAnalyzerTool implements AnalysisTool
         }
 
         // ── Viewport ─────────────────────────────────────────────────────
+        $engine->section('accessibility');
         $viewport = $meta['viewport'] ?? '';
         if ($viewport !== '' && str_contains(strtolower($viewport), 'width=device-width')) {
             $engine->pass('Mobile Viewport', 'Viewport correctement configuré', 5, 5);
@@ -165,6 +173,7 @@ class WebsiteAnalyzerTool implements AnalysisTool
         }
 
         // ── Texte alternatif ─────────────────────────────────────────────
+        $engine->section('images');
         $img = $analysis->accessibility['images'] ?? [];
         $needAlt = $img['requiringAlt'] ?? 0;
         $missing = $img['missingAlt'] ?? 0;
@@ -177,6 +186,7 @@ class WebsiteAnalyzerTool implements AnalysisTool
         }
 
         // ── HTTPS ────────────────────────────────────────────────────────
+        $engine->section('security');
         if ($analysis->http['isHttps'] ?? false) {
             $engine->pass('HTTPS', 'Le site utilise HTTPS', 5, 5);
         } else {
@@ -184,6 +194,7 @@ class WebsiteAnalyzerTool implements AnalysisTool
         }
 
         // ── Poids de la page ─────────────────────────────────────────────
+        $engine->section('performance');
         $sizeKb = $analysis->http['sizeKb'] ?? 0;
         if ($sizeKb < 100) {
             $engine->pass('Page Size', "{$sizeKb} Ko de HTML", 5, 5);
@@ -192,6 +203,7 @@ class WebsiteAnalyzerTool implements AnalysisTool
         }
 
         // ── Données structurées ──────────────────────────────────────────
+        $engine->section('technical');
         $types = $analysis->structuredData['types'] ?? [];
         $malformed = $analysis->structuredData['malformedBlocks'] ?? 0;
         if ($types !== []) {
@@ -237,6 +249,7 @@ class WebsiteAnalyzerTool implements AnalysisTool
         }
 
         // ── Ressources bloquantes ────────────────────────────────────────
+        $engine->section('performance');
         $blocking = $analysis->assets['blockingJs'] ?? 0;
         if ($blocking === 0) {
             $engine->pass('JavaScript bloquant', 'Aucun script bloquant le rendu', 5, 5);
@@ -244,9 +257,22 @@ class WebsiteAnalyzerTool implements AnalysisTool
             $engine->warn('JavaScript bloquant', "{$blocking} script(s) sans defer/async", 2, 5);
         }
 
+        // ── Audit complet : ressources, liens, console, vitesse, sécurité… ─
+        $facts = null;
+        try {
+            $facts = $this->audit->run($analysis);
+            AuditChecks::apply($engine, $analysis, $facts);
+        } catch (\Throwable $e) {
+            report($e);
+            $engine->section(null);
+            $engine->limitation('Audit approfondi indisponible (ressources, liens et console non vérifiés).');
+        }
+
         // ── Contrôles informatifs (hors score) ───────────────────────────
+        $engine->section('content');
         $engine->note('Contenu', ($analysis->content['wordCount'] ?? 0) . ' mots, ratio texte/HTML de ' . ($analysis->content['textToHtmlRatio'] ?? 0) . ' %');
         if (($meta['hreflangCount'] ?? 0) > 0) {
+            $engine->section('technical');
             $engine->note('Hreflang', $meta['hreflangCount'] . ' alternative(s) linguistique(s) déclarée(s)');
         }
 
@@ -271,10 +297,85 @@ class WebsiteAnalyzerTool implements AnalysisTool
         $payload['schemaTypes'] = $types;
         // Rapport grand public (10 points) : clé additive, hors score.
         $payload['groups'] = SiteReportGroups::build($analysis);
+        if ($facts !== null) {
+            $payload['audit'] = $this->auditPayload($analysis, $facts, $payload['checks']);
+        }
         $payload['message'] = $payload['score'] >= 80
             ? 'Bonne santé générale'
             : ($payload['score'] >= 50 ? 'Des améliorations sont nécessaires' : 'Problèmes critiques détectés');
 
         return $payload;
+    }
+
+    /**
+     * Données d'affichage de l'audit complet (aperçu Google, mots-clés,
+     * vitesse estimée, console, technologies, synthèse par rubrique).
+     * Clé additive : n'influence pas le score.
+     *
+     * @param  array<string, mixed>  $f
+     * @param  list<array<string, mixed>>  $checks
+     * @return array<string, mixed>
+     */
+    private function auditPayload(SiteAnalysis $analysis, array $f, array $checks): array
+    {
+        $sections = [];
+        foreach (AuditChecks::SECTIONS as $key => $title) {
+            $in = array_values(array_filter($checks, fn ($c) => ($c['category'] ?? null) === $key));
+            if ($in === []) {
+                continue;
+            }
+            $max = array_sum(array_column($in, 'max'));
+            $sections[] = [
+                'key' => $key,
+                'title' => $title,
+                'errors' => count(array_filter($in, fn ($c) => $c['status'] === 'fail')),
+                'warnings' => count(array_filter($in, fn ($c) => $c['status'] === 'warning')),
+                'passed' => count(array_filter($in, fn ($c) => $c['status'] === 'pass' && $c['max'] > 0)),
+                'score' => $max > 0 ? (int) round(array_sum(array_column($in, 'points')) / $max * 100) : null,
+            ];
+        }
+
+        $speed = $f['speed'];
+        $heaviest = array_values(array_filter($f['resources'], fn ($r) => is_int($r['bytes'] ?? null)));
+        usort($heaviest, fn ($a, $b) => $b['bytes'] <=> $a['bytes']);
+
+        return [
+            'sections' => $sections,
+            'totals' => [
+                'errors' => count(array_filter($checks, fn ($c) => $c['status'] === 'fail')),
+                'warnings' => count(array_filter($checks, fn ($c) => $c['status'] === 'warning')),
+                'passed' => count(array_filter($checks, fn ($c) => $c['status'] === 'pass' && $c['max'] > 0)),
+            ],
+            'serp' => $f['serp'],
+            'keywords' => array_diff_key($f['keywords'], array_flip(['copyrightYear', 'loremIpsum'])),
+            'speed' => [
+                'score' => $speed['score'],
+                'fcpMs' => $speed['fcpMs'],
+                'lcpMs' => $speed['lcpMs'],
+                'timing' => $speed['timing'],
+                'serverMeasured' => $speed['serverMeasured'],
+                'weights' => $speed['weights'],
+                'totalBytes' => $speed['totalBytes'],
+                'unknownSizes' => $speed['unknownSizes'] + ($speed['unprobed'] ?? 0),
+                'requests' => $speed['requests'],
+                'jsBytes' => $speed['jsBytes'],
+                'thirdPartyCount' => $speed['thirdPartyCount'],
+                'thirdPartyDomains' => $speed['thirdPartyDomains'],
+                'blockingCount' => $speed['blockingCount'],
+                'compression' => $f['compression']['encoding'],
+                'model' => $speed['model'],
+                'heaviest' => array_map(fn ($r) => ['url' => $r['url'], 'type' => $r['type'], 'bytes' => $r['bytes']], array_slice($heaviest, 0, 8)),
+            ],
+            'console' => $f['console'],
+            'consoleRendered' => $f['consoleRendered'],
+            'tech' => array_map(fn ($t) => ['name' => $t['name'], 'category' => $t['category'], 'version' => $t['version']], $f['tech']['items']),
+            'headings' => array_map(fn ($h) => ['level' => (int) $h['level'], 'text' => mb_substr((string) $h['text'], 0, 160)], array_slice($analysis->headings, 0, 60)),
+            'links' => [
+                'internalTotal' => $f['links']['internalTotal'],
+                'externalTotal' => $f['links']['externalTotal'],
+                'checked' => count($f['links']['internal']) + count($f['links']['external']),
+            ],
+            'certificate' => $f['certificate'],
+        ];
     }
 }

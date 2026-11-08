@@ -26,7 +26,7 @@
                     </div>
                     <div class="space-y-4">
                         <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight font-heading">
-                            Blog Développement Web, <span
+                            {{ __('blog/index.x_h1') }} <span
                                 class="block text-transparent bg-clip-text bg-gradient-to-r from-[#00AEEF] to-[#0071BC]">SEO &amp; Design</span>
                         </h1>
                         <p class="text-lg md:text-xl text-[var(--text-secondary)] max-w-xl mx-auto lg:mx-0">
@@ -42,7 +42,7 @@
                                     d="M16.376 3.622a1 1 0 0 1 3.002 3.002L7.368 18.635a2 2 0 0 1-.855.506l-2.872.838a.5.5 0 0 1-.62-.62l.838-2.872a2 2 0 0 1 .506-.854z">
                                 </path>
                             </svg>
-                            <span class="text-sm font-medium text-[var(--text-secondary)]">Articles Experts</span>
+                            <span class="text-sm font-medium text-[var(--text-secondary)]">{{ __('blog/index.x_expert_articles') }}</span>
                         </div>
                         <div class="flex items-center gap-2">
                             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
@@ -51,7 +51,7 @@
                                 <path d="M16 7h6v6"></path>
                                 <path d="m22 7-8.5 8.5-5-5L2 17"></path>
                             </svg>
-                            <span class="text-sm font-medium text-[var(--text-secondary)]">Tendances Tech</span>
+                            <span class="text-sm font-medium text-[var(--text-secondary)]">{{ __('blog/index.x_tech_trends') }}</span>
                         </div>
                         <div class="flex items-center gap-2">
                             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
@@ -60,7 +60,7 @@
                                 <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
                                 <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
                             </svg>
-                            <span class="text-sm font-medium text-[var(--text-secondary)]">Tutoriels Pratiques</span>
+                            <span class="text-sm font-medium text-[var(--text-secondary)]">{{ __('blog/index.x_tutorials') }}</span>
                         </div>
                     </div>
 
@@ -168,7 +168,7 @@
                                 points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
                             </polygon>
                         </svg>
-                        Article en Vedette
+                        {{ __('blog/index.x_featured') }}
                     </span>
                 </div>
                 <div class="block group card-link relative">
@@ -219,7 +219,7 @@
                                             <circle cx="12" cy="12" r="10"></circle>
                                             <polyline points="12 6 12 12 16 14"></polyline>
                                         </svg>
-                                        {{ $featuredPost->read_time }} de lecture
+                                        {{ $featuredPost->read_time }} {{ __('blog/show.text_102') }}
                                     </div>
                                 </div>
                                 <div class="text-2xl md:text-3xl font-bold text-[var(--text-primary)] mb-3 group-hover:text-[#00AEEF] transition-colors hd-2" style="font-family:var(--font-heading)"><a href="{{ route('blog.show', $featuredPost->slug) }}" class="stretched-link">{{ $featuredPost->title }}</a></div>
@@ -240,7 +240,7 @@
                                 <div class="mt-6">
                                     <span
                                         class="inline-flex items-center gap-2 text-sm font-semibold text-[#00AEEF] group-hover:gap-3 transition-all">
-                                        Lire l'article
+                                        {{ __('blog/index.x_read_article') }}
                                         <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
                                             viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                                             stroke-linecap="round" stroke-linejoin="round">
@@ -270,7 +270,7 @@
                         <input type="hidden" name="search" value="{{ request('search') }}">
                     @endif
                     <a href="{{ route('blog', request()->only('search')) }}"
-                        class="px-6 py-2.5 rounded-full font-medium transition-all duration-300 {{ $activeCategory === 'all' ? 'bg-[#00AEEF] text-white shadow-[0_4px_16px_rgba(0,174,239,0.25)]' : 'bg-white border border-gray-200 text-[var(--text-secondary)] hover:border-[#00AEEF]/30 hover:text-[#00AEEF]' }}">Tous</a>
+                        class="px-6 py-2.5 rounded-full font-medium transition-all duration-300 {{ $activeCategory === 'all' ? 'bg-[#00AEEF] text-white shadow-[0_4px_16px_rgba(0,174,239,0.25)]' : 'bg-white border border-gray-200 text-[var(--text-secondary)] hover:border-[#00AEEF]/30 hover:text-[#00AEEF]' }}">{{ __('blog/index.x_all') }}</a>
                     @foreach ($categories as $category)
                         <button type="submit" name="category" value="{{ $category->slug }}"
                             class="px-6 py-2.5 rounded-full font-medium transition-all duration-300 cursor-pointer {{ $activeCategory === $category->slug ? 'bg-[#00AEEF] text-white shadow-[0_4px_16px_rgba(0,174,239,0.25)]' : 'bg-white border border-gray-200 text-[var(--text-secondary)] hover:border-[#00AEEF]/30 hover:text-[#00AEEF]' }}">{{ $category->name }}</button>
@@ -301,23 +301,23 @@
                     <h3 class="text-xl md:text-2xl font-bold text-[var(--text-primary)] mb-3"
                         style="font-family:var(--font-heading)">
                         @if (request()->filled('search'))
-                            Aucun résultat pour « {{ request('search') }} »
+                            {{ __('blog/index.x_no_results', ['term' => request('search')]) }}
                         @else
-                            Aucun article pour le moment
+                            {{ __('blog/index.x_no_articles') }}
                         @endif
                     </h3>
                     <p class="text-[var(--text-secondary)] max-w-md mx-auto mb-8">
                         @if (request()->hasAny(['search', 'category']))
-                            Essayez d'autres mots-clés ou explorez une autre catégorie.
+                            {{ __('blog/index.x_try_other') }}
                         @else
-                            Nos premiers articles arrivent très bientôt. Revenez nous voir !
+                            {{ __('blog/index.x_coming_soon') }}
                         @endif
                     </p>
                     @if (request()->hasAny(['search', 'category']))
                         <a href="{{ route('blog') }}"
                             class="inline-flex items-center gap-2 h-12 px-8 rounded-full font-medium text-white transition-all duration-200"
                             style="background:linear-gradient(to right, var(--color-primary-orange), var(--color-orange-hover));box-shadow:0 4px 16px rgba(0,174,239,0.25)">
-                            Voir tous les articles
+                            {{ __('blog/index.x_view_all') }}
                             <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
                                 fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                                 stroke-linejoin="round">
@@ -367,8 +367,7 @@
                                             <span
                                                 class="text-xs text-[var(--text-tertiary)]">{{ $post->formatted_date }}</span>
                                             <span class="text-[var(--text-tertiary)]">&middot;</span>
-                                            <span class="text-xs text-[var(--text-tertiary)]">{{ $post->read_time }} de
-                                                lecture</span>
+                                            <span class="text-xs text-[var(--text-tertiary)]">{{ $post->read_time }} {{ __('blog/show.text_102') }}</span>
                                         </div>
                                         <div class="text-lg font-semibold text-[var(--text-primary)] mb-2 group-hover:text-[#00AEEF] transition-colors line-clamp-2 hd-3"><a href="{{ route('blog.show', $post->slug) }}" class="stretched-link">
                                             {{ $post->title }}</a></div>
@@ -385,7 +384,7 @@
                                             </div>
                                             <span
                                                 class="inline-flex items-center gap-1 text-xs font-semibold text-[#00AEEF] group-hover:gap-2 transition-all">
-                                                Lire
+                                                {{ __('blog/index.x_read') }}
                                                 <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"
                                                     viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                                     stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -416,7 +415,7 @@
                                     </svg>
                                 </span>
                             @else
-                                <a href="{{ $posts->previousPageUrl() }}" rel="prev" aria-label="Page précédente"
+                                <a href="{{ $posts->previousPageUrl() }}" rel="prev" aria-label="{{ __('blog/index.x_prev_page') }}"
                                     class="w-10 h-10 rounded-full flex items-center justify-center border border-gray-200 text-[var(--text-secondary)] hover:border-[#00AEEF] hover:text-[#00AEEF] transition-colors bg-white">
                                     <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
                                         viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
@@ -439,7 +438,7 @@
 
                             {{-- Next --}}
                             @if ($posts->hasMorePages())
-                                <a href="{{ $posts->nextPageUrl() }}" rel="next" aria-label="Page suivante"
+                                <a href="{{ $posts->nextPageUrl() }}" rel="next" aria-label="{{ __('blog/index.x_next_page') }}"
                                     class="w-10 h-10 rounded-full flex items-center justify-center border border-gray-200 text-[var(--text-secondary)] hover:border-[#00AEEF] hover:text-[#00AEEF] transition-colors bg-white">
                                     <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
                                         viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
@@ -489,7 +488,7 @@
                 </div>
                 <h2 class="font-heading tracking-tight text-3xl md:text-4xl lg:text-5xl font-bold leading-tight"
                     style="font-family:var(--font-display);color:#0F0F0F">
-                    NE MANQUEZ AUCUN ARTICLE
+                    {{ __('blog/index.x_never_miss') }}
                 </h2>
                 <p class="max-w-xl mx-auto text-lg" style="color:rgba(15,15,15,0.6)">{{ __('blog/index.ml_513') }}</p>
                 <form id="blog-newsletter-form" class="flex flex-col sm:flex-row items-center justify-center gap-4 max-w-lg mx-auto"
@@ -502,7 +501,7 @@
                     <button type="submit"
                         class="w-full sm:w-auto h-12 px-8 text-base rounded-full inline-flex items-center justify-center font-medium transition-all duration-200 gap-2"
                         style="background:linear-gradient(to right, var(--color-primary-orange), var(--color-orange-hover));color:white;box-shadow:0 4px 16px rgba(0,174,239,0.25)">
-                        S'abonner
+                        {{ __('blog/index.x_subscribe') }}
                         <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
                             fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                             stroke-linejoin="round">
@@ -516,12 +515,12 @@
         </div>
 
         @php
-            $tagsRow1 = [__('blog/index.tag_webdev'), 'Laravel', 'UI/UX Design', 'SEO', 'React', 'E-commerce', 'SaaS', 'Marketing Digital'];
+            $tagsRow1 = [__('blog/index.tag_webdev'), 'Laravel', 'UI/UX Design', 'SEO', 'React', 'E-commerce', 'SaaS', __('blog/index.x_tag_marketing')];
             $tagsRow2 = [
                 'Next.js',
                 'WordPress',
-                'Performance Web',
-                'Accessibilité',
+                __('blog/index.x_tag_performance'),
+                __('blog/index.x_tag_accessibility'),
                 'TypeScript',
                 'Tailwind CSS',
                 'Node.js',
@@ -611,19 +610,19 @@
                     .then(function(result) {
                         if (result.ok && result.json && result.json.success) {
                             if (result.json.already) {
-                                toastr.info('Cette adresse est déjà inscrite à la newsletter.', 'Déjà inscrit');
+                                toastr.info(@json(__('blog/index.x_already_body')), @json(__('blog/index.x_already_title')));
                             } else {
-                                toastr.success('Vous recevrez nos prochains articles et actualités.', 'Inscription confirmée !');
+                                toastr.success(@json(__('blog/index.x_success_body')), @json(__('blog/index.x_success_title')));
                                 form.reset();
                             }
                             btn.disabled = false;
                             btn.innerHTML = originalHtml;
                         } else {
-                            throw new Error((result.json && result.json.message) || 'Une erreur est survenue.');
+                            throw new Error((result.json && result.json.message) || @json(__('blog/index.x_error')));
                         }
                     })
                     .catch(function(err) {
-                        toastr.error(err.message || 'Erreur réseau. Veuillez réessayer.', 'Erreur');
+                        toastr.error(err.message || @json(__('blog/index.x_network_error')), @json(__('blog/index.x_error_title')));
                         btn.disabled = false;
                         btn.innerHTML = originalHtml;
                     });

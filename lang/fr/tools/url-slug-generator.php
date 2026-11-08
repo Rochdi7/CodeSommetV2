@@ -46,4 +46,15 @@ return [
     'text_12_answer' => 'La longueur idéale d\'un slug URL est de 3 à 5 mots, soit 30 à 60 caractères. Un slug court est plus facile à lire, à partager et à retenir, tout en restant assez descriptif pour le SEO. Évitez les slugs très longs qui reprennent chaque mot du titre : ils paraissent spammy et sont plus difficiles à appréhender. Notre outil suggère automatiquement une longueur optimisée selon les bonnes pratiques.',
     'text_15_answer' => 'Placez vos mots-clés les plus importants au début du slug pour un impact SEO maximal : les moteurs de recherche accordent plus de poids aux mots qui apparaissent tôt dans l\'URL. Par exemple, « conseils-seo-debutants » vaut mieux que « guide-debutants-conseils-seo » si « conseils SEO » est votre mot-clé principal. Concentrez le slug sur 1 ou 2 mots-clés principaux plutôt que d\'en accumuler plusieurs.',
     'text_16_answer' => 'Modifier un slug existant peut nuire au SEO si ce n\'est pas fait correctement. Si vous devez le changer, mettez toujours en place une redirection 301 de l\'ancienne URL vers la nouvelle afin de conserver l\'autorité des liens et d\'éviter les liens cassés. Signalez le changement aux moteurs de recherche et surveillez le trafic pour détecter toute baisse. Ne changez un slug qu\'en cas de réelle nécessité : une URL établie avec des backlinks a accumulé une valeur SEO.',
+    'x_breadcrumb_tools' => 'Outils SEO',
+    'x_tab_single' => 'Slug
+Unique',
+    'x_redirect_1' => 'Après avoir mis en place vos redirections 301, utilisez notre',
+    'x_redirect_link' => 'vérificateur de redirections',
+    'x_redirect_2' => 'pour vérifier qu\'elles fonctionnent correctement et éviter les chaînes de
+redirection.',
+    'x_rel_canonical' => 'Vérificateur d\'URL Canonique',
+    'x_try_free' => 'Essayez gratuitement',
+    'x_cat_seo' => 'seo',
+    'x_free_tools' => 'Outils Gratuits',
 ];

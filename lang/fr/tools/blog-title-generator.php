@@ -62,4 +62,11 @@ return [
     'placeholder_51' => 'ex. : chatbots IA pour la santé',
     'text_151' => 'Entrez le Sujet',
     'text_152' => 'AI Landing Page Generator',
+    'x_outils_seo' => 'Outils SEO',
+    'x_analyse_ia' => 'Analyse IA',
+    'x_choisir_copier' => 'Choisir &amp; Copier',
+    'x_generateur_balises_meta_ia' => 'Générateur de Balises Meta IA',
+    'x_essayer_gratuitement' => 'Essayer gratuitement',
+    'x_generateur_scripts_chatbot_ia' => 'Générateur de Scripts Chatbot IA',
+    'x_outils_gratuits' => 'Outils Gratuits',
 ];

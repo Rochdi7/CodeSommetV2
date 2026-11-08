@@ -14,6 +14,7 @@
 (function () {
     'use strict';
 
+    var csT = window.csT || function (s, v) { if (v) { for (var k in v) { s = String(s).split('{' + k + '}').join(v[k]); } } return s; };
     var ENDPOINT = '/api/tools-v2/';
     var REQUEST_TIMEOUT_MS = 60000;
 
@@ -25,18 +26,18 @@
             .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
     }
 
-    function fmt(n) { return Number(n || 0).toLocaleString('fr-FR'); }
+    function fmt(n) { return Number(n || 0).toLocaleString(window.CS_LOCALE === 'en' ? 'en-US' : 'fr-FR'); }
 
     function normalizeUrl(raw) {
         var value = String(raw || '').trim();
-        if (!value) return { error: 'Saisissez une URL.' };
+        if (!value) return { error: csT('Saisissez une URL.') };
         if (!/^https?:\/\//i.test(value)) value = 'https://' + value;
         var url;
-        try { url = new URL(value); } catch (e) { return { error: 'Cette adresse n\'est pas une URL valide.' }; }
+        try { url = new URL(value); } catch (e) { return { error: csT('Cette adresse n\'est pas une URL valide.') }; }
         if (!/^https?:$/.test(url.protocol) || !url.hostname || url.hostname.indexOf('.') === -1) {
-            return { error: 'Cette adresse n\'est pas une URL valide.' };
+            return { error: csT('Cette adresse n\'est pas une URL valide.') };
         }
-        if (url.username || url.password) return { error: 'Les URL contenant des identifiants ne sont pas acceptées.' };
+        if (url.username || url.password) return { error: csT('Les URL contenant des identifiants ne sont pas acceptées.') };
         url.hash = '';
         return { url: url.toString() };
     }
@@ -44,7 +45,7 @@
     function showError(message) {
         var el = $('tool-error');
         if (!el) return;
-        el.textContent = message;
+        el.textContent = csT(message);
         el.classList.remove('hidden');
     }
 
@@ -83,15 +84,15 @@
                 return res.json().catch(function () { return {}; }).then(function (data) {
                     if (res.status === 429) {
                         var wait = parseInt(res.headers.get('Retry-After') || '60', 10);
-                        throw new Error('Limite de requêtes atteinte. Réessayez dans ' + wait + ' secondes.');
+                        throw new Error(csT('Limite de requêtes atteinte. Réessayez dans {n} secondes.', { n: wait }));
                     }
-                    if (!res.ok) throw new Error(data.error || 'Erreur serveur (' + res.status + ').');
+                    if (!res.ok) throw new Error(data.error || csT('Erreur serveur ({status}).', { status: res.status }));
                     return data;
                 });
             })
             .catch(function (err) {
-                if (err && err.name === 'AbortError') throw new Error('Délai dépassé : le site n\'a pas répondu à temps.');
-                if (err instanceof TypeError) throw new Error('Connexion interrompue. Vérifiez votre réseau et réessayez.');
+                if (err && err.name === 'AbortError') throw new Error(csT('Délai dépassé : le site n\'a pas répondu à temps.'));
+                if (err instanceof TypeError) throw new Error(csT('Connexion interrompue. Vérifiez votre réseau et réessayez.'));
                 throw err;
             })
             .then(function (data) { if (timer) clearTimeout(timer); noteServer(slug, data, payload); return data; }, function (err) { if (timer) clearTimeout(timer); throw err; });
@@ -148,7 +149,7 @@
     var BADGE = { pass: 'tv-badge--ok', ok: 'tv-badge--ok', warn: 'tv-badge--warn', warning: 'tv-badge--warn', fail: 'tv-badge--bad', error: 'tv-badge--bad', info: 'tv-badge--info', muted: 'tv-badge--muted' };
 
     function badge(status, label) {
-        return '<span class="tv-badge ' + (BADGE[status] || BADGE.muted) + '">' + escapeHtml(label) + '</span>';
+        return '<span class="tv-badge ' + (BADGE[status] || BADGE.muted) + '">' + escapeHtml(csT(label)) + '</span>';
     }
 
     var CHECK_ICON = { pass: '✓', warn: '!', fail: '✕', info: 'i' };
@@ -158,9 +159,9 @@
         return items.map(function (c) {
             var status = c.status in CHECK_ICON ? c.status : 'info';
             return '<div class="tv-check"><div class="tv-check-icon tv-check-icon--' + status + '" aria-hidden="true">' + CHECK_ICON[status] + '</div>' +
-                '<div class="min-w-0 tv-grow"><p class="text-sm font-semibold text-gray-900">' + escapeHtml(c.title) + '</p>' +
+                '<div class="min-w-0 tv-grow"><p class="text-sm font-semibold text-gray-900">' + escapeHtml(csT(c.title)) + '</p>' +
                 (c.detail ? '<p class="text-sm text-gray-600 mt-0.5 tv-break">' + (c.detailHtml ? c.detail : escapeHtml(c.detail)) + '</p>' : '') +
-                (c.fix ? '<p class="text-xs text-gray-500 mt-1 tv-break"><span class="font-semibold text-gray-600">Correction :</span> ' + escapeHtml(c.fix) + '</p>' : '') +
+                (c.fix ? '<p class="text-xs text-gray-500 mt-1 tv-break"><span class="font-semibold text-gray-600">' + csT('Correction :') + '</span> ' + escapeHtml(c.fix) + '</p>' : '') +
                 (c.code ? '<pre class="tv-code mt-2 tv-mono">' + escapeHtml(c.code) + '</pre>' : '') +
                 '</div></div>';
         }).join('');
@@ -169,13 +170,13 @@
     /** Tableau : columns [{key, label, html?, cls?}], rows [objets]. */
     function table(columns, rows, emptyText) {
         var head = '<thead class="bg-gray-50 text-left text-xs uppercase tracking-wide text-gray-500"><tr>' +
-            columns.map(function (c) { return '<th class="tv-th bg-gray-50 px-4 py-3 font-semibold">' + escapeHtml(c.label) + '</th>'; }).join('') + '</tr></thead>';
+            columns.map(function (c) { return '<th class="tv-th bg-gray-50 px-4 py-3 font-semibold">' + escapeHtml(csT(c.label)) + '</th>'; }).join('') + '</tr></thead>';
         var body = rows.length ? rows.map(function (r) {
             return '<tr class="hover:bg-gray-50">' + columns.map(function (c) {
                 var v = typeof c.render === 'function' ? c.render(r) : r[c.key];
                 return '<td class="px-4 py-2.5 text-gray-700 align-top ' + (c.cls || '') + '">' + (c.render ? v : escapeHtml(v == null ? '' : v)) + '</td>';
             }).join('') + '</tr>';
-        }).join('') : '<tr><td colspan="' + columns.length + '" class="px-4 py-6 text-center text-gray-500">' + escapeHtml(emptyText || 'Aucun résultat.') + '</td></tr>';
+        }).join('') : '<tr><td colspan="' + columns.length + '" class="px-4 py-6 text-center text-gray-500">' + escapeHtml(csT(emptyText || 'Aucun résultat.')) + '</td></tr>';
         return '<div class="overflow-x-auto tv-table-wrap overflow-y-auto"><table class="w-full text-sm">' + head + '<tbody class="divide-y divide-gray-100">' + body + '</tbody></table></div>';
     }
 
@@ -220,7 +221,7 @@
         if (!form) return;
 
         if (window.CodeSommetTools && window.CodeSommetTools.initUsageCounter) {
-            window.CodeSommetTools.initUsageCounter(def.slug, (def.usageText || 'analyses réalisées'));
+            window.CodeSommetTools.initUsageCounter(def.slug, csT(def.usageText || 'analyses réalisées'));
         }
 
         form.addEventListener('submit', function (e) {
@@ -246,7 +247,7 @@
                     }
                 })
                 .catch(function (err) {
-                    showError(err && err.message ? err.message : 'Une erreur est survenue.');
+                    showError(err && err.message ? err.message : csT('Une erreur est survenue.'));
                 })
                 .then(function () { setLoading(false); });
         });
@@ -260,7 +261,7 @@
                     window.CodeSommetTools.copyToClipboard(def.summary ? def.summary() : JSON.stringify(lastResult, null, 2), btn);
                 } else if (format === 'csv') {
                     var rows = def.rows ? def.rows() : [];
-                    if (!rows.length) { showError('Rien à exporter en CSV pour ce résultat.'); return; }
+                    if (!rows.length) { showError(csT('Rien à exporter en CSV pour ce résultat.')); return; }
                     download(toCsv(rows), base + '.csv', 'text/csv;charset=utf-8');
                 } else if (format === 'json') {
                     download(JSON.stringify(def.json ? def.json() : lastResult, null, 2), base + '.json', 'application/json');

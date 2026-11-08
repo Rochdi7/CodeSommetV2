@@ -273,4 +273,125 @@ return [
     'seo_fix_c456ea1d' => 'Des résultats réels obtenus avec des cabinets d\'immigration',
     'seo_fix_2fbe3018' => 'Adopté par les cabinets d\'immigration',
     'seo_fix_bf994354' => 'Fonctionnalités essentielles pour les cabinets d\'immigration',
+    'x_accueil' => 'Accueil',
+    'x_conseil_immigration' => 'Conseil en
+Immigration',
+    'x_accepte_actuellement' => 'Accepte Actuellement les',
+    'x_projets' => 'Projets',
+    'x_conseil_immigration_2' => 'Conseil en
+Immigration,',
+    'x_portails_demande_visa' => 'PORTAILS
+DE DEMANDE DE VISA',
+    'x_voir_tarifs' => 'Voir les
+Tarifs',
+    'x_expertise' => 'Expertise',
+    'x_dediee' => 'Dédiée',
+    'x_pourquoi_nous_choisir' => 'Pourquoi Nous Choisir',
+    'x_pourquoi_choisir_codesommet_dans' => 'Pourquoi Choisir CodeSommet dans le secteur',
+    'x_expertise_locale_rencontre_standards' => 'L\'expertise locale rencontre les standards
+internationaux. Voici ce qui fait de nous le partenaire idéal en développement web dans le secteur',
+    'x_clientele_ancree_dans_cabinets' => 'Une Clientèle Ancrée dans
+les Cabinets d\'Immigration',
+    'x_support_multi_pays' => 'Support Multi-Pays',
+    'x_lancement_rapide_hautes_saisons' => 'Lancement Rapide pour
+les Hautes Saisons',
+    'x_projets_livres_mesure' => 'Projets livrés sur mesure',
+    'x_prospects_generes_clients' => 'Prospects générés pour nos clients',
+    'x_clients_accompagnes' => 'Clients accompagnés',
+    'x_suivi_manuel_dossiers_fait' => 'Le Suivi Manuel des Dossiers Fait Perdre du Temps',
+    'x_cela_vous_semble_familier' => 'Cela vous semble familier ? Nous avons résolu ces problèmes
+exacts pour de nombreuses',
+    'x_entreprises' => 'entreprises.',
+    'x_conseil_immigration_3' => 'Conseil en Immigration',
+    'x_tout_ce_dont_entreprise' => 'Tout ce dont votre entreprise de conseil en
+immigration a besoin sur une seule plateforme',
+    'x_correspondance_exigences_visa_multi' => 'Correspondance des exigences de
+visa multi-pays (destinations multiples)',
+    'x_notifications_par_email_sms' => 'Notifications par email et SMS
+pour les changements de statut',
+    'x_suivi_dates_expiration_passeports' => 'Suivi des dates d\'expiration pour
+les passeports et certificats',
+    'x_portail_gestion_documents' => 'Portail de Gestion de Documents',
+    'x_chatbot_ia_immigration' => 'Chatbot IA d\'Immigration',
+    'x_projets_reels_resultats_reels' => 'Projets réels, résultats réels. Découvrez
+comment nous avons aidé les entreprises en',
+    'x_education' => 'Éducation',
+    'x_centre_langues_allemand_avec' => 'Centre de langues allemand avec inscription en ligne',
+    'x_maroc_allemagne' => 'Maroc → Allemagne',
+    'x_tourisme' => 'Tourisme',
+    'x_agence_voyage_circuits_prives' => 'Agence de voyage et circuits privés au Maroc',
+    'x_maroc' => 'Maroc',
+    'x_calendrier_lancement_2_5' => 'Calendrier de Lancement en 2-5 Jours',
+    'x_etape_1' => 'Étape 1',
+    'x_analyse_pays_cibles_cartographie' => 'Analyse des pays cibles et
+cartographie des types de visa',
+    'x_etape_2' => 'Étape 2',
+    'x_authentification_utilisateur_clients' => 'Authentification utilisateur
+(clients, conseillers, admins)',
+    'x_etape_3' => 'Étape 3',
+    'x_etape_4' => 'Étape 4',
+    'x_configuration_google_analytics_suivi' => 'Configuration de Google Analytics
+et du suivi de conversion',
+    'x_conseil_immigration_4' => 'conseil en
+immigration',
+    'x_design_responsive_mobile_first' => 'Design responsive mobile-first',
+    'x_connectez_vous_whatsapp' => 'Connectez-vous
+sur WhatsApp',
+    'x_obtenir_devis_gratuit' => 'Obtenir
+Votre Devis Gratuit',
+    'x_ecrivez_nous_whatsapp' => 'Écrivez-nous sur WhatsApp',
+    'x_audit_seo' => 'Audit SEO',
+    'x_analyser_site_web_100' => 'Analyser Votre Site Web - 100%
+Gratuit',
+    'x_vs_autres' => 'vs
+Autres',
+    'x_agences' => 'Agences',
+    'x_agences_internationales' => 'Agences Internationales',
+    'x_projets_dedies_conseil_immigration' => 'Projets dédiés au conseil en
+immigration',
+    'x_formulaires_basiques_uniquement' => 'Formulaires
+basiques uniquement',
+    'x_pipeline_visuel_avec_automatisation' => 'Pipeline visuel avec
+automatisation',
+    'x_tableurs_manuels' => 'Tableurs
+manuels',
+    'x_gestion_documents' => 'Gestion de Documents',
+    'x_outils_tiers_requis' => 'Outils tiers
+requis',
+    'x_seul_pays_uniquement' => 'Un seul pays
+uniquement',
+    'x_2_5_jours' => '2-5 jours',
+    'x_6_10_semaines' => '6-10
+semaines',
+    'x_10_16_semaines' => '10-16
+semaines',
+    'x_comparaison_indicative_avec_offres' => '* Comparaison indicative avec les offres généralement constatées en',
+    'x_entreprises_2' => 'Entreprises',
+    'x_ce_que_clients_disent' => 'Ce que Nos Clients Disent de Nous',
+    'x_ne_nous_croyez_pas' => 'Ne nous croyez pas sur parole. Écoutez les
+entreprises en',
+    'x_suivant_testimonials' => 'Suivant testimonials',
+    'x_aller_groupe_temoignages_1' => 'Aller au groupe de témoignages 1',
+    'x_aller_groupe_temoignages_2' => 'Aller au groupe de témoignages 2',
+    'x_londres' => 'Londres',
+    'x_royaume_uni' => 'Royaume-Uni',
+    'x_vous_cherchez_conseil_immigration' => 'Vous cherchez conseil en
+immigration',
+    'x_plateformes_cours_ligne' => 'Plateformes de Cours en Ligne',
+    'x_universites_enseignement_superieur' => 'Universités & Enseignement Supérieur',
+    'x_sites_universitaires_avec_portails' => 'Sites universitaires avec portails d\'admission, catalogues de programmes et espaces étudiants.',
+    'x_audit_gratuit_site_web' => 'Audit Gratuit de Site Web',
+    'x_contactez_nous' => 'Contactez-nous',
+    'x_contactez_nous_exigences_projet' => 'Contactez-nous pour les
+exigences de votre projet',
+    'x_explorez_tous_services_offres' => 'Explorez tous nos services et
+offres',
+    'x_rejoignez_entreprises_visionnaires_q' => 'Rejoignez les entreprises
+visionnaires qui ont choisi l\'excellence',
+    'x_analyser_mon_site_gratuitement' => 'Analyser Mon Site Gratuitement',
+    'x_analyser_site_web' => 'Analyser
+Votre Site Web',
+    'x_contactez' => 'Contactez
+notre',
+    'x_team' => 'team',
 ];

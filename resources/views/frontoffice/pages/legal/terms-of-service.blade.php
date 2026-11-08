@@ -41,7 +41,7 @@
                     </svg><span class="text-sm font-medium text-[#0F0F0F]">{{ __('legal/terms-of-service.text_0') }}</span>
                 </div>
                 <h1 class="text-4xl md:text-5xl lg:text-6xl font-semibold text-[#0F0F0F] leading-tight"
-                    style="font-family:var(--font-heading)">Conditions d'Utilisation</h1>
+                    style="font-family:var(--font-heading)">{{ __('legal/terms-of-service.x_terms_title') }}</h1>
                 <p class="text-lg md:text-xl text-[#0F0F0F]/70 max-w-2xl mx-auto">{{ __('legal/terms-of-service.text_1') }}
                 </p>
                 <div class="flex flex-wrap justify-center gap-3 pt-4"><a href="#services"
@@ -102,10 +102,10 @@
                     <div class="space-y-3 text-[#0F0F0F]/70">
                         <p><span class="tx-strong">&quot;Services&quot;</span> {{ __('legal/terms-of-service.text_10') }}</p>
                         <p><span class="tx-strong">&quot;Client&quot;</span> {{ __('legal/terms-of-service.text_11') }}</p>
-                        <p><span class="tx-strong">&quot;Livrables&quot;</span> {{ __('legal/terms-of-service.text_12') }}</p>
+                        <p><span class="tx-strong">{!! __('legal/terms-of-service.x_def_deliverables') !!}</span> {{ __('legal/terms-of-service.text_12') }}</p>
                         <p><span class="tx-strong">{{ __('legal/terms-of-service.text_331') }}</span>
                             {{ __('legal/terms-of-service.text_13') }}</p>
-                        <p><span class="tx-strong">&quot;Forfait&quot;</span> {{ __('legal/terms-of-service.text_14') }}</p>
+                        <p><span class="tx-strong">{!! __('legal/terms-of-service.x_def_retainer') !!}</span> {{ __('legal/terms-of-service.text_14') }}</p>
                         <p><span class="tx-strong">{{ __('legal/terms-of-service.text_332') }}</span>
                             {{ __('legal/terms-of-service.text_15') }}</p>
                     </div>
@@ -121,7 +121,7 @@
                                 <path d="m9 11 3 3L22 4"></path>
                             </svg></div>
                         <h2 class="text-2xl md:text-3xl font-semibold text-[#0F0F0F]"
-                            style="font-family:var(--font-heading)">Services fournis</h2>
+                            style="font-family:var(--font-heading)">{{ __('legal/terms-of-service.x_services_provided') }}</h2>
                     </div>
                     <div class="space-y-6 text-[#0F0F0F]/70">
                         <div>
@@ -245,9 +245,8 @@
                             <h3 class="text-xl font-semibold text-[#0F0F0F] mb-3">
                                 {{ __('legal/terms-of-service.text_339') }}</h3>
                             <p class="mb-3">{{ __('legal/terms-of-service.text_61') }}</p>
-                            <p class="mb-3">Vous pouvez <a class="text-[#00AEEF] hover:underline"
-                                    href="{{ route('get-quote') }}">démarrer une demande de devis</a> pour obtenir une
-                                proposition personnalisée correspondant à votre projet.</p>
+                            <p class="mb-3">{{ __('legal/terms-of-service.x_quote_pre') }} <a class="text-[#00AEEF] hover:underline"
+                                    href="{{ route('get-quote') }}">{{ __('legal/terms-of-service.x_quote_link') }}</a> {{ __('legal/terms-of-service.x_quote_post') }}</p>
                             <ul class="list-disc pl-6 space-y-2">
                                 <li><span class="tx-strong">{{ __('legal/terms-of-service.text_340') }}</span>
                                     {{ __('legal/terms-of-service.text_62') }}</li>
@@ -303,13 +302,13 @@
                             </ul>
                         </div>
                         <div>
-                            <h3 class="text-xl font-semibold text-[#0F0F0F] mb-3">5. Remboursements</h3>
+                            <h3 class="text-xl font-semibold text-[#0F0F0F] mb-3">{{ __('legal/terms-of-service.x_h_refunds') }}</h3>
                             <p>{{ __('legal/terms-of-service.text_85') }} <a class="text-[#00AEEF] hover:underline"
                                     href="{{ route('refund-policy') }}">{{ __('legal/terms-of-service.text_345') }}</a>
                                 {{ __('legal/terms-of-service.text_86') }}</p>
                         </div>
                         <div>
-                            <h3 class="text-xl font-semibold text-[#0F0F0F] mb-3">6. Taxes</h3>
+                            <h3 class="text-xl font-semibold text-[#0F0F0F] mb-3">{{ __('legal/terms-of-service.x_h_taxes') }}</h3>
                             <p>{{ __('legal/terms-of-service.text_87') }}</p>
                         </div>
                     </div>
@@ -468,8 +467,7 @@
                             <h3 class="text-xl font-semibold text-[#0F0F0F] mb-3">
                                 {{ __('legal/terms-of-service.text_147') }}</h3>
                             <div class="bg-[#F8F8F8] rounded-lg p-6 border border-[#0F0F0F]/10">
-                                <p class="font-semibold text-[#0F0F0F] mb-3 uppercase">SAUF DISPOSITION EXPRESSE CI-DESSUS
-                                    :</p>
+                                <p class="font-semibold text-[#0F0F0F] mb-3 uppercase">{{ __('legal/terms-of-service.x_except_expressly') }}</p>
                                 <ul class="list-disc pl-6 space-y-2">
                                     <li>{{ __('legal/terms-of-service.text_148') }}</li>
                                     <li>{{ __('legal/terms-of-service.text_149') }}</li>
@@ -492,7 +490,7 @@
                                     {{ __('legal/terms-of-service.text_154') }}</li>
                                 <li><span class="tx-strong">{{ __('legal/terms-of-service.text_155') }}</span>
                                     {{ __('legal/terms-of-service.text_156') }}</li>
-                                <li><span class="tx-strong">EXCEPTIONS :</span> {{ __('legal/terms-of-service.text_157') }}</li>
+                                <li><span class="tx-strong">{{ __('legal/terms-of-service.x_label_exceptions') }}</span> {{ __('legal/terms-of-service.text_157') }}</li>
                             </ul>
                         </div>
                         <p class="text-sm">{{ __('legal/terms-of-service.text_158') }}</p>
@@ -500,7 +498,7 @@
                 </div>
                 <div class="bg-white rounded-xl p-8 md:p-10 shadow-sm mb-8">
                     <h2 class="text-2xl md:text-3xl font-semibold text-[#0F0F0F] mb-6"
-                        style="font-family:var(--font-heading)">Indemnisation</h2>
+                        style="font-family:var(--font-heading)">{{ __('legal/terms-of-service.x_indemnification') }}</h2>
                     <div class="space-y-4 text-[#0F0F0F]/70">
                         <p>{{ __('legal/terms-of-service.text_159') }}</p>
                         <ul class="list-disc pl-6 space-y-2">
@@ -593,7 +591,7 @@
                                 {{ __('legal/terms-of-service.text_199') }}</p>
                         </div>
                         <div>
-                            <h3 class="text-xl font-semibold text-[#0F0F0F] mb-3">2. Arbitrage contraignant</h3>
+                            <h3 class="text-xl font-semibold text-[#0F0F0F] mb-3">{{ __('legal/terms-of-service.x_binding_arbitration') }}</h3>
                             <p class="mb-3">{{ __('legal/terms-of-service.text_200') }}</p>
                             <ul class="list-disc pl-6 space-y-1">
                                 <li>{{ __('legal/terms-of-service.text_201') }}</li>
@@ -620,7 +618,7 @@
                 </div>
                 <div class="bg-white rounded-xl p-8 md:p-10 shadow-sm mb-8">
                     <h2 class="text-2xl md:text-3xl font-semibold text-[#0F0F0F] mb-6"
-                        style="font-family:var(--font-heading)">Droit applicable</h2>
+                        style="font-family:var(--font-heading)">{{ __('legal/terms-of-service.x_governing_law') }}</h2>
                     <div class="space-y-4 text-[#0F0F0F]/70">
                         <p>{{ __('legal/terms-of-service.text_209') }}</p>
                         <p>{{ __('legal/terms-of-service.text_210') }}</p>
@@ -629,7 +627,7 @@
                 </div>
                 <div class="bg-white rounded-xl p-8 md:p-10 shadow-sm mb-8">
                     <h2 class="text-2xl md:text-3xl font-semibold text-[#0F0F0F] mb-6"
-                        style="font-family:var(--font-heading)">Dispositions diverses</h2>
+                        style="font-family:var(--font-heading)">{{ __('legal/terms-of-service.x_misc_provisions') }}</h2>
                     <div class="space-y-4 text-[#0F0F0F]/70">
                         <div>
                             <h3 class="text-lg font-semibold text-[#0F0F0F] mb-2">
@@ -637,7 +635,7 @@
                             <p>{{ __('legal/terms-of-service.text_213') }}</p>
                         </div>
                         <div>
-                            <h3 class="text-lg font-semibold text-[#0F0F0F] mb-2">Modifications</h3>
+                            <h3 class="text-lg font-semibold text-[#0F0F0F] mb-2">{{ __('legal/terms-of-service.x_amendments') }}</h3>
                             <p>{{ __('legal/terms-of-service.text_214') }}</p>
                         </div>
                         <div>
@@ -646,19 +644,19 @@
                             <p>{{ __('legal/terms-of-service.text_216') }}</p>
                         </div>
                         <div>
-                            <h3 class="text-lg font-semibold text-[#0F0F0F] mb-2">Renonciation</h3>
+                            <h3 class="text-lg font-semibold text-[#0F0F0F] mb-2">{{ __('legal/terms-of-service.x_waiver') }}</h3>
                             <p>{{ __('legal/terms-of-service.text_217') }}</p>
                         </div>
                         <div>
-                            <h3 class="text-lg font-semibold text-[#0F0F0F] mb-2">Cession</h3>
+                            <h3 class="text-lg font-semibold text-[#0F0F0F] mb-2">{{ __('legal/terms-of-service.x_assignment') }}</h3>
                             <p>{{ __('legal/terms-of-service.text_218') }}</p>
                         </div>
                         <div>
-                            <h3 class="text-lg font-semibold text-[#0F0F0F] mb-2">Force majeure</h3>
+                            <h3 class="text-lg font-semibold text-[#0F0F0F] mb-2">{{ __('legal/terms-of-service.x_force_majeure') }}</h3>
                             <p>{{ __('legal/terms-of-service.text_219') }}</p>
                         </div>
                         <div>
-                            <h3 class="text-lg font-semibold text-[#0F0F0F] mb-2">Survie</h3>
+                            <h3 class="text-lg font-semibold text-[#0F0F0F] mb-2">{{ __('legal/terms-of-service.x_survival') }}</h3>
                             <p>{{ __('legal/terms-of-service.text_220') }}</p>
                         </div>
                     </div>
@@ -685,7 +683,7 @@
                                 <p>{{ __('legal/terms-of-service.text_223') }}</p>
                             </div>
                             <div class="space-y-2">
-                                <p><span class="tx-strong">Email :</span> <a href="mailto:codesommet@gmail.com"
+                                <p><span class="tx-strong">{{ __('legal/terms-of-service.x_label_email') }}</span> <a href="mailto:codesommet@gmail.com"
                                         class="text-[#00AEEF] hover:underline">{{ __('legal/terms-of-service.text_562') }}</a>
                                 </p>
                                 <p><span class="tx-strong">{{ __('legal/terms-of-service.text_224') }}</span> <a
@@ -697,8 +695,8 @@
                                         96</a></p>
                             </div>
                             <div>
-                                <p><span class="tx-strong">{{ __('legal/terms-of-service.text_226') }}</span> Maroc</p>
-                                <p><span class="tx-strong">{{ __('legal/terms-of-service.text_227') }}</span> Monde entier</p>
+                                <p><span class="tx-strong">{{ __('legal/terms-of-service.text_226') }}</span> {{ __('legal/terms-of-service.x_location_morocco') }}</p>
+                                <p><span class="tx-strong">{{ __('legal/terms-of-service.text_227') }}</span> {{ __('legal/terms-of-service.x_location_worldwide') }}</p>
                             </div>
                             <div class="pt-3 border-t border-[#0F0F0F]/10">
                                 <p class="text-sm">{{ __('legal/terms-of-service.text_228') }}</p>
@@ -707,11 +705,11 @@
                     </div>
                 </div>
                 <div class="mt-8 bg-[#00AEEF]/5 rounded-lg p-6 border border-[#00AEEF]/20">
-                    <p class="text-[#0F0F0F] font-medium mb-3">Reconnaissance</p>
+                    <p class="text-[#0F0F0F] font-medium mb-3">{{ __('legal/terms-of-service.x_acknowledgment') }}</p>
                     <p class="text-[#0F0F0F]/70">{{ __('legal/terms-of-service.text_229') }}</p>
                 </div>
                 <div class="mt-12 text-center">
-                    <p class="text-[#0F0F0F]/70 mb-4">Documents juridiques connexes :</p>
+                    <p class="text-[#0F0F0F]/70 mb-4">{{ __('legal/terms-of-service.x_related_docs') }}</p>
                     <div class="flex flex-wrap justify-center gap-3"><a
                             class="px-6 py-3 text-sm font-medium text-[#00AEEF] border-2 border-[#00AEEF] hover:bg-[#00AEEF] hover:text-white rounded-full transition-colors"
                             href="{{ route('privacy-policy') }}">{{ __('legal/terms-of-service.text_230') }}</a><a
@@ -720,7 +718,7 @@
                             class="px-6 py-3 text-sm font-medium text-[#00AEEF] border-2 border-[#00AEEF] hover:bg-[#00AEEF] hover:text-white rounded-full transition-colors"
                             href="{{ route('refund-policy') }}">{{ __('legal/terms-of-service.text_361') }}</a><a
                             class="px-6 py-3 text-sm font-medium text-[#00AEEF] border-2 border-[#00AEEF] hover:bg-[#00AEEF] hover:text-white rounded-full transition-colors"
-                            href="{{ route('acceptable-use') }}">Politique d'Utilisation Acceptable</a></div>
+                            href="{{ route('acceptable-use') }}">{{ __('legal/terms-of-service.x_link_aup') }}</a></div>
                 </div>
             </div>
         </div>

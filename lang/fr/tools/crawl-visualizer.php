@@ -158,4 +158,9 @@ return [
 
     'card_title' => 'Visualiseur d\'Exploration',
     'card_desc' => 'Explorez jusqu\'à 500 pages et visualisez le maillage interne en graphe interactif',
+    'x_outils_seo' => 'Outils SEO',
+    'x_explorations_realisees' => 'explorations réalisées',
+    'x_nuds_affiches' => 'Nœuds affichés',
+    'x_legende' => 'Légende',
+    'x_outils_gratuits' => 'Outils Gratuits',
 ];

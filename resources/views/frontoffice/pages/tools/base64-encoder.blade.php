@@ -29,8 +29,8 @@
         </div>
         <div class="relative z-10 max-w-5xl mx-auto px-4 text-center">
             <nav class="flex items-center justify-center gap-2 text-sm text-gray-600 mb-8"><a
-                    class="hover:text-[#00AEEF] transition-colors" href="/">CodeSommet</a><span>/</span><a
-                    class="hover:text-[#00AEEF] transition-colors" href="/tools">Outils SEO</a><span>/</span><span
+                    class="hover:text-[#00AEEF] transition-colors" href="{{ lurl('/') }}">CodeSommet</a><span>/</span><a
+                    class="hover:text-[#00AEEF] transition-colors" href="{{ lurl('/tools') }}">{{ __('tools/base64-encoder.x_outils_seo') }}</a><span>/</span><span
                     class="text-black font-medium">{{ __('tools/base64-encoder.text_0') }}</span></nav>
             <div class="mb-8">
                 <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-black mb-4 leading-tight">
@@ -51,7 +51,7 @@
         <div class="space-y-8">
             <div class="flex justify-center">
                 <div class="bg-white rounded-2xl border-2 border-gray-200 p-2 inline-flex items-center gap-2"><button
-                        class="px-6 py-3 rounded-full font-semibold transition-all bg-[#00AEEF] text-white shadow-md">Encoder</button><svg
+                        class="px-6 py-3 rounded-full font-semibold transition-all bg-[#00AEEF] text-white shadow-md">{{ __('tools/base64-encoder.x_encoder') }}</button><svg
                         xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
                         stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
                         class="lucide lucide-arrow-right-left w-4 h-4 text-gray-400" aria-hidden="true">
@@ -87,15 +87,14 @@
                             {{ __('tools/base64-encoder.text_14') }}</li>
                         <li><strong>{{ __('tools/base64-encoder.text_15') }}</strong>
                             {{ __('tools/base64-encoder.text_16') }}</li>
-                        <li><strong>Authentification API :</strong> {{ __('tools/base64-encoder.text_17') }}</li>
-                        <li><strong>Données binaires dans les API JSON :</strong> les valeurs encodées en Base64 sont
-                            souvent intégrées dans des payloads JSON ; utilisez notre <a
+                        <li><strong>{{ __('tools/base64-encoder.x_authentification_api') }}</strong> {{ __('tools/base64-encoder.text_17') }}</li>
+                        <li><strong>{{ __('tools/base64-encoder.x_donnees_binaires_dans_api_json') }}</strong> {{ __('tools/base64-encoder.x_valeurs_encodees_base64_sont_souvent') }} <a
                                 href="{{ route('tool', 'json-formatter') }}"
-                                class="text-[#00AEEF] font-semibold hover:underline">formateur et validateur JSON</a>
-                            pour vérifier la structure de ces payloads.</li>
+                                class="text-[#00AEEF] font-semibold hover:underline">{{ __('tools/base64-encoder.x_formateur_validateur_json') }}</a>
+                            {{ __('tools/base64-encoder.x_verifier_structure_ces_payloads') }}</li>
                     </ul>
                     <div class="bg-white rounded-lg p-4 border border-gray-200 mt-4">
-                        <p class="text-xs text-gray-600 mb-2"><strong>Exemple :</strong></p>
+                        <p class="text-xs text-gray-600 mb-2"><strong>{{ __('tools/base64-encoder.x_exemple') }}</strong></p>
                         <div class="space-y-1 font-mono text-xs">
                             <p class="text-gray-900"><span
                                     class="text-[#00AEEF] font-semibold">{{ __('tools/base64-encoder.text_18') }}</span>
@@ -104,7 +103,7 @@
                                 SGVsbG8gV29ybGQh</p>
                         </div>
                     </div>
-                    <p class="text-xs text-gray-500 mt-4">💡 <strong>Astuce :</strong> utilisez Cmd+Entrée (Mac) ou Ctrl+Entrée (Windows) pour encoder ou décoder rapidement</p>
+                    <p class="text-xs text-gray-500 mt-4">💡 <strong>{{ __('tools/base64-encoder.x_astuce') }}</strong> {{ __('tools/base64-encoder.x_utilisez_cmd_entree_mac_ou') }}</p>
                 </div>
             </div>
             <div class="bg-gradient-to-br from-gray-50 to-white border border-gray-200 rounded-lg p-6 md:p-8">
@@ -278,7 +277,7 @@
                     </div>
                 </div>
                 <div class="mt-6 text-center">
-                    <p class="text-sm text-gray-600 mb-2">{{ __('tools/base64-encoder.text_35') }}</p><a href="/contact"
+                    <p class="text-sm text-gray-600 mb-2">{{ __('tools/base64-encoder.text_35') }}</p><a href="{{ lurl('/contact') }}"
                         class="text-[#00AEEF] font-semibold hover:underline inline-flex items-center gap-2 text-sm md:text-base">{{ __('tools/base64-encoder.text_36') }}<svg
                             class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
@@ -310,11 +309,11 @@
                             </svg>
                         </div>
                     </div>
-                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="/tools/faq-schema-generator" class="stretched-link">Générateur de Schema FAQ</a></div>
+                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="{{ lurl('/tools/faq-schema-generator') }}" class="stretched-link">{{ __('tools/base64-encoder.x_generateur_schema_faq') }}</a></div>
                     <p class="text-sm text-gray-600 leading-relaxed mb-4">{{ __('tools/base64-encoder.text_39') }}</p>
                     <div
                         class="flex items-center gap-2 text-[#00AEEF] font-semibold text-sm group-hover:gap-3 transition-all">
-                        <span>Essayer gratuitement</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
+                        <span>{{ __('tools/base64-encoder.x_essayer_gratuitement') }}</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
                             height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                             stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right w-4 h-4"
                             aria-hidden="true">
@@ -340,11 +339,11 @@
                             </svg>
                         </div>
                     </div>
-                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="/tools/readability-analyzer" class="stretched-link">{{ __('tools/base64-encoder.text_40') }}</a></div>
+                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="{{ lurl('/tools/readability-analyzer') }}" class="stretched-link">{{ __('tools/base64-encoder.text_40') }}</a></div>
                     <p class="text-sm text-gray-600 leading-relaxed mb-4">{{ __('tools/base64-encoder.text_41') }}</p>
                     <div
                         class="flex items-center gap-2 text-[#00AEEF] font-semibold text-sm group-hover:gap-3 transition-all">
-                        <span>Essayer gratuitement</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
+                        <span>{{ __('tools/base64-encoder.x_essayer_gratuitement') }}</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
                             height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                             stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right w-4 h-4"
                             aria-hidden="true">
@@ -369,11 +368,11 @@
                             </svg>
                         </div>
                     </div>
-                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="/tools/word-counter" class="stretched-link">Compteur de Mots &amp; Caractères</a></div>
+                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="{{ lurl('/tools/word-counter') }}" class="stretched-link">{!! __('tools/base64-encoder.x_compteur_mots_caracteres') !!}</a></div>
                     <p class="text-sm text-gray-600 leading-relaxed mb-4">{{ __('tools/base64-encoder.text_42') }}</p>
                     <div
                         class="flex items-center gap-2 text-[#00AEEF] font-semibold text-sm group-hover:gap-3 transition-all">
-                        <span>Essayer gratuitement</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
+                        <span>{{ __('tools/base64-encoder.x_essayer_gratuitement') }}</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
                             height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                             stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right w-4 h-4"
                             aria-hidden="true">
@@ -387,7 +386,7 @@
                 </div></div>
             <div class="text-center"><a
                     class="inline-flex items-center gap-2 px-6 py-3 border-2 border-[#00AEEF] text-[#00AEEF] rounded-full font-semibold hover:bg-[#00AEEF] hover:text-white transition-colors"
-                    href="/tools">{{ __('tools/base64-encoder.text_43') }} <!-- -->{{ \App\Support\ToolsCatalog::count() }}<!-- --> Outils Gratuits<svg
+                    href="{{ lurl('/tools') }}">{{ __('tools/base64-encoder.text_43') }} <!-- -->{{ \App\Support\ToolsCatalog::count() }}<!-- --> {{ __('tools/base64-encoder.x_outils_gratuits') }}<svg
                         xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
                         fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                         stroke-linejoin="round" class="lucide lucide-arrow-right w-4 h-4" aria-hidden="true">

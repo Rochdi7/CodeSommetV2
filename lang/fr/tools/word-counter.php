@@ -41,4 +41,22 @@ return [
     'text_129' => 'Coller le Texte',
     'text_130' => 'Combien de mots ma page d\'accueil devrait-elle avoir ?',
     'text_17_answer' => 'Notre outil prend en charge les deux méthodes ! Vous pouvez coller votre texte pour une analyse instantanée, ou saisir une URL pour extraire et analyser le contenu de n\'importe quelle page web. L\'analyse par URL est idéale pour la veille concurrentielle, les audits de contenu ou la vérification d\'articles déjà publiés. Il suffit de basculer entre les modes « Coller le Texte » et « Analyser l\'URL ».',
+    'x_breadcrumb_tools' => 'Outils SEO',
+    'x_tab_url' => 'Analyser
+l\'URL',
+    'x_density_1' => 'Au-delà du nombre de mots, la répartition de vos mots-clés dans le texte
+influence aussi le référencement. Utilisez notre',
+    'x_density_link' => 'analyseur de densité de
+mots-clés',
+    'x_density_2' => 'pour vérifier que vos termes cibles sont utilisés de façon
+naturelle et équilibrée.',
+    'x_faq_a3' => 'Les mots sont des unités de texte séparées par des espaces. Les phrases expriment une idée complète et se terminent par une ponctuation (. ! ?). Les paragraphes sont des groupes de phrases séparés par des retours à la ligne. Comprendre ces indicateurs aide à structurer un contenu lisible : des phrases courtes gagnent en clarté et des paragraphes bien découpés facilitent la lecture en diagonale.',
+    'x_rel_html_to_text' => 'Convertisseur HTML vers Texte Brut',
+    'x_rel_case_converter' => 'Convertisseur de Casse de Texte',
+    'x_rel_case_converter_desc' => 'Convertissez du texte entre
+majuscules,
+minuscules, casse de titre et plus',
+    'x_try_free' => 'Essayez gratuitement',
+    'x_cat_content' => 'content',
+    'x_free_tools' => 'Outils Gratuits',
 ];

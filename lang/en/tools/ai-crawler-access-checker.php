@@ -1,0 +1,60 @@
+<?php
+
+return [
+    'title' => 'Free AI Crawler Access Checker – GPTBot | CodeSommet',
+    'meta_description' => 'Free AI crawler access checker: see what your robots.txt, meta tags and llms.txt allow for GPTBot, ClaudeBot, PerplexityBot and more.',
+    'meta_keywords' => 'gptbot robots.txt,claudebot,google-extended,block ai robots.txt,llms.txt,perplexitybot,ai crawler,ai bots,generative engine optimization,geo seo',
+    'og_title' => 'AI Crawler Access Checker - Who Can Read Your Site?',
+    'og_description' => 'GPTBot, ClaudeBot, Google-Extended, PerplexityBot… Check what your site allows AI crawlers to do and generate the robots.txt that fits your strategy.',
+    'twitter_description' => 'Check what your site allows AI crawlers (GPTBot, ClaudeBot, Gemini, Perplexity) to do and fine-tune your robots.txt.',
+
+    'breadcrumb' => 'AI Crawler Access',
+    'h1' => 'Free AI Crawler Access Checker: GPTBot, ClaudeBot',
+    'intro' => 'Training, search or browsing: for twenty AI crawlers, see what your robots.txt, meta tags and llms.txt allow — and make an informed decision.',
+    'usage' => 'sites checked',
+
+    'label_url' => 'Site or page URL',
+    'btn_submit' => 'Check access',
+
+    'how' => [
+        'Enter your site address. We read robots.txt, the page you entered (meta robots, X-Robots-Tag) and llms.txt.',
+        'Each crawler is classified by purpose: model training, AI search index, or browsing on behalf of a user.',
+        'Copy the robots.txt block that matches your choice — block training, allow everything — or adjust crawler by crawler.',
+    ],
+    'faq_intro' => 'Training, search, browsing: three purposes, three decisions',
+    'faq' => [
+        ['q' => 'Should I block AI crawlers?', 'a' => 'It depends on your goal. Blocking training crawlers (GPTBot, ClaudeBot, Google-Extended…) keeps your content out of model training without affecting your visibility. Blocking search crawlers (OAI-SearchBot, PerplexityBot, Claude-SearchBot) removes you from the cited answers in ChatGPT Search, Perplexity or Claude — a growing source of traffic. “User” agents only act when a person asks to read your page.'],
+        ['q' => 'Does Google-Extended block Google Search?', 'a' => 'No. Google-Extended only controls whether your content is used to train Gemini. Googlebot still handles search and AI Overviews: blocking it removes you from regular results.'],
+        ['q' => 'What is llms.txt?', 'a' => 'A text file placed at the site root (/llms.txt) that summarizes in Markdown what the site offers and lists its key pages, to help AI assistants understand it. Adoption by model providers is still partial, but it is cheap to set up.'],
+        ['q' => 'What are noai and max-snippet for?', 'a' => '“noai” and “noimageai” are meta robots values proposed by some players to opt out of training; compliance is not guaranteed. “max-snippet” limits the length of the snippet Google can show, including in its AI Overviews.'],
+        ['q' => 'Can a crawler ignore my robots.txt?', 'a' => 'Yes, technically. The major providers (OpenAI, Anthropic, Google, Microsoft, Apple, Perplexity for its declared crawler) say they respect it. For the rest, only blocking at the server or CDN level (by User-agent or IP range) is enforceable.'],
+        ['q' => 'Why does the result differ between the homepage and another page?', 'a' => 'robots.txt rules apply per path: “Disallow: /blog/” blocks articles but not the homepage. The tool evaluates the exact URL you enter; test several sections if your rules are granular.'],
+    ],
+    'related' => [
+        ['slug' => 'robots-txt-tester', 'title' => 'Robots.txt Tester', 'desc' => 'Test your URLs against your rules, crawler by crawler'],
+        ['slug' => 'robots-txt-generator', 'title' => 'Robots.txt Generator', 'desc' => 'Create a clean robots.txt file'],
+        ['slug' => 'bot-viewer', 'title' => 'Bot Viewer', 'desc' => 'See your page the way Googlebot or GPTBot sees it'],
+    ],
+    'cta' => [
+        'title' => 'Need a Visibility Strategy for AI Answers?',
+        'text' => 'We optimize your content to be understood and cited by ChatGPT, Perplexity and Google AI Overviews',
+    ],
+    'card_title' => 'AI Crawler Access',
+    'card_desc' => 'GPTBot, ClaudeBot, Gemini, Perplexity: who can read your site, and the right robots.txt',
+    'x_robots_autorises' => 'Crawlers allowed',
+    'x_robots_bloques' => 'Crawlers blocked',
+    'x_entrainement_autorise' => 'Training allowed',
+    'x_regles_dediees' => 'Dedicated rules',
+    'x_robots_ia' => 'AI crawlers',
+    'x_tous' => 'All',
+    'x_entrainement' => 'Training',
+    'x_recherche' => 'Search',
+    'x_navigation' => 'Browsing',
+    'x_signaux_page' => 'Page signals',
+    'x_robots_txt_pret_copier' => 'Ready-to-copy robots.txt',
+    'x_extrait' => 'Snippet',
+    'x_bloquer_entrainement' => 'Block training',
+    'x_tout_autoriser' => 'Allow all',
+    'x_copier' => 'Copy',
+    'x_groupe_dedie_remplace_groupe_ce' => 'A dedicated group replaces the “*” group for this crawler: if you were already blocking folders for everyone, repeat them in the new group.',
+];

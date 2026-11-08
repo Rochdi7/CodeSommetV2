@@ -13,6 +13,7 @@
  */
 (function () {
     'use strict';
+    var csT = window.csT || function (s, v) { if (v) { for (var k in v) { s = String(s).split('{' + k + '}').join(v[k]); } } return s; };
 
     var CAL_ATTRS = 'data-cal-link="code-sommet/new-client-meeting" data-cal-namespace="new-client-meeting" ' +
         'data-cal-config=\'{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}\'';
@@ -20,31 +21,31 @@
     var PSI_TIMEOUT_MS = 60000;
 
     var GROUPS = [
-        { key: 'speed', title: 'Chargement rapide', icon: 'gauge' },
-        { key: 'mobile', title: 'Adapté aux mobiles', icon: 'phone' },
-        { key: 'secure', title: 'Connexion sécurisée', icon: 'lock' },
-        { key: 'google', title: 'Bien présenté sur Google', icon: 'search' },
-        { key: 'indexable', title: 'Google peut lire votre site', icon: 'globe' },
-        { key: 'address', title: 'Une seule adresse web', icon: 'link' },
-        { key: 'business', title: 'Infos entreprise pour Google', icon: 'building' },
-        { key: 'pages', title: 'Les pages clés', icon: 'grid' },
-        { key: 'reach', title: 'Facile à vous joindre', icon: 'mail' },
-        { key: 'hosting', title: 'Hébergement moderne', icon: 'zap' }
+        { key: 'speed', title: csT('Chargement rapide'), icon: 'gauge' },
+        { key: 'mobile', title: csT('Adapté aux mobiles'), icon: 'phone' },
+        { key: 'secure', title: csT('Connexion sécurisée'), icon: 'lock' },
+        { key: 'google', title: csT('Bien présenté sur Google'), icon: 'search' },
+        { key: 'indexable', title: csT('Google peut lire votre site'), icon: 'globe' },
+        { key: 'address', title: csT('Une seule adresse web'), icon: 'link' },
+        { key: 'business', title: csT('Infos entreprise pour Google'), icon: 'building' },
+        { key: 'pages', title: csT('Les pages clés'), icon: 'grid' },
+        { key: 'reach', title: csT('Facile à vous joindre'), icon: 'mail' },
+        { key: 'hosting', title: csT('Hébergement moderne'), icon: 'zap' }
     ];
 
     var MANUAL_CHECKS = [
-        'Chaque formulaire envoyé pour de vrai, jusqu\'à la boîte de réception',
-        'Le parcours d\'achat ou de réservation testé de bout en bout',
-        'Navigation complète au clavier et contrastes lisibles',
-        'Textes relus : fautes, promesses floues, appels à l\'action',
-        'Vitesse mesurée sur un vrai téléphone en 4G',
-        'Affichage vérifié sur iPhone, Android, tablette et ordinateur',
-        'E-mails automatiques (confirmation, mot de passe) bien délivrés',
-        'Bandeau cookies et consentement conformes',
-        'Google Analytics et Search Console correctement reliés',
-        'Page 404 utile et redirections des anciennes adresses',
-        'Aperçus de partage WhatsApp, Facebook et LinkedIn',
-        'Sauvegardes automatiques et mises à jour de sécurité en place'
+        csT('Chaque formulaire envoyé pour de vrai, jusqu\'à la boîte de réception'),
+        csT('Le parcours d\'achat ou de réservation testé de bout en bout'),
+        csT('Navigation complète au clavier et contrastes lisibles'),
+        csT('Textes relus : fautes, promesses floues, appels à l\'action'),
+        csT('Vitesse mesurée sur un vrai téléphone en 4G'),
+        csT('Affichage vérifié sur iPhone, Android, tablette et ordinateur'),
+        csT('E-mails automatiques (confirmation, mot de passe) bien délivrés'),
+        csT('Bandeau cookies et consentement conformes'),
+        csT('Google Analytics et Search Console correctement reliés'),
+        csT('Page 404 utile et redirections des anciennes adresses'),
+        csT('Aperçus de partage WhatsApp, Facebook et LinkedIn'),
+        csT('Sauvegardes automatiques et mises à jour de sécurité en place')
     ];
 
     var ICONS = {
@@ -87,7 +88,7 @@
     }
 
     function seconds(ms) {
-        return (Math.round(ms / 100) / 10).toString().replace('.', ',') + ' s';
+        return (Math.round(ms / 100) / 10).toString().replace('.', window.CS_LOCALE === 'en' ? '.' : ',') + ' s';
     }
 
     function csrf() {
@@ -100,7 +101,7 @@
     function pendingCard(g) {
         return '<article class="srp-card srp-card--pending" data-srp-card="' + g.key + '" aria-busy="true">' +
             '<div class="srp-card-top"><span class="srp-card-ico">' + svg('spin', 'srp-i srp-spin') + '</span>' +
-            '<span class="srp-badge srp-badge--pending">Vérification…</span></div>' +
+            '<span class="srp-badge srp-badge--pending">' + csT('Vérification…') + '</span></div>' +
             '<h3 class="srp-card-title">' + esc(g.title) + '</h3>' +
             '<span class="srp-skel"></span><span class="srp-skel srp-skel--short"></span></article>';
     }
@@ -110,7 +111,7 @@
         return '<article class="srp-card srp-card--' + (good ? 'good' : 'work') + ' srp-in" style="animation-delay:' + (index * 45) + 'ms" data-srp-card="' + def.key + '">' +
             '<div class="srp-card-top"><span class="srp-card-ico">' + svg(def.icon) + '</span>' +
             '<span class="srp-badge srp-badge--' + (good ? 'good' : 'work') + '">' +
-            svg(good ? 'check' : 'wrench', 'srp-i-xs') + (good ? 'Bon point' : 'À corriger') + '</span></div>' +
+            svg(good ? 'check' : 'wrench', 'srp-i-xs') + (good ? csT('Bon point') : csT('À corriger')) + '</span></div>' +
             '<h3 class="srp-card-title">' + esc(def.title) + '</h3>' +
             '<p class="srp-card-label">' + esc(g.label) + '</p>' +
             '<p class="srp-card-text">' + esc(g.text) + '</p></article>';
@@ -138,18 +139,18 @@
 
         var done = GROUPS.length - left.length;
         var title = done === 0
-            ? 'Vérification de ' + GROUPS.length + ' points en cours'
-            : 'Encore ' + left.length + ' vérification' + (left.length > 1 ? 's' : '') + ' en cours';
+            ? csT('Vérification de {n} points en cours', { n: GROUPS.length })
+            : (left.length > 1 ? csT('Encore {n} vérifications en cours', { n: left.length }) : csT('Encore {n} vérification en cours', { n: left.length }));
         var msg = done === 0
-            ? 'Nous téléchargeons et analysons votre page. Les résultats s\'affichent ici au fur et à mesure.'
-            : 'Vos premiers résultats sont ci-dessous. Google mesure maintenant la vitesse réelle de votre site sur mobile.';
+            ? csT('Nous analysons votre page, chacun de ses fichiers et de ses liens (environ 15 secondes). Les résultats s\'affichent ici au fur et à mesure.')
+            : csT('Vos premiers résultats et l\'audit complet sont ci-dessous. Google mesure maintenant la vitesse réelle de votre site sur mobile.');
 
         box.innerHTML = '<p class="srp-progress-t">' + esc(title) + '</p>' +
             '<p class="srp-progress-m">' + esc(msg) + '</p>' +
             '<div class="srp-pills">' + left.map(function (d) {
                 return '<span class="srp-pill"><span class="srp-pill-dot"></span>' + esc(d.title) + '</span>';
             }).join('') + '</div>' +
-            '<div class="srp-bar' + (done === 0 ? ' srp-bar--indeterminate' : '') + '" role="progressbar" aria-label="Progression de l\'analyse" ' +
+            '<div class="srp-bar' + (done === 0 ? ' srp-bar--indeterminate' : '') + '" role="progressbar" aria-label="' + esc(csT('Progression de l\'analyse')) + '" ' +
             'aria-valuemin="0" aria-valuemax="' + GROUPS.length + '" aria-valuenow="' + done + '">' +
             '<span style="width:' + (done === 0 ? 30 : Math.round(done / GROUPS.length * 100)) + '%"></span></div>';
     }
@@ -162,15 +163,16 @@
         if (!anchor) return null;
 
         var host = hostOf(url);
-        var html = '<div id="site-report" class="srp" role="region" aria-label="Rapport de votre site" tabindex="-1">' +
+        var html = '<div id="site-report" class="srp" role="region" aria-label="' + esc(csT('Rapport de votre site')) + '" tabindex="-1">' +
             '<div class="srp-hero">' +
             '<span class="srp-hero-ico">' + svg('globe') + '</span>' +
-            '<p class="srp-eyebrow">Rapport de votre site</p>' +
+            '<p class="srp-eyebrow">' + csT('Rapport de votre site') + '</p>' +
             '<h2 class="srp-domain">' + esc(host) + '</h2>' +
-            '<p class="srp-sub" data-srp-sub>Nous vérifions encore votre site. Voici ce que nous avons déjà.</p></div>' +
+            '<p class="srp-sub" data-srp-sub>' + csT('Nous vérifions encore votre site. Voici ce que nous avons déjà.') + '</p></div>' +
             '<div class="srp-progress" data-srp-progress aria-live="polite"></div>' +
             '<div data-srp-summary></div>' +
             '<div class="srp-grid">' + GROUPS.map(pendingCard).join('') + '</div>' +
+            '<div data-srp-audit></div>' +
             '<div data-srp-cta></div>' +
             manualBlock() +
             '<div data-srp-tech></div>' +
@@ -214,7 +216,7 @@
         if (!data.groups || !data.groups.length) {
             r.root.querySelector('.srp-grid').remove();
             r.root.querySelector('[data-srp-progress]').remove();
-            r.root.querySelector('[data-srp-sub]').textContent = 'Voici le résultat de l\'analyse de votre page.';
+            r.root.querySelector('[data-srp-sub]').textContent = csT('Voici le résultat de l\'analyse de votre page.');
             renderTechInto(r, renderTech, true);
             return;
         }
@@ -225,7 +227,15 @@
             setCard(r, d.key, groups[d.key], i++);
         });
         renderProgress(r);
-        renderTechInto(r, renderTech, false);
+
+        // Audit complet (≈ 100 contrôles par rubrique) : remplace le rapport
+        // technique brut, qui reste disponible pour une réponse sans `audit`.
+        var auditMount = r.root.querySelector('[data-srp-audit]');
+        if (data.audit && auditMount && window.CodeSommetSiteAudit) {
+            window.CodeSommetSiteAudit.render(auditMount, data, r.host);
+        } else {
+            renderTechInto(r, renderTech, false);
+        }
 
         measureSpeed(r, data.analyzedUrl || r.url, groups.speed || null);
     }
@@ -235,7 +245,7 @@
         if (!mount || typeof renderTech !== 'function') return;
         var count = (r.data && r.data.checks) ? r.data.checks.length : 0;
         mount.innerHTML = '<details class="srp-tech"' + (open ? ' open' : '') + '><summary>' +
-            '<span>Voir le rapport technique détaillé' + (count ? ' (' + count + ' contrôles)' : '') + '</span>' +
+            '<span>' + csT('Voir le rapport technique détaillé') + (count ? ' ' + csT('({n} contrôles)', { n: count }) : '') + '</span>' +
             svg('chevron', 'srp-i srp-chev') + '</summary><div class="srp-tech-body"></div></details>';
         renderTech(mount.querySelector('.srp-tech-body'));
     }
@@ -260,7 +270,7 @@
             .then(function (g) {
                 clearTimeout(timer);
                 if (current !== r) return; // nouveau scan entre-temps
-                if (!g) g = staticSpeed(fallback);
+                if (!g) g = estimatedSpeed(r.data) || staticSpeed(fallback);
                 setCard(r, 'speed', g, 0);
                 renderProgress(r);
                 finish(r);
@@ -276,21 +286,38 @@
         if (value === null) return null;
 
         var good = verdict ? verdict === 'good' : value <= 2500;
-        var label = (field ? 'Visiteurs réels : ' : 'Test Google : ') + seconds(value);
-        var where = field ? 'chez vos vrais visiteurs' : 'lors du test mobile de Google';
+        var label = field ? csT('Visiteurs réels : {s}', { s: seconds(value) }) : csT('Test Google : {s}', { s: seconds(value) });
+        var where = field ? csT('chez vos vrais visiteurs') : csT('lors du test mobile de Google');
         var text = good
-            ? 'Google mesure l\'arrivée du contenu principal en ' + seconds(value) + ' ' + where + ' : c\'est rapide.'
-            : 'Google mesure l\'arrivée du contenu principal en ' + seconds(value) + ' ' + where + ' (objectif : 2,5 s). Les pages lentes perdent des clients.';
-        return { key: 'speed', title: 'Chargement rapide', status: good ? 'good' : 'work', label: label, text: text, source: field ? 'field' : 'lab' };
+            ? csT('Google mesure l\'arrivée du contenu principal en {s} {where} : c\'est rapide.', { s: seconds(value), where: where })
+            : csT('Google mesure l\'arrivée du contenu principal en {s} {where} (objectif : 2,5 s). Les pages lentes perdent des clients.', { s: seconds(value), where: where });
+        return { key: 'speed', title: csT('Chargement rapide'), status: good ? 'good' : 'work', label: label, text: text, source: field ? 'field' : 'lab' };
+    }
+
+    /* Repli sans Google : estimation de l'audit (simulation 4G à partir
+     * des mesures réelles du serveur et des poids des fichiers). */
+    function estimatedSpeed(data) {
+        var s = data && data.audit && data.audit.speed;
+        if (!s || typeof s.lcpMs !== 'number') return null;
+        var good = s.lcpMs <= 2500;
+        return {
+            key: 'speed', title: csT('Chargement rapide'), status: good ? 'good' : 'work',
+            label: csT('Estimation : {s}', { s: seconds(s.lcpMs) }),
+            text: (good
+                ? csT('Le contenu principal s\'afficherait en {s} sur un mobile en 4G : c\'est rapide.', { s: seconds(s.lcpMs) })
+                : csT('Le contenu principal s\'afficherait en {s} sur un mobile en 4G (objectif : 2,5 s). Les pages lentes perdent des clients.', { s: seconds(s.lcpMs) })) +
+                ' ' + csT('(Estimation à partir de la réponse réelle du serveur et du poids de vos fichiers.)'),
+            source: 'estimate'
+        };
     }
 
     function staticSpeed(fallback) {
         if (!fallback) {
-            return { key: 'speed', status: 'work', label: 'Non mesuré', text: 'La mesure Google n\'a pas répondu à temps. Relancez l\'analyse dans quelques minutes.', source: 'none' };
+            return { key: 'speed', status: 'work', label: csT('Non mesuré'), text: csT('La mesure Google n\'a pas répondu à temps. Relancez l\'analyse dans quelques minutes.'), source: 'none' };
         }
         var g = {};
         for (var k in fallback) if (Object.prototype.hasOwnProperty.call(fallback, k)) g[k] = fallback[k];
-        g.text = g.text + ' (Mesure Google indisponible : estimation à partir de la réponse du serveur.)';
+        g.text = g.text + ' ' + csT('(Mesure Google indisponible : estimation à partir de la réponse du serveur.)');
         return g;
     }
 
@@ -303,7 +330,9 @@
         var goodCount = GROUPS.length - work.length;
 
         var sub = r.root.querySelector('[data-srp-sub]');
-        if (sub) sub.textContent = 'Nous avons vérifié les ' + GROUPS.length + ' points qui comptent le plus pour vos visiteurs et pour Google.';
+        var checksRun = (data.stats && data.stats.checksRun) || (data.checks ? data.checks.length : 0);
+        if (sub) sub.textContent = csT('Nous avons vérifié les {n} points qui comptent le plus pour vos visiteurs et pour Google', { n: GROUPS.length }) +
+            (data.audit && checksRun ? csT(', puis {n} contrôles techniques détaillés ci-dessous.', { n: checksRun }) : '.');
 
         var sumMount = r.root.querySelector('[data-srp-summary]');
         if (sumMount && score !== null) sumMount.innerHTML = summaryHtml(r, score, work, goodCount);
@@ -324,65 +353,406 @@
     function summaryHtml(r, score, work, goodCount) {
         var tone = score >= 80 ? 'good' : score >= 50 ? 'mid' : 'bad';
         var rad = 42, circ = 2 * Math.PI * rad, off = circ - (score / 100) * circ;
-        var headline = score >= 80 ? 'Votre site est en bonne forme.'
-            : score >= 50 ? 'Votre site peut travailler beaucoup plus pour vous.'
-            : 'Votre site a une vraie marge de progression.';
+        var headline = score >= 80 ? csT('Votre site est en bonne forme.')
+            : score >= 50 ? csT('Votre site peut travailler beaucoup plus pour vous.')
+            : csT('Votre site a une vraie marge de progression.');
         var top = work[0] ? r.groups[work[0].key] : null;
 
         return '<section class="srp-summary srp-in">' +
-            '<div class="srp-ring srp-ring--' + tone + '" role="img" aria-label="Santé du site : ' + score + ' sur 100">' +
+            '<div class="srp-ring srp-ring--' + tone + '" role="img" aria-label="' + esc(csT('Santé du site : {score} sur 100', { score: score })) + '">' +
             '<svg viewBox="0 0 100 100"><circle class="srp-ring-track" cx="50" cy="50" r="' + rad + '" fill="none" stroke-width="9"/>' +
             '<circle class="srp-ring-val" cx="50" cy="50" r="' + rad + '" fill="none" stroke-width="9" stroke-linecap="round" ' +
             'stroke-dasharray="' + circ.toFixed(1) + '" stroke-dashoffset="' + off.toFixed(1) + '"/></svg>' +
-            '<div class="srp-ring-c"><span class="srp-ring-n">' + score + '</span><span class="srp-ring-s">Santé</span></div></div>' +
+            '<div class="srp-ring-c"><span class="srp-ring-n">' + score + '</span><span class="srp-ring-s">' + csT('Santé') + '</span></div></div>' +
             '<div class="srp-summary-body">' +
             '<p class="srp-summary-h">' + esc(headline) + '</p>' +
-            (top ? '<p class="srp-summary-fix">Plus gros chantier : ' + esc(work[0].title) + ' (' + esc(top.label) + ').</p>' : '') +
-            '<p class="srp-summary-count"><strong>' + goodCount + ' sur ' + GROUPS.length + '</strong> points sont bons' +
-            (work.length ? ' et <strong class="srp-warn">' + work.length + ' demandent votre attention</strong>.' : '.') + '</p>' +
+            (top ? '<p class="srp-summary-fix">' + csT('Plus gros chantier : {title} ({label}).', { title: esc(work[0].title), label: esc(top.label) }) + '</p>' : '') +
+            '<p class="srp-summary-count">' + csT('<strong>{good} sur {total}</strong> points sont bons', { good: goodCount, total: GROUPS.length }) +
+            (work.length ? ' ' + csT('et <strong class="srp-warn">{n} demandent votre attention</strong>.', { n: work.length }) : '.') + '</p>' +
             '</div></section>';
     }
 
     function ctaHtml(r, score, work) {
         var low = score === null || score < 80;
         var title = score === null
-            ? 'Des points freinent votre site.'
-            : low ? 'Votre site obtient ' + score + ' sur 100. Cela vous coûte des clients chaque semaine.'
-                : 'Votre site obtient ' + score + ' sur 100. Allons chercher les derniers points.';
+            ? csT('Des points freinent votre site.')
+            : low ? csT('Votre site obtient {score} sur 100. Cela vous coûte des clients chaque semaine.', { score: score })
+                : csT('Votre site obtient {score} sur 100. Allons chercher les derniers points.', { score: score });
         var sub = low
-            ? 'À ce niveau, corriger un point à la fois change rarement les résultats. Lors d\'un appel gratuit, nous vous montrons ce que nous referions en premier, et en combien de temps.'
-            : 'Les derniers points sont souvent les plus rentables. Lors d\'un appel gratuit, nous vous montrons quoi corriger en premier.';
+            ? csT('À ce niveau, corriger un point à la fois change rarement les résultats. Lors d\'un appel gratuit, nous vous montrons ce que nous referions en premier, et en combien de temps.')
+            : csT('Les derniers points sont souvent les plus rentables. Lors d\'un appel gratuit, nous vous montrons quoi corriger en premier.');
         var wa = 'https://api.whatsapp.com/send?phone=' + WA_PHONE + '&text=' +
-            encodeURIComponent('Bonjour CodeSommet ! Je viens d\'analyser ' + r.host + ' (score ' + (score === null ? '?' : score) + '/100). Pouvez-vous m\'aider à corriger les points relevés ?');
+            encodeURIComponent(csT('Bonjour CodeSommet ! Je viens d\'analyser {host} (score {score}/100). Pouvez-vous m\'aider à corriger les points relevés ?', { host: r.host, score: (score === null ? '?' : score) }));
 
-        var chips = work.slice(0, 3).map(function (d) {
-            return '<li class="srp-cta-chip">' + esc(d.title) + '</li>';
+        var audit = r.data && r.data.audit;
+        var topIssues = [];
+        if (audit && r.data.checks) {
+            r.data.checks.forEach(function (c) { if (c.status === 'fail' && topIssues.length < 5) topIssues.push(c.name); });
+            r.data.checks.forEach(function (c) { if (c.status === 'warning' && Number(c.max) > 0 && topIssues.length < 5) topIssues.push(c.name); });
+        }
+        var chips = (topIssues.length ? topIssues : work.slice(0, 3).map(function (d) { return d.title; })).map(function (t) {
+            return '<li class="srp-cta-chip">' + esc(t) + '</li>';
         }).join('');
+        if (audit && audit.totals) {
+            var n = (audit.totals.errors || 0) + (audit.totals.warnings || 0);
+            if (n > 0) {
+                var auditE = (audit.totals.errors || 0), auditW = (audit.totals.warnings || 0);
+                sub = csT('Notre audit a relevé {errors} et {warnings} possibles.', {
+                    errors: auditE > 1 ? csT('{n} problèmes critiques', { n: auditE }) : csT('{n} problème critique', { n: auditE }),
+                    warnings: auditW > 1 ? csT('{n} améliorations', { n: auditW }) : csT('{n} amélioration', { n: auditW })
+                }) + ' ' + sub;
+            }
+        }
 
-        return '<section class="srp-cta srp-in" aria-label="Faire corriger votre site">' +
+        return '<section class="srp-cta srp-in" aria-label="' + esc(csT('Faire corriger votre site')) + '">' +
             '<h3 class="srp-cta-t">' + esc(title) + '</h3>' +
             '<p class="srp-cta-sub">' + esc(sub) + '</p>' +
-            (chips ? '<p class="srp-cta-eyebrow">À corriger sur ' + esc(r.host) + '</p><ul class="srp-cta-chips">' + chips + '</ul>' : '') +
-            '<p class="srp-cta-q">Vous voulez qu\'on corrige tout ça ?</p>' +
+            (chips ? '<p class="srp-cta-eyebrow">' + csT('À corriger sur {host}', { host: esc(r.host) }) + '</p><ul class="srp-cta-chips">' + chips + '</ul>' : '') +
+            '<p class="srp-cta-q">' + csT('Vous voulez qu\'on corrige tout ça ?') + '</p>' +
             '<a href="#" class="srp-cta-btn" ' + CAL_ATTRS + ' data-track="Analyseur : réserver un appel">' +
-            svg('call') + '<span>Réserver un appel</span>' + svg('arrow', 'srp-i srp-arrow') + '</a>' +
-            '<p class="srp-cta-note">Un appel court. Sans engagement.</p>' +
+            svg('call') + '<span>' + csT('Réserver un appel') + '</span>' + svg('arrow', 'srp-i srp-arrow') + '</a>' +
+            '<p class="srp-cta-note">' + csT('Un appel court. Sans engagement.') + '</p>' +
             '<a class="srp-cta-wa" href="' + esc(wa) + '" target="_blank" rel="noopener noreferrer">' +
-            svg('whatsapp', 'srp-i-xs') + 'Vous préférez écrire ? Discutons sur WhatsApp</a>' +
+            svg('whatsapp', 'srp-i-xs') + csT('Vous préférez écrire ? Discutons sur WhatsApp') + '</a>' +
             '</section>';
     }
 
     function manualBlock() {
         return '<details class="srp-manual"><summary>' +
             '<span class="srp-manual-ico">' + svg('user') + '</span>' +
-            '<span class="srp-manual-t">Sur chaque site que nous créons, notre équipe vérifie ' + MANUAL_CHECKS.length + ' points de plus à la main</span>' +
+            '<span class="srp-manual-t">' + csT('Sur chaque site que nous créons, notre équipe vérifie {n} points de plus à la main', { n: MANUAL_CHECKS.length }) + '</span>' +
             svg('chevron', 'srp-i srp-chev') + '</summary>' +
             '<ul class="srp-manual-list">' + MANUAL_CHECKS.map(function (t) {
                 return '<li>' + svg('check', 'srp-i-xs') + esc(t) + '</li>';
             }).join('') + '</ul>' +
-            '<p class="srp-manual-note">Ces points demandent un humain : aucun outil automatique ne les mesure de façon fiable.</p>' +
+            '<p class="srp-manual-note">' + csT('Ces points demandent un humain : aucun outil automatique ne les mesure de façon fiable.') + '</p>' +
             '</details>';
     }
 
     window.CodeSommetSiteReport = { start: start, complete: complete, fail: fail };
+})();
+
+/**
+ * Analyseur de site — audit complet (clé `audit` de la réponse,
+ * App\Services\Tools\WebsiteAnalyzerTool::auditPayload).
+ *
+ * Synthèse par rubrique, aperçu Google, vitesse estimée, console du
+ * navigateur, mots-clés, technologies, puis chaque contrôle avec sa
+ * correction. Toutes les valeurs viennent du serveur et sont échappées.
+ * Styles : .sra-* dans public/css/tool-results.css.
+ */
+(function () {
+    'use strict';
+    var csT = window.csT || function (s, v) { if (v) { for (var k in v) { s = String(s).split('{' + k + '}').join(v[k]); } } return s; };
+
+    var SECTION_ICONS = {
+        onpage: '<path d="M4 7V4h16v3"/><path d="M9 20h6"/><path d="M12 4v16"/>',
+        content: '<path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><path d="M14 2v6h6"/><path d="M8 13h8"/><path d="M8 17h5"/>',
+        technical: '<circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/>',
+        links: '<path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>',
+        images: '<rect width="18" height="18" x="3" y="3" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.09-3.09a2 2 0 0 0-2.82 0L6 21"/>',
+        performance: '<path d="m12 14 4-4"/><path d="M3.34 19a10 10 0 1 1 17.32 0"/>',
+        console: '<path d="m4 17 6-6-6-6"/><path d="M12 19h8"/>',
+        security: '<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>',
+        social: '<circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.59 13.51 6.83 3.98"/><path d="m15.41 6.51-6.82 3.98"/>',
+        accessibility: '<circle cx="12" cy="4" r="2"/><path d="M4 8l8 2 8-2"/><path d="M12 10v5l-3 6"/><path d="M12 15l3 6"/>',
+        tracking: '<path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/>'
+    };
+    var ICON = {
+        x: '<path d="M18 6 6 18M6 6l12 12"/>',
+        alert: '<path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/><path d="M12 9v4"/><path d="M12 17h.01"/>',
+        check: '<path d="M20 6 9 17l-5-5"/>',
+        info: '<circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/>',
+        chevron: '<path d="m6 9 6 6 6-6"/>',
+        search: '<circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>',
+        layers: '<path d="m12 2 10 5-10 5L2 7l10-5z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/>',
+        list: '<path d="M8 6h13"/><path d="M8 12h13"/><path d="M8 18h13"/><path d="M3 6h.01"/><path d="M3 12h.01"/><path d="M3 18h.01"/>'
+    };
+    var TECH_LABEL = {
+        cms: 'CMS', ecommerce: 'E-commerce', builder: csT('Constructeur'), framework: 'Framework', library: csT('Bibliothèque'),
+        analytics: csT('Mesure'), marketing: csT('Publicité'), consent: 'Cookies', chat: csT('Contact'), security: csT('Anti-spam'),
+        payment: csT('Paiement'), media: csT('Média'), booking: csT('Réservation'), server: csT('Serveur')
+    };
+    var WEIGHT_LABEL = { html: 'HTML', script: 'JavaScript', style: 'CSS', image: 'Images', font: csT('Polices'), other: csT('Autres') };
+
+    function ico(paths, cls) {
+        return '<svg class="' + (cls || 'sra-i') + '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" ' +
+            'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + paths + '</svg>';
+    }
+    function esc(s) {
+        return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+            return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+        });
+    }
+    function num(v) { var n = Number(v); return isFinite(n) ? n : 0; }
+    function kb(bytes) {
+        bytes = num(bytes);
+        if (bytes >= 1000000) return (Math.round(bytes / 104857.6) / 10).toString().replace('.', window.CS_LOCALE === 'en' ? '.' : ',') + ' ' + csT('Mo');
+        return Math.max(1, Math.round(bytes / 1024)) + ' ' + csT('Ko');
+    }
+    function sec(ms) { return (Math.round(num(ms) / 100) / 10).toString().replace('.', window.CS_LOCALE === 'en' ? '.' : ',') + ' s'; }
+    function tone(score) { return score === null || score === undefined ? 'mid' : (score >= 80 ? 'good' : score >= 50 ? 'mid' : 'bad'); }
+
+    /* ── En-tête : totaux + navigation par rubrique ─────────────────────── */
+
+    function header(audit, data, host) {
+        var t = audit.totals || {};
+        var nav = (audit.sections || []).map(function (s) {
+            var bad = num(s.errors) + num(s.warnings);
+            return '<a class="sra-chip sra-chip--' + tone(s.score) + '" href="#sra-sec-' + esc(s.key) + '" data-sra-jump="' + esc(s.key) + '">' +
+                ico(SECTION_ICONS[s.key] || ICON.list, 'sra-i-xs') + '<span>' + esc(s.title) + '</span>' +
+                (bad ? '<span class="sra-chip-n">' + bad + '</span>' : ico(ICON.check, 'sra-i-xs sra-ok')) + '</a>';
+        }).join('');
+        var checks = (data.checks || []).filter(function (c) { return num(c.max) > 0 || c.status !== 'pass'; }).length;
+
+        return '<header class="sra-head">' +
+            '<p class="srp-eyebrow">' + csT('Audit complet') + '</p>' +
+            '<h3 class="sra-title">' + csT('{n} contrôles sur {host}', { n: checks, host: esc(host) }) + '</h3>' +
+            '<p class="sra-lead">' + csT('SEO, contenu, vitesse, erreurs console, sécurité, réseaux sociaux, accessibilité : tout ce que nous avons vérifié, et comment corriger chaque point.') + '</p>' +
+            '<div class="sra-totals">' +
+            '<span class="sra-tot sra-tot--err">' + (num(t.errors) > 1 ? csT('<strong>{n}</strong> problèmes critiques', { n: num(t.errors) }) : csT('<strong>{n}</strong> problème critique', { n: num(t.errors) })) + '</span>' +
+            '<span class="sra-tot sra-tot--warn">' + (num(t.warnings) > 1 ? csT('<strong>{n}</strong> améliorations', { n: num(t.warnings) }) : csT('<strong>{n}</strong> amélioration', { n: num(t.warnings) })) + '</span>' +
+            '<span class="sra-tot sra-tot--ok">' + (num(t.passed) > 1 ? csT('<strong>{n}</strong> points validés', { n: num(t.passed) }) : csT('<strong>{n}</strong> point validé', { n: num(t.passed) })) + '</span>' +
+            '</div>' +
+            '<nav class="sra-nav" aria-label="' + esc(csT('Rubriques de l\'audit')) + '">' + nav + '</nav>' +
+            '</header>';
+    }
+
+    /* ── Aperçu Google ──────────────────────────────────────────────────── */
+
+    function serpCard(serp) {
+        if (!serp) return '';
+        var tOk = !serp.titleTruncated && serp.title;
+        var dOk = !serp.descriptionTruncated && serp.description;
+        return '<section class="sra-card sra-card--serp" aria-label="' + esc(csT('Aperçu dans Google')) + '">' +
+            '<h4 class="sra-card-t">' + ico(ICON.search) + csT('Votre page dans Google') + '</h4>' +
+            '<div class="sra-serp">' +
+            '<div class="sra-serp-site"><span class="sra-serp-fav">' + esc((serp.host || '?').replace(/^www\./, '').charAt(0).toUpperCase()) + '</span>' +
+            '<span><span class="sra-serp-host">' + esc((serp.host || '').replace(/^www\./, '')) + '</span>' +
+            '<span class="sra-serp-url">' + esc(serp.displayUrl || '') + '</span></span></div>' +
+            '<p class="sra-serp-title">' + (serp.titleDisplay ? esc(serp.titleDisplay) : '<em>' + csT('Titre absent : Google en invente un') + '</em>') + '</p>' +
+            '<p class="sra-serp-desc">' + (serp.descriptionDisplay ? esc(serp.descriptionDisplay) : '<em>' + csT('Aucune description : Google choisit un extrait de la page.') + '</em>') + '</p>' +
+            '</div>' +
+            '<div class="sra-meters">' +
+            meter(csT('Titre'), num(serp.titlePx), num(serp.titleMaxPx), tOk) +
+            meter('Description', num(serp.descriptionPx), num(serp.descriptionMaxPx), dOk) +
+            '</div></section>';
+    }
+
+    function meter(label, px, max, ok) {
+        var pct = max > 0 ? Math.min(100, Math.round(px / max * 100)) : 0;
+        var state = px === 0 ? 'bad' : (ok ? 'good' : 'bad');
+        return '<div class="sra-meter"><div class="sra-meter-top"><span>' + esc(label) + '</span>' +
+            '<span class="sra-meter-v sra-t-' + state + '">' + px + ' / ' + max + ' px' + (px > max ? ' · ' + csT('coupé') : '') + '</span></div>' +
+            '<div class="sra-meter-bar"><span class="sra-b-' + state + '" style="width:' + pct + '%"></span></div></div>';
+    }
+
+    /* ── Vitesse estimée ────────────────────────────────────────────────── */
+
+    function speedCard(s) {
+        if (!s) return '';
+        var t = s.timing || {};
+        var score = Math.max(0, Math.min(100, Math.round(num(s.score))));
+        var parts = [['dns', 'DNS'], ['tcp', csT('Connexion')], ['tls', csT('Chiffrement')], ['server', csT('Serveur')]];
+        var total = parts.reduce(function (a, p) { return a + num(t[p[0]]); }, 0);
+        var bar = total > 0 ? '<div class="sra-timing" role="img" aria-label="' + esc(csT('Décomposition du temps de réponse')) + '">' + parts.map(function (p) {
+            var v = num(t[p[0]]);
+            return v > 0 ? '<span class="sra-tm sra-tm--' + p[0] + '" style="flex:' + v + '" title="' + esc(p[1]) + ' : ' + v + ' ms"></span>' : '';
+        }).join('') + '</div><div class="sra-timing-leg">' + parts.map(function (p) {
+            return num(t[p[0]]) > 0 ? '<span><i class="sra-tm--' + p[0] + '"></i>' + esc(p[1]) + ' ' + num(t[p[0]]) + ' ms</span>' : '';
+        }).join('') + '</div>' : '';
+
+        var weights = s.weights || {};
+        var maxW = 0;
+        Object.keys(weights).forEach(function (k) { maxW = Math.max(maxW, num(weights[k].bytes)); });
+        var wRows = ['html', 'script', 'style', 'image', 'font', 'other'].filter(function (k) { return weights[k]; }).map(function (k) {
+            var w = weights[k];
+            var pct = maxW > 0 ? Math.max(2, Math.round(num(w.bytes) / maxW * 100)) : 0;
+            return '<div class="sra-w"><span class="sra-w-l">' + esc(WEIGHT_LABEL[k] || k) + ' <small>×' + num(w.count) + '</small></span>' +
+                '<span class="sra-w-bar"><span style="width:' + pct + '%"></span></span><span class="sra-w-v">' + (num(w.bytes) ? kb(w.bytes) : '—') + '</span></div>';
+        }).join('');
+
+        var heavy = (s.heaviest || []).slice(0, 6).map(function (h) {
+            return '<li><span class="sra-mono">' + esc(h.url) + '</span><span>' + kb(h.bytes) + '</span></li>';
+        }).join('');
+
+        return '<section class="sra-card" aria-label="' + esc(csT('Vitesse estimée')) + '">' +
+            '<h4 class="sra-card-t">' + ico(SECTION_ICONS.performance) + csT('Vitesse estimée') + ' <small>' + csT('mobile 4G') + '</small>' +
+            '<span class="sra-score sra-score--' + tone(score) + '">' + score + '</span></h4>' +
+            '<div class="sra-kpis">' +
+            kpi(csT('Premier affichage'), sec(s.fcpMs), num(s.fcpMs) <= 1800 ? 'good' : num(s.fcpMs) <= 3000 ? 'mid' : 'bad') +
+            kpi(csT('Contenu principal'), sec(s.lcpMs), num(s.lcpMs) <= 2500 ? 'good' : num(s.lcpMs) <= 4000 ? 'mid' : 'bad') +
+            kpi(csT('Réponse serveur'), t.server != null ? num(t.server) + ' ms' : '—', t.server == null ? 'mid' : num(t.server) <= 400 ? 'good' : num(t.server) <= 1000 ? 'mid' : 'bad') +
+            kpi(csT('Poids mesuré'), kb(s.totalBytes), num(s.totalBytes) <= 1500000 ? 'good' : num(s.totalBytes) <= 3000000 ? 'mid' : 'bad') +
+            kpi(csT('Fichiers'), String(num(s.requests)), num(s.requests) <= 50 ? 'good' : num(s.requests) <= 100 ? 'mid' : 'bad') +
+            kpi('Compression', s.compression ? String(s.compression).toUpperCase() : (s.compression === '' ? csT('Aucune') : '—'), s.compression ? 'good' : (s.compression === '' ? 'bad' : 'mid')) +
+            '</div>' + bar +
+            (wRows ? '<div class="sra-weights">' + wRows + '</div>' : '') +
+            (heavy ? '<details class="sra-more"><summary>' + csT('Fichiers les plus lourds') + ico(ICON.chevron, 'sra-i-xs sra-chev') + '</summary><ul class="sra-heavy">' + heavy + '</ul></details>' : '') +
+            '<p class="sra-note">' + esc(s.model || '') + (num(s.unknownSizes) ? ' ' + csT('{n} fichier(s) non mesuré(s).', { n: num(s.unknownSizes) }) : '') +
+            ' ' + csT('La carte « Chargement rapide » affiche la mesure Google lorsqu\'elle est disponible.') + '</p>' +
+            '</section>';
+    }
+
+    function kpi(label, value, state) {
+        return '<div class="sra-kpi"><span class="sra-kpi-v sra-t-' + state + '">' + esc(value) + '</span><span class="sra-kpi-l">' + esc(label) + '</span></div>';
+    }
+
+    /* ── Console du navigateur ──────────────────────────────────────────── */
+
+    function consoleCard(items, rendered) {
+        items = items || [];
+        var errors = items.filter(function (i) { return i.level === 'error'; }).length;
+        var warns = items.filter(function (i) { return i.level === 'warning'; }).length;
+        var rows = items.length ? items.map(function (i) {
+            var lvl = i.level === 'error' ? 'err' : i.level === 'warning' ? 'warn' : 'info';
+            return '<li class="sra-con sra-con--' + lvl + '">' +
+                ico(lvl === 'err' ? ICON.x : lvl === 'warn' ? ICON.alert : ICON.info, 'sra-i-xs') +
+                '<div><code>' + esc(i.message) + '</code>' +
+                '<p>' + esc(i.explain) + (i.certainty === 'probable' ? ' <span class="sra-tag">probable</span>' : '') + '</p></div></li>';
+        }).join('') : '<li class="sra-con sra-con--ok">' + ico(ICON.check, 'sra-i-xs') + '<div><code>' + csT('Aucune erreur détectée') + '</code>' +
+            '<p>' + csT('Fichiers introuvables, contenu mixte, politique CSP, préchargements et API dépréciées : rien à signaler.') + '</p></div></li>';
+
+        return '<section class="sra-card sra-card--console" aria-label="' + esc(csT('Console du navigateur')) + '">' +
+            '<h4 class="sra-card-t">' + ico(SECTION_ICONS.console) + csT('Console du navigateur') +
+            '<span class="sra-con-count"><span class="sra-t-bad">' + (errors > 1 ? csT('{n} erreurs', { n: errors }) : csT('{n} erreur', { n: errors })) + '</span> · <span class="sra-t-mid">' + (warns > 1 ? csT('{n} avertissements', { n: warns }) : csT('{n} avertissement', { n: warns })) + '</span></span></h4>' +
+            '<ul class="sra-console">' + rows + '</ul>' +
+            '<p class="sra-note">' + (rendered
+                ? csT('Erreurs réelles relevées dans un navigateur, complétées par l\'analyse des fichiers et des en-têtes.')
+                : csT('Ce que Chrome affichera à chaque visite, déduit des fichiers, des en-têtes et du code de la page. Les erreurs produites par l\'exécution même de vos scripts demandent un test dans un vrai navigateur.')) +
+            '</p></section>';
+    }
+
+    /* ── Mots-clés ──────────────────────────────────────────────────────── */
+
+    function keywordsCard(k) {
+        if (!k || !num(k.totalWords)) return '';
+        var tabs = [['words', csT('1 mot')], ['bigrams', csT('2 mots')], ['trigrams', csT('3 mots')]].filter(function (t) { return (k[t[0]] || []).length; });
+        if (!tabs.length) return '';
+        var yes = function (b, label) { return '<span class="sra-yn ' + (b ? 'sra-yn--y' : 'sra-yn--n') + '" title="' + (b ? csT('{label} : présent', { label: esc(label) }) : csT('{label} : absent', { label: esc(label) })) + '">' + (b ? '✓' : '–') + '</span>'; };
+        var tables = tabs.map(function (t, idx) {
+            return '<div class="sra-kw-panel" data-sra-kw="' + t[0] + '"' + (idx ? ' hidden' : '') + '><table class="sra-kw"><thead><tr>' +
+                '<th>' + csT('Expression') + '</th><th>' + csT('Nb') + '</th><th>' + csT('Densité') + '</th><th title="' + esc(csT('Dans le titre')) + '">' + csT('Titre') + '</th><th title="' + esc(csT('Dans le H1')) + '">H1</th><th title="' + esc(csT('Dans la description')) + '">' + csT('Desc.') + '</th></tr></thead><tbody>' +
+                k[t[0]].slice(0, 10).map(function (w) {
+                    return '<tr><td>' + esc(w.term) + '</td><td>' + num(w.count) + '</td><td>' + String(num(w.density)).replace('.', window.CS_LOCALE === 'en' ? '.' : ',') + ' %</td>' +
+                        '<td>' + yes(w.inTitle, csT('Titre')) + '</td><td>' + yes(w.inH1, 'H1') + '</td><td>' + yes(w.inDescription, 'Description') + '</td></tr>';
+                }).join('') + '</tbody></table></div>';
+        }).join('');
+
+        return '<section class="sra-card" aria-label="' + esc(csT('Mots-clés')) + '">' +
+            '<h4 class="sra-card-t">' + ico(SECTION_ICONS.content) + csT('Mots-clés de la page') + '</h4>' +
+            '<div class="sra-kw-stats"><span>' + csT('<strong>{n}</strong> mots', { n: num(k.totalWords) }) + '</span><span>' + csT('<strong>{n}</strong> uniques', { n: num(k.uniqueWords) }) + '</span>' +
+            '<span>' + csT('<strong>{n} min</strong> de lecture', { n: num(k.readingMinutes) }) + '</span>' +
+            (num(k.sentences) ? '<span>' + csT('<strong>{n}</strong> mots/phrase', { n: String(num(k.avgSentenceWords)).replace('.', window.CS_LOCALE === 'en' ? '.' : ',') }) + '</span>' : '') + '</div>' +
+            (k.primary ? '<p class="sra-kw-main">' + csT('Expression principale détectée : <strong>« {term} »</strong>', { term: esc(k.primary.term) }) + '</p>' : '') +
+            '<div class="sra-tabs" role="tablist">' + tabs.map(function (t, idx) {
+                return '<button type="button" role="tab" class="sra-tab' + (idx ? '' : ' is-on') + '" aria-selected="' + (idx ? 'false' : 'true') + '" data-sra-tab="' + t[0] + '">' + esc(t[1]) + '</button>';
+            }).join('') + '</div>' + tables + '</section>';
+    }
+
+    /* ── Technologies + structure des titres ────────────────────────────── */
+
+    function techCard(tech, headings) {
+        var chips = (tech || []).map(function (t) {
+            return '<li><span class="sra-tech-c">' + esc(TECH_LABEL[t.category] || t.category) + '</span>' + esc(t.name) + (t.version ? ' <small>' + esc(t.version) + '</small>' : '') + '</li>';
+        }).join('');
+        var outline = (headings || []).map(function (h) {
+            var level = Math.min(6, Math.max(1, parseInt(h.level, 10) || 1));
+            return '<li style="padding-left:' + ((level - 1) * 0.9) + 'rem"><span class="sra-h sra-h--' + level + '">H' + level + '</span>' + esc(h.text || csT('(vide)')) + '</li>';
+        }).join('');
+
+        return '<section class="sra-card" aria-label="' + esc(csT('Technologies détectées')) + '">' +
+            '<h4 class="sra-card-t">' + ico(ICON.layers) + csT('Technologies détectées') + '</h4>' +
+            (chips ? '<ul class="sra-tech">' + chips + '</ul>' : '<p class="sra-empty">' + csT('Aucune technologie identifiable dans le code public.') + '</p>') +
+            (outline ? '<details class="sra-more"><summary>' + csT('Structure des titres') + ' (' + headings.length + ')' + ico(ICON.chevron, 'sra-i-xs sra-chev') + '</summary><ul class="sra-outline">' + outline + '</ul></details>' : '') +
+            '</section>';
+    }
+
+    /* ── Rubriques et contrôles ─────────────────────────────────────────── */
+
+    function sectionBlock(s, checks) {
+        var mine = checks.filter(function (c) { return c.category === s.key; });
+        var fails = mine.filter(function (c) { return c.status === 'fail'; });
+        var warns = mine.filter(function (c) { return c.status === 'warning'; });
+        var passes = mine.filter(function (c) { return c.status === 'pass'; });
+        var score = s.score === null || s.score === undefined ? null : Math.round(num(s.score));
+
+        var badges = (fails.length ? '<span class="sra-badge sra-badge--err">' + fails.length + '</span>' : '') +
+            (warns.length ? '<span class="sra-badge sra-badge--warn">' + warns.length + '</span>' : '') +
+            '<span class="sra-badge sra-badge--ok">' + passes.length + '</span>';
+
+        return '<details class="sra-sec" id="sra-sec-' + esc(s.key) + '"' + (fails.length ? ' open' : '') + '>' +
+            '<summary><span class="sra-sec-ico sra-sec-ico--' + tone(score) + '">' + ico(SECTION_ICONS[s.key] || ICON.list) + '</span>' +
+            '<span class="sra-sec-t">' + esc(s.title) + '</span><span class="sra-badges">' + badges + '</span>' +
+            (score !== null ? '<span class="sra-sec-score sra-t-' + tone(score) + '">' + score + '</span>' : '') +
+            ico(ICON.chevron, 'sra-i sra-chev') + '</summary>' +
+            '<ul class="sra-list">' + fails.concat(warns).map(item).join('') + '</ul>' +
+            (passes.length ? '<details class="sra-passed"><summary>' + ico(ICON.check, 'sra-i-xs sra-ok') + (passes.length > 1 ? csT('{n} contrôles réussis', { n: passes.length }) : csT('{n} contrôle réussi', { n: passes.length })) + ico(ICON.chevron, 'sra-i-xs sra-chev') + '</summary>' +
+                '<ul class="sra-list sra-list--ok">' + passes.map(item).join('') + '</ul></details>' : '') +
+            '</details>';
+    }
+
+    function item(c) {
+        var st = c.status === 'fail' ? 'err' : c.status === 'warning' ? 'warn' : 'ok';
+        var icon = ico(st === 'err' ? ICON.x : st === 'warn' ? ICON.alert : ICON.check, 'sra-i-xs');
+        var head = '<span class="sra-dot sra-dot--' + st + '">' + icon + '</span>' +
+            '<span class="sra-item-b"><span class="sra-item-n">' + esc(c.name) + '</span><span class="sra-item-m">' + esc(c.message) + '</span></span>';
+        var body = '';
+        if (c.fix) body += '<p class="sra-fix"><strong>' + csT('Comment corriger :') + '</strong> ' + esc(c.fix) + '</p>';
+        if (c.details && c.details.length) {
+            body += '<ul class="sra-details">' + c.details.map(function (d) { return '<li>' + esc(d) + '</li>'; }).join('') +
+                (num(c.detailsMore) ? '<li class="sra-more-n">+ ' + csT('{n} autre(s)', { n: num(c.detailsMore) }) + '</li>' : '') + '</ul>';
+        }
+        if (!body) return '<li class="sra-item sra-item--' + st + '"><div class="sra-item-row">' + head + '</div></li>';
+
+        return '<li class="sra-item sra-item--' + st + '"><details><summary class="sra-item-row">' + head + ico(ICON.chevron, 'sra-i-xs sra-chev') + '</summary>' +
+            '<div class="sra-item-body">' + body + '</div></details></li>';
+    }
+
+    /* ── Rendu ──────────────────────────────────────────────────────────── */
+
+    function render(mount, data, host) {
+        var audit = data.audit;
+        if (!mount || !audit) return;
+        var checks = data.checks || [];
+
+        mount.innerHTML = '<section class="sra srp-in" aria-label="' + esc(csT('Audit complet du site')) + '">' +
+            header(audit, data, host) +
+            '<div class="sra-panels">' +
+            serpCard(audit.serp) +
+            speedCard(audit.speed) +
+            consoleCard(audit.console, audit.consoleRendered) +
+            keywordsCard(audit.keywords) +
+            techCard(audit.tech, audit.headings) +
+            '</div>' +
+            '<div class="sra-secs">' + (audit.sections || []).map(function (s) { return sectionBlock(s, checks); }).join('') + '</div>' +
+            '</section>';
+
+        // Navigation : ouvre la rubrique et la fait défiler.
+        mount.addEventListener('click', function (e) {
+            var jump = e.target.closest('[data-sra-jump]');
+            if (jump) {
+                var sec = mount.querySelector('#sra-sec-' + jump.getAttribute('data-sra-jump'));
+                if (sec) {
+                    e.preventDefault();
+                    sec.open = true;
+                    sec.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+                return;
+            }
+            var tab = e.target.closest('[data-sra-tab]');
+            if (tab) {
+                var card = tab.closest('.sra-card');
+                var key = tab.getAttribute('data-sra-tab');
+                card.querySelectorAll('[data-sra-tab]').forEach(function (b) {
+                    var on = b === tab;
+                    b.classList.toggle('is-on', on);
+                    b.setAttribute('aria-selected', on ? 'true' : 'false');
+                });
+                card.querySelectorAll('[data-sra-kw]').forEach(function (p) { p.hidden = p.getAttribute('data-sra-kw') !== key; });
+            }
+        });
+    }
+
+    window.CodeSommetSiteAudit = { render: render };
 })();

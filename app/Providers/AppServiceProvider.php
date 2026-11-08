@@ -16,6 +16,23 @@ class AppServiceProvider extends ServiceProvider
      */
     public function register(): void
     {
+        // URL localisées FR / EN : route()/url() renvoient le slug public de la
+        // langue courante (voir config/localization.php et App\Support\Localizer).
+        // Même construction que RoutingServiceProvider::registerUrlGenerator ; ses
+        // extensions (session, clés de signature, rebinding des routes) s'appliquent.
+        $this->app->singleton('url', function ($app) {
+            $routes = $app['router']->getRoutes();
+            $app->instance('routes', $routes);
+
+            return new \App\Routing\LocalizedUrlGenerator(
+                $routes,
+                $app->rebinding('request', function ($app, $request) {
+                    $app['url']->setRequest($request);
+                }),
+                $app['config']['app.asset_url']
+            );
+        });
+
         // Moteur central d'analyse : la page est téléchargée et parsée une
         // seule fois, puis chaque analyseur enrichit un jeu de données partagé
         // que tous les outils consomment. L'ordre d'enregistrement compte —

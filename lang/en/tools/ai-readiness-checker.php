@@ -1,0 +1,51 @@
+<?php
+
+return [
+    'title' => 'Free AI Search Readiness Checker (GEO) | CodeSommet',
+    'meta_description' => 'Free AI search readiness checker (GEO): can ChatGPT, Perplexity or AI Overviews cite your page? Check bot access, schema and llms.txt.',
+    'meta_keywords' => 'geo,generative engine optimization,ai overviews,chatgpt search,perplexity,ai crawlers,llms.txt,nosnippet,citable content,ai seo',
+    'og_title' => 'Free AI Search Readiness Checker',
+    'og_description' => 'AI bot access, snippet directives, text readable without JavaScript and citable passages: is your page ready for AI answers?',
+    'twitter_description' => 'Can AI answer engines read and cite your page? 14 documented checks.',
+    'breadcrumb' => 'AI Readiness',
+    'h1' => 'Free AI Search Readiness Checker (GEO)',
+    'intro' => 'ChatGPT Search, Perplexity, Claude, Copilot and Google\'s AI Overviews only cite what they can reach and read. Check bot access, snippet directives and the structure that makes a passage citable.',
+    'btn_submit' => 'Analyze page',
+    'fields' => [
+        ['name' => 'url', 'label' => 'Page to analyze', 'type' => 'url', 'required' => true,
+            'placeholder' => 'https://example.com/services',
+            'help' => 'A public page. The tool also reads the site\'s robots.txt and /llms.txt.'],
+    ],
+    'score_note' => 'A readiness score, not a visibility score: the tool cannot know whether an AI actually cites the page. llms.txt is shown for information only and does not count toward the score.',
+    'bots_title' => 'AI search and assistant bots',
+    'bots_note' => 'robots.txt rules applied to this page for the bots that power AI answers (training-only bots are excluded).',
+    'bots_link' => 'Per-bot details, including training',
+    'how' => [
+        'Enter the URL of a public page.',
+        'The tool reads the raw HTML without running JavaScript, like most AI bots, then robots.txt and /llms.txt.',
+        'Remove access blockers first (robots, noindex, nosnippet), then work on structure: question-style headings, self-contained paragraphs, lists and structured data.',
+    ],
+    'faq_intro' => 'Getting a page ready for AI answers',
+    'faq' => [
+        ['q' => 'Why does text without JavaScript matter so much?',
+            'a' => 'Most AI bots download the HTML without running scripts. A site whose content only appears after rendering in the browser looks almost empty to them.'],
+        ['q' => 'Does nosnippet block AI Overviews?',
+            'a' => 'Yes. Google states that nosnippet, max-snippet and data-nosnippet also limit how content is used in AI Overviews and AI Mode. A noindex removes the page from the index, and therefore from the answers built on it.'],
+        ['q' => 'Should I block GPTBot or Google-Extended?',
+            'a' => 'These bots are used for model training; blocking them does not stop you from appearing in ChatGPT Search (OAI-SearchBot) or in Google Search (Googlebot). This tool only checks the bots that power answers; the AI crawler access checker covers all the others.'],
+        ['q' => 'Is an llms.txt file required?',
+            'a' => 'No. It is a proposed format read by some tools, and Google does not use it. It is reported for information only and does not change the score.'],
+    ],
+    'related' => [
+        ['slug' => 'ai-crawler-access-checker', 'title' => 'AI Crawler Access', 'desc' => 'Detailed robots.txt rules for 20 AI bots, training bots included.'],
+        ['slug' => 'llms-txt-generator', 'title' => 'llms.txt Generator', 'desc' => 'Create an llms.txt file from your site\'s pages.'],
+        ['slug' => 'eeat-signals-checker', 'title' => 'E-E-A-T Signals', 'desc' => 'Check the page\'s trust and expertise signals.'],
+    ],
+    'usage' => 'pages analyzed',
+    'cta' => [
+        'title' => 'Want AI Engines to Cite You?',
+        'text' => 'We make your pages readable without JavaScript and structure your content into clear, sourced and marked-up answers',
+    ],
+    'card_title' => 'AI Search Readiness',
+    'card_desc' => 'AI bots, noindex and nosnippet, no-JS text, citable passages and schema: is the page ready for AI answers?',
+];

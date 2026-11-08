@@ -16,6 +16,7 @@
 (function () {
     'use strict';
 
+    var csT = window.csT || function (s, v) { if (v) { for (var k in v) { s = String(s).split('{' + k + '}').join(v[k]); } } return s; };
     var ENDPOINT = '/api/crawl-visualizer';
     var SLUG = 'crawl-visualizer';
     var BATCH_SIZE = 4;          // = CrawlVisualizerController::MAX_URLS_PER_REQUEST
@@ -63,12 +64,12 @@
 
     var KIND_LABELS = {
         indexable: 'Indexable',
-        nonindexable: 'Non indexable',
-        redirect: 'Redirection',
-        error: 'Erreur',
-        blocked: 'Bloquée (robots.txt)',
-        orphan: 'Orpheline',
-        pending: 'En attente'
+        nonindexable: csT('Non indexable'),
+        redirect: csT('Redirection'),
+        error: csT('Erreur'),
+        blocked: csT('Bloquée (robots.txt)'),
+        orphan: csT('Orpheline'),
+        pending: csT('En attente')
     };
 
     // Mots-outils retirés du nuage (français et anglais). Les mots génériques
@@ -100,7 +101,7 @@
             .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
     }
 
-    function fmt(n) { return Number(n || 0).toLocaleString('fr-FR'); }
+    function fmt(n) { return Number(n || 0).toLocaleString(window.CS_LOCALE === 'en' ? 'en-US' : 'fr-FR'); }
 
     function storageGet(key) {
         try { return window.localStorage.getItem(key); } catch (e) { return null; }
@@ -122,14 +123,14 @@
 
     function normalizeInput(raw) {
         var value = String(raw || '').trim();
-        if (!value) return { error: 'Saisissez l\'URL de votre site.' };
+        if (!value) return { error: csT('Saisissez l\'URL de votre site.') };
         if (!/^https?:\/\//i.test(value)) value = 'https://' + value;
         var url;
-        try { url = new URL(value); } catch (e) { return { error: 'Cette adresse n\'est pas une URL valide.' }; }
+        try { url = new URL(value); } catch (e) { return { error: csT('Cette adresse n\'est pas une URL valide.') }; }
         if (!/^https?:$/.test(url.protocol) || !url.hostname || url.hostname.indexOf('.') === -1) {
-            return { error: 'Cette adresse n\'est pas une URL valide.' };
+            return { error: csT('Cette adresse n\'est pas une URL valide.') };
         }
-        if (url.username || url.password) return { error: 'Les URL contenant des identifiants ne sont pas acceptées.' };
+        if (url.username || url.password) return { error: csT('Les URL contenant des identifiants ne sont pas acceptées.') };
         url.hash = '';
         return { url: url.toString() };
     }
@@ -231,7 +232,7 @@
     var LINK_MEDIUM_MAX_INLINKS = 3;
     var LINK_WEAK_DEPTH = 4;
 
-    var LINK_LABELS = { weak: 'Maillage faible', medium: 'Maillage moyen', strong: 'Bien maillée' };
+    var LINK_LABELS = { weak: csT('Maillage faible'), medium: csT('Maillage moyen'), strong: csT('Bien maillée') };
 
     function linkStrength(n) {
         if (!n || n.orphan || !n.crawled || n.kind !== 'indexable') return null;
@@ -246,8 +247,8 @@
         if (!strength) return '';
         var why = [];
         if (strength !== 'strong') {
-            if (n.inCount <= LINK_MEDIUM_MAX_INLINKS) why.push(n.inCount + ' lien' + (n.inCount > 1 ? 's' : '') + ' entrant' + (n.inCount > 1 ? 's' : ''));
-            if (n.depth >= LINK_WEAK_DEPTH - 1) why.push(n.depth + ' clics depuis l\'accueil');
+            if (n.inCount <= LINK_MEDIUM_MAX_INLINKS) why.push(n.inCount > 1 ? csT('{n} liens entrants', { n: n.inCount }) : csT('{n} lien entrant', { n: n.inCount }));
+            if (n.depth >= LINK_WEAK_DEPTH - 1) why.push(csT('{n} clics depuis l\'accueil', { n: n.depth }));
         }
         return LINK_LABELS[strength] + (why.length ? ' (' + why.join(', ') + ')' : '');
     }
@@ -340,7 +341,7 @@
                     return;
                 }
                 if (!r.res.ok) {
-                    failBatch(crawl, batch, (r.data && r.data.error) || 'Erreur serveur (' + r.res.status + ')');
+                    failBatch(crawl, batch, (r.data && r.data.error) || csT('Erreur serveur ({status})', { status: r.res.status }));
                     return;
                 }
                 var pages = Array.isArray(r.data.pages) ? r.data.pages : [];
@@ -351,7 +352,7 @@
             })
             .catch(function (err) {
                 if (crawl !== state) return;
-                failBatch(crawl, batch, err && err.name === 'AbortError' ? 'Délai dépassé' : 'Connexion interrompue');
+                failBatch(crawl, batch, err && err.name === 'AbortError' ? csT('Délai dépassé') : csT('Connexion interrompue'));
             })
             .then(function () {
                 if (timer) clearTimeout(timer);
@@ -421,16 +422,16 @@
                 ui.url.value = node.redirectTo;
                 startCrawl(node.redirectTo, crawl.settings, (crawl.restarts || 0) + 1);
             } else {
-                showError('Trop de redirections depuis l\'URL de départ.');
+                showError(csT('Trop de redirections depuis l\'URL de départ.'));
                 crawl.running = false;
             }
             return;
         }
 
         if (node.depth === 0 && node.kind === 'blocked') {
-            showError('Le fichier robots.txt de ce site interdit l\'exploration de la page de départ.');
+            showError(csT('Le fichier robots.txt de ce site interdit l\'exploration de la page de départ.'));
         } else if (node.depth === 0 && node.kind === 'error') {
-            showError('Impossible de charger la page de départ : ' + (node.reason || 'erreur inconnue') + '.');
+            showError(csT('Impossible de charger la page de départ : {reason}.', { reason: (node.reason || csT('erreur inconnue')) }));
         }
 
         if (!node.followLinks) return;
@@ -470,7 +471,7 @@
             return;
         }
 
-        ui.progressText.textContent = 'Lecture du sitemap pour repérer les pages orphelines…';
+        ui.progressText.textContent = csT('Lecture du sitemap pour repérer les pages orphelines…');
         ui.progressUrl.textContent = '';
         fetch(ENDPOINT, {
             method: 'POST',
@@ -488,8 +489,8 @@
                     node.orphan = true;
                     node.kind = 'orphan';
                     node.reason = crawl.truncated
-                        ? 'Présente dans le sitemap, non atteinte (exploration partielle)'
-                        : 'Présente dans le sitemap, aucun lien interne trouvé';
+                        ? csT('Présente dans le sitemap, non atteinte (exploration partielle)')
+                        : csT('Présente dans le sitemap, aucun lien interne trouvé');
                     node.label = pageLabel(url, false);
                     crawl.orphans.push(node);
                 });
@@ -537,14 +538,14 @@
 
         var text;
         if (state.finished) {
-            text = 'Exploration terminée : ' + fmt(crawled) + ' page' + (crawled > 1 ? 's' : '') + ' analysée' + (crawled > 1 ? 's' : '');
-            if (state.stopped) text += ' (arrêtée)';
-            else if (state.truncated) text += ' (limite de ' + fmt(max) + ' pages atteinte)';
+            text = crawled > 1 ? csT('Exploration terminée : {n} pages analysées', { n: fmt(crawled) }) : csT('Exploration terminée : {n} page analysée', { n: fmt(crawled) });
+            if (state.stopped) text += ' ' + csT('(arrêtée)');
+            else if (state.truncated) text += ' ' + csT('(limite de {n} pages atteinte)', { n: fmt(max) });
             ui.progressUrl.textContent = '';
         } else if (state.pausedUntil > Date.now()) {
-            text = 'Limite de requêtes atteinte, reprise dans ' + Math.ceil((state.pausedUntil - Date.now()) / 1000) + ' s…';
+            text = csT('Limite de requêtes atteinte, reprise dans {n} s…', { n: Math.ceil((state.pausedUntil - Date.now()) / 1000) });
         } else {
-            text = fmt(crawled) + ' / ' + fmt(discovered) + ' pages · ' + fmt(state.queue.length) + ' en attente';
+            text = csT('{done} / {found} pages · {queued} en attente', { done: fmt(crawled), found: fmt(discovered), queued: fmt(state.queue.length) });
         }
         ui.progressText.textContent = text;
     }
@@ -582,7 +583,7 @@
         // Exploration partielle : une URL du sitemap non atteinte est peut-être
         // liée depuis une page qu'on n'a pas explorée.
         var label = $('cv-stat-orphans-label');
-        if (label) label.textContent = state.truncated && s.orphans ? 'Orphelines (candidates)' : label.dataset.default;
+        if (label) label.textContent = state.truncated && s.orphans ? csT('Orphelines (candidates)') : label.dataset.default;
     }
 
     /* ── Graph models (shared by tree, 2D and 3D layouts) ─────────────── */
@@ -1697,8 +1698,8 @@
             ctx.textAlign = 'center';
             ctx.textBaseline = 'middle';
             ctx.fillText(state && state.finished
-                ? 'Aucun texte d\'ancre trouvé dans les liens internes explorés.'
-                : 'Les textes d\'ancre apparaîtront au fil de l\'exploration…', canvasSize.w / 2, canvasSize.h / 2);
+                ? csT('Aucun texte d\'ancre trouvé dans les liens internes explorés.')
+                : csT('Les textes d\'ancre apparaîtront au fil de l\'exploration…'), canvasSize.w / 2, canvasSize.h / 2);
             return;
         }
         var searching = searchMatches.size > 0;
@@ -1890,7 +1891,7 @@
         var hints = {};
         try { hints = JSON.parse(ui.hint.dataset.hints || '{}'); } catch (e) { /* garde le texte par défaut */ }
         if (hints[current.layout]) ui.hint.textContent = hints[current.layout];
-        ui.search.placeholder = current.layout === 'cloud' ? 'Rechercher un mot' : ui.search.dataset.placeholder;
+        ui.search.placeholder = current.layout === 'cloud' ? csT('Rechercher un mot') : ui.search.dataset.placeholder;
     }
 
     function bindViewPicker() {
@@ -2020,7 +2021,7 @@
                 if (over !== hovered) {
                     hovered = over;
                     canvas.classList.toggle('is-hover', !!over);
-                    canvas.title = over ? (over.isWord ? over.text + ' — ' + fmt(over.count) + ' liens' : (over.page ? over.page.url : over.key)) : '';
+                    canvas.title = over ? (over.isWord ? over.text + ' — ' + csT('{n} liens', { n: fmt(over.count) }) : (over.page ? over.page.url : over.key)) : '';
                     requestDraw();
                 }
             }
@@ -2091,7 +2092,7 @@
     }
 
     function closeButton() {
-        return '<button type="button" data-cv-close class="flex-shrink-0 w-7 h-7 rounded-lg text-gray-400 hover:text-gray-700 hover:bg-gray-100" aria-label="Fermer">✕</button>';
+        return '<button type="button" data-cv-close class="flex-shrink-0 w-7 h-7 rounded-lg text-gray-400 hover:text-gray-700 hover:bg-gray-100" aria-label="' + escapeHtml(csT('Fermer')) + '">✕</button>';
     }
 
     /** Ancres les plus fréquentes des liens qui pointent vers une page. */
@@ -2112,25 +2113,25 @@
             '<a href="' + escapeHtml(n.url) + '" target="_blank" rel="noopener noreferrer nofollow" class="text-xs text-[#00AEEF] hover:underline break-all">' + escapeHtml(n.url) + '</a></div>' +
             closeButton() + '</div>' +
             '<div class="mb-2">' + badgeFor(n) + '</div><dl class="text-xs">' +
-            row('Raison', n.reason ? escapeHtml(n.reason) : '') +
-            row('Statut HTTP', n.status ? String(n.status) : (n.crawled ? '—' : '')) +
-            row('Profondeur', n.depth === null ? '' : n.depth + ' clic' + (n.depth > 1 ? 's' : '')) +
-            row('Liens entrants', n.orphan ? '0' : fmt(n.inCount)) +
-            row('Maillage', escapeHtml(linkStrengthText(n))) +
-            row('Liens sortants internes', n.crawled ? fmt(n.outCount) : '') +
-            row('Liens externes', n.crawled && n.externalLinks ? fmt(n.externalLinks) : '') +
-            row('Liens nofollow', n.nofollowLinks ? fmt(n.nofollowLinks) : '') +
-            row('Ancres reçues', anchors.length ? anchors.map(function (a) { return '« ' + escapeHtml(a[0]) + ' »' + (a[1] > 1 ? ' ×' + a[1] : ''); }).join('<br>') : '') +
-            row('Redirige vers', n.redirectTo ? escapeHtml(n.redirectTo) : '') +
-            row('Canonique', n.canonical ? escapeHtml(n.canonical) : '') +
+            row(csT('Raison'), n.reason ? escapeHtml(n.reason) : '') +
+            row(csT('Statut HTTP'), n.status ? String(n.status) : (n.crawled ? '—' : '')) +
+            row(csT('Profondeur'), n.depth === null ? '' : (n.depth > 1 ? csT('{n} clics', { n: n.depth }) : csT('{n} clic', { n: n.depth }))) +
+            row(csT('Liens entrants'), n.orphan ? '0' : fmt(n.inCount)) +
+            row(csT('Maillage'), escapeHtml(linkStrengthText(n))) +
+            row(csT('Liens sortants internes'), n.crawled ? fmt(n.outCount) : '') +
+            row(csT('Liens externes'), n.crawled && n.externalLinks ? fmt(n.externalLinks) : '') +
+            row(csT('Liens nofollow'), n.nofollowLinks ? fmt(n.nofollowLinks) : '') +
+            row(csT('Ancres reçues'), anchors.length ? anchors.map(function (a) { return '« ' + escapeHtml(a[0]) + ' »' + (a[1] > 1 ? ' ×' + a[1] : ''); }).join('<br>') : '') +
+            row(csT('Redirige vers'), n.redirectTo ? escapeHtml(n.redirectTo) : '') +
+            row(csT('Canonique'), n.canonical ? escapeHtml(n.canonical) : '') +
             row('Meta robots', n.metaRobots ? escapeHtml(n.metaRobots) : '') +
             row('H1', n.h1 ? escapeHtml(n.h1) : '') +
-            row('Temps de réponse', n.timeMs ? fmt(n.timeMs) + ' ms' : '') +
-            row('Taille HTML', n.bytes && window.CodeSommetTools ? window.CodeSommetTools.formatSize(n.bytes) : '') +
-            row('Découverte depuis', n.parent ? linkButton(n.parent, n.parent.label) : '') +
+            row(csT('Temps de réponse'), n.timeMs ? fmt(n.timeMs) + ' ms' : '') +
+            row(csT('Taille HTML'), n.bytes && window.CodeSommetTools ? window.CodeSommetTools.formatSize(n.bytes) : '') +
+            row(csT('Découverte depuis'), n.parent ? linkButton(n.parent, n.parent.label) : '') +
             '</dl><div class="flex flex-wrap gap-2 mt-3">' +
-            (v ? actionButton('data-cv-center', 'Centrer') : '') +
-            (v && v.children.length ? actionButton('data-cv-collapse', (v.collapsed ? 'Déplier la branche' : 'Replier la branche') + ' (' + hiddenDescendants(v) + ')') : '') +
+            (v ? actionButton('data-cv-center', csT('Centrer')) : '') +
+            (v && v.children.length ? actionButton('data-cv-collapse', (v.collapsed ? csT('Déplier la branche') : csT('Replier la branche')) + ' (' + hiddenDescendants(v) + ')') : '') +
             '</div>';
         openDetails(html, v);
     }
@@ -2145,16 +2146,16 @@
         }
         var html = '<div class="flex items-start justify-between gap-2 mb-2">' +
             '<div class="min-w-0"><p class="font-semibold text-gray-900 break-all">' + escapeHtml(v.key === '/' ? '/' : v.key + '/') + '</p>' +
-            '<p class="text-xs text-gray-500">Dossier sans page propre</p></div>' + closeButton() + '</div>' +
+            '<p class="text-xs text-gray-500">' + csT('Dossier sans page propre') + '</p></div>' + closeButton() + '</div>' +
             '<dl class="text-xs">' +
-            row('Pages dans la branche', fmt(v.pageCount)) +
-            row('Sous-éléments directs', fmt(v.children.length)) +
-            row('Niveau de dossier', String(v.depth)) +
+            row(csT('Pages dans la branche'), fmt(v.pageCount)) +
+            row(csT('Sous-éléments directs'), fmt(v.children.length)) +
+            row(csT('Niveau de dossier'), String(v.depth)) +
             '</dl>' +
             (pages.length ? '<p class="text-xs font-semibold text-gray-700 mt-3 mb-1">Pages</p><ul class="text-xs space-y-1">' +
                 pages.map(function (p) { return '<li>' + linkButton(p, p.url.replace(/^https?:\/\/[^/]+/, '') || '/') + '</li>'; }).join('') + '</ul>' : '') +
-            '<div class="flex flex-wrap gap-2 mt-3">' + actionButton('data-cv-center', 'Centrer') +
-            (v.children.length ? actionButton('data-cv-collapse', (v.collapsed ? 'Déplier' : 'Replier') + ' (' + hiddenDescendants(v) + ')') : '') +
+            '<div class="flex flex-wrap gap-2 mt-3">' + actionButton('data-cv-center', csT('Centrer')) +
+            (v.children.length ? actionButton('data-cv-collapse', (v.collapsed ? csT('Déplier') : csT('Replier')) + ' (' + hiddenDescendants(v) + ')') : '') +
             '</div>';
         openDetails(html, v);
     }
@@ -2164,19 +2165,19 @@
         var anchors = Array.from(w.anchors.entries()).sort(function (a, b) { return b[1] - a[1]; }).slice(0, 5);
         var html = '<div class="flex items-start justify-between gap-2 mb-2">' +
             '<div class="min-w-0"><p class="font-semibold text-gray-900 break-words">« ' + escapeHtml(w.text) + ' »</p>' +
-            '<p class="text-xs text-gray-500">Texte d\'ancre de liens internes</p></div>' + closeButton() + '</div>' +
+            '<p class="text-xs text-gray-500">' + csT('Texte d\'ancre de liens internes') + '</p></div>' + closeButton() + '</div>' +
             '<dl class="text-xs">' +
-            row('Liens qui l\'utilisent', fmt(w.count)) +
-            row('Pages sources', fmt(w.sources.size)) +
-            row('Pages ciblées', fmt(w.targets.size)) +
-            row('Ancres complètes', anchors.map(function (a) { return '« ' + escapeHtml(a[0]) + ' »' + (a[1] > 1 ? ' ×' + a[1] : ''); }).join('<br>')) +
+            row(csT('Liens qui l\'utilisent'), fmt(w.count)) +
+            row(csT('Pages sources'), fmt(w.sources.size)) +
+            row(csT('Pages ciblées'), fmt(w.targets.size)) +
+            row(csT('Ancres complètes'), anchors.map(function (a) { return '« ' + escapeHtml(a[0]) + ' »' + (a[1] > 1 ? ' ×' + a[1] : ''); }).join('<br>')) +
             '</dl>' +
-            (targets.length ? '<p class="text-xs font-semibold text-gray-700 mt-3 mb-1">Pages ciblées</p><ul class="text-xs space-y-1">' +
+            (targets.length ? '<p class="text-xs font-semibold text-gray-700 mt-3 mb-1">' + csT('Pages ciblées') + '</p><ul class="text-xs space-y-1">' +
                 targets.map(function (t) {
                     return '<li class="flex justify-between gap-2">' + linkButton(t[0], t[0].url.replace(/^https?:\/\/[^/]+/, '') || '/') +
                         '<span class="text-gray-500 flex-shrink-0">×' + t[1] + '</span></li>';
                 }).join('') + '</ul>' : '') +
-            (w.targets.size > 1 && !toggles.phrases ? '<p class="text-xs text-gray-500 mt-3">Un même mot d\'ancre vers plusieurs pages peut brouiller le sujet de chacune : variez les ancres selon la page ciblée.</p>' : '');
+            (w.targets.size > 1 && !toggles.phrases ? '<p class="text-xs text-gray-500 mt-3">' + csT('Un même mot d\'ancre vers plusieurs pages peut brouiller le sujet de chacune : variez les ancres selon la page ciblée.') + '</p>' : '');
         openDetails(html, null);
     }
 
@@ -2242,11 +2243,11 @@
                 '<td class="px-4 py-2.5">' + badgeFor(n) + (n.reason && n.kind !== 'indexable' ? '<div class="text-xs text-gray-500 mt-1">' + escapeHtml(n.reason) + '</div>' : '') + '</td></tr>';
         }).join('');
         if (rows.length > shown.length) {
-            html += '<tr><td colspan="6" class="px-4 py-3 text-xs text-gray-500">' + fmt(rows.length - shown.length) +
-                ' lignes supplémentaires : téléchargez le CSV pour la liste complète.</td></tr>';
+            html += '<tr><td colspan="6" class="px-4 py-3 text-xs text-gray-500">' +
+                csT('{n} lignes supplémentaires : téléchargez le CSV pour la liste complète.', { n: fmt(rows.length - shown.length) }) + '</td></tr>';
         }
         if (!rows.length) {
-            html = '<tr><td colspan="6" class="px-4 py-6 text-center text-gray-500">Aucune page ne correspond.</td></tr>';
+            html = '<tr><td colspan="6" class="px-4 py-6 text-center text-gray-500">' + csT('Aucune page ne correspond.') + '</td></tr>';
         }
         ui.tableBody.innerHTML = html;
     }
@@ -2335,21 +2336,21 @@
     function summaryText() {
         var s = computeStats();
         var lines = [
-            'Exploration de ' + state.root + ' (' + state.startedAt.toLocaleDateString('fr-FR') + ')',
-            '- Pages explorées : ' + s.pages + (state.truncated ? ' (exploration partielle)' : ''),
-            '- Connexions internes uniques : ' + s.edges,
-            '- Profondeur maximale : ' + s.depth + ' clic' + (s.depth > 1 ? 's' : ''),
-            '- Pages non indexables : ' + s.nonindexable,
-            '- Erreurs 4xx / 5xx : ' + s.errors,
-            '- Pages orphelines : ' + (state.sitemapChecked ? s.orphans : 'non vérifié')
+            csT('Exploration de {root} ({date})', { root: state.root, date: state.startedAt.toLocaleDateString(window.CS_LOCALE === 'en' ? 'en-US' : 'fr-FR') }),
+            '- ' + csT('Pages explorées : {n}', { n: s.pages }) + (state.truncated ? ' ' + csT('(exploration partielle)') : ''),
+            '- ' + csT('Connexions internes uniques : {n}', { n: s.edges }),
+            '- ' + (s.depth > 1 ? csT('Profondeur maximale : {n} clics', { n: s.depth }) : csT('Profondeur maximale : {n} clic', { n: s.depth })),
+            '- ' + csT('Pages non indexables : {n}', { n: s.nonindexable }),
+            '- ' + csT('Erreurs 4xx / 5xx : {n}', { n: s.errors }),
+            '- ' + csT('Pages orphelines : {n}', { n: (state.sitemapChecked ? s.orphans : csT('non vérifié')) })
         ];
         var issues = state.nodes.filter(function (n) { return (n.crawled && n.kind !== 'indexable') || n.orphan; });
         if (issues.length) {
-            lines.push('', 'Pages à vérifier :');
+            lines.push('', csT('Pages à vérifier :'));
             issues.slice(0, 30).forEach(function (n) {
                 lines.push('- ' + n.url + ' — ' + (n.reason || KIND_LABELS[n.kind]));
             });
-            if (issues.length > 30) lines.push('… et ' + (issues.length - 30) + ' autres (voir l\'export CSV)');
+            if (issues.length > 30) lines.push(csT('… et {n} autres (voir l\'export CSV)', { n: (issues.length - 30) }));
         }
         return lines.join('\n');
     }
@@ -2437,7 +2438,7 @@
         ui.search.dataset.placeholder = ui.search.placeholder;
 
         if (window.CodeSommetTools && window.CodeSommetTools.initUsageCounter) {
-            window.CodeSommetTools.initUsageCounter(SLUG, 'explorations réalisées');
+            window.CodeSommetTools.initUsageCounter(SLUG, csT('explorations réalisées'));
         }
 
         ui.form.addEventListener('submit', function (e) {

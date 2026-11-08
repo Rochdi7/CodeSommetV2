@@ -28,7 +28,7 @@
             </div>
         </div>
         <div class="w-full mx-auto px-[var(--container-padding)] max-w-[var(--container-max)] relative z-10">
-            <div class="mb-6 md:mb-8"><a href="/our-work"><button
+            <div class="mb-6 md:mb-8"><a href="{{ lurl('/our-work') }}"><button
                         class="inline-flex items-center justify-center font-medium cursor-pointer disabled:pointer-events-none disabled:opacity-50 relative overflow-hidden transform-gpu focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--focus-ring)] focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--bg-primary)] border border-[var(--border-default)] text-[var(--text-primary)] bg-transparent hover:border-[var(--color-primary-orange)] hover:text-[var(--color-primary-orange)] hover:bg-[var(--hover-primary)] h-10 px-6 rounded-full group hover:shadow-lg transition-all duration-300 text-sm md:text-base"
                         tabindex="0"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
                             viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
@@ -48,7 +48,7 @@
                     <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight"
                         style="font-family:var(--font-heading)">Morocco Quest <span class="cs-h1-sub block text-xl md:text-2xl text-[var(--text-secondary)] font-medium">{{ __('our-work/morocco-quest.h1_sub') }}</span></h1>
                     <p class="text-base md:text-lg text-[var(--text-secondary)] leading-relaxed">
-                        {{ __('our-work/morocco-quest.text_3') }} Découvrez également <a href="{{ route('location', 'casablanca') }}" class="text-[#00AEEF] hover:underline">nos projets pour des entreprises marocaines à Casablanca</a>.</p>
+                        {{ __('our-work/morocco-quest.text_3') }} {{ __('our-work/morocco-quest.x_intro_pre') }} <a href="{{ route('location', 'casablanca') }}" class="text-[#00AEEF] hover:underline">{{ __('our-work/morocco-quest.x_intro_link') }}</a>.</p>
                     <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 md:gap-4">
                         <div
                             class="group relative p-4 bg-white rounded-2xl border border-gray-100 hover:border-[#00AEEF]/30 hover:shadow-lg transition-all duration-300">
@@ -68,7 +68,7 @@
                                 <div class="min-w-0">
                                     <p class="text-xs text-gray-500 uppercase tracking-wide">
                                         {{ __('our-work/morocco-quest.text_4') }}</p>
-                                    <p class="text-sm font-bold text-gray-900 truncate">5 jours</p>
+                                    <p class="text-sm font-bold text-gray-900 truncate">{{ __('our-work/morocco-quest.x_duration') }}</p>
                                 </div>
                             </div>
                         </div>
@@ -108,7 +108,7 @@
                                     </svg>
                                 </div>
                                 <div class="min-w-0">
-                                    <p class="text-xs text-gray-500 uppercase tracking-wide">Trafic Mensuel</p>
+                                    <p class="text-xs text-gray-500 uppercase tracking-wide">{{ __('our-work/morocco-quest.x_monthly_traffic') }}</p>
                                     <p class="text-sm font-bold text-gray-900 truncate">85,000+</p>
                                 </div>
                             </div>
@@ -505,8 +505,7 @@
                             <path d="m14.5 4-5 16"></path>
                         </svg>
                     </div>
-                    <h3 class="text-2xl md:text-3xl font-bold text-gray-900" style="font-family:var(--font-heading)">Stack
-                        Technologique</h3>
+                    <h3 class="text-2xl md:text-3xl font-bold text-gray-900" style="font-family:var(--font-heading)">{{ __('our-work/morocco-quest.x_tech_stack') }}</h3>
                 </div>
                 <div class="grid md:grid-cols-3 gap-6 md:gap-8">
                     <div>
@@ -541,7 +540,7 @@
                                 class="px-4 py-2 bg-gray-50 rounded-full text-sm font-medium text-gray-700 border border-gray-200 hover:border-[#00AEEF]/30 hover:bg-white transition-all duration-200"
                                 style="transform:scale(0.9)">Vercel Edge Functions</span><span
                                 class="px-4 py-2 bg-gray-50 rounded-full text-sm font-medium text-gray-700 border border-gray-200 hover:border-[#00AEEF]/30 hover:bg-white transition-all duration-200"
-                                style="transform:scale(0.9)">277 Routes API</span><span
+                                style="transform:scale(0.9)">{{ __('our-work/morocco-quest.x_stack_routes') }}</span><span
                                 class="px-4 py-2 bg-gray-50 rounded-full text-sm font-medium text-gray-700 border border-gray-200 hover:border-[#00AEEF]/30 hover:bg-white transition-all duration-200"
                                 style="transform:scale(0.9)">Puppeteer PDF Generation</span></div>
                     </div>
@@ -646,7 +645,7 @@
             <div>
                 <div class="text-center mb-10 md:mb-12 lg:mb-16">
                     <h2 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-4 text-white"
-                        style="font-family:var(--font-heading)">Impact Mesurable</h2>
+                        style="font-family:var(--font-heading)">{{ __('our-work/morocco-quest.x_impact') }}</h2>
                     <p class="text-lg md:text-xl text-gray-400 max-w-2xl mx-auto">
                         {{ __('our-work/morocco-quest.text_38') }}</p>
                 </div>
@@ -710,7 +709,7 @@
                             </div>
                             <div class="flex-1 min-w-0">
                                 <p class="text-lg md:text-xl font-bold text-gray-900 leading-tight">85,000+</p>
-                                <p class="text-xs text-gray-600 font-medium">Visiteurs Mensuels</p>
+                                <p class="text-xs text-gray-600 font-medium">{{ __('our-work/morocco-quest.x_monthly_visitors') }}</p>
                             </div>
                         </div>
                     </div>
@@ -756,7 +755,7 @@
                             {{ __('our-work/morocco-quest.text_41') }} <!-- -->Morocco
                             Quest<!-- -->{{ __('our-work/morocco-quest.text_42') }}</p><a
                             class="inline-flex items-center gap-2 px-7 py-3 rounded-full bg-[#00AEEF] hover:bg-[#0071BC] text-white font-medium transition-all shadow-[0_4px_20px_rgba(0,174,239,0.25)] hover:shadow-[0_6px_24px_rgba(0,174,239,0.35)] hover:scale-105 text-sm md:text-base"
-                            href="/tools/website-analyzer"><span>{{ __('our-work/morocco-quest.text_157') }}</span><svg
+                            href="{{ lurl('/tools/website-analyzer') }}"><span>{{ __('our-work/morocco-quest.text_157') }}</span><svg
                                 xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
                                 fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                                 stroke-linejoin="round" class="lucide lucide-arrow-right w-4 h-4" aria-hidden="true">
@@ -786,7 +785,7 @@
                                     </div>
                                     <div>
                                         <p class="font-bold text-white text-sm md:text-base">Mounir Akajia</p>
-                                        <p class="text-white/90 text-xs md:text-sm">Fondateur, Morocco Quest</p>
+                                        <p class="text-white/90 text-xs md:text-sm">{{ __('our-work/morocco-quest.x_testimonial_role') }}</p>
                                     </div>
                                 </div>
                             </div>
@@ -799,7 +798,7 @@
     <section class="pt-12 md:pt-16 lg:pt-20 pb-3 md:pb-4 bg-[#F5F5F5] border-t border-gray-200">
         <div class="w-full mx-auto px-[var(--container-padding)] max-w-[var(--container-max)]">
             <div class="grid grid-cols-2 md:grid-cols-2 gap-3 md:gap-4 max-w-4xl mx-auto"><a class="group"
-                    href="/our-work/hssabek">
+                    href="{{ lurl('/our-work/hssabek') }}">
                     <div
                         class="bg-white rounded-2xl p-4 md:p-6 text-center hover:shadow-md transition-all duration-200 border border-gray-100">
                         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
@@ -813,7 +812,7 @@
                         <p class="text-sm font-semibold text-gray-700 hidden md:block">
                             {{ __('our-work/morocco-quest.text_44') }}</p>
                     </div>
-                </a><a class="group" href="/our-work">
+                </a><a class="group" href="{{ lurl('/our-work') }}">
                     <div
                         class="bg-[#00AEEF] rounded-2xl p-4 md:p-6 text-center hover:bg-[#0071BC] transition-all duration-200 shadow-md hover:shadow-lg">
                         <div class="w-6 h-6 md:w-5 md:h-5 mx-auto mb-0 md:mb-2 flex items-center justify-center">
@@ -828,7 +827,7 @@
                             {{ __('our-work/morocco-quest.text_45') }}</p>
                     </div>
                 </a>
-<a class="group" href="/our-work/authentic-morocco-adventures">
+<a class="group" href="{{ lurl('/our-work/authentic-morocco-adventures') }}">
                     <div
                         class="bg-white rounded-2xl p-4 md:p-6 text-center hover:shadow-md transition-all duration-200 border border-gray-100">
                         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
@@ -839,7 +838,7 @@
                             <path d="M5 12h14"></path>
                             <path d="m12 5 7 7-7 7"></path>
                         </svg>
-                        <p class="text-sm font-semibold text-gray-700 hidden md:block">Projet suivant</p>
+                        <p class="text-sm font-semibold text-gray-700 hidden md:block">{{ __('our-work/morocco-quest.x_next_project') }}</p>
                     </div>
                 </a></div>
         </div>
@@ -905,7 +904,7 @@
                                     style="font-family:Inter, sans-serif;font-weight:500;letter-spacing:-0.04em">{{ __('our-work/morocco-quest.text_47') }}</span>
                             </a><a
                                 class="group relative inline-flex items-center gap-3 px-8 py-4 rounded-full overflow-hidden w-full sm:w-auto border-2 border-white/30 bg-transparent hover:bg-white/10 transition-colors"
-                                style="border-radius:118px" href="/tools/website-analyzer">
+                                style="border-radius:118px" href="{{ lurl('/tools/website-analyzer') }}">
                                 <div class="relative z-10 flex-shrink-0"><svg xmlns="http://www.w3.org/2000/svg"
                                         width="24" height="24" viewBox="0 0 24 24" fill="none"
                                         stroke="currentColor" stroke-width="2" stroke-linecap="round"
@@ -957,7 +956,7 @@
                                     style="font-family:Inter, sans-serif;font-weight:500;letter-spacing:-0.04em">{{ __('our-work/morocco-quest.text_49') }}</span>
                             </button><a
                                 class="group relative inline-flex items-center gap-3 px-8 py-4 rounded-full overflow-hidden border-2 border-white/30 bg-transparent hover:bg-white/10 transition-colors"
-                                style="border-radius:118px" href="/tools/website-analyzer">
+                                style="border-radius:118px" href="{{ lurl('/tools/website-analyzer') }}">
                                 <div class="relative z-10 flex-shrink-0"><svg xmlns="http://www.w3.org/2000/svg"
                                         width="24" height="24" viewBox="0 0 24 24" fill="none"
                                         stroke="currentColor" stroke-width="2" stroke-linecap="round"

@@ -10,6 +10,7 @@
 (function () {
     'use strict';
 
+    var csT = window.csT || function (s, v) { if (v) { for (var k in v) { s = String(s).split('{' + k + '}').join(v[k]); } } return s; };
     // Map tool slugs to their configurations
     var TOOL_CONFIG = {
         'website-analyzer': { title: 'Website Analyzer', action: 'Analyze Website', actionText: 'sites analysés', inputLabel: 'URL du site', inputPlaceholder: 'https://example.com' },
@@ -71,7 +72,7 @@
             if (inFlight) return; // pas de double soumission
             CodeSommetTools.hideError();
             var url = urlInput ? urlInput.value.trim() : '';
-            if (!url) { CodeSommetTools.showError('Veuillez saisir : ' + config.inputLabel); return; }
+            if (!url) { CodeSommetTools.showError(csT('Veuillez saisir : {label}', { label: csT(config.inputLabel) })); return; }
 
             if (!url.startsWith('http://') && !url.startsWith('https://') && !slug.includes('domain') && !slug.includes('backlink') && !slug.includes('ssl')) {
                 url = 'https://' + url;
@@ -103,7 +104,7 @@
                 setRunStatus('');
                 CodeSommetTools.setLoading(false);
                 if (report) report.fail();
-                CodeSommetTools.showError(err.message || 'Analyse impossible. Vérifiez l\'URL et réessayez.');
+                CodeSommetTools.showError(err.message || csT('Analyse impossible. Vérifiez l\'URL et réessayez.'));
             });
         });
 
@@ -114,7 +115,7 @@
             });
         }
 
-        CodeSommetTools.initUsageCounter(slug, config.actionText);
+        CodeSommetTools.initUsageCounter(slug, csT(config.actionText));
     });
 
     /* Ancien contrat : POST /api/tools/{slug}, résultat direct. */
@@ -127,7 +128,7 @@
         .then(function (res) {
             return res.text().then(function (text) {
                 var json = parseJsonSafe(text);
-                if (!res.ok) throw new Error(json.error || json.message || 'L\'analyse a échoué');
+                if (!res.ok) throw new Error(json.error || json.message || csT('L\'analyse a échoué'));
                 return json;
             });
         });
@@ -145,7 +146,7 @@
             var body = r.json || {};
             if (r.status === 201 && body.result) return body.result;
             if (r.status === 202 && body.run) {
-                setRunStatus('Analyse en file d\'attente…');
+                setRunStatus(csT('Analyse en file d\'attente…'));
                 return pollRun(body.run.id, body.accessToken, 0);
             }
             // Outil retiré de la liste des analyses persistées, ou API
@@ -164,7 +165,7 @@
 
     function pollRun(id, token, attempt) {
         if (attempt >= POLL_MAX_ATTEMPTS) {
-            return Promise.reject(new Error('L\'analyse prend plus de temps que prévu. Réessayez dans quelques minutes.'));
+            return Promise.reject(new Error(csT('L\'analyse prend plus de temps que prévu. Réessayez dans quelques minutes.')));
         }
         return new Promise(function (resolve) { setTimeout(resolve, attempt < 5 ? 1000 : 2000); })
             .then(function () {
@@ -180,7 +181,7 @@
                 if (r.status !== 200 || run.status === 'failed') throw new Error(runErrorMessage(body));
                 // Statut honnête : l'étape réelle, et le pourcentage seulement
                 // s'il est mesuré par l'outil.
-                var label = run.status === 'running' ? (run.stage || 'Analyse en cours…') : 'Analyse en file d\'attente…';
+                var label = run.status === 'running' ? (run.stage || csT('Analyse en cours…')) : csT('Analyse en file d\'attente…');
                 if (typeof run.progress === 'number') label += ' (' + run.progress + ' %)';
                 setRunStatus(label);
                 return pollRun(id, token, attempt + 1);
@@ -195,7 +196,7 @@
         var e = body && body.error;
         if (e && typeof e === 'object' && e.message) return e.message;
         if (typeof e === 'string') return e;
-        return 'L\'analyse a échoué. Vérifiez l\'URL et réessayez.';
+        return csT('L\'analyse a échoué. Vérifiez l\'URL et réessayez.');
     }
 
     /* Région « status » lue par les lecteurs d'écran pendant une analyse en file. */
@@ -217,7 +218,7 @@
     }
 
     function detectToolSlug() {
-        var path = window.location.pathname;
+        var path = (document.documentElement.getAttribute('data-cs-path') || window.location.pathname);
         var match = path.match(/\/tools\/([a-z0-9-]+)/);
         if (match) return match[1];
         // Fallback: check page title
@@ -253,7 +254,7 @@
         var grade = data.grade || (score === null ? null : gradeFor(score));
 
         var html = '<div id="tool-results" class="csr" role="region" aria-live="polite" ' +
-            'aria-label="Résultats de l\'analyse">';
+            'aria-label="' + escapeHtml(csT('Résultats de l\'analyse')) + '">';
 
         // ── En-tête : sépare visuellement l'analyse du contenu statique ──
         html += renderResultsHeader(data, config);
@@ -270,7 +271,7 @@
         if (data.limitation) {
             html += '<div class="csr-scope">' +
                 icon('info', 'csr-ico') +
-                '<div><p class="csr-scope-t">Portée de l\'analyse</p>' +
+                '<div><p class="csr-scope-t">' + csT('Portée de l\'analyse') + '</p>' +
                 '<p class="csr-scope-m">' + escapeHtml(data.limitation) + '</p></div></div>';
         }
 
@@ -288,7 +289,7 @@
         if (data.recommendations && data.recommendations.length > 0) {
             html += '<section class="csr-card">' +
                 '<h3 class="csr-card-title">' +
-                icon('lightbulb', 'csr-ico-b') + 'Recommandations</h3>' +
+                icon('lightbulb', 'csr-ico-b') + csT('Recommandations') + '</h3>' +
                 '<div class="space-y-3">';
             data.recommendations.forEach(function (rec) {
                 html += (typeof rec === 'string') ? renderSimpleRec(rec) : renderStructuredRec(rec);
@@ -306,7 +307,7 @@
         // Repli : réponse au format inattendu.
         if (!data.stats && !data.issues && !data.warnings && score === null && !data.recommendations) {
             html += '<section class="csr-card">' +
-                '<h3 class="csr-card-title">Données brutes</h3>' +
+                '<h3 class="csr-card-title">' + csT('Données brutes') + '</h3>' +
                 '<div class="csr-raw">' +
                 '<pre >' +
                 escapeHtml(JSON.stringify(data, null, 2)) + '</pre></div></section>';
@@ -356,8 +357,8 @@
             '<span class="csr-dot" aria-hidden="true">' +
             '<span class="csr-dot-ping"></span>' +
             '<span class="csr-dot-core"></span></span>' +
-            '<p class="csr-live-label">Analyse en direct</p></div>' +
-            '<h2 class="csr-title">Résultats' +
+            '<p class="csr-live-label">' + csT('Analyse en direct') + '</p></div>' +
+            '<h2 class="csr-title">' + csT('Résultats') +
             (config && config.title ? ' — ' + escapeHtml(config.title) : '') + '</h2>';
 
         if (url) {
@@ -369,7 +370,7 @@
         if (typeof data.executionTimeMs === 'number') {
             h += metaChip(icon('bolt', 'csr-ico-s'), data.executionTimeMs + ' ms');
         }
-        if (data.fromCache === true) h += metaChip(icon('database', 'csr-ico-s'), 'Depuis le cache');
+        if (data.fromCache === true) h += metaChip(icon('database', 'csr-ico-s'), csT('Depuis le cache'));
         h += '</div></div></div>';
 
         return h;
@@ -384,26 +385,26 @@
     /* Score global : anneau de progression, note, statut, confiance. */
     function renderScorePanel(score, grade, data) {
         var tone = score >= 80 ? 'emerald' : score >= 50 ? 'amber' : 'red';
-        var label = data.message || (data.passed ? 'Analyse réussie' : 'Problèmes détectés');
+        var label = data.message || (data.passed ? csT('Analyse réussie') : csT('Problèmes détectés'));
 
         var r = 42, c = 2 * Math.PI * r;
         var off = c - (Math.max(0, Math.min(100, score)) / 100) * c;
 
         var h = '<section class="csr-card"><div class="csr-score">' +
-            '<div class="csr-ring" role="img" aria-label="Score global : ' + score + ' sur 100">' +
+            '<div class="csr-ring" role="img" aria-label="' + escapeHtml(csT('Score global : {score} sur 100', { score: score })) + '">' +
             '<svg viewBox="0 0 100 100">' +
             '<circle class="csr-ring-track" cx="50" cy="50" r="' + r + '" fill="none" stroke="currentColor" stroke-width="8"/>' +
             '<circle class="csr-ring-value csr-stroke-' + tone + '" cx="50" cy="50" r="' + r + '" fill="none" ' +
             'stroke="currentColor" stroke-width="8" stroke-linecap="round" stroke-dasharray="' + c.toFixed(1) + '" ' +
             'stroke-dashoffset="' + off.toFixed(1) + '"/></svg>' +
             '<div class="csr-ring-center"><div class="csr-ring-num">' + score + '</div>' +
-            '<div class="csr-ring-sub">sur 100</div></div></div>';
+            '<div class="csr-ring-sub">' + csT('sur 100') + '</div></div></div>';
 
         h += '<div><p class="csr-score-label">' + escapeHtml(label) + '</p><div class="csr-badges">';
-        if (grade) h += badge('Note ' + grade, tone);
-        h += badge(data.passed === false ? 'Échec' : 'Conforme', data.passed === false ? 'red' : 'emerald');
+        if (grade) h += badge(csT('Note {grade}', { grade: grade }), tone);
+        h += badge(data.passed === false ? csT('Échec') : csT('Conforme'), data.passed === false ? 'red' : 'emerald');
         if (typeof data.confidence === 'number') {
-            h += badge('Confiance ' + data.confidence + ' %', data.confidence >= 80 ? 'slate' : 'amber');
+            h += badge(csT('Confiance {n} %', { n: data.confidence }), data.confidence >= 80 ? 'slate' : 'amber');
         }
         h += '</div>';
         if (data.scoringMethod) h += '<p class="csr-note">' + escapeHtml(data.scoringMethod) + '</p>';
@@ -422,7 +423,7 @@
         });
         if (!entries.length) return '';
 
-        var h = '<section><h3 class="csr-sr">Statistiques</h3><div class="csr-stats">';
+        var h = '<section><h3 class="csr-sr">' + csT('Statistiques') + '</h3><div class="csr-stats">';
         entries.forEach(function (e) {
             var v = (typeof e[1] === 'object') ? JSON.stringify(e[1]) : String(e[1]);
             h += '<div class="csr-stat"><div class="csr-stat-v">' + escapeHtml(v) + '</div>' +
@@ -472,15 +473,15 @@
 
     function renderIssueGroups(b) {
         var groups = [
-            { key: 'critical', label: 'Critique',  tone: 'red',    icon: 'alert' },
-            { key: 'high',     label: 'Important', tone: 'orange', icon: 'alert' },
-            { key: 'medium',   label: 'Moyen',     tone: 'amber',  icon: 'warning' },
-            { key: 'low',      label: 'Mineur',    tone: 'sky',    icon: 'info' }
+            { key: 'critical', label: csT('Critique'),  tone: 'red',    icon: 'alert' },
+            { key: 'high',     label: csT('Important'), tone: 'orange', icon: 'alert' },
+            { key: 'medium',   label: csT('Moyen'),     tone: 'amber',  icon: 'warning' },
+            { key: 'low',      label: csT('Mineur'),    tone: 'sky',    icon: 'info' }
         ];
 
         var h = '<section class="csr-card">' +
             '<h3 class="csr-card-title">' + icon('alert', 'csr-ico-r') +
-            'Problèmes détectés <span class="csr-group-count">' + b.total + '</span></h3><div>';
+            csT('Problèmes détectés') + ' <span class="csr-group-count">' + b.total + '</span></h3><div>';
 
         groups.forEach(function (g) {
             var items = b[g.key];
@@ -512,9 +513,9 @@
         var info = checks.filter(function (c) { return c.status === 'info'; });
 
         return '<section class="csr-checks">' +
-            checkColumn('Contrôles réussis', passed, 'emerald', 'check') +
-            checkColumn('À corriger', failed, 'red', 'x') +
-            (info.length ? checkColumn('Non mesurable ici', info, 'slate', 'info') : '') + '</section>';
+            checkColumn(csT('Contrôles réussis'), passed, 'emerald', 'check') +
+            checkColumn(csT('À corriger'), failed, 'red', 'x') +
+            (info.length ? checkColumn(csT('Non mesurable ici'), info, 'slate', 'info') : '') + '</section>';
     }
 
     function checkColumn(title, items, tone, iconName) {
@@ -524,7 +525,7 @@
             '<span class="csr-badge csr-t-' + tone + '">' + items.length + '</span></h3>';
 
         if (!items.length) {
-            h += '<p class="csr-empty">Aucun</p>';
+            h += '<p class="csr-empty">' + csT('Aucun') + '</p>';
         } else {
             h += '<ul class="csr-check-list">';
             items.slice(0, 12).forEach(function (c) {
@@ -538,7 +539,7 @@
                     '<span><span class="csr-check-name">' + escapeHtml(c.name) + '</span>' + pts +
                     '<br><span class="csr-check-msg">' + escapeHtml(c.message) + '</span></span></li>';
             });
-            if (items.length > 12) h += '<li class="csr-empty">+ ' + (items.length - 12) + ' autre(s)</li>';
+            if (items.length > 12) h += '<li class="csr-empty">+ ' + csT('{n} autre(s)', { n: (items.length - 12) }) + '</li>';
             h += '</ul>';
         }
 
@@ -557,7 +558,7 @@
         try {
             var d = new Date(iso);
             if (isNaN(d.getTime())) return '';
-            return d.toLocaleString('fr-FR', { day: '2-digit', month: '2-digit', year: 'numeric', hour: '2-digit', minute: '2-digit' });
+            return d.toLocaleString(window.CS_LOCALE === 'en' ? 'en-US' : 'fr-FR', { day: '2-digit', month: '2-digit', year: 'numeric', hour: '2-digit', minute: '2-digit' });
         } catch (e) { return ''; }
     }
 
@@ -583,31 +584,31 @@
     /* Recommandation structurée : l'essentiel visible, le détail replié. */
     function renderStructuredRec(rec) {
         var tones = { critical: 'red', high: 'orange', medium: 'amber', low: 'sky' };
-        var labels = { critical: 'Critique', high: 'Important', medium: 'Moyen', low: 'Mineur' };
+        var labels = { critical: csT('Critique'), high: csT('Important'), medium: csT('Moyen'), low: csT('Mineur') };
         var tone = tones[rec.priority] || 'amber';
 
         var h = '<div class="csr-rec csr-g-' + tone + '">' +
             '<div class="csr-rec-head">' +
-            '<span class="csr-rec-prio">' + escapeHtml(labels[rec.priority] || 'Moyen') + '</span>' +
+            '<span class="csr-rec-prio">' + escapeHtml(csT(labels[rec.priority] || 'Moyen')) + '</span>' +
             '<span class="csr-rec-title">' + escapeHtml(rec.title || rec.check || '') + '</span>';
         if (rec.difficulty) {
-            h += '<span class="csr-rec-diff">difficulté : ' + escapeHtml(rec.difficulty) + '</span>';
+            h += '<span class="csr-rec-diff">' + csT('difficulté :') + ' ' + escapeHtml(rec.difficulty) + '</span>';
         }
         h += '</div>';
 
         if (rec.issue)  h += '<p>' + escapeHtml(rec.issue) + '</p>';
-        if (rec.why)    h += '<p><strong>Pourquoi :</strong> ' + escapeHtml(rec.why) + '</p>';
-        if (rec.impact) h += '<p><strong>Impact SEO :</strong> ' + escapeHtml(rec.impact) + '</p>';
-        if (rec.fix)    h += '<p><strong>Correction :</strong> ' + escapeHtml(rec.fix) + '</p>';
+        if (rec.why)    h += '<p><strong>' + csT('Pourquoi :') + '</strong> ' + escapeHtml(rec.why) + '</p>';
+        if (rec.impact) h += '<p><strong>' + csT('Impact SEO :') + '</strong> ' + escapeHtml(rec.impact) + '</p>';
+        if (rec.fix)    h += '<p><strong>' + csT('Correction :') + '</strong> ' + escapeHtml(rec.fix) + '</p>';
 
         if (rec.goodExample || rec.badExample) {
-            h += '<details><summary>Voir un exemple</summary><div>';
+            h += '<details><summary>' + csT('Voir un exemple') + '</summary><div>';
             if (rec.badExample) {
-                h += '<div class="csr-ex-l-bad">À éviter</div>' +
+                h += '<div class="csr-ex-l-bad">' + csT('À éviter') + '</div>' +
                     '<pre class="csr-ex-bad"><code>' + escapeHtml(rec.badExample) + '</code></pre>';
             }
             if (rec.goodExample) {
-                h += '<div class="csr-ex-l-good">Recommandé</div>' +
+                h += '<div class="csr-ex-l-good">' + csT('Recommandé') + '</div>' +
                     '<pre class="csr-ex-good"><code>' + escapeHtml(rec.goodExample) + '</code></pre>';
             }
             h += '</div></details>';
@@ -617,7 +618,7 @@
         // window.opener vers la nôtre et peut la rediriger (tabnabbing).
         if (rec.docs) {
             h += '<a class="csr-docs" href="' + escapeHtml(rec.docs) + '" target="_blank" rel="noopener noreferrer">' +
-                'Documentation officielle →</a>';
+                csT('Documentation officielle →') + '</a>';
         }
 
         return h + '</div>';
@@ -630,11 +631,11 @@
 
     function renderOgPreview(og) {
         var html = '<div class="bg-white rounded-xl border border-gray-100 p-6">' +
-            '<h3 class="text-lg font-bold text-black mb-4">Aperçu Open Graph</h3>';
+            '<h3 class="text-lg font-bold text-black mb-4">' + csT('Aperçu Open Graph') + '</h3>';
         // Social card preview
         html += '<div class="max-w-lg mx-auto border border-gray-200 rounded-xl overflow-hidden mb-6">';
         if (og.image) {
-            html += '<div class="aspect-[1.91/1] bg-gray-100"><img src="' + escapeHtml(og.image) + '" class="w-full h-full object-cover" onerror="this.parentElement.innerHTML=\'<div class=\\\'flex items-center justify-center h-full text-gray-400 text-sm\\\'>Aucun aperçu d’image</div>\'" /></div>';
+            html += '<div class="aspect-[1.91/1] bg-gray-100"><img src="' + escapeHtml(og.image) + '" class="w-full h-full object-cover" onerror="this.parentElement.innerHTML=\'<div class=\\\'flex items-center justify-center h-full text-gray-400 text-sm\\\'>' + csT('Aucun aperçu d’image') + '</div>\'" /></div>';
         } else {
             html += '<div class="aspect-[1.91/1] bg-gray-100 flex items-center justify-center text-gray-400 text-sm">No og:image set</div>';
         }
@@ -672,16 +673,16 @@
             '<h3 class="text-lg font-bold text-black mb-4">Images (' + images.length + ')</h3>' +
             '<table class="w-full text-sm"><thead><tr class="border-b border-gray-200">' +
             '<th class="text-left py-2 px-2 w-8">#</th>' +
-            '<th class="text-left py-2 px-2">URL de l’image</th>' +
-            '<th class="text-left py-2 px-2">Texte alternatif</th>' +
+            '<th class="text-left py-2 px-2">' + csT('URL de l’image') + '</th>' +
+            '<th class="text-left py-2 px-2">' + csT('Texte alternatif') + '</th>' +
             '<th class="text-left py-2 px-2 w-24">Status</th></tr></thead><tbody>';
         images.forEach(function (img, i) {
             var statusColor = img.status === 'good' ? 'green' : img.status === 'empty' ? 'yellow' : 'red';
             var statusLabel = img.status === 'good' ? 'Good' : img.status === 'empty' ? 'Empty' : 'Missing';
             var altDisplay = img.status === 'good' ? escapeHtml(img.alt || '') :
                 img.status === 'empty' ? '<span class="text-yellow-600 italic">alt=""</span>' :
-                '<span class="text-red-600 italic">Attribut alt absent</span>';
-            var urlDisplay = img.url ? escapeHtml(img.url) : '<span class="text-gray-400 italic">Attribut src absent</span>';
+                '<span class="text-red-600 italic">' + csT('Attribut alt absent') + '</span>';
+            var urlDisplay = img.url ? escapeHtml(img.url) : '<span class="text-gray-400 italic">' + csT('Attribut src absent') + '</span>';
             html += '<tr class="border-b border-gray-100 hover:bg-gray-50">' +
                 '<td class="py-2 px-2 text-gray-400 text-xs">' + (i + 1) + '</td>' +
                 '<td class="py-2 px-2 font-mono text-xs break-all max-w-[350px]">' + urlDisplay + '</td>' +
@@ -711,7 +712,7 @@
 
     function renderHeadingsTree(headings) {
         var html = '<div class="bg-white rounded-xl border border-gray-100 p-6">' +
-            '<h3 class="text-lg font-bold text-black mb-4">Structure des titres</h3><div class="space-y-2">';
+            '<h3 class="text-lg font-bold text-black mb-4">' + csT('Structure des titres') + '</h3><div class="space-y-2">';
         headings.forEach(function (h) {
             // `level` vient de la réponse serveur : le ramener à un entier 1-6
             // avant de l'injecter, plutôt que de faire confiance à sa forme.
@@ -728,7 +729,7 @@
 
     function renderRedirectChain(chain) {
         var html = '<div class="bg-white rounded-xl border border-gray-100 p-6">' +
-            '<h3 class="text-lg font-bold text-black mb-4">Chaîne de redirection</h3><div class="space-y-3">';
+            '<h3 class="text-lg font-bold text-black mb-4">' + csT('Chaîne de redirection') + '</h3><div class="space-y-3">';
         chain.forEach(function (step, i) {
             html += '<div class="flex items-center gap-3 p-3 bg-[#F8F8F8] rounded-lg">' +
                 '<span class="w-8 h-8 bg-[#00AEEF] text-white rounded-full flex items-center justify-center text-sm font-bold">' + (i + 1) + '</span>' +
@@ -747,7 +748,7 @@
         var idx = text.indexOf('{');
         if (idx > 0) text = text.substring(idx);
         try { return JSON.parse(text); }
-        catch (e) { throw new Error('Réponse invalide du serveur'); }
+        catch (e) { throw new Error(csT('Réponse invalide du serveur')); }
     }
 
     function formatLabel(key) {

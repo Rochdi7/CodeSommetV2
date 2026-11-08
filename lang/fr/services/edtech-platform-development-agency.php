@@ -271,4 +271,136 @@ return [
     'seo_fix_638c3229' => 'Des résultats réels obtenus avec des acteurs de l\'EdTech',
     'seo_fix_89459da0' => 'Adopté par les acteurs de l\'EdTech',
     'seo_fix_56472a23' => 'Fonctionnalités essentielles pour les acteurs de l\'EdTech',
+    'x_accueil' => 'Accueil',
+    'x_edtech_e_learning' => 'EdTech et
+E-Learning',
+    'x_accepte_actuellement' => 'Accepte Actuellement les',
+    'x_projets' => 'Projets',
+    'x_edtech_e_learning_2' => '💻 EdTech et
+E-Learning,',
+    'x_voir_portfolio_edtech' => 'Voir le Portfolio
+EdTech',
+    'x_clients' => 'Clients',
+    'x_accompagnes' => 'accompagnés',
+    'x_voir_plateforme_e_learning' => 'Voir la plateforme E-Learning (LMS)',
+    'x_voir_developpement_site_institutionn' => 'Voir le développement de site institutionnel',
+    'x_pourquoi_nous_choisir' => 'Pourquoi Nous Choisir',
+    'x_pourquoi_choisir_codesommet_dans' => 'Pourquoi Choisir CodeSommet dans le secteur',
+    'x_expertise_locale_rencontre_standards' => 'L\'expertise locale rencontre les standards
+internationaux. Voici ce qui fait de nous le partenaire idéal en développement web dans le secteur',
+    'x_apprentissage_mobile_first' => 'Apprentissage
+Mobile-First',
+    'x_calendrier_lancement_2_5' => 'Calendrier de Lancement
+en 2-5 Jours',
+    'x_produits_edtech_livres_mesure' => 'Produits EdTech livrés sur mesure',
+    'x_acquisition_clients_renforcee' => 'Acquisition de clients renforcée',
+    'x_editeurs_startups_accompagnes' => 'Éditeurs et startups accompagnés',
+    'x_cela_vous_semble_familier' => 'Cela vous semble familier ? Nous avons résolu ces problèmes
+exacts pour de nombreuses',
+    'x_entreprises' => 'entreprises.',
+    'x_vous_avez_plutot_besoin' => 'Vous avez plutôt besoin d\'un',
+    'x_lms_interne_ecole_ou' => 'LMS interne pour votre école ou entreprise',
+    'x_plutot_qu_produit_edtech' => 'plutôt qu\'un produit EdTech commercialisable ?',
+    'x_edtech_e_learning_3' => 'EdTech et E-Learning',
+    'x_tout_ce_dont_entreprise' => 'Tout ce dont votre entreprise edtech et
+e-learning a besoin sur une seule plateforme',
+    'x_streaming_adaptatif_hd_4k' => 'Streaming adaptatif (HD/4K)',
+    'x_marqueurs_chapitres_horodatages' => 'Marqueurs de chapitres et
+horodatages',
+    'x_plus_populaire' => 'LE PLUS POPULAIRE',
+    'x_barres_progression_visuelles' => 'Barres de progression
+visuelles',
+    'x_e_commerce_complet_avec' => 'E-commerce complet avec panier, coupons,
+lots et gestion des abonnements.',
+    'x_tarification_unique_par_abonnement' => 'Tarification unique et par
+abonnement',
+    'x_marketplace_cours' => 'Marketplace de Cours',
+    'x_tendances_revenus_inscriptions' => 'Tendances de revenus et
+d\'inscriptions',
+    'x_insights_performance_quiz' => 'Insights de performance des
+quiz',
+    'x_analytique_instructeurs' => 'Analytique des Instructeurs',
+    'x_projets_reels_resultats_reels' => 'Projets réels, résultats réels. Découvrez
+comment nous avons aidé les entreprises en',
+    'x_education' => 'Éducation',
+    'x_centre_langues_allemand_avec' => 'Centre de langues allemand avec inscription en ligne',
+    'x_maroc_allemagne' => 'Maroc → Allemagne',
+    'x_plateforme_saas_gestion_associations' => 'Plateforme SaaS de gestion d\'associations',
+    'x_maroc' => 'Maroc',
+    'x_calendrier_lancement_2_5_2' => 'Calendrier de Lancement en 2-5 Jours',
+    'x_etape_1' => 'Étape 1',
+    'x_design_architecture_plateforme' => 'Design et Architecture de Plateforme',
+    'x_analyse_lms_concurrentielle' => 'Analyse LMS concurrentielle',
+    'x_conception_structure_cours' => 'Conception de la structure des
+cours',
+    'x_etape_2' => 'Étape 2',
+    'x_catalogue_cours_inscriptions' => 'Catalogue de cours et
+inscriptions',
+    'x_etape_3' => 'Étape 3',
+    'x_configuration_automatisation_email' => 'Configuration de l\'automatisation
+email',
+    'x_etape_4' => 'Étape 4',
+    'x_tests_cross_device' => 'Tests cross-device',
+    'x_configuration_analytique' => 'Configuration analytique',
+    'x_projet_site_web' => 'projet de site web ?',
+    'x_design_responsive_mobile_first' => 'Design responsive mobile-first',
+    'x_connectez_vous_whatsapp' => 'Connectez-vous
+sur WhatsApp',
+    'x_obtenir_devis_gratuit' => 'Obtenir
+Votre Devis Gratuit',
+    'x_ecrivez_nous_whatsapp' => 'Écrivez-nous sur WhatsApp',
+    'x_audit_seo' => 'Audit SEO',
+    'x_analyser_site_web_100' => 'Analyser Votre Site Web - 100%
+Gratuit',
+    'x_vs_autres' => 'vs
+Autres',
+    'x_autres' => 'Autres',
+    'x_agences' => 'Agences',
+    'x_agences_internationales' => 'Agences Internationales',
+    'x_specialisation_plateformes_apprentis' => 'Spécialisation plateformes
+d\'apprentissage',
+    'x_badges_points_classements' => 'Badges, points, classements',
+    'x_barre_progression_basique' => 'Barre de
+progression basique',
+    'x_rapports_basiques' => 'Rapports
+basiques',
+    'x_2_5_jours' => '2-5 jours',
+    'x_6_8_semaines' => '6-8
+semaines',
+    'x_12_16_semaines' => '12-16
+semaines',
+    'x_aucune_propre_plateforme' => 'Aucune (votre propre plateforme)',
+    'x_comparaison_indicative_avec_offres' => '* Comparaison indicative avec les offres généralement constatées en',
+    'x_entreprises_2' => 'Entreprises',
+    'x_ce_que_clients_disent' => 'Ce que Nos Clients Disent de Nous',
+    'x_ne_nous_croyez_pas' => 'Ne nous croyez pas sur parole. Écoutez les
+entreprises en',
+    'x_suivant_testimonials' => 'Suivant testimonials',
+    'x_aller_groupe_temoignages_1' => 'Aller au groupe de témoignages 1',
+    'x_aller_groupe_temoignages_2' => 'Aller au groupe de témoignages 2',
+    'x_londres' => 'Londres',
+    'x_royaume_uni' => 'Royaume-Uni',
+    'x_vous_cherchez_edtech_e' => 'Vous cherchez edtech et
+e-learning',
+    'x_plateformes_cours_ligne' => 'Plateformes de Cours en Ligne',
+    'x_conseil_immigration' => 'Conseil en Immigration',
+    'x_sites_web_professionnels_consultants' => 'Sites web
+professionnels pour les consultants en visa et immigration avec suivi de dossiers et
+gestion de documents.',
+    'x_universites_enseignement_superieur' => 'Universités & Enseignement Supérieur',
+    'x_sites_universitaires_avec_portails' => 'Sites universitaires avec portails d\'admission, catalogues de programmes et espaces étudiants.',
+    'x_audit_gratuit_site_web' => 'Audit Gratuit de Site Web',
+    'x_contactez_nous' => 'Contactez-nous',
+    'x_contactez_nous_exigences_projet' => 'Contactez-nous pour les
+exigences de votre projet',
+    'x_explorez_tous_services_offres' => 'Explorez tous nos services et
+offres',
+    'x_rejoignez_entreprises_visionnaires_q' => 'Rejoignez les entreprises
+visionnaires qui ont choisi l\'excellence',
+    'x_analyser_mon_site_gratuitement' => 'Analyser Mon Site Gratuitement',
+    'x_analyser_site_web' => 'Analyser
+Votre Site Web',
+    'x_contactez' => 'Contactez
+notre',
+    'x_team' => 'team',
 ];

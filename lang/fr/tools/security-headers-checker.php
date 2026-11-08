@@ -41,4 +41,9 @@ return [
     ],
     'card_title' => 'En-têtes de Sécurité HTTP',
     'card_desc' => 'Note A–F sur HSTS, CSP, X-Frame-Options, Referrer-Policy et cookies, avec les corrections',
+    'x_count_pass' => 'Réussis',
+    'x_count_warn' => 'À améliorer',
+    'x_count_fail' => 'Échecs',
+    'x_checks' => 'Vérifications',
+    'x_received_headers' => 'En-têtes de réponse reçus',
 ];

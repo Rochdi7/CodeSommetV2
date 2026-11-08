@@ -29,8 +29,8 @@
         </div>
         <div class="relative z-10 max-w-5xl mx-auto px-4 text-center">
             <nav class="flex items-center justify-center gap-2 text-sm text-gray-600 mb-8"><a
-                    class="hover:text-[#00AEEF] transition-colors" href="/">CodeSommet</a><span>/</span><a
-                    class="hover:text-[#00AEEF] transition-colors" href="/tools">Outils SEO</a><span>/</span><span
+                    class="hover:text-[#00AEEF] transition-colors" href="{{ lurl('/') }}">CodeSommet</a><span>/</span><a
+                    class="hover:text-[#00AEEF] transition-colors" href="{{ lurl('/tools') }}">{{ __('tools/chatbot-script-generator.x_outils_seo') }}</a><span>/</span><span
                     class="text-black font-medium">{{ __('tools/chatbot-script-generator.text_0') }}</span></nav>
             <div class="mb-8">
                 <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-black mb-4 leading-tight">
@@ -51,7 +51,7 @@
         <section class="max-w-3xl mx-auto mb-16">
             <div class="bg-white rounded-2xl border-2 border-gray-200 p-8 shadow-sm">
                 <div class="space-y-6">
-                    <div class="space-y-2"><label class="block text-sm font-medium text-black">Industrie<span
+                    <div class="space-y-2"><label class="block text-sm font-medium text-black">{{ __('tools/chatbot-script-generator.x_industrie') }}<span
                                 class="text-[#00AEEF] ml-1">*</span></label>
                         <div class="relative"><select required=""
                                 class="h-12 w-full px-4 pr-10 rounded-lg appearance-none bg-white border border-gray-200 transition-all duration-200 focus:border-[#00AEEF] focus:ring-2 focus:ring-[#00AEEF]/20 focus:outline-none disabled:bg-gray-50 disabled:cursor-not-allowed disabled:opacity-60 cursor-pointer text-gray-400">
@@ -108,7 +108,7 @@
                                 </svg></div>
                         </div>
                     </div>
-                    <div class="space-y-2"><label class="block text-sm font-medium text-black">Objectif Principal<span
+                    <div class="space-y-2"><label class="block text-sm font-medium text-black">{{ __('tools/chatbot-script-generator.x_objectif_principal') }}<span
                                 class="text-[#00AEEF] ml-1">*</span></label>
                         <div class="relative"><input type="text"
                                 placeholder="{{ __('tools/chatbot-script-generator.placeholder_40') }}" required=""
@@ -305,16 +305,15 @@
                 </div>
                 <div class="mt-6 text-center">
                     <p class="text-sm text-gray-600 mb-2">{{ __('tools/chatbot-script-generator.text_28') }}</p><a
-                        href="/contact"
+                        href="{{ lurl('/contact') }}"
                         class="text-[#00AEEF] font-semibold hover:underline inline-flex items-center gap-2 text-sm md:text-base">{{ __('tools/chatbot-script-generator.text_29') }}<svg
                             class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
                                 d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
                         </svg></a>
-                    <p class="text-sm text-gray-600 mt-4 mb-2">Envie d'aller plus loin qu'un script ? Notre équipe
-                        peut développer et intégrer le chatbot directement sur votre site.</p><a
+                    <p class="text-sm text-gray-600 mt-4 mb-2">{{ __('tools/chatbot-script-generator.x_envie_aller_plus_loin_qu') }}</p><a
                         href="{{ route('get-quote') }}"
-                        class="text-[#00AEEF] font-semibold hover:underline inline-flex items-center gap-2 text-sm md:text-base">Demander un devis chatbot IA<svg class="w-4 h-4" fill="none"
+                        class="text-[#00AEEF] font-semibold hover:underline inline-flex items-center gap-2 text-sm md:text-base">{{ __('tools/chatbot-script-generator.x_demander_devis_chatbot_ia') }}<svg class="w-4 h-4" fill="none"
                             viewBox="0 0 24 24" stroke="currentColor">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
                                 d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
@@ -349,12 +348,12 @@
                             </svg>
                         </div>
                     </div>
-                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="/tools/meta-tag-generator" class="stretched-link">Générateur de Balises Meta IA</a></div>
+                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="{{ lurl('/tools/meta-tag-generator') }}" class="stretched-link">{{ __('tools/chatbot-script-generator.x_generateur_balises_meta_ia') }}</a></div>
                     <p class="text-sm text-gray-600 leading-relaxed mb-4">
                         {{ __('tools/chatbot-script-generator.text_32') }}</p>
                     <div
                         class="flex items-center gap-2 text-[#00AEEF] font-semibold text-sm group-hover:gap-3 transition-all">
-                        <span>Essayer gratuitement</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
+                        <span>{{ __('tools/chatbot-script-generator.x_essayer_gratuitement') }}</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
                             height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                             stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right w-4 h-4"
                             aria-hidden="true">
@@ -379,12 +378,12 @@
                             </svg>
                         </div>
                     </div>
-                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="/tools/blog-title-generator" class="stretched-link">Générateur de Titres de Blog IA</a></div>
+                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="{{ lurl('/tools/blog-title-generator') }}" class="stretched-link">{{ __('tools/chatbot-script-generator.x_generateur_titres_blog_ia') }}</a></div>
                     <p class="text-sm text-gray-600 leading-relaxed mb-4">
                         {{ __('tools/chatbot-script-generator.text_33') }}</p>
                     <div
                         class="flex items-center gap-2 text-[#00AEEF] font-semibold text-sm group-hover:gap-3 transition-all">
-                        <span>Essayer gratuitement</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
+                        <span>{{ __('tools/chatbot-script-generator.x_essayer_gratuitement') }}</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
                             height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                             stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right w-4 h-4"
                             aria-hidden="true">
@@ -416,12 +415,12 @@
                             </svg>
                         </div>
                     </div>
-                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="/tools/landing-page-generator" class="stretched-link">{{ __('tools/chatbot-script-generator.text_142') }}</a></div>
+                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="{{ lurl('/tools/landing-page-generator') }}" class="stretched-link">{{ __('tools/chatbot-script-generator.text_142') }}</a></div>
                     <p class="text-sm text-gray-600 leading-relaxed mb-4">
                         {{ __('tools/chatbot-script-generator.text_34') }}</p>
                     <div
                         class="flex items-center gap-2 text-[#00AEEF] font-semibold text-sm group-hover:gap-3 transition-all">
-                        <span>Essayer gratuitement</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
+                        <span>{{ __('tools/chatbot-script-generator.x_essayer_gratuitement') }}</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
                             height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                             stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right w-4 h-4"
                             aria-hidden="true">
@@ -435,8 +434,7 @@
                 </div></div>
             <div class="text-center"><a
                     class="inline-flex items-center gap-2 px-6 py-3 border-2 border-[#00AEEF] text-[#00AEEF] rounded-full font-semibold hover:bg-[#00AEEF] hover:text-white transition-colors"
-                    href="/tools">{{ __('tools/chatbot-script-generator.text_35') }} <!-- -->{{ \App\Support\ToolsCatalog::count() }}<!-- --> Outils
-                    Gratuits<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                    href="{{ lurl('/tools') }}">{{ __('tools/chatbot-script-generator.text_35') }} <!-- -->{{ \App\Support\ToolsCatalog::count() }}<!-- --> {{ __('tools/chatbot-script-generator.x_outils_gratuits') }}<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
                         fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                         stroke-linejoin="round" class="lucide lucide-arrow-right w-4 h-4" aria-hidden="true">
                         <path d="M5 12h14"></path>

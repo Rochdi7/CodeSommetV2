@@ -4,6 +4,7 @@
  */
 (function () {
     'use strict';
+    var csT = window.csT || function (s, v) { if (v) { for (var k in v) { s = String(s).split('{' + k + '}').join(v[k]); } } return s; };
     CodeSommetTools.onReady(function () {
         if (!CodeSommetTools.isTool('robots-txt-generator')) return;
 
@@ -103,14 +104,14 @@
             var html = '<div id="tool-results" class="space-y-6 mt-8">' +
                 '<div class="bg-white rounded-2xl border-2 border-gray-200 p-8"><div class="space-y-4">' +
                 '<div class="flex items-center justify-between">' +
-                '<h3 class="text-lg font-semibold text-[#0F0F0F]">Robots.txt généré</h3>' +
+                '<h3 class="text-lg font-semibold text-[#0F0F0F]">' + csT('Robots.txt généré') + '</h3>' +
                 '<div class="flex gap-2">' +
-                '<button id="copy-result-btn" class="flex items-center gap-2 px-4 py-2 text-sm font-medium rounded-full bg-gray-100 hover:bg-[#00AEEF] hover:text-white transition-colors">Copier</button>' +
-                '<button id="download-result-btn" class="flex items-center gap-2 px-4 py-2 text-sm font-medium rounded-full bg-gray-100 hover:bg-[#00AEEF] hover:text-white transition-colors">Télécharger</button>' +
+                '<button id="copy-result-btn" class="flex items-center gap-2 px-4 py-2 text-sm font-medium rounded-full bg-gray-100 hover:bg-[#00AEEF] hover:text-white transition-colors">' + csT('Copier') + '</button>' +
+                '<button id="download-result-btn" class="flex items-center gap-2 px-4 py-2 text-sm font-medium rounded-full bg-gray-100 hover:bg-[#00AEEF] hover:text-white transition-colors">' + csT('Télécharger') + '</button>' +
                 '</div></div>' +
                 '<div class="bg-[#F8F8F8] rounded-lg p-4 border border-gray-200">' +
                 '<pre class="text-sm text-[#0F0F0F] font-mono whitespace-pre">' + escapeHtml(result) + '</pre></div>' +
-                '<p class="text-xs text-gray-500">Téléversez ce fichier à la racine de votre site (ex. : https://votresite.com/robots.txt)</p>' +
+                '<p class="text-xs text-gray-500">' + csT('Téléversez ce fichier à la racine de votre site (ex. : https://votresite.com/robots.txt)') + '</p>' +
                 '</div></div></div>';
 
             actionBtn.closest('.space-y-8, .space-y-6').insertAdjacentHTML('beforeend', html);
@@ -124,6 +125,6 @@
                 .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
         }
 
-        CodeSommetTools.initUsageCounter('robots-txt-generator', 'fichiers robots.txt générés');
+        CodeSommetTools.initUsageCounter('robots-txt-generator', csT('fichiers robots.txt générés'));
     });
 })();

@@ -48,4 +48,10 @@ return [
     ],
     'card_title' => 'Aperçu SERP Google',
     'card_desc' => 'Simulez votre extrait Google et mesurez titre et description en pixels',
+    'x_count_zero' => '0 car. · 0 px',
+    'x_device' => 'Appareil',
+    'x_tab_desktop' => 'Ordinateur',
+    'x_tab_mobile' => 'Mobile',
+    'x_dark_mode' => 'Mode sombre',
+    'x_checks' => 'Vérifications',
 ];

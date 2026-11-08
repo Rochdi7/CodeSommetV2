@@ -281,4 +281,115 @@ return [
     'seo_fix_88cf2500' => 'Le Défi : les formateurs et créateurs de cours font face à des défis web uniques',
     'seo_fix_e8c95ed7' => 'Des résultats réels obtenus avec des formateurs et créateurs de cours',
     'seo_fix_e2c61ed0' => 'Adopté par les formateurs et créateurs de cours',
+    'x_accueil' => 'Accueil',
+    'x_plateformes_de_cours_en_ligne' => 'Plateformes de
+Cours en Ligne',
+    'x_plateformes_de_cours_en_ligne_l2' => 'Plateformes de Cours
+en Ligne',
+    'x_plateformes_de_cours_en_ligne_l3' => 'Plateformes de Cours en
+Ligne',
+    'x_plateformes_de_cours_en_ligne_l4' => 'Plateformes de Cours
+en
+Ligne',
+    'x_accepte_actuellement_les' => 'Accepte Actuellement les',
+    'x_projets' => 'Projets',
+    'x_voir_le_portfolio_plateformes_de' => 'Voir le Portfolio
+Plateformes de Cours',
+    'x_pourquoi_choisir_codesommet_dans_le' => 'Pourquoi Choisir CodeSommet dans le secteur',
+    'x_une_expertise_locale_alliee_a' => 'Une expertise locale alliée à des standards
+internationaux. Voici ce qui fait de nous le partenaire idéal en développement web dans le secteur',
+    'x_calendrier_de_lancement_en_2' => 'Calendrier de Lancement
+en 2-5 Jours',
+    'x_projets_livres_sur_mesure' => 'Projets livrés sur mesure',
+    'x_prospects_generes_pour_nos_clients' => 'Prospects générés pour nos clients',
+    'x_clients_accompagnes' => 'Clients accompagnés',
+    'x_cela_vous_semble_familier_nous' => 'Cela vous semble familier ? Nous avons résolu ces problèmes
+exacts pour de nombreuses',
+    'x_entreprises' => 'entreprises.',
+    'x_pour' => 'pour',
+    'x_sites_web' => 'Sites Web',
+    'x_tout_ce_dont_votre_entreprise' => 'Tout ce dont votre entreprise de cours en ligne
+a besoin en une seule plateforme',
+    'x_raccourcis_clavier' => 'Raccourcis clavier',
+    'x_historique_de_visionnage_amp_signets' => 'Historique de visionnage &amp;
+signets',
+    'x_tarification_unique_et_par_abonnement' => 'Tarification unique et par
+abonnement',
+    'x_planification_de_contenu_progressif' => 'Planification de contenu
+progressif',
+    'x_forums_de_discussion_q_amp' => 'Forums de discussion
+Q&amp;R',
+    'x_projets_reels_resultats_reels_decouvrez' => 'Projets réels, résultats réels. Découvrez
+comment nous avons aidé les entreprises en',
+    'x_education' => 'Éducation',
+    'x_centre_de_langues_allemand_avec' => 'Centre de langues allemand avec inscription en ligne',
+    'x_maroc_allemagne' => 'Maroc → Allemagne',
+    'x_plateforme_saas_de_gestion_d' => 'Plateforme SaaS de gestion d\'associations',
+    'x_maroc' => 'Maroc',
+    'x_maquettes_de_design_de_plateforme' => 'Maquettes de design de
+plateforme',
+    'x_catalogue_de_cours_et_inscriptions' => 'Catalogue de cours et
+inscriptions',
+    'x_paiement_amp_migration_de_contenu' => 'Paiement &amp; Migration de Contenu',
+    'x_configuration_de_la_passerelle_de' => 'Configuration de la passerelle de
+paiement',
+    'x_migration_du_contenu_de_cours' => 'Migration du contenu de
+cours',
+    'x_lancement_amp_transition' => 'Lancement &amp; Transition',
+    'x_tests_finaux_amp_qa' => 'Tests finaux &amp; QA',
+    'x_plateformes_de_cours_en_ligne_2' => 'plateformes de
+cours en
+ligne',
+    'x_plateformes_de_cours_en_ligne_2_l2' => 'plateformes
+de cours en ligne',
+    'x_design_responsive_mobile_first' => 'Design responsive mobile-first',
+    'x_connectez_sur_whatsapp' => 'Connectez
+sur WhatsApp',
+    'x_obtenir_votre_devis_gratuit' => 'Obtenir
+Votre Devis Gratuit',
+    'x_audit_seo' => 'Audit SEO',
+    'x_analyser_votre_site_web_100' => 'Analyser Votre Site Web - 100 %
+Gratuit',
+    'x_agences' => 'Agences',
+    'x_agences_internationales' => 'Agences Internationales',
+    'x_frais_de_transaction_de_plateforme' => 'Frais de Transaction
+de Plateforme',
+    'x_basique' => 'Basique',
+    'x_frais_annuels_de_plateforme' => 'Frais Annuels de
+Plateforme',
+    'x_comparaison_indicative_avec_les_offres' => '* Comparaison indicative avec les offres généralement constatées en',
+    'x_entreprises_2' => 'Entreprises',
+    'x_ce_que_nos_clients_en' => 'Ce que Nos Clients en Plateformes de Cours en Ligne Disent
+de Nous',
+    'x_ne_nous_croyez_pas_sur' => 'Ne nous croyez pas sur parole. Écoutez les
+entreprises en',
+    'x_suivant_testimonials' => 'Suivant testimonials',
+    'x_pdg_chez_glamworlds' => 'PDG chez GlamWorlds',
+    'x_proprietaire_de_dental_pro' => 'Propriétaire de Dental Pro',
+    'x_aller_au_groupe_de_temoignages' => 'Aller au groupe de témoignages 1',
+    'x_aller_au_groupe_de_temoignages_2' => 'Aller au groupe de témoignages 2',
+    'x_questions_frequemment_posees_sur_le' => 'Questions Fréquemment Posées sur le Développement Web en',
+    'x_contactez_notre' => 'Contactez
+notre',
+    'x_londres' => 'Londres',
+    'x_royaume_uni' => 'Royaume-Uni',
+    'x_vous_cherchez' => 'Vous cherchez',
+    'x_education_edtech' => 'Éducation & EdTech',
+    'x_sites_web_d_ecoles_et' => 'Sites web d\'écoles et d\'établissements avec portails de candidature, gestion des admissions et espaces étudiants.',
+    'x_plateforme_e_learning' => 'Plateforme E-Learning',
+    'x_lms_sur_mesure_pour_ecoles' => 'LMS sur mesure pour écoles, centres de formation et entreprises : cours, suivi des apprenants et certifications.',
+    'x_vous_avez_besoin_d_un' => 'Vous avez besoin d\'un',
+    'x_portail_d_admissions_universitaire' => 'portail d\'admissions universitaire',
+    'x_complet_pas_seulement_d_un' => 'complet, pas seulement d\'un catalogue de cours ?',
+    'x_audit_gratuit_de_site_web' => 'Audit Gratuit de Site Web',
+    'x_contactez_nous' => 'Contactez-nous',
+    'x_contactez_nous_pour_les_exigences' => 'Contactez-nous pour les
+exigences de votre projet',
+    'x_explorez_tous_nos_services_et' => 'Explorez tous nos services et
+offres',
+    'x_rejoignez_les_entreprises_visionnaires_q' => 'Rejoignez les entreprises
+visionnaires qui ont choisi l\'excellence',
+    'x_analyser_mon_site_gratuitement' => 'Analyser Mon Site Gratuitement',
+    'x_analyser_votre_site_web' => 'Analyser
+Votre Site Web',
 ];

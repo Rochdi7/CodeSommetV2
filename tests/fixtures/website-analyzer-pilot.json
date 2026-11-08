@@ -1,14 +1,14 @@
 {
-    "score": 90,
-    "grade": "A",
+    "score": 76,
+    "grade": "C",
     "passed": true,
     "stats": {
-        "score": "90/100",
-        "pointsEarned": "99/110",
-        "checksRun": 17,
-        "passed": 14,
-        "warnings": 3,
-        "failed": 0,
+        "score": "76/100",
+        "pointsEarned": "176/233",
+        "checksRun": 68,
+        "passed": 42,
+        "warnings": 21,
+        "failed": 5,
         "internalLinks": 1,
         "externalLinks": 1,
         "wordCount": 16,
@@ -28,9 +28,115 @@
         {
             "type": "warning",
             "message": "1 script(s) sans defer/async"
+        },
+        {
+            "type": "warning",
+            "message": "Aucun sous-titre H2 : le contenu n'est pas structuré en sections"
+        },
+        {
+            "type": "error",
+            "message": "16 mots : la page a trop peu de texte pour être bien classée"
+        },
+        {
+            "type": "error",
+            "message": "La version http:// s'affiche sans redirection : site dupliqué et non sécurisé"
+        },
+        {
+            "type": "error",
+            "message": "Une adresse inexistante renvoie « 200 OK » (soft 404) : Google indexe des pages vides"
+        },
+        {
+            "type": "warning",
+            "message": "Le sitemap n'indique pas les dates de mise à jour (lastmod)"
+        },
+        {
+            "type": "warning",
+            "message": "Pas de llms.txt : aucun résumé de votre site à destination des IA (ChatGPT, Perplexity…)"
+        },
+        {
+            "type": "warning",
+            "message": "Accueil sans WebSite"
+        },
+        {
+            "type": "warning",
+            "message": "1 lien(s) interne(s) seulement : Google découvre mal vos autres pages"
+        },
+        {
+            "type": "warning",
+            "message": "2/2 images sans width/height : la page « saute » au chargement (CLS)"
+        },
+        {
+            "type": "warning",
+            "message": "2/2 images vérifiées servies en JPEG/PNG/GIF : 25-50 % plus lourdes qu'en WebP/AVIF"
+        },
+        {
+            "type": "warning",
+            "message": "3/3 fichiers statiques sans cache durable : retéléchargés à chaque visite"
+        },
+        {
+            "type": "warning",
+            "message": "En-tête Strict-Transport-Security absent"
+        },
+        {
+            "type": "warning",
+            "message": "Pas de Content-Security-Policy : aucune protection contre l'injection de scripts"
+        },
+        {
+            "type": "warning",
+            "message": "En-tête X-Content-Type-Options: nosniff absent"
+        },
+        {
+            "type": "warning",
+            "message": "Ni X-Frame-Options ni frame-ancestors : le site peut être piégé dans une iframe"
+        },
+        {
+            "type": "warning",
+            "message": "Referrer-Policy absente"
+        },
+        {
+            "type": "warning",
+            "message": "Balises de partage manquantes : og:description, og:image, og:url, og:type"
+        },
+        {
+            "type": "error",
+            "message": "Aucune image de partage (og:image) : lien sans visuel sur WhatsApp, Facebook, LinkedIn"
+        },
+        {
+            "type": "warning",
+            "message": "Pas de twitter:card : aperçu réduit sur X"
+        },
+        {
+            "type": "warning",
+            "message": "Aucun lien vers vos réseaux sociaux : signal de confiance manquant"
+        },
+        {
+            "type": "warning",
+            "message": "Pas d'apple-touch-icon ni de manifest : icône floue si le site est ajouté à l'écran d'accueil"
+        },
+        {
+            "type": "error",
+            "message": "Aucun outil de mesure d'audience : vous ne savez pas d'où viennent vos visiteurs ni ce qu'ils font"
+        },
+        {
+            "type": "warning",
+            "message": "Aucun téléphone, e-mail ou WhatsApp cliquable sur la page"
         }
     ],
     "recommendations": [
+        {
+            "title": "HTTPS",
+            "why": "HTTPS chiffre les échanges et constitue un signal de classement confirmé par Google depuis 2014.",
+            "impact": "Les navigateurs signalent « Non sécurisé » sur les pages HTTP, ce qui nuit fortement à la confiance.",
+            "priority": "critical",
+            "difficulty": "moyenne",
+            "fix": "Installez un certificat TLS et redirigez tout le trafic HTTP vers HTTPS en 301.",
+            "badExample": "http:// accessible sans redirection",
+            "goodExample": "http://exemple.com → 301 → https://exemple.com",
+            "docs": "https://developers.google.com/search/docs/crawling-indexing/https-and-security",
+            "check": "Redirection HTTP → HTTPS",
+            "issue": "La version http:// s'affiche sans redirection : site dupliqué et non sécurisé",
+            "severity": "fail"
+        },
         {
             "title": "Texte alternatif des images",
             "why": "L'attribut alt décrit l'image aux lecteurs d'écran et aux moteurs, qui ne peuvent pas interpréter le visuel.",
@@ -46,6 +152,38 @@
             "severity": "warning"
         },
         {
+            "check": "Volume de texte",
+            "title": "Volume de texte",
+            "issue": "16 mots : la page a trop peu de texte pour être bien classée",
+            "priority": "high",
+            "severity": "fail",
+            "fix": "Rédigez un vrai contenu (300 mots minimum) qui répond aux questions de vos clients."
+        },
+        {
+            "check": "Page 404",
+            "title": "Page 404",
+            "issue": "Une adresse inexistante renvoie « 200 OK » (soft 404) : Google indexe des pages vides",
+            "priority": "high",
+            "severity": "fail",
+            "fix": "Configurez le serveur pour renvoyer un vrai statut 404 sur les pages introuvables, avec une page d'aide."
+        },
+        {
+            "check": "Image de partage",
+            "title": "Image de partage",
+            "issue": "Aucune image de partage (og:image) : lien sans visuel sur WhatsApp, Facebook, LinkedIn",
+            "priority": "high",
+            "severity": "fail",
+            "fix": "Ajoutez <meta property=\"og:image\" content=\"https://…/partage.jpg\"> (1200×630 px)."
+        },
+        {
+            "check": "Mesure d'audience",
+            "title": "Mesure d'audience",
+            "issue": "Aucun outil de mesure d'audience : vous ne savez pas d'où viennent vos visiteurs ni ce qu'ils font",
+            "priority": "high",
+            "severity": "fail",
+            "fix": "Installez Google Analytics 4 (ou une alternative respectueuse comme Matomo/Plausible) et reliez Search Console."
+        },
+        {
             "check": "Hiérarchie des titres",
             "title": "Hiérarchie des titres",
             "issue": "1 rupture(s) de niveau détectée(s)",
@@ -58,6 +196,162 @@
             "issue": "1 script(s) sans defer/async",
             "priority": "medium",
             "severity": "warning"
+        },
+        {
+            "check": "Sous-titres H2",
+            "title": "Sous-titres H2",
+            "issue": "Aucun sous-titre H2 : le contenu n'est pas structuré en sections",
+            "priority": "medium",
+            "severity": "warning",
+            "fix": "Découpez le contenu en sections avec des H2 qui reprennent les questions de vos clients et vos mots-clés secondaires."
+        },
+        {
+            "title": "Sitemap XML",
+            "why": "Le sitemap liste les URL à indexer, ce qui accélère la découverte des pages profondes ou peu liées.",
+            "impact": "Améliore la couverture d'indexation, en particulier sur les sites volumineux ou récents.",
+            "priority": "medium",
+            "difficulty": "facile",
+            "fix": "Générez /sitemap.xml, déclarez-le dans robots.txt et soumettez-le dans la Search Console.",
+            "badExample": "<!-- aucun sitemap -->",
+            "goodExample": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>https://codesommet.com/</loc></url></urlset>",
+            "docs": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/overview",
+            "check": "Dates du sitemap",
+            "issue": "Le sitemap n'indique pas les dates de mise à jour (lastmod)",
+            "severity": "warning"
+        },
+        {
+            "check": "Fichier llms.txt",
+            "title": "Fichier llms.txt",
+            "issue": "Pas de llms.txt : aucun résumé de votre site à destination des IA (ChatGPT, Perplexity…)",
+            "priority": "medium",
+            "severity": "warning",
+            "fix": "Publiez /llms.txt : présentation de l'entreprise, services, pages clés en Markdown."
+        },
+        {
+            "check": "Schémas recommandés",
+            "title": "Schémas recommandés",
+            "issue": "Accueil sans WebSite",
+            "priority": "medium",
+            "severity": "warning",
+            "fix": "Ajoutez en JSON-LD Organization (ou LocalBusiness) et WebSite : nom, logo, réseaux, coordonnées."
+        },
+        {
+            "check": "Maillage interne",
+            "title": "Maillage interne",
+            "issue": "1 lien(s) interne(s) seulement : Google découvre mal vos autres pages",
+            "priority": "medium",
+            "severity": "warning",
+            "fix": "Reliez la page à vos services, contact et articles avec des liens descriptifs."
+        },
+        {
+            "check": "Dimensions des images",
+            "title": "Dimensions des images",
+            "issue": "2/2 images sans width/height : la page « saute » au chargement (CLS)",
+            "priority": "medium",
+            "severity": "warning",
+            "fix": "Indiquez width et height (ou aspect-ratio en CSS) sur chaque image."
+        },
+        {
+            "check": "Formats d'image modernes",
+            "title": "Formats d'image modernes",
+            "issue": "2/2 images vérifiées servies en JPEG/PNG/GIF : 25-50 % plus lourdes qu'en WebP/AVIF",
+            "priority": "medium",
+            "severity": "warning",
+            "fix": "Convertissez les images en WebP ou AVIF (avec <picture> pour les anciens navigateurs)."
+        },
+        {
+            "check": "Cache navigateur",
+            "title": "Cache navigateur",
+            "issue": "3/3 fichiers statiques sans cache durable : retéléchargés à chaque visite",
+            "priority": "medium",
+            "severity": "warning",
+            "fix": "Servez CSS, JS, images et polices avec Cache-Control: max-age=31536000, immutable (noms de fichiers versionnés)."
+        },
+        {
+            "check": "HSTS",
+            "title": "HSTS",
+            "issue": "En-tête Strict-Transport-Security absent",
+            "priority": "medium",
+            "severity": "warning",
+            "fix": "Ajoutez Strict-Transport-Security: max-age=31536000; includeSubDomains."
+        },
+        {
+            "check": "Politique CSP",
+            "title": "Politique CSP",
+            "issue": "Pas de Content-Security-Policy : aucune protection contre l'injection de scripts",
+            "priority": "medium",
+            "severity": "warning",
+            "fix": "Définissez une CSP adaptée à vos scripts (commencez en mode Report-Only)."
+        },
+        {
+            "check": "X-Content-Type-Options",
+            "title": "X-Content-Type-Options",
+            "issue": "En-tête X-Content-Type-Options: nosniff absent",
+            "priority": "medium",
+            "severity": "warning",
+            "fix": "Ajoutez X-Content-Type-Options: nosniff."
+        },
+        {
+            "check": "Protection clickjacking",
+            "title": "Protection clickjacking",
+            "issue": "Ni X-Frame-Options ni frame-ancestors : le site peut être piégé dans une iframe",
+            "priority": "medium",
+            "severity": "warning",
+            "fix": "Ajoutez X-Frame-Options: SAMEORIGIN ou CSP frame-ancestors 'self'."
+        },
+        {
+            "check": "Referrer-Policy",
+            "title": "Referrer-Policy",
+            "issue": "Referrer-Policy absente",
+            "priority": "medium",
+            "severity": "warning",
+            "fix": "Ajoutez Referrer-Policy: strict-origin-when-cross-origin."
+        },
+        {
+            "title": "Balises Open Graph",
+            "why": "Open Graph contrôle le titre, la description et l'image affichés lorsqu'un lien est partagé sur les réseaux sociaux et messageries.",
+            "impact": "Pas de facteur de classement direct, mais un partage sans aperçu visuel obtient nettement moins de clics.",
+            "priority": "medium",
+            "difficulty": "facile",
+            "fix": "Déclarez au minimum og:title, og:description, og:image (1200×630) et og:url.",
+            "badExample": "<!-- aucune balise og: -->",
+            "goodExample": "<meta property=\"og:title\" content=\"Création de sites web\"><meta property=\"og:image\" content=\"https://codesommet.com/og.jpg\">",
+            "docs": "https://ogp.me/",
+            "check": "Open Graph complet",
+            "issue": "Balises de partage manquantes : og:description, og:image, og:url, og:type",
+            "severity": "warning"
+        },
+        {
+            "check": "Carte X (Twitter)",
+            "title": "Carte X (Twitter)",
+            "issue": "Pas de twitter:card : aperçu réduit sur X",
+            "priority": "medium",
+            "severity": "warning",
+            "fix": "Ajoutez <meta name=\"twitter:card\" content=\"summary_large_image\">."
+        },
+        {
+            "check": "Liens vers vos réseaux",
+            "title": "Liens vers vos réseaux",
+            "issue": "Aucun lien vers vos réseaux sociaux : signal de confiance manquant",
+            "priority": "medium",
+            "severity": "warning",
+            "fix": "Ajoutez vos profils (LinkedIn, Instagram, Facebook…) en pied de page et dans le schéma Organization (sameAs)."
+        },
+        {
+            "check": "Icône écran d'accueil",
+            "title": "Icône écran d'accueil",
+            "issue": "Pas d'apple-touch-icon ni de manifest : icône floue si le site est ajouté à l'écran d'accueil",
+            "priority": "medium",
+            "severity": "warning",
+            "fix": "Ajoutez <link rel=\"apple-touch-icon\" href=\"/apple-touch-icon.png\"> (180×180 px)."
+        },
+        {
+            "check": "Contact en un clic",
+            "title": "Contact en un clic",
+            "issue": "Aucun téléphone, e-mail ou WhatsApp cliquable sur la page",
+            "priority": "medium",
+            "severity": "warning",
+            "fix": "Ajoutez un lien tel:, mailto: ou WhatsApp visible : sur mobile, c'est le premier geste de contact."
         }
     ],
     "checks": [
@@ -66,119 +360,583 @@
             "status": "pass",
             "message": "Longueur optimale (43 caractères)",
             "points": 10,
-            "max": 10
+            "max": 10,
+            "category": "onpage"
         },
         {
             "name": "Meta Description",
             "status": "pass",
             "message": "Longueur optimale (135 caractères)",
             "points": 10,
-            "max": 10
+            "max": 10,
+            "category": "onpage"
         },
         {
             "name": "H1 Tag",
             "status": "pass",
             "message": "Un seul H1, comme attendu",
             "points": 10,
-            "max": 10
+            "max": 10,
+            "category": "onpage"
         },
         {
             "name": "Hiérarchie des titres",
             "status": "warning",
             "message": "1 rupture(s) de niveau détectée(s)",
             "points": 2,
-            "max": 5
+            "max": 5,
+            "category": "onpage"
         },
         {
             "name": "Open Graph Tags",
             "status": "pass",
             "message": "Balises Open Graph présentes",
             "points": 5,
-            "max": 5
+            "max": 5,
+            "category": "social"
         },
         {
             "name": "Canonical Tag",
             "status": "pass",
             "message": "URL canonique définie",
             "points": 5,
-            "max": 5
+            "max": 5,
+            "category": "technical"
         },
         {
             "name": "Mobile Viewport",
             "status": "pass",
             "message": "Viewport correctement configuré",
             "points": 5,
-            "max": 5
+            "max": 5,
+            "category": "accessibility"
         },
         {
             "name": "Image Alt Text",
             "status": "warning",
             "message": "1/2 images sans texte alternatif",
             "points": 5,
-            "max": 10
+            "max": 10,
+            "category": "images"
         },
         {
             "name": "HTTPS",
             "status": "pass",
             "message": "Le site utilise HTTPS",
             "points": 5,
-            "max": 5
+            "max": 5,
+            "category": "security"
         },
         {
             "name": "Page Size",
             "status": "pass",
             "message": "1 Ko de HTML",
             "points": 5,
-            "max": 5
+            "max": 5,
+            "category": "performance"
         },
         {
             "name": "Données structurées",
             "status": "pass",
             "message": "1 type(s) Schema.org : Organization",
             "points": 10,
-            "max": 10
+            "max": 10,
+            "category": "technical"
         },
         {
             "name": "Langue",
             "status": "pass",
             "message": "Langue déclarée : fr",
             "points": 5,
-            "max": 5
+            "max": 5,
+            "category": "technical"
         },
         {
             "name": "Indexabilité",
             "status": "pass",
             "message": "La page est indexable",
             "points": 10,
-            "max": 10
+            "max": 10,
+            "category": "technical"
         },
         {
             "name": "Robots.txt",
             "status": "pass",
             "message": "robots.txt présent",
             "points": 5,
-            "max": 5
+            "max": 5,
+            "category": "technical"
         },
         {
             "name": "Sitemap",
             "status": "pass",
             "message": "1 URL dans le sitemap",
             "points": 5,
-            "max": 5
+            "max": 5,
+            "category": "technical"
         },
         {
             "name": "JavaScript bloquant",
             "status": "warning",
             "message": "1 script(s) sans defer/async",
             "points": 2,
-            "max": 5
+            "max": 5,
+            "category": "performance"
+        },
+        {
+            "name": "Largeur du titre",
+            "status": "pass",
+            "message": "Titre affiché en entier dans Google (415 px sur 580)",
+            "points": 3,
+            "max": 3,
+            "category": "onpage"
+        },
+        {
+            "name": "Balises title multiples",
+            "status": "pass",
+            "message": "Une seule balise <title>",
+            "points": 3,
+            "max": 3,
+            "category": "onpage"
+        },
+        {
+            "name": "Largeur de la description",
+            "status": "pass",
+            "message": "Description affichée en entier dans Google",
+            "points": 2,
+            "max": 2,
+            "category": "onpage"
+        },
+        {
+            "name": "Longueur du H1",
+            "status": "pass",
+            "message": "H1 : « Création de sites web »",
+            "points": 2,
+            "max": 2,
+            "category": "onpage"
+        },
+        {
+            "name": "Sous-titres H2",
+            "status": "warning",
+            "message": "Aucun sous-titre H2 : le contenu n'est pas structuré en sections",
+            "points": 0,
+            "max": 3,
+            "category": "onpage",
+            "fix": "Découpez le contenu en sections avec des H2 qui reprennent les questions de vos clients et vos mots-clés secondaires."
+        },
+        {
+            "name": "Titres vides",
+            "status": "pass",
+            "message": "Aucun titre vide ni répété",
+            "points": 2,
+            "max": 2,
+            "category": "onpage"
+        },
+        {
+            "name": "URL lisible",
+            "status": "pass",
+            "message": "Adresse courte et propre",
+            "points": 3,
+            "max": 3,
+            "category": "onpage"
+        },
+        {
+            "name": "Favicon",
+            "status": "pass",
+            "message": "Icône de site présente (onglets, favoris, résultats Google mobile)",
+            "points": 2,
+            "max": 2,
+            "category": "onpage"
+        },
+        {
+            "name": "Doctype",
+            "status": "pass",
+            "message": "Doctype HTML5 déclaré",
+            "points": 1,
+            "max": 1,
+            "category": "onpage"
+        },
+        {
+            "name": "Encodage",
+            "status": "pass",
+            "message": "Encodage des caractères déclaré (UTF-8)",
+            "points": 1,
+            "max": 1,
+            "category": "onpage"
+        },
+        {
+            "name": "Volume de texte",
+            "status": "fail",
+            "message": "16 mots : la page a trop peu de texte pour être bien classée",
+            "points": 0,
+            "max": 5,
+            "category": "content",
+            "fix": "Rédigez un vrai contenu (300 mots minimum) qui répond aux questions de vos clients."
+        },
+        {
+            "name": "Ratio texte / code",
+            "status": "pass",
+            "message": "11.8 % de texte visible",
+            "points": 2,
+            "max": 2,
+            "category": "content"
+        },
+        {
+            "name": "Redirection HTTP → HTTPS",
+            "status": "fail",
+            "message": "La version http:// s'affiche sans redirection : site dupliqué et non sécurisé",
+            "points": 0,
+            "max": 4,
+            "category": "technical",
+            "fix": "Redirigez tout le trafic http:// vers https:// en 301 (serveur, .htaccess ou CDN)."
+        },
+        {
+            "name": "Page 404",
+            "status": "fail",
+            "message": "Une adresse inexistante renvoie « 200 OK » (soft 404) : Google indexe des pages vides",
+            "points": 0,
+            "max": 3,
+            "category": "technical",
+            "fix": "Configurez le serveur pour renvoyer un vrai statut 404 sur les pages introuvables, avec une page d'aide.",
+            "details": [
+                "https://8.8.8.8/cs-audit-404-71abe2e079"
+            ]
+        },
+        {
+            "name": "Sitemap dans robots.txt",
+            "status": "pass",
+            "message": "robots.txt indique l'adresse du sitemap",
+            "points": 1,
+            "max": 1,
+            "category": "technical"
+        },
+        {
+            "name": "Dates du sitemap",
+            "status": "warning",
+            "message": "Le sitemap n'indique pas les dates de mise à jour (lastmod)",
+            "points": 0,
+            "max": 1,
+            "category": "technical",
+            "fix": "Ajoutez <lastmod> à chaque URL : Google explore plus vite les pages modifiées."
+        },
+        {
+            "name": "Fichier llms.txt",
+            "status": "warning",
+            "message": "Pas de llms.txt : aucun résumé de votre site à destination des IA (ChatGPT, Perplexity…)",
+            "points": 0,
+            "max": 1,
+            "category": "technical",
+            "fix": "Publiez /llms.txt : présentation de l'entreprise, services, pages clés en Markdown."
+        },
+        {
+            "name": "Schémas recommandés",
+            "status": "warning",
+            "message": "Accueil sans WebSite",
+            "points": 1,
+            "max": 2,
+            "category": "technical",
+            "fix": "Ajoutez en JSON-LD Organization (ou LocalBusiness) et WebSite : nom, logo, réseaux, coordonnées."
+        },
+        {
+            "name": "Liens internes cassés",
+            "status": "pass",
+            "message": "Aucun lien interne cassé parmi 1 vérifiés",
+            "points": 5,
+            "max": 5,
+            "category": "links"
+        },
+        {
+            "name": "Liens externes cassés",
+            "status": "pass",
+            "message": "Aucun lien externe cassé",
+            "points": 3,
+            "max": 3,
+            "category": "links"
+        },
+        {
+            "name": "Liens vers des redirections",
+            "status": "pass",
+            "message": "Les liens internes pointent directement vers leur destination",
+            "points": 2,
+            "max": 2,
+            "category": "links"
+        },
+        {
+            "name": "Maillage interne",
+            "status": "warning",
+            "message": "1 lien(s) interne(s) seulement : Google découvre mal vos autres pages",
+            "points": 0,
+            "max": 2,
+            "category": "links",
+            "fix": "Reliez la page à vos services, contact et articles avec des liens descriptifs."
+        },
+        {
+            "name": "Liens sans texte",
+            "status": "pass",
+            "message": "Tous les liens ont un texte ou un libellé",
+            "points": 2,
+            "max": 2,
+            "category": "links"
+        },
+        {
+            "name": "Dimensions des images",
+            "status": "warning",
+            "message": "2/2 images sans width/height : la page « saute » au chargement (CLS)",
+            "points": 2,
+            "max": 3,
+            "category": "images",
+            "fix": "Indiquez width et height (ou aspect-ratio en CSS) sur chaque image.",
+            "details": [
+                "https://8.8.8.8/a.png",
+                "https://8.8.8.8/b.png"
+            ]
+        },
+        {
+            "name": "Formats d'image modernes",
+            "status": "warning",
+            "message": "2/2 images vérifiées servies en JPEG/PNG/GIF : 25-50 % plus lourdes qu'en WebP/AVIF",
+            "points": 1,
+            "max": 3,
+            "category": "images",
+            "fix": "Convertissez les images en WebP ou AVIF (avec <picture> pour les anciens navigateurs).",
+            "details": [
+                "https://8.8.8.8/a.png",
+                "https://8.8.8.8/b.png"
+            ]
+        },
+        {
+            "name": "Cache navigateur",
+            "status": "warning",
+            "message": "3/3 fichiers statiques sans cache durable : retéléchargés à chaque visite",
+            "points": 0,
+            "max": 3,
+            "category": "performance",
+            "fix": "Servez CSS, JS, images et polices avec Cache-Control: max-age=31536000, immutable (noms de fichiers versionnés).",
+            "details": [
+                "https://8.8.8.8/app.js",
+                "https://8.8.8.8/a.png",
+                "https://8.8.8.8/b.png"
+            ]
+        },
+        {
+            "name": "Poids de la page",
+            "status": "pass",
+            "message": "Poids mesuré : 1 Ko (+3 fichier(s) non mesuré(s))",
+            "points": 4,
+            "max": 4,
+            "category": "performance"
+        },
+        {
+            "name": "Nombre de requêtes",
+            "status": "pass",
+            "message": "4 fichiers chargés",
+            "points": 2,
+            "max": 2,
+            "category": "performance"
+        },
+        {
+            "name": "CSS bloquant",
+            "status": "pass",
+            "message": "0 feuille(s) de style bloquante(s)",
+            "points": 2,
+            "max": 2,
+            "category": "performance"
+        },
+        {
+            "name": "Taille du DOM",
+            "status": "pass",
+            "message": "18 éléments HTML",
+            "points": 2,
+            "max": 2,
+            "category": "performance"
+        },
+        {
+            "name": "Affichage principal (estimé)",
+            "status": "pass",
+            "message": "Contenu principal estimé à 1,4 s sur mobile 4G",
+            "points": 5,
+            "max": 5,
+            "category": "performance"
+        },
+        {
+            "name": "Erreurs console",
+            "status": "pass",
+            "message": "Aucune erreur console détectée",
+            "points": 5,
+            "max": 5,
+            "category": "console"
+        },
+        {
+            "name": "Avertissements console",
+            "status": "pass",
+            "message": "Aucun avertissement console détecté",
+            "points": 2,
+            "max": 2,
+            "category": "console"
+        },
+        {
+            "name": "Bibliothèques vulnérables",
+            "status": "pass",
+            "message": "Aucune bibliothèque JavaScript vulnérable détectée",
+            "points": 4,
+            "max": 4,
+            "category": "console"
+        },
+        {
+            "name": "Certificat SSL",
+            "status": "pass",
+            "message": "Certificat valide jusqu'au 2099-01-01 (200 jours) — Test CA",
+            "points": 5,
+            "max": 5,
+            "category": "security"
+        },
+        {
+            "name": "HSTS",
+            "status": "warning",
+            "message": "En-tête Strict-Transport-Security absent",
+            "points": 0,
+            "max": 2,
+            "category": "security",
+            "fix": "Ajoutez Strict-Transport-Security: max-age=31536000; includeSubDomains."
+        },
+        {
+            "name": "Politique CSP",
+            "status": "warning",
+            "message": "Pas de Content-Security-Policy : aucune protection contre l'injection de scripts",
+            "points": 0,
+            "max": 2,
+            "category": "security",
+            "fix": "Définissez une CSP adaptée à vos scripts (commencez en mode Report-Only)."
+        },
+        {
+            "name": "X-Content-Type-Options",
+            "status": "warning",
+            "message": "En-tête X-Content-Type-Options: nosniff absent",
+            "points": 0,
+            "max": 1,
+            "category": "security",
+            "fix": "Ajoutez X-Content-Type-Options: nosniff."
+        },
+        {
+            "name": "Protection clickjacking",
+            "status": "warning",
+            "message": "Ni X-Frame-Options ni frame-ancestors : le site peut être piégé dans une iframe",
+            "points": 0,
+            "max": 1,
+            "category": "security",
+            "fix": "Ajoutez X-Frame-Options: SAMEORIGIN ou CSP frame-ancestors 'self'."
+        },
+        {
+            "name": "Referrer-Policy",
+            "status": "warning",
+            "message": "Referrer-Policy absente",
+            "points": 0,
+            "max": 1,
+            "category": "security",
+            "fix": "Ajoutez Referrer-Policy: strict-origin-when-cross-origin."
+        },
+        {
+            "name": "Contenu mixte",
+            "status": "pass",
+            "message": "Tous les fichiers sont chargés en https://",
+            "points": 3,
+            "max": 3,
+            "category": "security"
+        },
+        {
+            "name": "Open Graph complet",
+            "status": "warning",
+            "message": "Balises de partage manquantes : og:description, og:image, og:url, og:type",
+            "points": 0,
+            "max": 3,
+            "category": "social",
+            "fix": "Complétez les balises og: pour maîtriser l'aperçu sur WhatsApp, Facebook et LinkedIn."
+        },
+        {
+            "name": "Image de partage",
+            "status": "fail",
+            "message": "Aucune image de partage (og:image) : lien sans visuel sur WhatsApp, Facebook, LinkedIn",
+            "points": 0,
+            "max": 2,
+            "category": "social",
+            "fix": "Ajoutez <meta property=\"og:image\" content=\"https://…/partage.jpg\"> (1200×630 px)."
+        },
+        {
+            "name": "Carte X (Twitter)",
+            "status": "warning",
+            "message": "Pas de twitter:card : aperçu réduit sur X",
+            "points": 0,
+            "max": 1,
+            "category": "social",
+            "fix": "Ajoutez <meta name=\"twitter:card\" content=\"summary_large_image\">."
+        },
+        {
+            "name": "Liens vers vos réseaux",
+            "status": "warning",
+            "message": "Aucun lien vers vos réseaux sociaux : signal de confiance manquant",
+            "points": 0,
+            "max": 1,
+            "category": "social",
+            "fix": "Ajoutez vos profils (LinkedIn, Instagram, Facebook…) en pied de page et dans le schéma Organization (sameAs)."
+        },
+        {
+            "name": "Zoom autorisé",
+            "status": "pass",
+            "message": "Les visiteurs peuvent zoomer sur mobile",
+            "points": 2,
+            "max": 2,
+            "category": "accessibility"
+        },
+        {
+            "name": "Boutons sans nom",
+            "status": "pass",
+            "message": "Tous les boutons ont un nom accessible",
+            "points": 2,
+            "max": 2,
+            "category": "accessibility"
+        },
+        {
+            "name": "Identifiants en double",
+            "status": "pass",
+            "message": "Tous les id sont uniques",
+            "points": 1,
+            "max": 1,
+            "category": "accessibility"
+        },
+        {
+            "name": "Icône écran d'accueil",
+            "status": "warning",
+            "message": "Pas d'apple-touch-icon ni de manifest : icône floue si le site est ajouté à l'écran d'accueil",
+            "points": 0,
+            "max": 1,
+            "category": "accessibility",
+            "fix": "Ajoutez <link rel=\"apple-touch-icon\" href=\"/apple-touch-icon.png\"> (180×180 px)."
+        },
+        {
+            "name": "Mesure d'audience",
+            "status": "fail",
+            "message": "Aucun outil de mesure d'audience : vous ne savez pas d'où viennent vos visiteurs ni ce qu'ils font",
+            "points": 0,
+            "max": 3,
+            "category": "tracking",
+            "fix": "Installez Google Analytics 4 (ou une alternative respectueuse comme Matomo/Plausible) et reliez Search Console."
+        },
+        {
+            "name": "Contact en un clic",
+            "status": "warning",
+            "message": "Aucun téléphone, e-mail ou WhatsApp cliquable sur la page",
+            "points": 0,
+            "max": 2,
+            "category": "tracking",
+            "fix": "Ajoutez un lien tel:, mailto: ou WhatsApp visible : sur mobile, c'est le premier geste de contact."
         },
         {
             "name": "Contenu",
             "status": "pass",
             "message": "16 mots, ratio texte/HTML de 11.8 %",
             "points": 0,
-            "max": 0
+            "max": 0,
+            "category": "content"
         }
     ],
     "confidence": 100,
@@ -260,6 +1018,209 @@
             "text": "Votre site n'utilise pas de réseau de diffusion rapide (CDN) : il est plus lent loin du serveur."
         }
     ],
-    "message": "Bonne santé générale",
+    "audit": {
+        "sections": [
+            {
+                "key": "onpage",
+                "title": "SEO on-page",
+                "errors": 0,
+                "warnings": 2,
+                "passed": 12,
+                "score": 89
+            },
+            {
+                "key": "content",
+                "title": "Contenu & mots-clés",
+                "errors": 1,
+                "warnings": 0,
+                "passed": 1,
+                "score": 29
+            },
+            {
+                "key": "technical",
+                "title": "Technique & indexation",
+                "errors": 2,
+                "warnings": 3,
+                "passed": 7,
+                "score": 81
+            },
+            {
+                "key": "links",
+                "title": "Liens",
+                "errors": 0,
+                "warnings": 1,
+                "passed": 4,
+                "score": 86
+            },
+            {
+                "key": "images",
+                "title": "Images",
+                "errors": 0,
+                "warnings": 3,
+                "passed": 0,
+                "score": 50
+            },
+            {
+                "key": "performance",
+                "title": "Vitesse & performance",
+                "errors": 0,
+                "warnings": 2,
+                "passed": 6,
+                "score": 79
+            },
+            {
+                "key": "console",
+                "title": "Erreurs console & JavaScript",
+                "errors": 0,
+                "warnings": 0,
+                "passed": 3,
+                "score": 100
+            },
+            {
+                "key": "security",
+                "title": "Sécurité",
+                "errors": 0,
+                "warnings": 5,
+                "passed": 3,
+                "score": 65
+            },
+            {
+                "key": "social",
+                "title": "Partage sur les réseaux",
+                "errors": 1,
+                "warnings": 3,
+                "passed": 1,
+                "score": 42
+            },
+            {
+                "key": "accessibility",
+                "title": "Accessibilité & mobile",
+                "errors": 0,
+                "warnings": 1,
+                "passed": 4,
+                "score": 91
+            },
+            {
+                "key": "tracking",
+                "title": "Mesure d'audience & conformité",
+                "errors": 1,
+                "warnings": 1,
+                "passed": 0,
+                "score": 0
+            }
+        ],
+        "totals": {
+            "errors": 5,
+            "warnings": 21,
+            "passed": 41
+        },
+        "serp": {
+            "title": "Agence web à Casablanca — création de sites",
+            "titleDisplay": "Agence web à Casablanca — création de sites",
+            "titlePx": 415,
+            "titleMaxPx": 580,
+            "titleTruncated": false,
+            "description": "Agence de développement web : sites vitrines, e-commerce et applications sur mesure pour les entreprises marocaines et internationales.",
+            "descriptionDisplay": "Agence de développement web : sites vitrines, e-commerce et applications sur mesure pour les entreprises marocaines et internationales.",
+            "descriptionPx": 855,
+            "descriptionMaxPx": 920,
+            "descriptionTruncated": false,
+            "displayUrl": "https://8.8.8.8",
+            "host": "8.8.8.8"
+        },
+        "keywords": {
+            "totalWords": 16,
+            "uniqueWords": 14,
+            "words": [
+                {
+                    "term": "sites",
+                    "count": 2,
+                    "density": 12.5,
+                    "inTitle": true,
+                    "inH1": true,
+                    "inDescription": true,
+                    "inUrl": false
+                }
+            ],
+            "bigrams": [],
+            "trigrams": [],
+            "primary": {
+                "term": "sites",
+                "count": 2,
+                "density": 12.5,
+                "inTitle": true,
+                "inH1": true,
+                "inDescription": true,
+                "inUrl": false
+            },
+            "maxDensity": 12.5,
+            "sentences": 3,
+            "avgSentenceWords": 4.7,
+            "longSentences": 0,
+            "readingMinutes": 1
+        },
+        "speed": {
+            "score": 92,
+            "fcpMs": 1147,
+            "lcpMs": 1390,
+            "timing": {
+                "dns": null,
+                "tcp": null,
+                "tls": null,
+                "server": null,
+                "ttfb": null
+            },
+            "serverMeasured": false,
+            "weights": {
+                "html": {
+                    "count": 1,
+                    "bytes": 878
+                },
+                "script": {
+                    "count": 1,
+                    "bytes": 0
+                },
+                "image": {
+                    "count": 2,
+                    "bytes": 0
+                }
+            },
+            "totalBytes": 878,
+            "unknownSizes": 3,
+            "requests": 4,
+            "jsBytes": 0,
+            "thirdPartyCount": 0,
+            "thirdPartyDomains": [],
+            "blockingCount": 1,
+            "compression": "",
+            "model": "Simulation mobile 4G (RTT 150 ms, 1,6 Mbit/s) à partir des mesures réelles du serveur et des poids déclarés des fichiers.",
+            "heaviest": []
+        },
+        "console": [],
+        "consoleRendered": false,
+        "tech": [],
+        "headings": [
+            {
+                "level": 1,
+                "text": "Création de sites web"
+            },
+            {
+                "level": 3,
+                "text": "Saut de niveau"
+            }
+        ],
+        "links": {
+            "internalTotal": 1,
+            "externalTotal": 1,
+            "checked": 2
+        },
+        "certificate": {
+            "daysLeft": 200,
+            "validTo": "2099-01-01",
+            "issuer": "Test CA",
+            "matchesHost": true
+        }
+    },
+    "message": "Des améliorations sont nécessaires",
     "analyzedUrl": "https://8.8.8.8/"
 }

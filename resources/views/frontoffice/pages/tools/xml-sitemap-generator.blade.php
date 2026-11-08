@@ -29,8 +29,8 @@
         </div>
         <div class="relative z-10 max-w-5xl mx-auto px-4 text-center">
             <nav class="flex items-center justify-center gap-2 text-sm text-gray-600 mb-8"><a
-                    class="hover:text-[#00AEEF] transition-colors" href="/">CodeSommet</a><span>/</span><a
-                    class="hover:text-[#00AEEF] transition-colors" href="/tools">Outils SEO</a><span>/</span><span
+                    class="hover:text-[#00AEEF] transition-colors" href="{{ lurl('/') }}">CodeSommet</a><span>/</span><a
+                    class="hover:text-[#00AEEF] transition-colors" href="{{ lurl('/tools') }}">{{ __('tools/xml-sitemap-generator.x_breadcrumb_tools') }}</a><span>/</span><span
                     class="text-black font-medium">{{ __('tools/xml-sitemap-generator.text_0') }}</span></nav>
             <div class="mb-8">
                 <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-black mb-4 leading-tight">
@@ -51,10 +51,10 @@
         <div class="space-y-8">
             <div class="bg-white rounded-2xl border-2 border-gray-200 p-8">
                 <div class="space-y-6">
-                    <div class="space-y-2"><label class="block text-sm font-medium text-black">URLs <span
+                    <div class="space-y-2"><label class="block text-sm font-medium text-black">{{ __('tools/xml-sitemap-generator.x_label_urls') }} <span
                                 class="text-[#00AEEF]">*</span></label>
                         <textarea
-                            placeholder="https://example.com https://example.com/about https://example.com/contact  Enter one URL per line..."
+                            placeholder="{{ __('tools/xml-sitemap-generator.x_placeholder_urls') }}"
                             rows="8"
                             class="w-full px-4 py-3 bg-white border border-gray-200 rounded-xl text-black placeholder:text-gray-400 focus:border-[#00AEEF] focus:ring-2 focus:ring-[#00AEEF]/20 focus:outline-none transition-all duration-200 resize-none"></textarea>
                         <p class="text-xs text-gray-500">{{ __('tools/xml-sitemap-generator.text_4') }}</p>
@@ -74,12 +74,11 @@
                             </select>
                             <p class="text-xs text-gray-500">{{ __('tools/xml-sitemap-generator.text_7') }}</p>
                         </div>
-                        <div class="space-y-2"><label class="block text-sm font-medium text-black">Priority:
+                        <div class="space-y-2"><label class="block text-sm font-medium text-black">{{ __('tools/xml-sitemap-generator.x_priority_label') }}
                                 <!-- -->0.8</label><input type="range" min="0" max="1" step="0.1"
                                 class="w-full h-2 bg-gray-200 rounded-lg appearance-none cursor-pointer accent-[#00AEEF]"
                                 value="0.8" />
-                            <div class="flex justify-between text-xs text-gray-500"><span>0.0 (Low)</span><span>0.5
-                                    (Medium)</span><span>1.0 (High)</span></div>
+                            <div class="flex justify-between text-xs text-gray-500"><span>{{ __('tools/xml-sitemap-generator.x_priority_low') }}</span><span>{{ __('tools/xml-sitemap-generator.x_priority_medium') }}</span><span>{{ __('tools/xml-sitemap-generator.x_priority_high') }}</span></div>
                             <p class="text-xs text-gray-500">{{ __('tools/xml-sitemap-generator.text_8') }}</p>
                         </div>
                     </div><button
@@ -115,7 +114,7 @@
                             3</div>
                         <div>
                             <p class="text-sm font-medium text-black">{{ __('tools/xml-sitemap-generator.text_15') }}</p>
-                            <p class="text-sm text-gray-600">Cliquez sur « Générer » pour créer votre fichier sitemap.xml, puis téléchargez-le</p>
+                            <p class="text-sm text-gray-600">{{ __('tools/xml-sitemap-generator.x_step3_text') }}</p>
                         </div>
                     </div>
                     <div class="flex items-start gap-3">
@@ -132,8 +131,8 @@
                             class="w-6 h-6 rounded-full bg-[#00AEEF] text-white flex items-center justify-center flex-shrink-0 text-sm font-bold mt-0.5">
                             5</div>
                         <div>
-                            <p class="text-sm font-medium text-black">Envoyer to Google</p>
-                            <p class="text-sm text-gray-600">Envoyez votre sitemap dans Google Search Console pour accélérer l'indexation</p>
+                            <p class="text-sm font-medium text-black">{{ __('tools/xml-sitemap-generator.x_step5_title') }}</p>
+                            <p class="text-sm text-gray-600">{{ __('tools/xml-sitemap-generator.x_step5_text') }}</p>
                         </div>
                     </div>
                 </div>
@@ -179,14 +178,14 @@
                         <div class="flex items-start gap-2">
                             <div class="w-1.5 h-1.5 rounded-full bg-[#00AEEF] flex-shrink-0 mt-2"></div>
                             <div>
-                                <p class="text-sm font-medium text-black">Envoyer to Search Engines</p>
+                                <p class="text-sm font-medium text-black">{{ __('tools/xml-sitemap-generator.x_submit_engines') }}</p>
                                 <p class="text-xs text-gray-600">{{ __('tools/xml-sitemap-generator.text_26') }}</p>
                             </div>
                         </div>
                         <div class="flex items-start gap-2">
                             <div class="w-1.5 h-1.5 rounded-full bg-[#00AEEF] flex-shrink-0 mt-2"></div>
                             <div>
-                                <p class="text-sm font-medium text-black">Add to robots.txt</p>
+                                <p class="text-sm font-medium text-black">{{ __('tools/xml-sitemap-generator.x_add_robots') }}</p>
                                 <p class="text-xs text-gray-600">{{ __('tools/xml-sitemap-generator.text_27') }}</p>
                             </div>
                         </div>
@@ -197,26 +196,25 @@
                 <h2 class="text-lg font-semibold text-black mb-4">{{ __('tools/xml-sitemap-generator.text_28') }}</h2>
                 <div class="space-y-4">
                     <div>
-                        <p class="text-sm font-semibold text-black mb-2">Change Frequency</p>
+                        <p class="text-sm font-semibold text-black mb-2">{{ __('tools/xml-sitemap-generator.x_change_frequency') }}</p>
                         <div class="text-sm text-gray-700 space-y-1">
-                            <p><span class="font-medium">always:</span> Documents that change each time they&#x27;re
-                                accessed</p>
-                            <p><span class="font-medium">hourly:</span> News sites, live data feeds</p>
-                            <p><span class="font-medium">daily:</span> Blogs, news sections</p>
-                            <p><span class="font-medium">weekly:</span> Regular content updates (most common)</p>
-                            <p><span class="font-medium">monthly:</span> Infrequently updated pages</p>
-                            <p><span class="font-medium">yearly:</span> Static pages, legal pages</p>
-                            <p><span class="font-medium">never:</span> Archived content</p>
+                            <p><span class="font-medium">always:</span> {!! __('tools/xml-sitemap-generator.x_freq_always') !!}</p>
+                            <p><span class="font-medium">hourly:</span> {{ __('tools/xml-sitemap-generator.x_freq_hourly') }}</p>
+                            <p><span class="font-medium">daily:</span> {{ __('tools/xml-sitemap-generator.x_freq_daily') }}</p>
+                            <p><span class="font-medium">weekly:</span> {{ __('tools/xml-sitemap-generator.x_freq_weekly') }}</p>
+                            <p><span class="font-medium">monthly:</span> {{ __('tools/xml-sitemap-generator.x_freq_monthly') }}</p>
+                            <p><span class="font-medium">yearly:</span> {{ __('tools/xml-sitemap-generator.x_freq_yearly') }}</p>
+                            <p><span class="font-medium">never:</span> {{ __('tools/xml-sitemap-generator.x_freq_never') }}</p>
                         </div>
                     </div>
                     <div>
-                        <p class="text-sm font-semibold text-black mb-2">Priority</p>
+                        <p class="text-sm font-semibold text-black mb-2">{{ __('tools/xml-sitemap-generator.x_priority') }}</p>
                         <div class="text-sm text-gray-700 space-y-1">
-                            <p><span class="font-medium">1.0:</span> Homepage, most important pages</p>
-                            <p><span class="font-medium">0.8:</span> Category pages, main service pages</p>
-                            <p><span class="font-medium">0.6:</span> Blog posts, individual pages</p>
-                            <p><span class="font-medium">0.4:</span> Tag pages, less important content</p>
-                            <p><span class="font-medium">0.0-0.3:</span> Rarely visited pages</p>
+                            <p><span class="font-medium">1.0:</span> {{ __('tools/xml-sitemap-generator.x_prio_10') }}</p>
+                            <p><span class="font-medium">0.8:</span> {{ __('tools/xml-sitemap-generator.x_prio_08') }}</p>
+                            <p><span class="font-medium">0.6:</span> {{ __('tools/xml-sitemap-generator.x_prio_06') }}</p>
+                            <p><span class="font-medium">0.4:</span> {{ __('tools/xml-sitemap-generator.x_prio_04') }}</p>
+                            <p><span class="font-medium">0.0-0.3:</span> {{ __('tools/xml-sitemap-generator.x_prio_low') }}</p>
                         </div>
                     </div>
                 </div>
@@ -300,7 +298,7 @@
                         </button>
                         <div class="faq-answer hidden px-4 pb-6 text-sm text-gray-700 leading-relaxed"
                             style="padding-left:3.5rem">
-                            <p>Connectez-vous à Google Search Console, sélectionnez votre propriété, ouvrez « Sitemaps » dans le menu de gauche et saisissez l'URL de votre sitemap (par exemple https://example.com/sitemap.xml). Cliquez sur « Envoyer » : Google commencera à explorer vos pages. Vous pourrez ensuite consulter l'état du sitemap et les éventuelles erreurs ou avertissements à corriger.</p>
+                            <p>{{ __('tools/xml-sitemap-generator.x_faq_a_submit') }}</p>
                         </div>
                     </div>
                     <div class="border-b border-gray-200 last:border-0"><button
@@ -394,7 +392,7 @@
                 </div>
                 <div class="mt-6 text-center">
                     <p class="text-sm text-gray-600 mb-2">{{ __('tools/xml-sitemap-generator.text_44') }}</p><a
-                        href="/contact"
+                        href="{{ lurl('/contact') }}"
                         class="text-[#00AEEF] font-semibold hover:underline inline-flex items-center gap-2 text-sm md:text-base">{{ __('tools/xml-sitemap-generator.text_45') }}<svg
                             class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
@@ -427,12 +425,12 @@
                             </svg>
                         </div>
                     </div>
-                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="/tools/sitemap-validator" class="stretched-link">Validateur de Sitemap</a></div>
+                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="{{ lurl('/tools/sitemap-validator') }}" class="stretched-link">{{ __('tools/xml-sitemap-generator.x_rel_sitemap_validator') }}</a></div>
                     <p class="text-sm text-gray-600 leading-relaxed mb-4">{{ __('tools/xml-sitemap-generator.text_48') }}
                     </p>
                     <div
                         class="flex items-center gap-2 text-[#00AEEF] font-semibold text-sm group-hover:gap-3 transition-all">
-                        <span>Essayez gratuitement</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
+                        <span>{{ __('tools/xml-sitemap-generator.x_try_free') }}</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
                             height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                             stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right w-4 h-4"
                             aria-hidden="true">
@@ -441,7 +439,7 @@
                         </svg>
                     </div>
                     <div class="absolute top-4 right-4"><span
-                            class="inline-block px-2 py-1 text-xs font-medium bg-gray-100 text-gray-600 rounded-full capitalize">seo</span>
+                            class="inline-block px-2 py-1 text-xs font-medium bg-gray-100 text-gray-600 rounded-full capitalize">{{ __('tools/xml-sitemap-generator.x_cat_seo') }}</span>
                     </div>
                 </div><div class="cs-plain group relative bg-white rounded-xl border border-gray-200 p-6 hover:border-[#00AEEF] hover:shadow-lg transition-all duration-300 hover:-translate-y-1 card-link">
                     <div class="mb-4">
@@ -459,12 +457,12 @@
                             </svg>
                         </div>
                     </div>
-                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="/tools/robots-txt-generator" class="stretched-link">Générateur Robots.txt</a></div>
+                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="{{ lurl('/tools/robots-txt-generator') }}" class="stretched-link">{{ __('tools/xml-sitemap-generator.x_rel_robots_generator') }}</a></div>
                     <p class="text-sm text-gray-600 leading-relaxed mb-4">{{ __('tools/xml-sitemap-generator.text_49') }}
                     </p>
                     <div
                         class="flex items-center gap-2 text-[#00AEEF] font-semibold text-sm group-hover:gap-3 transition-all">
-                        <span>Essayez gratuitement</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
+                        <span>{{ __('tools/xml-sitemap-generator.x_try_free') }}</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
                             height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                             stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right w-4 h-4"
                             aria-hidden="true">
@@ -473,7 +471,7 @@
                         </svg>
                     </div>
                     <div class="absolute top-4 right-4"><span
-                            class="inline-block px-2 py-1 text-xs font-medium bg-gray-100 text-gray-600 rounded-full capitalize">seo</span>
+                            class="inline-block px-2 py-1 text-xs font-medium bg-gray-100 text-gray-600 rounded-full capitalize">{{ __('tools/xml-sitemap-generator.x_cat_seo') }}</span>
                     </div>
                 </div><div class="cs-plain group relative bg-white rounded-xl border border-gray-200 p-6 hover:border-[#00AEEF] hover:shadow-lg transition-all duration-300 hover:-translate-y-1 card-link">
                     <div class="mb-4">
@@ -489,12 +487,12 @@
                             </svg>
                         </div>
                     </div>
-                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="/tools/robots-validator" class="stretched-link">Validateur Robots.txt</a></div>
+                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="{{ lurl('/tools/robots-validator') }}" class="stretched-link">{{ __('tools/xml-sitemap-generator.x_rel_robots_validator') }}</a></div>
                     <p class="text-sm text-gray-600 leading-relaxed mb-4">{{ __('tools/xml-sitemap-generator.text_50') }}
                     </p>
                     <div
                         class="flex items-center gap-2 text-[#00AEEF] font-semibold text-sm group-hover:gap-3 transition-all">
-                        <span>Essayez gratuitement</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
+                        <span>{{ __('tools/xml-sitemap-generator.x_try_free') }}</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
                             height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                             stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right w-4 h-4"
                             aria-hidden="true">
@@ -503,7 +501,7 @@
                         </svg>
                     </div>
                     <div class="absolute top-4 right-4"><span
-                            class="inline-block px-2 py-1 text-xs font-medium bg-gray-100 text-gray-600 rounded-full capitalize">seo</span>
+                            class="inline-block px-2 py-1 text-xs font-medium bg-gray-100 text-gray-600 rounded-full capitalize">{{ __('tools/xml-sitemap-generator.x_cat_seo') }}</span>
                     </div>
                 </div><div class="cs-plain group relative bg-white rounded-xl border border-gray-200 p-6 hover:border-[#00AEEF] hover:shadow-lg transition-all duration-300 hover:-translate-y-1 card-link">
                     <div class="mb-4">
@@ -519,11 +517,11 @@
                                     </svg>
                         </div>
                     </div>
-                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="/tools/hreflang-generator" class="stretched-link">{{ __('tools.text_18') }}</a></div>
+                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="{{ lurl('/tools/hreflang-generator') }}" class="stretched-link">{{ __('tools.text_18') }}</a></div>
                     <p class="text-sm text-gray-600 leading-relaxed mb-4">{{ __('tools.ml_564') }}</p>
                     <div
                         class="flex items-center gap-2 text-[#00AEEF] font-semibold text-sm group-hover:gap-3 transition-all">
-                        <span>Essayez gratuitement</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
+                        <span>{{ __('tools/xml-sitemap-generator.x_try_free') }}</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
                             height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                             stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right w-4 h-4"
                             aria-hidden="true">
@@ -532,12 +530,12 @@
                         </svg>
                     </div>
                     <div class="absolute top-4 right-4"><span
-                            class="inline-block px-2 py-1 text-xs font-medium bg-gray-100 text-gray-600 rounded-full capitalize">seo</span>
+                            class="inline-block px-2 py-1 text-xs font-medium bg-gray-100 text-gray-600 rounded-full capitalize">{{ __('tools/xml-sitemap-generator.x_cat_seo') }}</span>
                     </div>
                 </div></div>
             <div class="text-center"><a
                     class="inline-flex items-center gap-2 px-6 py-3 border-2 border-[#00AEEF] text-[#00AEEF] rounded-full font-semibold hover:bg-[#00AEEF] hover:text-white transition-colors"
-                    href="/tools">{{ __('tools/xml-sitemap-generator.text_51') }} <!-- -->{{ \App\Support\ToolsCatalog::count() }}<!-- --> Outils Gratuits<svg
+                    href="{{ lurl('/tools') }}">{{ __('tools/xml-sitemap-generator.text_51') }} <!-- -->{{ \App\Support\ToolsCatalog::count() }}<!-- --> {{ __('tools/xml-sitemap-generator.x_free_tools') }}<svg
                         xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
                         fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                         stroke-linejoin="round" class="lucide lucide-arrow-right w-4 h-4" aria-hidden="true">

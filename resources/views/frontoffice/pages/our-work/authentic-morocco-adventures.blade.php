@@ -28,7 +28,7 @@
             </div>
         </div>
         <div class="w-full mx-auto px-[var(--container-padding)] max-w-[var(--container-max)] relative z-10">
-            <div class="mb-6 md:mb-8"><a href="/our-work"><button
+            <div class="mb-6 md:mb-8"><a href="{{ lurl('/our-work') }}"><button
                         class="inline-flex items-center justify-center font-medium cursor-pointer disabled:pointer-events-none disabled:opacity-50 relative overflow-hidden transform-gpu focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--focus-ring)] focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--bg-primary)] border border-[var(--border-default)] text-[var(--text-primary)] bg-transparent hover:border-[var(--color-primary-orange)] hover:text-[var(--color-primary-orange)] hover:bg-[var(--hover-primary)] h-10 px-6 rounded-full group hover:shadow-lg transition-all duration-300 text-sm md:text-base"
                         tabindex="0"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
                             viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
@@ -70,7 +70,7 @@
                                 <div class="min-w-0">
                                     <p class="text-xs text-gray-500 uppercase tracking-wide">
                                         {{ __('our-work/authentic-morocco-adventures.text_4') }}</p>
-                                    <p class="text-sm font-bold text-gray-900 truncate">62 circuits</p>
+                                    <p class="text-sm font-bold text-gray-900 truncate">{{ __('our-work/authentic-morocco-adventures.x_tours_value') }}</p>
                                 </div>
                             </div>
                         </div>
@@ -110,8 +110,8 @@
                                     </svg>
                                 </div>
                                 <div class="min-w-0">
-                                    <p class="text-xs text-gray-500 uppercase tracking-wide">Activités & Treks</p>
-                                    <p class="text-sm font-bold text-gray-900 truncate">15 expériences</p>
+                                    <p class="text-xs text-gray-500 uppercase tracking-wide">{{ __('our-work/authentic-morocco-adventures.x_activities_label') }}</p>
+                                    <p class="text-sm font-bold text-gray-900 truncate">{{ __('our-work/authentic-morocco-adventures.x_activities_value') }}</p>
                                 </div>
                             </div>
                         </div>
@@ -190,7 +190,7 @@
                         <h3 class="text-xl font-bold text-gray-900" style="font-family:var(--font-heading)">
                             {{ __('our-work/authentic-morocco-adventures.text_9') }}</h3>
                     </div>
-                    <p class="text-gray-700 leading-relaxed text-[15px] mb-4">{{ __('our-work/authentic-morocco-adventures.text_10') }} Ce projet prolonge notre travail pour <a href="{{ route('case-study', 'morocco-quest') }}" class="text-[#00AEEF] font-semibold hover:underline">Morocco Quest DMC, autre site de voyages au Maroc</a>.</p>
+                    <p class="text-gray-700 leading-relaxed text-[15px] mb-4">{{ __('our-work/authentic-morocco-adventures.text_10') }} {{ __('our-work/authentic-morocco-adventures.x_solution_pre') }} <a href="{{ route('case-study', 'morocco-quest') }}" class="text-[#00AEEF] font-semibold hover:underline">{{ __('our-work/authentic-morocco-adventures.x_solution_link') }}</a>.</p>
                     <ul class="space-y-2">
                         <li class="flex items-start gap-2 text-sm text-gray-700"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-[#00AEEF] flex-shrink-0"></span><span>{{ __('our-work/authentic-morocco-adventures.solution_bullet_1') }}</span></li>
                         <li class="flex items-start gap-2 text-sm text-gray-700"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-[#00AEEF] flex-shrink-0"></span><span>{{ __('our-work/authentic-morocco-adventures.solution_bullet_2') }}</span></li>
@@ -389,8 +389,7 @@
                             <path d="m14.5 4-5 16"></path>
                         </svg>
                     </div>
-                    <h3 class="text-2xl md:text-3xl font-bold text-gray-900" style="font-family:var(--font-heading)">Stack
-                        Technologique</h3>
+                    <h3 class="text-2xl md:text-3xl font-bold text-gray-900" style="font-family:var(--font-heading)">{{ __('our-work/authentic-morocco-adventures.x_tech_stack') }}</h3>
                 </div>
                 <div class="grid md:grid-cols-3 gap-6 md:gap-8">
                     <div>
@@ -405,7 +404,7 @@
                                 class="px-4 py-2 bg-gray-50 rounded-full text-sm font-medium text-gray-700 border border-gray-200 hover:border-[#00AEEF]/30 hover:bg-white transition-all duration-200"
                                 style="transform:scale(0.9)">Swiper</span><span
                                 class="px-4 py-2 bg-gray-50 rounded-full text-sm font-medium text-gray-700 border border-gray-200 hover:border-[#00AEEF]/30 hover:bg-white transition-all duration-200"
-                                style="transform:scale(0.9)">DM Sans auto-hébergée</span></div>
+                                style="transform:scale(0.9)">{{ __('our-work/authentic-morocco-adventures.x_stack_font') }}</span></div>
                     </div>
                     <div>
                         <h4 class="font-bold text-gray-900 mb-4 capitalize text-sm flex items-center gap-2">
@@ -415,7 +414,7 @@
                                 class="px-4 py-2 bg-gray-50 rounded-full text-sm font-medium text-gray-700 border border-gray-200 hover:border-[#00AEEF]/30 hover:bg-white transition-all duration-200"
                                 style="transform:scale(0.9)">Laravel</span><span
                                 class="px-4 py-2 bg-gray-50 rounded-full text-sm font-medium text-gray-700 border border-gray-200 hover:border-[#00AEEF]/30 hover:bg-white transition-all duration-200"
-                                style="transform:scale(0.9)">Panneau d'administration</span><span
+                                style="transform:scale(0.9)">{{ __('our-work/authentic-morocco-adventures.x_stack_admin') }}</span><span
                                 class="px-4 py-2 bg-gray-50 rounded-full text-sm font-medium text-gray-700 border border-gray-200 hover:border-[#00AEEF]/30 hover:bg-white transition-all duration-200"
                                 style="transform:scale(0.9)">Google reCAPTCHA</span><span
                                 class="px-4 py-2 bg-gray-50 rounded-full text-sm font-medium text-gray-700 border border-gray-200 hover:border-[#00AEEF]/30 hover:bg-white transition-all duration-200"
@@ -429,13 +428,13 @@
                                 class="px-4 py-2 bg-gray-50 rounded-full text-sm font-medium text-gray-700 border border-gray-200 hover:border-[#00AEEF]/30 hover:bg-white transition-all duration-200"
                                 style="transform:scale(0.9)">Schema.org TourGuide</span><span
                                 class="px-4 py-2 bg-gray-50 rounded-full text-sm font-medium text-gray-700 border border-gray-200 hover:border-[#00AEEF]/30 hover:bg-white transition-all duration-200"
-                                style="transform:scale(0.9)">Sitemap XML</span><span
+                                style="transform:scale(0.9)">{{ __('our-work/authentic-morocco-adventures.x_stack_sitemap') }}</span><span
                                 class="px-4 py-2 bg-gray-50 rounded-full text-sm font-medium text-gray-700 border border-gray-200 hover:border-[#00AEEF]/30 hover:bg-white transition-all duration-200"
-                                style="transform:scale(0.9)">Images WebP responsives</span><span
+                                style="transform:scale(0.9)">{{ __('our-work/authentic-morocco-adventures.x_stack_webp') }}</span><span
                                 class="px-4 py-2 bg-gray-50 rounded-full text-sm font-medium text-gray-700 border border-gray-200 hover:border-[#00AEEF]/30 hover:bg-white transition-all duration-200"
                                 style="transform:scale(0.9)">Google Analytics 4</span><span
                                 class="px-4 py-2 bg-gray-50 rounded-full text-sm font-medium text-gray-700 border border-gray-200 hover:border-[#00AEEF]/30 hover:bg-white transition-all duration-200"
-                                style="transform:scale(0.9)">HSTS & en-têtes de sécurité</span></div>
+                                style="transform:scale(0.9)">{{ __('our-work/authentic-morocco-adventures.x_stack_hsts') }}</span></div>
                     </div>
                 </div>
             </div>
@@ -512,7 +511,7 @@
             <div>
                 <div class="text-center mb-10 md:mb-12 lg:mb-16">
                     <h2 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-4 text-white"
-                        style="font-family:var(--font-heading)">Impact Mesurable</h2>
+                        style="font-family:var(--font-heading)">{{ __('our-work/authentic-morocco-adventures.x_impact') }}</h2>
                     <p class="text-lg md:text-xl text-gray-400 max-w-2xl mx-auto">{{ __('our-work/authentic-morocco-adventures.text_30') }}
                     </p>
                 </div>
@@ -574,7 +573,7 @@
                             </div>
                             <div class="flex-1 min-w-0">
                                 <p class="text-lg md:text-xl font-bold text-gray-900 leading-tight">97</p>
-                                <p class="text-xs text-gray-600 font-medium">URLs dans le Sitemap</p>
+                                <p class="text-xs text-gray-600 font-medium">{{ __('our-work/authentic-morocco-adventures.x_metric_sitemap') }}</p>
                             </div>
                         </div>
                     </div>
@@ -617,7 +616,7 @@
                             </div>
                             <div class="flex-1 min-w-0">
                                 <p class="text-lg md:text-xl font-bold text-gray-900 leading-tight">15</p>
-                                <p class="text-xs text-gray-600 font-medium">Activités & Treks dans l'Atlas</p>
+                                <p class="text-xs text-gray-600 font-medium">{{ __('our-work/authentic-morocco-adventures.x_metric_activities') }}</p>
                             </div>
                         </div>
                     </div>
@@ -661,7 +660,7 @@
                         <p class="analyzer-cta__text text-base md:text-lg mb-6 max-w-2xl mx-auto">
                             {{ __('our-work/authentic-morocco-adventures.text_34') }} <!-- -->Authentic Morocco Adventures<!-- -->{{ __('our-work/authentic-morocco-adventures.text_35') }}</p><a
                             class="inline-flex items-center gap-2 px-7 py-3 rounded-full bg-[#00AEEF] hover:bg-[#0071BC] text-white font-medium transition-all shadow-[0_4px_20px_rgba(0,174,239,0.25)] hover:shadow-[0_6px_24px_rgba(0,174,239,0.35)] hover:scale-105 text-sm md:text-base"
-                            href="/tools/website-analyzer"><span>{{ __('our-work/authentic-morocco-adventures.text_151') }}</span><svg
+                            href="{{ lurl('/tools/website-analyzer') }}"><span>{{ __('our-work/authentic-morocco-adventures.text_151') }}</span><svg
                                 xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
                                 fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                                 stroke-linejoin="round" class="lucide lucide-arrow-right w-4 h-4" aria-hidden="true">
@@ -691,7 +690,7 @@
                                     </div>
 <div>
                                         <p class="font-bold text-white text-sm md:text-base">Authentic Morocco Adventures</p>
-                                        <p class="text-white/90 text-xs md:text-sm">Guide & Fondateur &bull; Marrakech</p>
+                                        <p class="text-white/90 text-xs md:text-sm">{!! __('our-work/authentic-morocco-adventures.x_testimonial_role') !!}</p>
                                     </div>                                </div>
                             </div>
                         </div>
@@ -702,9 +701,9 @@
     </section>
     <section class="pt-12 md:pt-16 lg:pt-20 pb-3 md:pb-4 bg-[#F5F5F5] border-t border-gray-200">
         <div class="w-full mx-auto px-[var(--container-padding)] max-w-[var(--container-max)]">
-            <p class="text-sm text-center text-gray-600 mb-4 max-w-2xl mx-auto">Un site de circuits et d'excursions pour une agence de Marrakech vous intéresse ? <a href="{{ route('location', 'marrakech') }}" class="text-[#00AEEF] font-semibold hover:underline">découvrir nos projets web à Marrakech</a>.</p>
+            <p class="text-sm text-center text-gray-600 mb-4 max-w-2xl mx-auto">{{ __('our-work/authentic-morocco-adventures.x_related_text') }} <a href="{{ route('location', 'marrakech') }}" class="text-[#00AEEF] font-semibold hover:underline">{{ __('our-work/authentic-morocco-adventures.x_related_link') }}</a>.</p>
             <div class="grid grid-cols-3 md:grid-cols-3 gap-3 md:gap-4 max-w-4xl mx-auto"><a class="group"
-                    href="/our-work/morocco-quest">
+                    href="{{ lurl('/our-work/morocco-quest') }}">
                     <div
                         class="bg-white rounded-2xl p-4 md:p-6 text-center hover:shadow-md transition-all duration-200 border border-gray-100">
                         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
@@ -718,7 +717,7 @@
                         <p class="text-sm font-semibold text-gray-700 hidden md:block">
                             {{ __('our-work/authentic-morocco-adventures.text_37') }}</p>
                     </div>
-                </a><a class="group" href="/our-work">
+                </a><a class="group" href="{{ lurl('/our-work') }}">
                     <div
                         class="bg-[#00AEEF] rounded-2xl p-4 md:p-6 text-center hover:bg-[#0071BC] transition-all duration-200 shadow-md hover:shadow-lg">
                         <div class="w-6 h-6 md:w-5 md:h-5 mx-auto mb-0 md:mb-2 flex items-center justify-center">
@@ -732,7 +731,7 @@
                         <p class="text-sm font-semibold text-white hidden md:block">{{ __('our-work/authentic-morocco-adventures.text_38') }}
                         </p>
                     </div>
-                </a><a class="group" href="/our-work/gls-sprachenzentrum">
+                </a><a class="group" href="{{ lurl('/our-work/gls-sprachenzentrum') }}">
                     <div
                         class="bg-white rounded-2xl p-4 md:p-6 text-center hover:shadow-md transition-all duration-200 border border-gray-100">
                         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
@@ -743,7 +742,7 @@
                             <path d="M5 12h14"></path>
                             <path d="m12 5 7 7-7 7"></path>
                         </svg>
-                        <p class="text-sm font-semibold text-gray-700 hidden md:block">Projet suivant</p>
+                        <p class="text-sm font-semibold text-gray-700 hidden md:block">{{ __('our-work/authentic-morocco-adventures.x_next_project') }}</p>
                     </div>
                 </a></div>
         </div>
@@ -809,7 +808,7 @@
                                     style="font-family:Inter, sans-serif;font-weight:500;letter-spacing:-0.04em">{{ __('our-work/authentic-morocco-adventures.text_40') }}</span>
                             </a><a
                                 class="group relative inline-flex items-center gap-3 px-8 py-4 rounded-full overflow-hidden w-full sm:w-auto border-2 border-white/30 bg-transparent hover:bg-white/10 transition-colors"
-                                style="border-radius:118px" href="/tools/website-analyzer">
+                                style="border-radius:118px" href="{{ lurl('/tools/website-analyzer') }}">
                                 <div class="relative z-10 flex-shrink-0"><svg xmlns="http://www.w3.org/2000/svg"
                                         width="24" height="24" viewBox="0 0 24 24" fill="none"
                                         stroke="currentColor" stroke-width="2" stroke-linecap="round"
@@ -861,7 +860,7 @@
                                     style="font-family:Inter, sans-serif;font-weight:500;letter-spacing:-0.04em">{{ __('our-work/authentic-morocco-adventures.text_42') }}</span>
                             </button><a
                                 class="group relative inline-flex items-center gap-3 px-8 py-4 rounded-full overflow-hidden border-2 border-white/30 bg-transparent hover:bg-white/10 transition-colors"
-                                style="border-radius:118px" href="/tools/website-analyzer">
+                                style="border-radius:118px" href="{{ lurl('/tools/website-analyzer') }}">
                                 <div class="relative z-10 flex-shrink-0"><svg xmlns="http://www.w3.org/2000/svg"
                                         width="24" height="24" viewBox="0 0 24 24" fill="none"
                                         stroke="currentColor" stroke-width="2" stroke-linecap="round"

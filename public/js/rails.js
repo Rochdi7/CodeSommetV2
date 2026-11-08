@@ -4,6 +4,8 @@
 (function () {
     'use strict';
 
+    var csT = window.csT || function (s, v) { if (v) { for (var k in v) { s = String(s).split('{' + k + '}').join(v[k]); } } return s; };
+
     var smooth = window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth';
 
     function initRail(rail) {
@@ -22,7 +24,7 @@
         var buttons = targets.map(function (target, i) {
             var b = document.createElement('button');
             b.type = 'button';
-            b.setAttribute('aria-label', (steps ? 'Étape ' : 'Carte ') + (i + 1) + ' sur ' + targets.length);
+            b.setAttribute('aria-label', steps ? csT('Étape {i} sur {n}', { i: i + 1, n: targets.length }) : csT('Carte {i} sur {n}', { i: i + 1, n: targets.length }));
             if (steps) b.textContent = String(i + 1);
             b.addEventListener('click', function () {
                 rail.scrollTo({ left: offsetIn(rail, target), behavior: smooth });

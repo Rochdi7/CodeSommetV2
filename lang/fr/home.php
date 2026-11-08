@@ -118,4 +118,76 @@ return [
     'faq_a5' => 'Un site vitrine est généralement livré en 2 à 5 jours après validation du périmètre, et notre formule express permet une mise en ligne en 2 jours. Une boutique e-commerce ou une plateforme sur mesure est planifiée par étapes selon le nombre de fonctionnalités et d\'intégrations. Le délai dépend aussi de la disponibilité de vos contenus (textes, photos, logo) et de la rapidité des validations.',
     'faq_q6' => 'Comment choisir une agence web au Maroc ?',
     'faq_a6' => 'Regardez d\'abord les réalisations : des sites comparables au vôtre, en ligne et rapides. Vérifiez ensuite que l\'agence explique clairement son processus, ses délais, ce qui est inclus dans le devis (contenus, SEO, hébergement, maintenance) et qui travaillera sur votre projet. Méfiez-vous des promesses de première position sur Google ou des prix très bas sans détail. Chez CodeSommet, vous pouvez consulter nos <a href="/our-work" class="underline">études de cas</a>, échanger lors d\'un appel découverte gratuit et, si la visibilité est votre priorité, découvrir notre <a href="/services/seo-maroc" class="underline">agence SEO au Maroc</a>.',
+    'x_hero_rotating' => 'DES RÉSULTATS',
+    'x_hero_talk_project' => 'Parlez-nous de votre projet',
+    'x_free_site_audit' => 'Audit
+Gratuit
+de Votre Site',
+    'x_fast_delivery' => 'Livraison Rapide
+Garantie',
+    'x_transparent_process' => 'Processus 100%
+Transparent',
+    'x_free_consultation' => 'Consultation
+Gratuite',
+    'x_full_service' => 'Service Complet :
+Du Design au Lancement',
+    'x_satisfaction' => 'Satisfaction
+Garantie',
+    'x_logo_akoubri' => 'Logo d\'Akoubri, cabinet d\'architecture à Marrakech, client de CodeSommet',
+    'x_logo_ama' => 'Logo d\'Authentic Morocco Adventures, guide de circuits privés à Marrakech, client de CodeSommet',
+    'x_logo_gls' => 'Logo de GLS Sprachenzentrum, client de CodeSommet',
+    'x_logo_glamworlds' => 'Logo de Glamworlds, client de CodeSommet',
+    'x_logo_lmt' => 'Logo de Local Morocco Tours, client de CodeSommet',
+    'x_logo_dentalpro' => 'Logo de Dental Pro, client de CodeSommet',
+    'x_logo_discover' => 'Logo de Discover Morocco, client de CodeSommet',
+    'x_logo_buggy' => 'Logo de Location Buggy, client de CodeSommet',
+    'x_logo_monasso' => 'Logo de Monasso, client de CodeSommet',
+    'x_logo_hssabek' => 'Logo de Hssabek, SaaS de facturation développé par CodeSommet',
+    'x_logo_mqd' => 'Logo de Morocco Quest DMC, client de CodeSommet',
+    'x_logo_premiumkech' => 'Logo de Premium Kech, client de CodeSommet',
+    'x_logo_wmcars' => 'Logo de WM Cars, client de CodeSommet',
+    'x_discover_services' => 'Découvrir nos services digitaux',
+    'x_discover' => 'Découvrez',
+    'x_industry_specialties' => 'nos spécialisations par secteur',
+    'x_saas_alt' => 'Plateforme SaaS développée par CodeSommet, avec gestion des abonnements et architecture multi-tenant',
+    'x_bubble_web_design' => 'Design Web',
+    'x_bubble_landing' => 'Pages d\'atterrissage',
+    'x_bubble_logos' => 'Logos',
+    'x_feat_ai_chatbots' => 'Chatbots
+IA',
+    'x_feat_payment' => 'Passerelle
+de
+Paiement',
+    'x_feat_dashboards' => 'Tableaux
+de Bord
+Utilisateur',
+    'x_feat_seo' => 'Optimisation
+SEO',
+    'x_feat_analytics' => 'Analytiques
+&amp; Cartes de Chaleur',
+    'x_feat_auth' => 'Authentification',
+    'x_feat_push' => 'Notifications
+Push',
+    'x_feat_email' => 'Automatisation
+Email',
+    'x_feat_multilingual' => 'Multilingue',
+    'x_feat_pwa' => 'PWA
+Mobile',
+    'x_feat_ai_automation' => 'Automatisation
+IA',
+    'x_feat_smart_search' => 'Recherche
+Intelligente',
+    'x_feat_cdn' => 'CDN
+Mondial',
+    'x_team_question' => 'Envie d\'en savoir plus sur notre équipe ?',
+    'x_team_story' => 'Découvrir notre histoire depuis 2018',
+    'x_benefits_h2' => 'Pourquoi les Leaders du Secteur Choisissent CodeSommet',
+    'x_industry_expertise' => 'Expertise Sectorielle',
+    'x_industry_expertise_alt' => 'Illustration de l\'expertise sectorielle de CodeSommet dans le développement web',
+    'x_alt_tech' => 'Technologie de Pointe',
+    'x_alt_ai' => 'Intelligence IA',
+    'x_alt_dashboard' => 'Design de tableau de bord',
+    'x_alt_stack' => 'Stack technologique',
+    'x_alt_maintenance' => 'Maintenance CodeSommet',
+    'x_maintenance_banner' => 'Maintenance et support de site web',
 ];

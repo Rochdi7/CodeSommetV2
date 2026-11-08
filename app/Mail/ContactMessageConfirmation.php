@@ -20,7 +20,7 @@ class ContactMessageConfirmation extends Mailable
     public function envelope(): Envelope
     {
         return new Envelope(
-            subject: 'Nous avons bien reçu votre message',
+            subject: __('Nous avons bien reçu votre message'),
             replyTo: [config('mail.from.address')],
         );
     }

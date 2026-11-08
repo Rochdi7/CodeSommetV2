@@ -52,4 +52,16 @@ return [
     'text_140' => 'Convertir en Texte Brut',
     'text_141' => 'E-mails en Texte Brut',
     'text_142' => 'Analyse de Contenu',
+    'x_outils_seo' => 'Outils SEO',
+    'x_collez_html_ici' => '<p>Collez votre HTML ici...</p>',
+    'x_cas_utilisation' => 'Cas d\'Utilisation',
+    'x_fois_contenu_extrait_pensez_aussi' => 'Une fois votre
+                                contenu extrait, pensez aussi à structurer vos questions-réponses avec notre',
+    'x_generateur_schema_faq_json_ld' => 'générateur de schéma FAQ
+                                    (JSON-LD)',
+    'x_ameliorer_visibilite_dans_resultats_rech' => 'pour améliorer votre visibilité dans les résultats de recherche.',
+    'x_convertisseur_casse_texte' => 'Convertisseur de Casse de Texte',
+    'x_essayer_gratuitement' => 'Essayer gratuitement',
+    'x_compteur_mots_caracteres' => 'Compteur de Mots &amp; Caractères',
+    'x_outils_gratuits' => 'Outils Gratuits',
 ];

@@ -5,6 +5,7 @@
  */
 (function (root) {
     'use strict';
+    var csT = (typeof window !== 'undefined' && window.csT) || function (s, v) { if (v) { for (var k in v) { s = String(s).split('{' + k + '}').join(v[k]); } } return s; };
 
     var MODIFIERS = {
         fr: {
@@ -74,16 +75,16 @@
 
     function run() {
         var seeds = splitList($('km-seeds').value, 5).map(function (s) { return s.slice(0, 80); });
-        if (!seeds.length) throw new Error('Saisissez au moins un mot-clé de départ.');
+        if (!seeds.length) throw new Error(csT('Saisissez au moins un mot-clé de départ.'));
         var families = Array.prototype.map.call(document.querySelectorAll('input[name="km-family"]:checked'), function (c) { return c.value; });
-        if (!families.length) throw new Error('Cochez au moins une famille de variantes.');
+        if (!families.length) throw new Error(csT('Cochez au moins une famille de variantes.'));
         last = generate(seeds, $('km-lang').value, families, splitList($('km-cities').value, 20));
         last.seeds = seeds;
         T.stat('km-stat-total', last.total);
         T.stat('km-stat-seeds', seeds.length);
         T.stat('km-stat-groups', last.groups.length);
         $('km-groups').innerHTML = last.groups.map(function (g) {
-            return '<div class="bg-white rounded-xl border border-gray-200 p-4 md:p-6"><h2 class="text-lg font-semibold text-gray-900 mb-3">' + esc(g.label) +
+            return '<div class="bg-white rounded-xl border border-gray-200 p-4 md:p-6"><h2 class="text-lg font-semibold text-gray-900 mb-3">' + esc(csT(g.label)) +
                 ' <span class="text-sm text-gray-500">(' + g.items.length + ')</span></h2><ul class="space-y-1 text-sm text-gray-800">' +
                 g.items.map(function (i) { return '<li>' + esc(i) + '</li>'; }).join('') + '</ul></div>';
         }).join('');
@@ -93,13 +94,13 @@
     T.onReady(function () {
         T.register({
             slug: 'keyword-modifier-generator',
-            usageText: 'listes générées',
+            usageText: csT('listes générées'),
             run: run,
             fileHint: function () { return 'variantes-' + (last && last.seeds ? last.seeds[0] : 'mots-cles'); },
-            summary: function () { return last ? last.groups.map(function (g) { return g.label + '\n' + g.items.join('\n'); }).join('\n\n') : ''; },
+            summary: function () { return last ? last.groups.map(function (g) { return csT(g.label) + '\n' + g.items.join('\n'); }).join('\n\n') : ''; },
             rows: function () {
                 var rows = [];
-                if (last) last.groups.forEach(function (g) { g.items.forEach(function (i) { rows.push({ famille: g.label, variante: i }); }); });
+                if (last) last.groups.forEach(function (g) { g.items.forEach(function (i) { rows.push({ famille: csT(g.label), variante: i }); }); });
                 return rows;
             }
         });

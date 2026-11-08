@@ -29,8 +29,8 @@
         </div>
         <div class="relative z-10 max-w-5xl mx-auto px-4 text-center">
             <nav class="flex items-center justify-center gap-2 text-sm text-gray-600 mb-8"><a
-                    class="hover:text-[#00AEEF] transition-colors" href="/">CodeSommet</a><span>/</span><a
-                    class="hover:text-[#00AEEF] transition-colors" href="/tools">Outils SEO</a><span>/</span><span
+                    class="hover:text-[#00AEEF] transition-colors" href="{{ lurl('/') }}">CodeSommet</a><span>/</span><a
+                    class="hover:text-[#00AEEF] transition-colors" href="{{ lurl('/tools') }}">{{ __('tools/domain-health-checker.x_outils_seo') }}</a><span>/</span><span
                     class="text-black font-medium">{{ __('tools/domain-health-checker.text_0') }}</span></nav>
             <div class="mb-8">
                 <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-black mb-4 leading-tight">
@@ -170,9 +170,9 @@
                 </button>
                 <div class="faq-answer hidden px-4 pb-6 text-sm text-gray-700 leading-relaxed"
                     style="padding-left:3.5rem">
-                    <p>{{ __('tools/domain-health-checker.text_26') }} Pour une
-                        <a class="text-[#00AEEF] hover:underline font-medium" href="{{ route('tool', 'ssl-certificate-checker') }}">analyse détaillée du certificat SSL/TLS</a>
-                        (émetteur, date d'expiration, chaîne de confiance), utilisez notre outil dédié.</p>
+                    <p>{{ __('tools/domain-health-checker.text_26') }} {{ __('tools/domain-health-checker.x_pour_une') }}
+                        <a class="text-[#00AEEF] hover:underline font-medium" href="{{ route('tool', 'ssl-certificate-checker') }}">{{ __('tools/domain-health-checker.x_analyse_detaillee_certificat_ssl_tls') }}</a>
+                        {{ __('tools/domain-health-checker.x_emetteur_date_expiration_chaine_confianc') }}</p>
                 </div>
             </div>
             <div class="border-b border-gray-200 last:border-0"><button
@@ -257,7 +257,7 @@
             </div>
         </div>
         <div class="mt-6 text-center">
-            <p class="text-sm text-gray-600 mb-2">{{ __('tools/domain-health-checker.text_35') }}</p><a href="/contact"
+            <p class="text-sm text-gray-600 mb-2">{{ __('tools/domain-health-checker.text_35') }}</p><a href="{{ lurl('/contact') }}"
                 class="text-[#00AEEF] font-semibold hover:underline inline-flex items-center gap-2 text-sm md:text-base">{{ __('tools/domain-health-checker.text_36') }}<svg
                     class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M17 8l4 4m0 0l-4 4m4-4H3">
@@ -286,13 +286,11 @@
                             </svg>
                         </div>
                     </div>
-                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="/tools/website-readiness-checker" class="stretched-link">Vérificateur de Préparation du Site</a></div>
-                    <p class="text-sm text-gray-600 leading-relaxed mb-4">Analyse en 14 points couvrant SEO,
-                                Croissance,
-                                Performance &amp; Sécurité</p>
+                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="{{ lurl('/tools/website-readiness-checker') }}" class="stretched-link">{{ __('tools/domain-health-checker.x_verificateur_preparation_site') }}</a></div>
+                    <p class="text-sm text-gray-600 leading-relaxed mb-4">{!! __('tools/domain-health-checker.x_analyse_14_points_couvrant_seo') !!}</p>
                     <div
                         class="flex items-center gap-2 text-[#00AEEF] font-semibold text-sm group-hover:gap-3 transition-all">
-                        <span>Essayer gratuitement</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
+                        <span>{{ __('tools/domain-health-checker.x_essayer_gratuitement') }}</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
                             height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                             stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right w-4 h-4"
                             aria-hidden="true">
@@ -316,11 +314,11 @@
                                     </svg>
                         </div>
                     </div>
-                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="/tools/domain-authority-checker" class="stretched-link">{{ __('tools.text_domain_authority') }}</a></div>
+                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="{{ lurl('/tools/domain-authority-checker') }}" class="stretched-link">{{ __('tools.text_domain_authority') }}</a></div>
                     <p class="text-sm text-gray-600 leading-relaxed mb-4">{{ __('tools.ml_domain_authority') }}</p>
                     <div
                         class="flex items-center gap-2 text-[#00AEEF] font-semibold text-sm group-hover:gap-3 transition-all">
-                        <span>Essayer gratuitement</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
+                        <span>{{ __('tools/domain-health-checker.x_essayer_gratuitement') }}</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
                             height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                             stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right w-4 h-4"
                             aria-hidden="true">
@@ -345,12 +343,12 @@
                             </svg>
                         </div>
                     </div>
-                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="/tools/broken-link-checker" class="stretched-link">Vérificateur de Liens Cassés</a></div>
+                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="{{ lurl('/tools/broken-link-checker') }}" class="stretched-link">{{ __('tools/domain-health-checker.x_verificateur_liens_casses') }}</a></div>
                     <p class="text-sm text-gray-600 leading-relaxed mb-4">{{ __('tools/domain-health-checker.text_42') }}
                     </p>
                     <div
                         class="flex items-center gap-2 text-[#00AEEF] font-semibold text-sm group-hover:gap-3 transition-all">
-                        <span>Essayer gratuitement</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
+                        <span>{{ __('tools/domain-health-checker.x_essayer_gratuitement') }}</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
                             height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                             stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right w-4 h-4"
                             aria-hidden="true">
@@ -364,7 +362,7 @@
                 </div></div>
             <div class="text-center"><a
                     class="inline-flex items-center gap-2 px-6 py-3 border-2 border-[#00AEEF] text-[#00AEEF] rounded-full font-semibold hover:bg-[#00AEEF] hover:text-white transition-colors"
-                    href="/tools">{{ __('tools/domain-health-checker.text_43') }} <!-- -->{{ \App\Support\ToolsCatalog::count() }}<!-- --> Outils Gratuits<svg
+                    href="{{ lurl('/tools') }}">{{ __('tools/domain-health-checker.text_43') }} <!-- -->{{ \App\Support\ToolsCatalog::count() }}<!-- --> {{ __('tools/domain-health-checker.x_outils_gratuits') }}<svg
                         xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
                         fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                         stroke-linejoin="round" class="lucide lucide-arrow-right w-4 h-4" aria-hidden="true">

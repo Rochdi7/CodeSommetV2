@@ -204,4 +204,104 @@ return [
     'seo_fix_673ed7c5' => 'Découvrez pourquoi les entreprises du Caire choisissent CodeSommet plutôt que d\'autres agences locales et concurrents internationaux.',
     'seo_fix_d6b891e6' => 'Expertise approfondie des secteurs clés du Caire. Nous comprenons les défis uniques de votre secteur et les exigences de conformité.',
     'seo_fix_6df154bf' => 'Nos secteurs de spécialisation au Caire',
+    'x_home' => 'Accueil',
+    'x_locations' => 'Emplacements',
+    'x_cairo' => 'Le Caire',
+    'x_hero_badge' => 'Nouveaux projets acceptés
+                                    au Caire',
+    'x_hero_growth' => 'LA CROISSANCE DES ENTREPRISES AU CAIRE',
+    'x_view_portfolio' => 'Voir le Portfolio
+                                    Le Caire',
+    'x_cairo_short' => 'Caire',
+    'x_why_choose_us' => 'Pourquoi Nous Choisir',
+    'x_end_to_end' => 'Service Complet de Bout
+                                        en Bout',
+    'x_modern_stack' => 'Stack Technologique
+                                        Moderne',
+    'x_leads_generated' => 'Prospects générés',
+    'x_clients_supported' => 'Clients accompagnés',
+    'x_industry_expertise' => 'Expertise Sectorielle',
+    'x_trading_platforms' => 'Plateformes
+                                                de trading',
+    'x_wallet_apps' => 'Applications
+                                                wallet',
+    'x_legal_practice' => 'Cabinet Juridique',
+    'x_legal_desc' => 'Sites
+                                        web professionnels pour cabinets d\'avocats avec gestion des dossiers et portails
+                                        clients',
+    'x_case_management' => 'Gestion des
+                                                dossiers',
+    'x_client_portals' => 'Portails
+                                                clients',
+    'x_document_automation' => 'Automatisation
+                                                documentaire',
+    'x_consulting_firms' => 'Cabinets de Conseil',
+    'x_service_portfolio' => 'Portfolio de
+                                                services',
+    'x_patient_portals' => 'Portails
+                                                patients',
+    'x_virtual_tours' => 'Visites
+                                                virtuelles',
+    'x_agent_dashboards' => 'Tableaux de
+                                                bord agents',
+    'x_saas_platforms' => 'Plateformes SaaS',
+    'x_user_authentication' => 'Authentification
+                                                utilisateur',
+    'x_subscription_billing' => 'Facturation
+                                                par abonnement',
+    'x_beauty' => 'Beauté',
+    'x_morocco' => 'Maroc',
+    'x_our_solution' => 'Notre
+                                Solution',
+    'x_discover_approach' => 'Découvrez notre approche de',
+    'x_link_real_estate' => 'conception de plateformes immobilières',
+    'x_for_egyptian_market' => 'pour le marché égyptien.',
+    'x_measurable_impact' => 'Impact Mesurable',
+    'x_whatsapp_business_api' => 'API
+                            WhatsApp Business',
+    'x_ai_search' => 'Recherche
+                            IA',
+    'x_mobile_first_design' => 'Design responsive mobile-first',
+    'x_auth_user_management' => 'Authentification &amp; gestion des
+                                        utilisateurs',
+    'x_connect_whatsapp' => 'Connectez-vous
+                                    sur WhatsApp',
+    'x_monthly_plan' => 'Forfait Mensuel',
+    'x_write_whatsapp' => 'Écrivez-nous sur WhatsApp',
+    'x_seo_audit' => 'Audit SEO',
+    'x_analyze_website_free' => 'Analyser Votre Site Web - 100%
+                                Gratuit',
+    'x_other_agencies' => 'Autres agences au Caire',
+    'x_international_agencies' => 'Agences Internationales',
+    'x_dashboard_expertise' => 'Expertise Tableau de
+                                    Bord',
+    'x_modern_stack_2' => 'Stack Technologique
+                                    Moderne',
+    'x_flat_pricing' => 'Tarification
+                                    Forfaitaire',
+    'x_businesses_in' => 'les entreprises du Caire',
+    'x_next_testimonials' => 'Suivant testimonials',
+    'x_go_testimonial_group_1' => 'Aller au groupe de témoignages 1',
+    'x_go_testimonial_group_2' => 'Aller au groupe de témoignages 2',
+    'x_contact_our' => 'Contactez
+                        notre',
+    'x_based_further_west' => 'Vous êtes basé plus à l\'ouest ? Notre',
+    'x_link_tunis_agency' => 'agence web à Tunis',
+    'x_also_serves_north_africa' => 'accompagne
+                        aussi les entreprises d\'Afrique du Nord.',
+    'x_tunisia' => 'Tunisie',
+    'x_free_website_audit' => 'Audit Gratuit de Site Web',
+    'x_view_projects' => 'Voir Nos Projets',
+    'x_contact_us_cta' => 'Nous Contacter',
+    'x_contact_requirements' => 'Contactez-nous pour les
+                                exigences de votre projet',
+    'x_explore_services' => 'Explorez tous nos services et
+                                offres',
+    'x_join_visionary' => 'Rejoignez les entreprises
+                            visionnaires qui ont choisi l\'excellence',
+    'x_analyze_my_site_free' => 'Analyser Mon Site Gratuitement',
+    'x_analyze_your_website' => 'Analyser
+                                        Votre Site Web',
+    'x_lets_discuss_ai' => 'Discutons de comment l\'IA et le design moderne
+                            peuvent propulser votre entreprise',
 ];

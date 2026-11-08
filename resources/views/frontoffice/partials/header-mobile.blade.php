@@ -7,7 +7,7 @@
             {{-- Bouton menu / fermeture --}}
             <button
                 class="h-11 w-11 rounded-full bg-transparent text-[var(--text-primary)] transition hover:bg-[var(--bg-secondary)] flex items-center justify-center"
-                aria-label="Basculer le menu de navigation" aria-expanded="false" id="mobile-menu-toggle">
+                aria-label="{{ __('header.toggle_menu') }}" aria-expanded="false" id="mobile-menu-toggle">
                 {{-- Icône hamburger --}}
                 <svg id="mobile-icon-open" xmlns="http://www.w3.org/2000/svg" width="24" height="24"
                     viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
@@ -29,11 +29,14 @@
             <a class="absolute left-1/2 -translate-x-1/2 flex items-center justify-center" href="{{ route('home') }}">
                 <div class="flex items-center gap-1">
                     <div class="w-14 h-14 flex items-center justify-center">
-                        <img src="{{ asset('logo.svg') }}" alt="Logo de l'agence web CodeSommet" width="220" height="150" class="w-full h-full object-contain" />
+                        <img src="{{ asset('logo.svg') }}" alt="{{ __('header.mobile_logo_alt') }}" width="220" height="150" class="w-full h-full object-contain" />
                     </div>
                     <span class="text-[var(--text-primary)] font-bold text-[20px] font-heading">CodeSommet</span>
                 </div>
             </a>
+
+            {{-- Sélecteur de langue FR / EN --}}
+            @include('frontoffice.partials.lang-switcher', ['variant' => 'mobile'])
 
         </div>
     </div>

@@ -46,4 +46,10 @@ return [
     'text_35' => '50+ projets réussis • Livraison en 48h • Sans engagement à long terme',
     'label_135' => 'Nom de Domaine',
     'text_136' => 'Quelle version du protocole SSL/TLS dois-je utiliser ?',
+    'x_breadcrumb_tools' => 'Outils SEO',
+    'x_domain_health_before' => 'Pour une vue d\'ensemble complète de la sécurité et de la configuration de votre nom de domaine, essayez aussi notre',
+    'x_domain_health_link' => 'vérificateur de santé de domaine (DNS, SSL, on-page)',
+    'x_redirect_before' => 'Pensez aussi à mettre en place un',
+    'x_redirect_link' => 'vérificateur de redirections HTTP vers HTTPS',
+    'x_redirect_after' => 'pour vous assurer que tout le trafic non sécurisé est bien redirigé.',
 ];

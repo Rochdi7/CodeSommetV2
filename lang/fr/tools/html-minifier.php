@@ -45,4 +45,17 @@ return [
     'text_133' => 'Options de Minification',
     'text_134' => 'Minifier le Code',
     'text_135' => 'Page Speed Analyzer',
+    'x_outils_seo' => 'Outils SEO',
+    'x_minificateur_html_css_js' => 'Minificateur HTML/CSS/JS',
+    'x_code_html' => 'Code HTML',
+    'x_quand_dois_je_minifier_mon' => 'Quand dois-je minifier mon code ?',
+    'x_essayer_gratuitement' => 'Essayer gratuitement',
+    'x_analyseur_compression_images' => 'Analyseur de Compression d\'Images',
+    'x_formateur_validateur_json' => 'Formateur/Validateur JSON',
+    'x_formatez_validez_minifiez_json_avec' => 'Formatez, validez et minifiez du
+                                JSON
+                                avec coloration syntaxique',
+    'x_minificateur_css' => 'Minificateur CSS',
+    'x_minifiez_code_css_reduire_taille' => 'Minifiez le code CSS pour réduire la taille du fichier et améliorer les performances',
+    'x_outils_gratuits' => 'Outils Gratuits',
 ];

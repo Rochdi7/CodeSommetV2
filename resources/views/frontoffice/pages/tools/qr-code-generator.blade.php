@@ -29,8 +29,8 @@
         </div>
         <div class="relative z-10 max-w-5xl mx-auto px-4 text-center">
             <nav class="flex items-center justify-center gap-2 text-sm text-gray-600 mb-8"><a
-                    class="hover:text-[#00AEEF] transition-colors" href="/">CodeSommet</a><span>/</span><a
-                    class="hover:text-[#00AEEF] transition-colors" href="/tools">Outils SEO</a><span>/</span><span
+                    class="hover:text-[#00AEEF] transition-colors" href="{{ lurl('/') }}">CodeSommet</a><span>/</span><a
+                    class="hover:text-[#00AEEF] transition-colors" href="{{ lurl('/tools') }}">{{ __('tools/qr-code-generator.x_breadcrumb_tools') }}</a><span>/</span><span
                     class="text-black font-medium">{{ __('tools/qr-code-generator.text_0') }}</span></nav>
             <div class="mb-8">
                 <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-black mb-4 leading-tight">
@@ -71,7 +71,7 @@
                                     <path d="M16 12h1"></path>
                                     <path d="M21 12v.01"></path>
                                     <path d="M12 21v-1"></path>
-                                </svg></div><input type="text" placeholder="https://example.com or any text"
+                                </svg></div><input type="text" placeholder="{{ __('tools/qr-code-generator.x_ph_input') }}"
                                 required=""
                                 class="h-12 w-full px-4 rounded-lg bg-white border border-gray-200 text-black placeholder:text-gray-400 transition-all duration-200 focus:border-[#00AEEF] focus:ring-2 focus:ring-[#00AEEF]/20 focus:outline-none disabled:bg-gray-50 disabled:cursor-not-allowed disabled:opacity-60 pl-11"
                                 value="" />
@@ -137,10 +137,10 @@
                 </div>
             </div>
             <div class="bg-gradient-to-br from-gray-50 to-white rounded-2xl border-2 border-gray-200 p-6">
-                <h2 class="text-lg font-semibold text-gray-900 mb-4">Cas d'Utilisation</h2>
+                <h2 class="text-lg font-semibold text-gray-900 mb-4">{{ __('tools/qr-code-generator.x_use_cases') }}</h2>
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
                     <div class="space-y-2">
-                        <p class="text-sm font-semibold text-gray-900">Sites Web &amp; URL</p>
+                        <p class="text-sm font-semibold text-gray-900">{!! __('tools/qr-code-generator.x_uc_web') !!}</p>
                                 <ul class="text-sm text-gray-600 space-y-1">
                                     <li>{{ __('tools/qr-code-generator.text_17') }}</li>
                                     <li>{{ __('tools/qr-code-generator.text_18') }}</li>
@@ -149,7 +149,7 @@
                                 </ul>
                     </div>
                     <div class="space-y-2">
-                        <p class="text-sm font-semibold text-gray-900">Contact &amp; Texte</p>
+                        <p class="text-sm font-semibold text-gray-900">{!! __('tools/qr-code-generator.x_uc_contact') !!}</p>
                                 <ul class="text-sm text-gray-600 space-y-1">
                                     <li>{{ __('tools/qr-code-generator.text_21') }}</li>
                                     <li>{{ __('tools/qr-code-generator.text_22') }}{{ __('tools/qr-code-generator.text_353') }})
@@ -283,10 +283,10 @@
                         </button>
                         <div class="faq-answer hidden px-4 pb-6 text-sm text-gray-700 leading-relaxed"
                             style="padding-left:3.5rem">
-                            <p>{{ __('tools/qr-code-generator.text_36') }} Pour aller plus loin, utilisez notre <a
+                            <p>{{ __('tools/qr-code-generator.text_36') }} {{ __('tools/qr-code-generator.x_faq_utm_1') }} <a
                                     href="{{ route('tool', 'utm-builder') }}"
-                                    class="text-[#00AEEF] hover:underline font-medium">constructeur d'URL UTM pour le suivi de campagne</a>
-                                afin d'ajouter des paramètres de suivi avant de générer votre QR code.</p>
+                                    class="text-[#00AEEF] hover:underline font-medium">{{ __('tools/qr-code-generator.x_faq_utm_link') }}</a>
+                                {{ __('tools/qr-code-generator.x_faq_utm_2') }}</p>
                         </div>
                     </div>
                     <div class="border-b border-gray-200 last:border-0"><button
@@ -358,7 +358,7 @@
                 </div>
                 <div class="mt-6 text-center">
                     <p class="text-sm text-gray-600 mb-2">{{ __('tools/qr-code-generator.text_41') }}</p><a
-                        href="/contact"
+                        href="{{ lurl('/contact') }}"
                         class="text-[#00AEEF] font-semibold hover:underline inline-flex items-center gap-2 text-sm md:text-base">{{ __('tools/qr-code-generator.text_42') }}<svg
                             class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
@@ -393,11 +393,11 @@
                             </svg>
                         </div>
                     </div>
-                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="/tools/color-palette-generator" class="stretched-link">Générateur de Palette de Couleurs</a></div>
+                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="{{ lurl('/tools/color-palette-generator') }}" class="stretched-link">{{ __('tools/qr-code-generator.x_rel_palette_title') }}</a></div>
                     <p class="text-sm text-gray-600 leading-relaxed mb-4">{{ __('tools/qr-code-generator.text_45') }}</p>
                     <div
                         class="flex items-center gap-2 text-[#00AEEF] font-semibold text-sm group-hover:gap-3 transition-all">
-                        <span>Essayez gratuitement</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
+                        <span>{{ __('tools/qr-code-generator.x_try_free') }}</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
                             height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                             stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right w-4 h-4"
                             aria-hidden="true">
@@ -406,7 +406,7 @@
                         </svg>
                     </div>
                     <div class="absolute top-4 right-4"><span
-                            class="inline-block px-2 py-1 text-xs font-medium bg-gray-100 text-gray-600 rounded-full capitalize">design</span>
+                            class="inline-block px-2 py-1 text-xs font-medium bg-gray-100 text-gray-600 rounded-full capitalize">{{ __('tools/qr-code-generator.x_cat_design') }}</span>
                     </div>
                 </div><div class="cs-plain group relative bg-white rounded-xl border border-gray-200 p-6 hover:border-[#00AEEF] hover:shadow-lg transition-all duration-300 hover:-translate-y-1 card-link">
                     <div class="mb-4">
@@ -422,11 +422,11 @@
                             </svg>
                         </div>
                     </div>
-                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="/tools/css-minifier" class="stretched-link">Minificateur CSS</a></div>
+                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="{{ lurl('/tools/css-minifier') }}" class="stretched-link">{{ __('tools/qr-code-generator.x_rel_css_title') }}</a></div>
                     <p class="text-sm text-gray-600 leading-relaxed mb-4">{{ __('tools/qr-code-generator.text_46') }}</p>
                     <div
                         class="flex items-center gap-2 text-[#00AEEF] font-semibold text-sm group-hover:gap-3 transition-all">
-                        <span>Essayez gratuitement</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
+                        <span>{{ __('tools/qr-code-generator.x_try_free') }}</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
                             height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                             stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right w-4 h-4"
                             aria-hidden="true">
@@ -435,7 +435,7 @@
                         </svg>
                     </div>
                     <div class="absolute top-4 right-4"><span
-                            class="inline-block px-2 py-1 text-xs font-medium bg-gray-100 text-gray-600 rounded-full capitalize">design</span>
+                            class="inline-block px-2 py-1 text-xs font-medium bg-gray-100 text-gray-600 rounded-full capitalize">{{ __('tools/qr-code-generator.x_cat_design') }}</span>
                     </div>
                 </div><div class="cs-plain group relative bg-white rounded-xl border border-gray-200 p-6 hover:border-[#00AEEF] hover:shadow-lg transition-all duration-300 hover:-translate-y-1 card-link">
                     <div class="mb-4">
@@ -452,11 +452,11 @@
                             </svg>
                         </div>
                     </div>
-                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="/tools/xml-sitemap-generator" class="stretched-link">Générateur de Sitemap XML</a></div>
+                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="{{ lurl('/tools/xml-sitemap-generator') }}" class="stretched-link">{{ __('tools/qr-code-generator.x_rel_sitemap_title') }}</a></div>
                     <p class="text-sm text-gray-600 leading-relaxed mb-4">{{ __('tools/qr-code-generator.text_47') }}</p>
                     <div
                         class="flex items-center gap-2 text-[#00AEEF] font-semibold text-sm group-hover:gap-3 transition-all">
-                        <span>Essayez gratuitement</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
+                        <span>{{ __('tools/qr-code-generator.x_try_free') }}</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
                             height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                             stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right w-4 h-4"
                             aria-hidden="true">
@@ -465,12 +465,12 @@
                         </svg>
                     </div>
                     <div class="absolute top-4 right-4"><span
-                            class="inline-block px-2 py-1 text-xs font-medium bg-gray-100 text-gray-600 rounded-full capitalize">seo</span>
+                            class="inline-block px-2 py-1 text-xs font-medium bg-gray-100 text-gray-600 rounded-full capitalize">{{ __('tools/qr-code-generator.x_cat_seo') }}</span>
                     </div>
                 </div></div>
             <div class="text-center"><a
                     class="inline-flex items-center gap-2 px-6 py-3 border-2 border-[#00AEEF] text-[#00AEEF] rounded-full font-semibold hover:bg-[#00AEEF] hover:text-white transition-colors"
-                    href="/tools">{{ __('tools/qr-code-generator.text_48') }} <!-- -->{{ \App\Support\ToolsCatalog::count() }}<!-- --> Outils Gratuits<svg
+                    href="{{ lurl('/tools') }}">{{ __('tools/qr-code-generator.text_48') }} <!-- -->{{ \App\Support\ToolsCatalog::count() }}<!-- --> {{ __('tools/qr-code-generator.x_free_tools') }}<svg
                         xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
                         fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                         stroke-linejoin="round" class="lucide lucide-arrow-right w-4 h-4" aria-hidden="true">

@@ -29,8 +29,8 @@
         </div>
         <div class="relative z-10 max-w-5xl mx-auto px-4 text-center">
             <nav class="flex items-center justify-center gap-2 text-sm text-gray-600 mb-8"><a
-                    class="hover:text-[#00AEEF] transition-colors" href="/">CodeSommet</a><span>/</span><a
-                    class="hover:text-[#00AEEF] transition-colors" href="/tools">Outils SEO</a><span>/</span><span
+                    class="hover:text-[#00AEEF] transition-colors" href="{{ lurl('/') }}">CodeSommet</a><span>/</span><a
+                    class="hover:text-[#00AEEF] transition-colors" href="{{ lurl('/tools') }}">{{ __('tools/mobile-friendly-test.x_breadcrumb_tools') }}</a><span>/</span><span
                     class="text-black font-medium">{{ __('tools/mobile-friendly-test.text_0') }}</span></nav>
             <div class="mb-8">
                 <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-black mb-4 leading-tight">
@@ -245,7 +245,7 @@
                 </div>
                 <div class="mt-6 text-center">
                     <p class="text-sm text-gray-600 mb-2">{{ __('tools/mobile-friendly-test.text_21') }}</p><a
-                        href="/contact"
+                        href="{{ lurl('/contact') }}"
                         class="text-[#00AEEF] font-semibold hover:underline inline-flex items-center gap-2 text-sm md:text-base">{{ __('tools/mobile-friendly-test.text_22') }}<svg
                             class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
@@ -253,12 +253,10 @@
                         </svg></a>
                 </div>
                 <div class="mt-6 pt-6 border-t border-gray-200 text-center">
-                    <p class="text-sm text-gray-600">La compatibilité mobile n'est qu'une partie de l'équation :
-                        pensez aussi à vérifier votre <a href="{{ route('tool', 'page-speed-analyzer') }}"
-                            class="text-[#00AEEF] font-semibold hover:underline">analyseur de vitesse de page</a>
-                        pour la performance, ou lancez un <a href="{{ route('tool', 'website-analyzer') }}"
-                            class="text-[#00AEEF] font-semibold hover:underline">audit complet de site web</a> (SEO, performance, design, sécurité)
-                        pour une vue d'ensemble de votre site.</p>
+                    <p class="text-sm text-gray-600">{{ __('tools/mobile-friendly-test.x_more_1') }} <a href="{{ route('tool', 'page-speed-analyzer') }}"
+                            class="text-[#00AEEF] font-semibold hover:underline">{{ __('tools/mobile-friendly-test.x_more_link_1') }}</a>
+                        {{ __('tools/mobile-friendly-test.x_more_2') }} <a href="{{ route('tool', 'website-analyzer') }}"
+                            class="text-[#00AEEF] font-semibold hover:underline">{{ __('tools/mobile-friendly-test.x_more_link_2') }}</a> {{ __('tools/mobile-friendly-test.x_more_3') }}</p>
                 </div>
             </div>
         </div>

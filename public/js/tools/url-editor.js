@@ -4,6 +4,7 @@
  */
 (function (root) {
     'use strict';
+    var csT = (typeof window !== 'undefined' && window.csT) || function (s, v) { if (v) { for (var k in v) { s = String(s).split('{' + k + '}').join(v[k]); } } return s; };
 
     // Paramètres publicitaires / analytiques qui ne changent pas le contenu.
     var TRACKING = /^(utm_[a-z0-9_]+|gclid|gclsrc|dclid|gbraid|wbraid|fbclid|msclkid|mc_cid|mc_eid|_ga|_gl|yclid|igshid|twclid|ttclid|li_fat_id|ref_src)$/i;
@@ -77,7 +78,7 @@
 
     function run() {
         var text = $('ue-input').value;
-        if (!text.trim()) throw new Error('Collez au moins une URL.');
+        if (!text.trim()) throw new Error(csT('Collez au moins une URL.'));
         last = process(text, options());
         T.stat('ue-stat-in', last.inputLines);
         T.stat('ue-stat-out', last.urls.length);
@@ -86,7 +87,7 @@
         $('ue-output').value = last.urls.join('\n');
         var inv = $('ue-invalid');
         if (last.invalid.length) {
-            inv.textContent = 'Lignes ignorées (pas une URL http/https valide) : ' + last.invalid.slice(0, 20).join(' · ') + (last.invalid.length > 20 ? ' …' : '');
+            inv.textContent = csT('Lignes ignorées (pas une URL http/https valide) : {list}', { list: last.invalid.slice(0, 20).join(' · ') }) + (last.invalid.length > 20 ? ' …' : '');
             inv.classList.remove('hidden');
         } else {
             inv.classList.add('hidden');
@@ -97,11 +98,11 @@
     T.onReady(function () {
         $('ue-input').addEventListener('input', function () {
             var n = $('ue-input').value.split(/\r?\n/).filter(function (l) { return l.trim(); }).length;
-            $('ue-count').textContent = T.fmt(n) + (n > 1 ? ' lignes' : ' ligne');
+            $('ue-count').textContent = T.fmt(n) + (n > 1 ? csT(' lignes') : csT(' ligne'));
         });
         T.register({
             slug: 'url-editor',
-            usageText: 'listes nettoyées',
+            usageText: csT('listes nettoyées'),
             run: run,
             fileHint: function () { return 'urls'; },
             summary: function () { return last ? last.urls.join('\n') : ''; },

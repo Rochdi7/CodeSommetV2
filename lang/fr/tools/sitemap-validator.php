@@ -42,4 +42,12 @@ return [
     'text_130' => 'Validateur de Sitemap',
     'text_131' => 'Validateur de Sitemap',
     'text_132' => 'Valider le Sitemap',
+    'x_breadcrumb_tools' => 'Outils SEO',
+    'x_free_tools' => 'Outils Gratuits',
+    'x_try_free' => 'Essayez gratuitement',
+    'x_cat_seo' => 'seo',
+    'x_rel_xml_sitemap_generator' => 'Générateur de Sitemap XML',
+    'x_rel_robots_validator' => 'Validateur Robots.txt',
+    'x_heading_tree_desc' => 'Arbre visuel H1-H6 avec validation
+SEO',
 ];

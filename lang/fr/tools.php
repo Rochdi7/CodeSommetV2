@@ -96,4 +96,68 @@ return [
     // Vérificateur d'Autorité de Domaine
     'text_domain_authority' => 'Vérificateur d\'Autorité de Domaine',
     'ml_domain_authority' => 'Évaluez l\'autorité et la santé globale d\'un domaine avec un score détaillé',
+    'x_count_tool' => ' outil',
+    'x_breadcrumb_free_tools' => 'Outils
+Gratuits',
+    'x_tools_available' => 'Outils Gratuits
+Disponibles',
+    'x_hero_img_alt' => 'Outils SEO et IA Gratuits',
+    'x_search_placeholder' => 'Rechercher parmi :count outils gratuits...',
+    'x_filter_aria' => 'Filtrer les outils par catégorie',
+    'x_filter_ai_geo' => 'IA &amp; GEO',
+    'x_filter_audit_seo' => 'Audit SEO',
+    'x_filter_crawl' => 'Crawl &amp; Indexation',
+    'x_filter_speed_security' => 'Vitesse &amp; Sécurité',
+    'x_filter_markup' => 'Balisage SEO',
+    'x_tag_content' => 'Contenu',
+    'x_filter_utils' => 'Utilitaires',
+    'x_try_free' => 'Essayer gratuitement',
+    'x_tag_ai' => 'IA',
+    'x_tag_markup' => 'Balisage',
+    'x_tag_speed' => 'Vitesse',
+    'x_tag_security' => 'Sécurité',
+    'x_desc_blog_titles' => '10 titres viraux avec des scores SEO
+et
+CTR estimés',
+    'x_desc_heading' => 'Arbre visuel H1-H6 avec validation
+SEO',
+    'x_desc_image_alt' => 'Analysez les images pour les balises
+alt manquantes ou insuffisantes',
+    'x_desc_sitemap' => 'Validez les sitemaps XML selon les
+meilleures
+pratiques',
+    'x_title_robots' => 'Validateur Robots.txt',
+    'x_desc_speed' => 'Analysez les performances de
+chargement et obtenez
+des recommandations concrètes',
+    'x_title_html_minifier' => 'Minificateur HTML/CSS/JS',
+    'x_desc_site_analysis' => 'Analyse en 14 points couvrant SEO,
+Croissance,
+Performance &amp; Sécurité',
+    'x_desc_faq_schema' => 'Convertissez les FAQ au format
+JSON-LD schema',
+    'x_desc_case' => 'Convertissez du texte entre
+majuscules,
+minuscules, casse de titre et plus',
+    'x_title_json' => 'Formateur/Validateur JSON',
+    'x_desc_json' => 'Formatez, validez et minifiez du
+JSON
+avec coloration syntaxique',
+    'x_desc_logo_colors' => 'Extrayez les couleurs de marque des
+logos avec
+la vision IA',
+    'x_title_css_minifier' => 'Minificateur CSS',
+    'x_desc_cwv' => 'Mesurez LCP, INP, CLS pour le
+classement Google',
+    'x_custom_solution' => 'Besoin d\'une Solution Sur
+Mesure ?',
+    'x_quote_cta' => 'Demander un devis pour votre projet',
+    'x_group_ai' => 'Outils IA & GEO',
+    'x_group_audit' => 'Audit SEO',
+    'x_group_crawl' => 'Crawl, Liens & Indexation',
+    'x_group_speed' => 'Vitesse & Sécurité',
+    'x_group_markup' => 'Balisage & Données structurées',
+    'x_group_content' => 'Contenu & Texte',
+    'x_group_utils' => 'Utilitaires Dev, URL & Design',
+    'x_count_tools' => ' outils',
 ];

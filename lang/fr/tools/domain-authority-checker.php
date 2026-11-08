@@ -48,4 +48,16 @@ return [
     'text_37' => 'Réserver un Appel Découverte',
     'text_38' => '50+ projets réussis • Livraison en 48h • Sans engagement',
     'label_138' => 'Nom de Domaine',
+    'x_outils_seo' => 'Outils SEO',
+    'x_analyse_plus_complete_combinant_seo' => 'Pour une analyse plus complète
+                                combinant SEO technique et on-page, essayez notre',
+    'x_verificateur_sante_domaine' => 'vérificateur de santé de domaine',
+    'x_plus_complet_seo_technique_on' => 'plus complet (SEO technique + on-page).',
+    'x_essayer_gratuitement' => 'Essayer gratuitement',
+    'x_analyseur_liens_internes' => 'Analyseur de Liens Internes',
+    'x_analyse_14_points_couvrant_seo' => 'Analyse en 14 points couvrant SEO,
+                                Croissance,
+                                Performance &amp; Sécurité',
+    'x_outils_gratuits' => 'Outils
+                    Gratuits',
 ];

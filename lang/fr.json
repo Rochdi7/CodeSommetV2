@@ -48,6 +48,17 @@
     "footer.acceptable_use": "Usage acceptable",
 
     "layout.org_description": "Agence digitale spécialisée en développement web sur mesure, design UI/UX, branding, SEO, solutions e-commerce et marketing digital.",
+    "layout.default_title": "CodeSommet - Agence Digitale | Développement Web, Design & SEO",
+    "layout.default_description": "Agence digitale spécialisée en développement web sur mesure, design UI/UX, branding, SEO, solutions e-commerce et marketing digital. Obtenez votre devis gratuit dès aujourd'hui.",
+    "layout.default_keywords": "développement web Maroc, agence web IA, agence de développement Next.js, développement de tableaux de bord, développement SaaS",
+    "layout.default_og_description": "Agence premium de développement web spécialisée dans les sites alimentés par l'IA, les tableaux de bord intelligents et les plateformes SaaS.",
+    "layout.default_og_image_alt": "CodeSommet - Agence Digitale",
+    "sd.home": "Accueil",
+    "sd.industries": "Industries",
+    "sd.tools": "Outils",
+    "sd.locations": "Emplacements",
+    "sd.our_work": "Nos Projets",
+    "sd.knows_about": "Développement web sur mesure|Développement de plateformes SaaS|Sites e-commerce|Design UI/UX|SEO|Développement Next.js et React|Tableaux de bord et applications métier",
 
     "common.free_consultation": "Réserver une Consultation Gratuite",
     "common.get_started": "Commencer",

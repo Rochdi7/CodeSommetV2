@@ -6,12 +6,12 @@
      géré par public/js/app.js. prefers-reduced-motion : liste statique, sans bouton.
      $items : libellés des pastilles (défaut : nos services). --}}
 @php
-    $items = $items ?? ['Sites web', 'Chatbots IA', 'CRM', 'Réservation', 'Paiements', 'Applications web', 'Tableaux de bord', 'SEO'];
+    $items = $items ?? [__('shared.x_mq_sites'), __('shared.x_mq_chatbots'), 'CRM', __('shared.x_mq_booking'), __('shared.x_mq_payments'), __('shared.x_mq_webapps'), __('shared.x_mq_dashboards'), 'SEO'];
     $copies = 3;
 @endphp
 <div class="cta-mq relative w-full py-8" data-cta-marquee>
     <div class="cta-mq__row">
-        <section class="cta-mq__lane" aria-label="Ce que nous construisons">
+        <section class="cta-mq__lane" aria-label="{{ __('shared.x_mq_lane_aria') }}">
             <ul class="cta-mq__track">
                 @for ($copy = 0; $copy < $copies; $copy++)
                     @foreach ($items as $item)
@@ -53,8 +53,8 @@
     </div>
     <div class="cta-mq__controls">
         <button type="button" class="cta-mq__toggle" data-cta-marquee-toggle
-            aria-label="Mettre en pause la liste animée"
-            data-label-pause="Mettre en pause la liste animée" data-label-play="Lire la liste animée">
+            aria-label="{{ __('shared.x_mq_pause') }}"
+            data-label-pause="{{ __('shared.x_mq_pause') }}" data-label-play="{{ __('shared.x_mq_play') }}">
             <svg class="cta-mq__icon-pause" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
                 fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <rect x="14" y="3" width="5" height="18" rx="1"></rect>

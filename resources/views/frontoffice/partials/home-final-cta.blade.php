@@ -9,8 +9,8 @@
             <div class="absolute inset-0 z-[1]" style="background: radial-gradient(70% 70%, transparent 0%, transparent 10%, rgba(10, 10, 10, 0.15) 25%, rgba(10, 10, 10, 0.35) 40%, rgba(10, 10, 10, 0.6) 60%, rgba(10, 10, 10, 0.85) 80%, rgba(10, 10, 10, 0.95) 100%);"></div>
 
             <div class="relative z-10 text-center">
-                <h2 class="mx-auto max-w-4xl px-2 text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold tracking-tight text-white" style="font-family: var(--font-display);">Prêt à Construire Quelque Chose d'Extraordinaire ?</h2>
-                        <p class="cta-elite__sub">Rejoignez les startups, PME et entreprises qui ont choisi CodeSommet</p>
+                <h2 class="mx-auto max-w-4xl px-2 text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold tracking-tight text-white" style="font-family: var(--font-display);">{{ __('shared.x_cta_banner_h2') }}</h2>
+                        <p class="cta-elite__sub">{{ __('shared.x_fcta_sub') }}</p>
 
                 <div class="cta-elite__actions flex flex-col items-center gap-4">
                     {{-- Mobile CTAs --}}
@@ -28,7 +28,7 @@
                                     <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"></path>
                                 </svg>
                             </div>
-                            <span class="relative z-10 text-base md:text-lg font-medium tracking-tight text-black" style="font-family: Inter, sans-serif; font-weight: 500; letter-spacing: -0.04em;">Réserver un Appel Découverte</span>
+                            <span class="relative z-10 text-base md:text-lg font-medium tracking-tight text-black" style="font-family: Inter, sans-serif; font-weight: 500; letter-spacing: -0.04em;">{{ __('shared.x_fcta_book_call') }}</span>
                         </button>
                         <a class="group relative inline-flex items-center gap-3 px-8 py-4 rounded-full overflow-hidden w-full sm:w-auto border-2 border-white/30 bg-transparent hover:bg-white/10 transition-colors" href="{{ route('tool', 'website-analyzer') }}" style="border-radius: 118px;">
                             <div class="relative z-10 flex-shrink-0">
@@ -39,7 +39,7 @@
                                     <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"></path>
                                 </svg>
                             </div>
-                            <span class="relative z-10 text-base md:text-lg font-medium tracking-tight text-white" style="font-family: Inter, sans-serif; font-weight: 500; letter-spacing: -0.04em;">Analyser Mon Site Gratuitement</span>
+                            <span class="relative z-10 text-base md:text-lg font-medium tracking-tight text-white" style="font-family: Inter, sans-serif; font-weight: 500; letter-spacing: -0.04em;">{{ __('shared.x_fcta_analyze_free') }}</span>
                         </a>
                     </div>
 
@@ -58,7 +58,7 @@
                                     <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"></path>
                                 </svg>
                             </div>
-                            <span class="relative z-10 text-base md:text-lg font-medium tracking-tight text-black" style="font-family: Inter, sans-serif; font-weight: 500; letter-spacing: -0.04em;">Réserver un Appel Découverte</span>
+                            <span class="relative z-10 text-base md:text-lg font-medium tracking-tight text-black" style="font-family: Inter, sans-serif; font-weight: 500; letter-spacing: -0.04em;">{{ __('shared.x_fcta_book_call') }}</span>
                         </button>
                         <a class="group relative inline-flex items-center gap-3 px-8 py-4 rounded-full overflow-hidden border-2 border-white/30 bg-transparent hover:bg-white/10 transition-colors" href="{{ route('tool', 'website-analyzer') }}" style="border-radius: 118px;">
                             <div class="relative z-10 flex-shrink-0">
@@ -69,11 +69,11 @@
                                     <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"></path>
                                 </svg>
                             </div>
-                            <span class="relative z-10 text-base md:text-lg font-medium tracking-tight text-white" style="font-family: Inter, sans-serif; font-weight: 500; letter-spacing: -0.04em;">Analysez Votre Site Web</span>
+                            <span class="relative z-10 text-base md:text-lg font-medium tracking-tight text-white" style="font-family: Inter, sans-serif; font-weight: 500; letter-spacing: -0.04em;">{{ __('shared.x_cta_banner_analyze') }}</span>
                         </a>
                     </div>
                 </div>
-                <p class="cta-elite__note">Discutons de la façon dont nous pouvons développer votre présence digitale depuis Marrakech</p>
+                <p class="cta-elite__note">{{ __('shared.x_fcta_note') }}</p>
 
                 {{-- Technology pills marquee --}}
                 <div class="cta-elite__mq">

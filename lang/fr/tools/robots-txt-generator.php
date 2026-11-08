@@ -64,4 +64,13 @@ return [
     'opt_351' => 'Allow',
     'opt_352' => 'Allow',
     'opt_353' => 'Disallow',
+    'x_breadcrumb_tools' => 'Outils SEO',
+    'x_free_tools' => 'Outils Gratuits',
+    'x_try_free' => 'Essayez gratuitement',
+    'x_cat_seo' => 'seo',
+    'x_all_bots' => '* (All Bots)',
+    'x_remove_rule' => 'Supprimer cette règle',
+    'x_rel_robots_validator' => 'Validateur Robots.txt',
+    'x_rel_xml_sitemap_generator' => 'Générateur de Sitemap XML',
+    'x_rel_sitemap_validator' => 'Validateur de Sitemap',
 ];

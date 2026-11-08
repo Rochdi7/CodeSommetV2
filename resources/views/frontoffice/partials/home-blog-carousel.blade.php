@@ -5,6 +5,10 @@
         ->orderByDesc('published_at')
         ->limit(6)
         ->get();
+    // Blog uniquement en français : pas de carrousel d'articles sur la version anglaise.
+    if (app()->getLocale() !== config('localization.default', 'fr')) {
+        $homeBlogPosts = collect();
+    }
     // Server default = desktop (3 per slide). JS re-paginates per viewport:
     // 1 card on mobile, 2 on tablet, 3 on desktop.
     $homeBlogPages = $homeBlogPosts->chunk(3);
@@ -17,9 +21,9 @@
             <div class="text-center mb-8">
                 <h2
                     class="font-heading font-semibold tracking-tight text-[var(--text-3xl)] md:text-[var(--text-4xl)] lg:text-[var(--text-5xl)] mb-4 text-3xl md:text-4xl lg:text-5xl">
-                    Derniers Articles du Blog</h2>
+                    {{ __('shared.x_blog_latest') }}</h2>
                 <p class="font-body leading-relaxed font-normal text-[var(--text-secondary)] max-w-2xl mx-auto">
-                    Nos conseils, analyses et actualités sur le développement web et l'IA</p>
+                    {{ __('shared.x_blog_latest_sub') }}</p>
             </div>
 
             <div class="blog-carousel-container" data-current-slide="0">
@@ -66,7 +70,7 @@
                                                         class="text-xs text-[var(--text-tertiary)]">{{ $post->formatted_date }}</span>
                                                     <span class="text-[var(--text-tertiary)]">&middot;</span>
                                                     <span class="text-xs text-[var(--text-tertiary)]">{{ $post->read_time }}
-                                                        de lecture</span>
+                                                        {{ __('shared.x_read_time_suffix') }}</span>
                                                 </div>
                                                 <div class="text-lg font-semibold text-[var(--text-primary)] mb-2 group-hover:text-[#00AEEF] transition-colors line-clamp-2 hd-3"><a href="{{ route('blog.show', $post->slug) }}" class="stretched-link">
                                                     {{ $post->title }}</a></div>
@@ -85,7 +89,7 @@
                                                     </div>
                                                     <span
                                                         class="inline-flex items-center gap-1 text-xs font-semibold text-[#0071BC] group-hover:gap-2 transition-all">
-                                                        Lire
+                                                        {{ __('shared.x_blog_read') }}
                                                         <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"
                                                             viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                                             stroke-width="2" stroke-linecap="round"
@@ -105,7 +109,7 @@
                 @if ($homeBlogMulti)
                     {{-- Prev / Next: centred on the cards (not the dots), pushed outside the cards on wide screens --}}
                     <button type="button" class="blog-carousel-prev absolute left-0 top-1/2 -translate-y-1/2 -translate-x-1/2 xl:-translate-x-[calc(100%+1rem)] w-12 h-12 bg-white rounded-full shadow-lg border border-[var(--border-light)] flex items-center justify-center transition-all duration-300 hover:scale-110 z-10"
-                        aria-label="Articles précédents">
+                        aria-label="{{ __('shared.x_blog_prev') }}">
                         <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
                             stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
                             class="text-[var(--text-primary)]">
@@ -113,7 +117,7 @@
                         </svg>
                     </button>
                     <button type="button" class="blog-carousel-next absolute right-0 top-1/2 -translate-y-1/2 translate-x-1/2 xl:translate-x-[calc(100%+1rem)] w-12 h-12 bg-white rounded-full shadow-lg border border-[var(--border-light)] flex items-center justify-center transition-all duration-300 hover:scale-110 z-10"
-                        aria-label="Articles suivants">
+                        aria-label="{{ __('shared.x_blog_next') }}">
                         <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
                             stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
                             class="text-[var(--text-primary)]">
@@ -128,7 +132,7 @@
                     <div class="blog-carousel-dots flex justify-center items-center gap-3 mt-8">
                         @foreach ($homeBlogPages as $page => $posts)
                             <button type="button" class="blog-carousel-dot rounded-full transition-all duration-300 {{ $page === 0 ? 'is-active w-3 h-3 bg-[#00AEEF] scale-125' : 'w-2.5 h-2.5 bg-[#0F0F0F]/20 hover:bg-[#0F0F0F]/40' }}"
-                                data-dot="{{ $page }}" aria-label="Aller au groupe d'articles {{ $page + 1 }}"></button>
+                                data-dot="{{ $page }}" aria-label="{{ __('shared.x_blog_goto', ['n' => $page + 1]) }}"></button>
                         @endforeach
                     </div>
                 @endif
@@ -137,7 +141,7 @@
             <div class="text-center mt-10">
                 <a href="{{ route('blog') }}"
                     class="inline-flex items-center gap-2 h-11 px-6 rounded-full border border-[var(--border-light)] text-sm font-semibold text-[var(--text-primary)] hover:bg-gray-50 transition-all duration-200">
-                    Voir tous les articles
+                    {{ __('shared.x_blog_see_all') }}
                     <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
                         stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                         <path d="M5 12h14" />
@@ -181,7 +185,7 @@
                                 var dot = document.createElement('button');
                                 dot.type = 'button';
                                 dot.className = DOT_OFF;
-                                dot.setAttribute('aria-label', "Aller au groupe d'articles " + (idx + 1));
+                                dot.setAttribute('aria-label', @json(__('shared.x_blog_goto')).replace(':n', idx + 1));
                                 dot.addEventListener('click', function() {
                                     showSlide(idx);
                                     startAutoRotate();

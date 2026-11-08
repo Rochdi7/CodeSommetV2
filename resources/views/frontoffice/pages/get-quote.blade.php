@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="{{ app()->getLocale() }}">
 
 <head>
     <meta charset="utf-8" />
@@ -7,30 +7,34 @@
     <meta name="csrf-token" content="{{ csrf_token() }}" />
     <title>{{ __('get-quote.text_0') }}</title>
     <meta name="description"
-        content="Demandez votre devis site web gratuit : décrivez votre projet de création de site au Maroc et recevez une estimation sous 24 h, sans engagement." />
+        content="{{ __('get-quote.x_meta_description') }}" />
     <meta name="keywords"
-        content="développement web Maroc, agence web IA, agence de développement Next.js, développement SaaS" />
-    <meta property="og:title" content="Devis Site Web Gratuit au Maroc | CodeSommet" />
+        content="{{ __('get-quote.x_meta_keywords') }}" />
+    <meta property="og:title" content="{{ __('get-quote.x_og_title') }}" />
     <meta property="og:description"
-        content="Parlez-nous de votre projet et obtenez un devis personnalisé sous 24 heures." />
+        content="{{ __('get-quote.x_og_description') }}" />
     {{-- Page autonome (sans layout) : mêmes balises OG/Twitter que le layout principal --}}
-    <meta property="og:url" content="{{ rtrim(config('app.url'), '/') }}/get-quote" />
+    <meta property="og:url" content="{{ \App\Support\Localizer::canonical() }}" />
     <meta property="og:site_name" content="CodeSommet" />
-    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:locale" content="{{ config('localization.locales.' . app()->getLocale() . '.og', 'fr_FR') }}" />
     <meta property="og:image" content="{{ asset('heros/saas-hero.webp') }}" />
     <meta property="og:image:width" content="1536" />
     <meta property="og:image:height" content="1024" />
-    <meta property="og:image:alt" content="CodeSommet - Agence Digitale" />
+    <meta property="og:image:alt" content="{{ __('get-quote.x_og_image_alt') }}" />
     <meta property="og:type" content="website" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:site" content="@@code_sommet" />
     <meta name="twitter:creator" content="@@code_sommet" />
-    <meta name="twitter:title" content="Obtenir un Devis Gratuit | CodeSommet" />
+    <meta name="twitter:title" content="{{ __('get-quote.x_twitter_title') }}" />
     <meta name="twitter:description"
-        content="Parlez-nous de votre projet et obtenez un devis personnalisé sous 24 heures." />
+        content="{{ __('get-quote.x_og_description') }}" />
     <meta name="twitter:image" content="{{ asset('heros/saas-hero.webp') }}" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="{{ rtrim(config('app.url'), '/') }}/get-quote" />
+    <link rel="canonical" href="{{ \App\Support\Localizer::canonical() }}" />
+    @foreach (\App\Support\Localizer::alternates() as $gqLocale => $gqUrl)
+        <link rel="alternate" hreflang="{{ config("localization.locales.{$gqLocale}.hreflang") }}" href="{{ $gqUrl }}" />
+    @endforeach
+    <link rel="alternate" hreflang="x-default" href="{{ \App\Support\Localizer::alternates()[config('localization.default')] }}" />
     <link rel="icon" type="image/png" href="{{ asset('favicon/favicon-96x96.png') }}" sizes="96x96" />
     <link rel="icon" type="image/x-icon" href="{{ asset('favicon/favicon.ico') }}" />
     <link rel="stylesheet" href="{{ asset_v('css/main.css') }}" />
@@ -62,7 +66,7 @@
                 </a>
                 <a href="{{ route('home') }}"
                     class="text-sm text-[var(--text-secondary)] hover:text-[var(--text-primary)] transition-colors flex items-center gap-1.5">
-                    Retour au site
+                    {{ __('get-quote.x_back_to_site') }}
                     <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24"
                         fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                         stroke-linejoin="round">
@@ -170,7 +174,7 @@
                     <form id="quoteForm" onsubmit="return false;">
                         {{-- Honeypot: hidden from users, bots fill it. --}}
                         <div style="position:absolute;left:-9999px" aria-hidden="true">
-                            <label>Ne pas remplir<input type="text" id="website" name="website" tabindex="-1"
+                            <label>{{ __('get-quote.x_honeypot') }}<input type="text" id="website" name="website" tabindex="-1"
                                     autocomplete="off" value="" /></label>
                         </div>
                         <div class="overflow-hidden min-h-[280px]" id="stepsContainer">
@@ -184,7 +188,7 @@
                                         <span class="text-[#00AEEF]">*</span></label>
                                     <input type="text" id="fullName"
                                         class="w-full px-3.5 py-2 text-sm border border-gray-200 bg-white focus:outline-none focus:ring-1 focus:ring-[#00AEEF]/30 focus:border-[#00AEEF] transition-all duration-150 placeholder:text-gray-350"
-                                        style="border-radius:8px" placeholder="Jean Dupont" name="fullName"
+                                        style="border-radius:8px" placeholder="{{ __('get-quote.x_name_placeholder') }}" name="fullName"
                                         value="" />
                                     <p class="mt-1 text-xs text-red-500 hidden" id="error-fullName"></p>
                                 </div>
@@ -240,7 +244,7 @@
                                         </svg>
                                         <input type="url" id="referenceWebsite1" name="referenceWebsite1"
                                             class="w-full px-3.5 py-2 text-sm border border-gray-200 bg-white focus:outline-none focus:ring-1 focus:ring-[#00AEEF]/30 focus:border-[#00AEEF] transition-all duration-150 placeholder:text-gray-350 pl-10"
-                                            style="border-radius:8px" placeholder="https://exemple.com"
+                                            style="border-radius:8px" placeholder="{{ __('get-quote.x_ref1_placeholder') }}"
                                             value="" />
                                     </div>
                                     <p class="mt-1 text-xs text-[var(--text-secondary)]">{{ __('get-quote.text_8') }}
@@ -261,7 +265,7 @@
                                         </svg>
                                         <input type="url" id="referenceWebsite2" name="referenceWebsite2"
                                             class="w-full px-3.5 py-2 text-sm border border-gray-200 bg-white focus:outline-none focus:ring-1 focus:ring-[#00AEEF]/30 focus:border-[#00AEEF] transition-all duration-150 placeholder:text-gray-350 pl-10"
-                                            style="border-radius:8px" placeholder="https://autre-exemple.com"
+                                            style="border-radius:8px" placeholder="{{ __('get-quote.x_ref2_placeholder') }}"
                                             value="" />
                                     </div>
                                     <p class="mt-1 text-xs text-red-500 hidden" id="error-referenceWebsite2"></p>
@@ -313,7 +317,7 @@
                                             class="block text-xs font-medium text-[var(--text-primary)] mb-1.5">{{ __('get-quote.label_150') }}</label>
                                         <input type="url" id="currentWebsite" name="currentWebsite"
                                             class="w-full px-3.5 py-2 text-sm border border-gray-200 bg-white focus:outline-none focus:ring-1 focus:ring-[#00AEEF]/30 focus:border-[#00AEEF] transition-all duration-150 placeholder:text-gray-350"
-                                            style="border-radius:8px" placeholder="https://votresite.com"
+                                            style="border-radius:8px" placeholder="{{ __('get-quote.x_current_site_placeholder') }}"
                                             value="" />
                                         <p class="mt-1 text-xs text-red-500 hidden" id="error-currentWebsite"></p>
                                     </div>
@@ -343,21 +347,21 @@
                                     <div class="grid grid-cols-2 sm:grid-cols-3 gap-2" id="featuresGrid">
                                         @php
                                             $features = [
-                                                'Chatbot IA',
-                                                'Blog/CMS',
-                                                'E-commerce',
-                                                'Formulaires de contact',
-                                                'SEO',
-                                                'Analytique',
-                                                'Multilingue',
-                                                'Intégration de paiement',
-                                                'Authentification',
-                                                'Tableau de bord admin',
-                                                'API personnalisée',
-                                                'Système de réservation',
+                                                'Chatbot IA' => __('get-quote.x_feat_ai_chatbot'),
+                                                'Blog/CMS' => 'Blog/CMS',
+                                                'E-commerce' => 'E-commerce',
+                                                'Formulaires de contact' => __('get-quote.x_feat_contact_forms'),
+                                                'SEO' => 'SEO',
+                                                'Analytique' => __('get-quote.x_feat_analytics'),
+                                                'Multilingue' => __('get-quote.x_feat_multilingual'),
+                                                'Intégration de paiement' => __('get-quote.x_feat_payment'),
+                                                'Authentification' => __('get-quote.x_feat_auth'),
+                                                'Tableau de bord admin' => __('get-quote.x_feat_admin'),
+                                                'API personnalisée' => __('get-quote.x_feat_api'),
+                                                'Système de réservation' => __('get-quote.x_feat_booking'),
                                             ];
                                         @endphp
-                                        @foreach ($features as $feature)
+                                        @foreach ($features as $feature => $featureLabel)
                                             <button type="button" onclick="toggleFeature(this)"
                                                 data-feature="{{ $feature }}"
                                                 class="feature-btn flex items-center gap-1.5 px-2.5 py-1.5 border text-xs font-medium transition-all duration-150 border-gray-200 bg-white text-gray-600 hover:border-gray-300"
@@ -371,7 +375,7 @@
                                                         <path d="M20 6 9 17l-5-5"></path>
                                                     </svg>
                                                 </div>
-                                                <span class="truncate">{{ $feature }}</span>
+                                                <span class="truncate">{{ $featureLabel }}</span>
                                             </button>
                                         @endforeach
                                     </div>
@@ -405,8 +409,7 @@
                                     </div>
                                     <div>
                                         <label for="startTimeline"
-                                            class="block text-xs font-medium text-[var(--text-primary)] mb-1.5">Quand
-                                            souhaitez-vous commencer ?</label>
+                                            class="block text-xs font-medium text-[var(--text-primary)] mb-1.5">{{ __('get-quote.x_when_start') }}</label>
                                         <select id="startTimeline" name="startTimeline"
                                             class="w-full px-3.5 py-2 text-sm border border-gray-200 bg-white focus:outline-none focus:ring-1 focus:ring-[#00AEEF]/30 focus:border-[#00AEEF] transition-all duration-150"
                                             style="border-radius:8px">
@@ -452,7 +455,7 @@
                             <div id="nextBtnContainer">
                                 <button type="button" id="nextBtn" onclick="goSuivant()"
                                     class="inline-flex items-center gap-1.5 px-5 py-2 rounded-full text-white text-sm font-medium transition-all duration-200"
-                                    style="background-color:#00AEEF;box-shadow:0 3px 12px rgba(0, 174, 239, 0.25)">Suivant<svg
+                                    style="background-color:#00AEEF;box-shadow:0 3px 12px rgba(0, 174, 239, 0.25)">{{ __('get-quote.x_next') }}<svg
                                         xmlns="http://www.w3.org/2000/svg" width="24" height="24"
                                         viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                                         stroke-linecap="round" stroke-linejoin="round"
@@ -601,13 +604,13 @@
 
         function checkEmail(email) {
             if (!/^[^\s@]+@[^\s@.]+(\.[^\s@.]+)+$/.test(email)) {
-                return 'Veuillez entrer une adresse e-mail valide (ex. nom@domaine.com)';
+                return @json(__('get-quote.x_err_email_invalid'));
             }
 
             var domain = email.split('@').pop().toLowerCase();
 
             if (DISPOSABLE_DOMAINS.indexOf(domain) !== -1) {
-                return 'Les adresses e-mail jetables ne sont pas acceptées. Merci d’utiliser une adresse permanente.';
+                return @json(__('get-quote.x_err_email_disposable'));
             }
 
             return null;
@@ -624,15 +627,15 @@
                 var companyName = document.getElementById('companyName').value.trim();
 
                 if (!fullName) {
-                    showError('fullName', 'Le nom complet est requis');
+                    showError('fullName', @json(__('get-quote.x_err_name_required')));
                     valid = false;
                 } else if (fullName.length < 2) {
-                    showError('fullName', 'Le nom doit contenir au moins 2 caract\u00e8res');
+                    showError('fullName', @json(__('get-quote.x_err_name_min')));
                     valid = false;
                 }
 
                 if (!email) {
-                    showError('email', 'L\u2019adresse e-mail est requise');
+                    showError('email', @json(__('get-quote.x_err_email_required')));
                     valid = false;
                 } else {
                     var emailProblem = checkEmail(email);
@@ -643,18 +646,18 @@
                 }
 
                 if (!phone) {
-                    showError('phone', 'Le num\u00e9ro de t\u00e9l\u00e9phone est requis');
+                    showError('phone', @json(__('get-quote.x_err_phone_required')));
                     valid = false;
                 } else if (phone.length < 10) {
-                    showError('phone', 'Veuillez entrer un num\u00e9ro de t\u00e9l\u00e9phone valide');
+                    showError('phone', @json(__('get-quote.x_err_phone_invalid')));
                     valid = false;
                 }
 
                 if (!companyName) {
-                    showError('companyName', 'Le nom de l\u2019entreprise est requis');
+                    showError('companyName', @json(__('get-quote.x_err_company_required')));
                     valid = false;
                 } else if (companyName.length < 2) {
-                    showError('companyName', 'Le nom de l\u2019entreprise doit contenir au moins 2 caract\u00e8res');
+                    showError('companyName', @json(__('get-quote.x_err_company_min')));
                     valid = false;
                 }
             }
@@ -665,19 +668,19 @@
                 var currentSite = document.getElementById('currentWebsite').value.trim();
 
                 if (!ref1) {
-                    showError('referenceWebsite1', 'Au moins un site web de r\u00e9f\u00e9rence est requis');
+                    showError('referenceWebsite1', @json(__('get-quote.x_err_ref_required')));
                     valid = false;
                 } else if (!isValidURL(ref1)) {
-                    showError('referenceWebsite1', 'Veuillez entrer une URL valide (ex. https://exemple.com)');
+                    showError('referenceWebsite1', @json(__('get-quote.x_err_url_example')));
                     valid = false;
                 }
 
                 if (ref2 && !isValidURL(ref2)) {
-                    showError('referenceWebsite2', 'Veuillez entrer une URL valide (ex. https://exemple.com)');
+                    showError('referenceWebsite2', @json(__('get-quote.x_err_url_example')));
                     valid = false;
                 }
                 if (currentSite && !isValidURL(currentSite)) {
-                    showError('currentWebsite', 'Veuillez entrer une URL valide');
+                    showError('currentWebsite', @json(__('get-quote.x_err_url')));
                     valid = false;
                 }
             }
@@ -723,7 +726,7 @@
             // Back button
             if (currentStep > 1) {
                 backContainer.innerHTML =
-                    '<button type="button" onclick="goBack()" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full border border-gray-200 text-[var(--text-secondary)] text-sm font-medium hover:bg-gray-50 transition-colors"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5"><path d="m12 19-7-7 7-7"></path><path d="M19 12H5"></path></svg>Retour</button>';
+                    '<button type="button" onclick="goBack()" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full border border-gray-200 text-[var(--text-secondary)] text-sm font-medium hover:bg-gray-50 transition-colors"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5"><path d="m12 19-7-7 7-7"></path><path d="M19 12H5"></path></svg>' + @json(__('get-quote.x_back')) + '</button>';
             } else {
                 backContainer.innerHTML = '';
             }
@@ -731,7 +734,7 @@
             // Suivant / Envoyer button
             if (currentStep < 3) {
                 nextContainer.innerHTML =
-                    '<button type="button" id="nextBtn" onclick="goSuivant()" class="inline-flex items-center gap-1.5 px-5 py-2 rounded-full text-white text-sm font-medium transition-all duration-200" style="background-color:#00AEEF;box-shadow:0 3px 12px rgba(0, 174, 239, 0.25)">Suivant<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right w-3.5 h-3.5" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></button>';
+                    '<button type="button" id="nextBtn" onclick="goSuivant()" class="inline-flex items-center gap-1.5 px-5 py-2 rounded-full text-white text-sm font-medium transition-all duration-200" style="background-color:#00AEEF;box-shadow:0 3px 12px rgba(0, 174, 239, 0.25)">' + @json(__('get-quote.x_next')) + '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right w-3.5 h-3.5" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></button>';
             } else {
                 nextContainer.innerHTML =
                     '<button type="button" id="submitBtn" onclick="submitForm()" class="inline-flex items-center gap-1.5 px-5 py-2 rounded-full text-white text-sm font-medium transition-all duration-200" style="background-color:#00AEEF;box-shadow:0 3px 12px rgba(0, 174, 239, 0.25)">{{ __('get-quote.text_154') }}<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"></path><path d="m21.854 2.147-10.94 10.939"></path></svg></button>';
@@ -827,7 +830,7 @@
             submitBtn.style.opacity = '0.7';
             submitBtn.style.cursor = 'not-allowed';
             submitBtn.innerHTML =
-                '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5 animate-spin"><path d="M21 12a9 9 0 1 1-6.219-8.56"></path></svg>Envoi en cours...';
+                '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5 animate-spin"><path d="M21 12a9 9 0 1 1-6.219-8.56"></path></svg>' + @json(__('get-quote.x_sending'));
 
             var data = {
                 fullName: document.getElementById('fullName').value,
@@ -878,19 +881,19 @@
                             var msg;
                             if (res.status === 419) {
                                 msg =
-                                    'Votre session a expir\u00e9. Veuillez recharger la page puis r\u00e9essayer.';
+                                    @json(__('get-quote.x_err_session'));
                             } else if (res.status === 429) {
                                 msg =
-                                    'Trop de demandes envoy\u00e9es. Veuillez patienter quelques minutes.';
+                                    @json(__('get-quote.x_err_throttle'));
                             } else if (res.status === 422 && json && json.errors) {
                                 showFieldErrors(json.errors);
                                 msg = json.message ||
-                                    'Veuillez corriger les champs indiqu\u00e9s.';
+                                    @json(__('get-quote.x_err_fix_fields'));
                             } else if (json && json.error) {
                                 msg = json.error;
                             } else {
-                                msg = '\u00c9chec de l\u2019envoi (erreur ' + res.status +
-                                    '). Veuillez r\u00e9essayer ou nous \u00e9crire \u00e0 codesommet@gmail.com.';
+                                msg = @json(__('get-quote.x_err_send_status')) + res.status +
+                                    @json(__('get-quote.x_err_send_status_end'));
                             }
                             throw new Error(msg);
                         }
@@ -898,12 +901,12 @@
                         // A 2xx that is not the expected JSON payload is NOT a success.
                         if (!json || json.success !== true) {
                             throw new Error(
-                                'R\u00e9ponse inattendue du serveur. Votre demande n\u2019a peut-\u00eatre pas \u00e9t\u00e9 enregistr\u00e9e \u2014 veuillez nous \u00e9crire \u00e0 codesommet@gmail.com.'
+                                @json(__('get-quote.x_err_unexpected'))
                             );
                         }
 
                         // Show success
-                        toastr.success('Nous vous recontacterons sous 24 heures.', 'Demande envoy\u00e9e !');
+                        toastr.success(@json(__('get-quote.x_toast_success')), @json(__('get-quote.x_toast_success_title')));
                         document.getElementById('quoteForm').classList.add('hidden');
                         document.getElementById('successMessage').classList.remove('hidden');
                     });
@@ -916,14 +919,14 @@
 
                     // TypeError from fetch() means the request never reached the server.
                     var msg = (err instanceof TypeError) ?
-                        'Connexion au serveur impossible. V\u00e9rifiez votre connexion internet et r\u00e9essayez.' :
-                        (err.message || '\u00c9chec de l\u2019envoi. Veuillez r\u00e9essayer.');
-                    toastr.error(msg, 'Erreur');
+                        @json(__('get-quote.x_err_network')) :
+                        (err.message || @json(__('get-quote.x_err_send')));
+                    toastr.error(msg, @json(__('get-quote.x_toast_error')));
                     submitBtn.disabled = false;
                     submitBtn.style.opacity = '1';
                     submitBtn.style.cursor = 'pointer';
                     submitBtn.innerHTML =
-                        'Envoyer la demande<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"></path><path d="m21.854 2.147-10.94 10.939"></path></svg>';
+                        @json(__('get-quote.x_submit_retry')) + '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"></path><path d="m21.854 2.147-10.94 10.939"></path></svg>';
                 });
         }
 

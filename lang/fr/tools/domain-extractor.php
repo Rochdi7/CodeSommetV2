@@ -42,4 +42,10 @@ return [
     ],
     'card_title' => 'Extracteur de Domaines',
     'card_desc' => 'Domaines uniques d\'une liste d\'URL ou de backlinks, avec le nombre d\'URL par domaine',
+    'x_0_ligne' => '0 ligne',
+    'x_lignes_analysees' => 'Lignes analysées',
+    'x_domaines_uniques' => 'Domaines uniques',
+    'x_url_valides' => 'URL valides',
+    'x_lignes_non_valides' => 'Lignes non valides',
+    'x_url_par_domaine' => 'URL par domaine',
 ];

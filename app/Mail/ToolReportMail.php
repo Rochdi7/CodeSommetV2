@@ -24,7 +24,7 @@ class ToolReportMail extends Mailable
         $host = parse_url((string) ($r['url'] ?? ''), PHP_URL_HOST) ?: ($r['url'] ?? '');
 
         return new Envelope(
-            subject: 'Votre rapport ' . ($r['tool'] ?? 'CodeSommet') . ($host ? ' — ' . $host : ''),
+            subject: __('Votre rapport :tool', ['tool' => $r['tool'] ?? 'CodeSommet']) . ($host ? ' — ' . $host : ''),
             replyTo: [config('mail.from.address')],
         );
     }

@@ -85,4 +85,15 @@ return [
     'text_466' => 'Automatisation',
     'ml_866' => 'intégrations',
     'attr_1366' => 'Accueil & Boutique',
+    'x_tech_stack' => 'Stack
+                        Technologique',
+    'x_impact' => 'Impact Mesurable',
+    'x_next_project' => 'Projet suivant',
+    'x_duration' => '3 jours',
+    'x_monthly_traffic' => 'Trafic Mensuel',
+    'x_solution_pre' => 'Ce type de plateforme e-commerce et backoffice sur mesure s\'appuie sur',
+    'x_solution_link' => 'notre service de développement e-commerce',
+    'x_monthly_visitors' => 'Visiteurs Mensuels',
+    'x_metric_products' => '500+ références',
+    'x_quote_link' => 'demander un devis pour un projet similaire',
 ];

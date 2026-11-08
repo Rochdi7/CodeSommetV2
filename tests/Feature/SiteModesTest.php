@@ -202,7 +202,7 @@ class SiteModesTest extends TestCase
     public function test_existing_pages_offer_the_site_mode_without_a_new_page(): void
     {
         foreach (['broken-link-checker' => 'site-broken-links', 'duplicate-content-checker' => 'site-duplicate-pages', 'xml-sitemap-generator' => 'site-sitemap'] as $page => $runSlug) {
-            $this->get("/tools/{$page}")->assertOk()
+            $this->get(lurl("/tools/{$page}"))->assertOk()
                 ->assertSee('data-site-scan="' . $runSlug . '"', false)
                 ->assertSee('id="site-scan-url"', false)
                 ->assertSee('js/tools/run-api.js', false)

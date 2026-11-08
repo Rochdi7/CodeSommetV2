@@ -42,4 +42,8 @@ return [
     ],
     'card_title' => 'Bot Viewer',
     'card_desc' => 'Votre page vue par Googlebot, Bingbot, GPTBot… comparée au navigateur : cloaking et blocages',
+    'x_googlebot_ordinateur' => 'Googlebot ordinateur',
+    'x_comparaison' => 'Comparaison',
+    'x_texte_recu_par_chaque_robot' => 'Texte reçu par chaque robot',
+    'x_robot' => 'Robot',
 ];

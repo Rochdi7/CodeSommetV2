@@ -13,7 +13,11 @@ class SeoMetadataTest extends TestCase
 {
     use RefreshDatabase;
 
-    /** Échantillon représentatif de chaque groupe de pages. */
+    /**
+     * Échantillon représentatif de chaque groupe de pages (chemins internes ;
+     * les requêtes passent par lurl() → URL publique FR, ex. /about → /a-propos,
+     * les anciens chemins redirigeant en 301).
+     */
     private const SAMPLE_PAGES = [
         '/',
         '/about',
@@ -40,14 +44,14 @@ class SeoMetadataTest extends TestCase
     public function test_all_public_page_groups_return_200(): void
     {
         foreach (self::SAMPLE_PAGES as $url) {
-            $this->get($url)->assertOk();
+            $this->get(lurl($url))->assertOk();
         }
     }
 
     public function test_indexable_pages_have_title_description_canonical_and_single_h1(): void
     {
         foreach (self::SAMPLE_PAGES as $url) {
-            $html = $this->get($url)->getContent();
+            $html = $this->get(lurl($url))->getContent();
 
             $this->assertMatchesRegularExpression('/<title[^>]*>[^<]{5,}<\/title>/', $html, "$url : titre manquant");
             $this->assertMatchesRegularExpression('/<meta name="description"\s+content="[^"]{20,}"/s', $html, "$url : meta description manquante");
@@ -67,7 +71,7 @@ class SeoMetadataTest extends TestCase
         $titles = [];
         $descriptions = [];
         foreach (self::SAMPLE_PAGES as $url) {
-            $html = $this->get($url)->getContent();
+            $html = $this->get(lurl($url))->getContent();
             preg_match('/<title[^>]*>(.*?)<\/title>/s', $html, $t);
             preg_match('/<meta name="description"\s+content="([^"]*)"/s', $html, $d);
             $titles[$url] = trim($t[1] ?? '');
@@ -81,7 +85,7 @@ class SeoMetadataTest extends TestCase
     public function test_json_ld_blocks_are_valid_json(): void
     {
         foreach (['/', '/services/saas-platform-development', '/tools/word-counter', '/web-development-company/paris'] as $url) {
-            $html = $this->get($url)->getContent();
+            $html = $this->get(lurl($url))->getContent();
             preg_match_all('/<script[^>]*application\/ld\+json[^>]*>(.*?)<\/script>/is', $html, $blocks);
             $this->assertNotEmpty($blocks[1], "$url : aucun JSON-LD");
             foreach ($blocks[1] as $block) {
@@ -92,14 +96,14 @@ class SeoMetadataTest extends TestCase
 
     public function test_service_page_has_service_and_breadcrumb_schema(): void
     {
-        $html = $this->get('/services/saas-platform-development')->getContent();
+        $html = $this->get(lurl('/services/saas-platform-development'))->getContent();
         $this->assertStringContainsString('"@type":"Service"', $html);
         $this->assertStringContainsString('"@type":"BreadcrumbList"', $html);
     }
 
     public function test_tool_page_has_webapplication_schema(): void
     {
-        $html = $this->get('/tools/word-counter')->getContent();
+        $html = $this->get(lurl('/tools/word-counter'))->getContent();
         $this->assertStringContainsString('"@type":"WebApplication"', $html);
     }
 
@@ -134,7 +138,8 @@ class SeoMetadataTest extends TestCase
         // Toutes les pages de l'échantillon indexable figurent dans le sitemap.
         $base = rtrim(config('app.url'), '/');
         foreach (self::SAMPLE_PAGES as $url) {
-            $expected = $url === '/' ? $base : $base.$url;
+            $public = lurl($url);
+            $expected = $public === '/' ? $base : $base.$public;
             $this->assertStringContainsString("<loc>{$expected}</loc>", $xml, "Sitemap : $url absent");
         }
     }
@@ -196,20 +201,20 @@ class SeoMetadataTest extends TestCase
         $this->assertIsArray($slugs);
 
         foreach ($slugs as $slug) {
-            $this->get("/our-work/{$slug}")
+            $this->get(lurl("/our-work/{$slug}"))
                 ->assertOk()
                 ->assertSee('noindex, follow', false);
         }
 
         $xml = $this->get('/sitemap.xml')->assertOk()->getContent();
         foreach ($slugs as $slug) {
-            $this->assertStringNotContainsString("/our-work/{$slug}<", $xml, "Sitemap contient la page noindexée {$slug}");
+            $this->assertStringNotContainsString(lurl("/our-work/{$slug}").'<', $xml, "Sitemap contient la page noindexée {$slug}");
         }
     }
 
     public function test_get_quote_has_organization_schema(): void
     {
-        $html = $this->get('/get-quote')->getContent();
+        $html = $this->get(lurl('/get-quote'))->getContent();
         $this->assertStringContainsString('"@type":"Organization"', $html);
         $this->assertStringContainsString('"@type":"WebSite"', $html);
     }
@@ -218,7 +223,7 @@ class SeoMetadataTest extends TestCase
     public function test_titles_and_descriptions_fit_serp_lengths(): void
     {
         foreach (array_merge(self::SAMPLE_PAGES, ['/tools/ngram-extractor', '/tools/ai-crawler-access-checker', '/our-work/dental-pro']) as $url) {
-            $html = $this->get($url)->getContent();
+            $html = $this->get(lurl($url))->getContent();
             preg_match('/<title[^>]*>(.*?)<\/title>/s', $html, $t);
             preg_match('/<meta name="description"\s+content="([^"]*)"/s', $html, $d);
             $title = html_entity_decode(trim($t[1] ?? ''), ENT_QUOTES | ENT_HTML5, 'UTF-8');
@@ -231,16 +236,16 @@ class SeoMetadataTest extends TestCase
 
     public function test_case_study_has_product_schema_and_content_pages_have_article_schema(): void
     {
-        $this->assertStringContainsString('"@type":"Product"', $this->get('/our-work/dental-pro')->getContent());
-        $this->assertStringContainsString('"@type":"Article"', $this->get('/tools/canonical-checker')->getContent());
-        $this->assertStringContainsString('"@type":"Article"', $this->get('/legal/acceptable-use')->getContent());
+        $this->assertStringContainsString('"@type":"Product"', $this->get(lurl('/our-work/dental-pro'))->getContent());
+        $this->assertStringContainsString('"@type":"Article"', $this->get(lurl('/tools/canonical-checker'))->getContent());
+        $this->assertStringContainsString('"@type":"Article"', $this->get(lurl('/legal/acceptable-use'))->getContent());
     }
 
     /** cal.com/code-sommet répond 404 (le compte est sur cal.eu) ; wa.me redirige (302). */
     public function test_no_links_to_dead_or_redirecting_contact_urls(): void
     {
         foreach (['/services/saas-platform-development', '/web-development-company/casablanca', '/tools/word-counter', '/'] as $url) {
-            $html = $this->get($url)->getContent();
+            $html = $this->get(lurl($url))->getContent();
             $this->assertStringNotContainsString('https://cal.com/code-sommet', $html, "$url : lien Cal.com 404");
             $this->assertStringNotContainsString('https://wa.me/', $html, "$url : lien wa.me (redirection)");
         }

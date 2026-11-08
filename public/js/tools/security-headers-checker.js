@@ -3,6 +3,7 @@
  */
 (function () {
     'use strict';
+    var csT = window.csT || function (s, v) { if (v) { for (var k in v) { s = String(s).split('{' + k + '}').join(v[k]); } } return s; };
 
     var T = window.ToolsV2;
     var $ = T.$;
@@ -29,8 +30,8 @@
 
         var rows = Object.keys(data.headers).sort().map(function (k) { return { name: k, value: data.headers[k] }; });
         $('sh-headers').innerHTML = T.table([
-            { key: 'name', label: 'En-tête', cls: 'tv-mono tv-nowrap' },
-            { key: 'value', label: 'Valeur', cls: 'tv-break tv-mono text-xs' }
+            { key: 'name', label: csT('En-tête'), cls: 'tv-mono tv-nowrap' },
+            { key: 'value', label: csT('Valeur'), cls: 'tv-break tv-mono text-xs' }
         ], rows);
         return data;
     }
@@ -38,12 +39,12 @@
     T.onReady(function () {
         T.register({
             slug: 'security-headers-checker',
-            usageText: 'sites analysés',
+            usageText: csT('sites analysés'),
             run: run,
             target: function () { return $('sh-url').value.trim(); },
             fileHint: function () { return $('sh-url').value.trim(); },
             summary: function () {
-                return ['En-têtes de sécurité — ' + last.url, 'Note ' + last.grade + ' (' + last.score + '/100)', '']
+                return [csT('En-têtes de sécurité — {url}', { url: last.url }), csT('Note {grade} ({score}/100)', { grade: last.grade, score: last.score }), '']
                     .concat(last.checks.map(function (c) { return '- [' + c.status + '] ' + c.title + (c.code ? '\n    ' + c.code : ''); })).join('\n');
             },
             rows: function () { return last.checks.map(function (c) { return { check: c.id, status: c.status, title: c.title, detail: c.detail, fix: c.fix, header: c.code }; }); }

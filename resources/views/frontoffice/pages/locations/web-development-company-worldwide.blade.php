@@ -25,7 +25,7 @@
                 <div class="space-y-6 lg:space-y-8 text-center">
                     {{-- Breadcrumb --}}
                     <nav class="flex items-center justify-center gap-2 text-xs text-gray-400" aria-label="Breadcrumb">
-                        <a class="hover:text-gray-600 transition-colors" aria-label="Accueil" href="{{ route('home') }}">
+                        <a class="hover:text-gray-600 transition-colors" aria-label="{{ __('locations/web-development-company-worldwide.x_home') }}" href="{{ route('home') }}">
                             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-house w-3 h-3" aria-hidden="true">
                                 <path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"></path>
                                 <path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
@@ -33,7 +33,7 @@
                         <span class="sr-only">CodeSommet</span>
                         </a>
                         <span>/</span>
-                        <a class="hover:text-gray-600 transition-colors" href="{{ route('locations') }}">Emplacements</a>
+                        <a class="hover:text-gray-600 transition-colors" href="{{ route('locations') }}">{{ __('locations/web-development-company-worldwide.x_locations') }}</a>
                         <span>/</span>
                         <span class="text-gray-600">International</span>
                     </nav>
@@ -59,7 +59,7 @@
                     {{-- Heading --}}
                     <div class="space-y-6">
                         <h1 class="leading-[1.15] tracking-tight uppercase text-[28px] sm:text-[40px] lg:text-[56px] font-extrabold max-w-5xl mx-auto" style="font-family:var(--font-display)">
-                            {{ __('locations/web-development-company-worldwide.h1_seo') }} <span class="jsx-5c81c8c63985dc3f inline-block relative text-black"><span style="min-height:1.2em" class="jsx-5c81c8c63985dc3f relative inline-flex items-center justify-center px-3 py-3"><span style="border-color:var(--color-primary-orange);z-index:1" class="jsx-5c81c8c63985dc3f absolute inset-0 border-2 pointer-events-none animate-[scaleIn_0.3s_ease-out]"><span style="background-color:var(--color-primary-orange)" class="jsx-5c81c8c63985dc3f absolute w-3 h-3 -top-[6px] -left-[6px]"></span><span style="background-color:var(--color-primary-orange)" class="jsx-5c81c8c63985dc3f absolute w-3 h-3 -top-[6px] -right-[6px]"></span><span style="background-color:var(--color-primary-orange)" class="jsx-5c81c8c63985dc3f absolute w-3 h-3 -bottom-[6px] -left-[6px]"></span><span style="background-color:var(--color-primary-orange)" class="jsx-5c81c8c63985dc3f absolute w-3 h-3 -bottom-[6px] -right-[6px]"></span></span>PARTOUT</span></span> {{ __('locations/web-development-company-worldwide.ml_849') }}</h1>
+                            {{ __('locations/web-development-company-worldwide.h1_seo') }} <span class="jsx-5c81c8c63985dc3f inline-block relative text-black"><span style="min-height:1.2em" class="jsx-5c81c8c63985dc3f relative inline-flex items-center justify-center px-3 py-3"><span style="border-color:var(--color-primary-orange);z-index:1" class="jsx-5c81c8c63985dc3f absolute inset-0 border-2 pointer-events-none animate-[scaleIn_0.3s_ease-out]"><span style="background-color:var(--color-primary-orange)" class="jsx-5c81c8c63985dc3f absolute w-3 h-3 -top-[6px] -left-[6px]"></span><span style="background-color:var(--color-primary-orange)" class="jsx-5c81c8c63985dc3f absolute w-3 h-3 -top-[6px] -right-[6px]"></span><span style="background-color:var(--color-primary-orange)" class="jsx-5c81c8c63985dc3f absolute w-3 h-3 -bottom-[6px] -left-[6px]"></span><span style="background-color:var(--color-primary-orange)" class="jsx-5c81c8c63985dc3f absolute w-3 h-3 -bottom-[6px] -right-[6px]"></span></span>{{ __('locations/web-development-company-worldwide.x_hero_everywhere') }}</span></span> {{ __('locations/web-development-company-worldwide.ml_849') }}</h1>
                         <p class="text-base sm:text-lg lg:text-xl text-[#0F0F0F]/70 max-w-3xl mx-auto leading-relaxed">{{ __('locations/web-development-company-worldwide.ml_850') }}</p>
                     </div>
 
@@ -67,7 +67,7 @@
                     <div class="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4">
                         <a href="{{ route('get-quote') }}" class="inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-3 sm:py-3.5 rounded-full bg-[#0F0F0F] text-white font-medium text-sm sm:text-base hover:bg-[#0F0F0F]/90 transition-all duration-200 w-full sm:w-auto">{{ __('locations/web-development-company-worldwide.sw_2157') }}</a>
                         <a href="{{ route('our-work') }}" class="inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-3 sm:py-3.5 rounded-full bg-white text-[#0F0F0F] font-medium text-sm sm:text-base border border-[#E0E0E0] hover:bg-[#F5F5F5] transition-all duration-200 w-full sm:w-auto">
-                            Voir Nos Projets
+                            {{ __('locations/web-development-company-worldwide.x_view_projects') }}
                             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-external-link w-4 h-4" aria-hidden="true">
                                 <path d="M15 3h6v6"></path>
                                 <path d="M10 14 21 3"></path>
@@ -76,28 +76,28 @@
                         </a>
                     </div>
                     <p class="text-xs sm:text-sm text-[#0F0F0F]/50">
-                        <a href="{{ route('tool', 'website-analyzer') }}" class="underline decoration-[#00AEEF]/40 underline-offset-4 hover:text-[#00AEEF] transition-colors">testez gratuitement votre site avec notre analyseur</a>
+                        <a href="{{ route('tool', 'website-analyzer') }}" class="underline decoration-[#00AEEF]/40 underline-offset-4 hover:text-[#00AEEF] transition-colors">{{ __('locations/web-development-company-worldwide.x_test_site_free') }}</a>
                     </p>
 
                     {{-- Stats --}}
                     <div class="flex flex-wrap items-center justify-center gap-6 sm:gap-10 pt-4 text-center">
                         <div>
-                            <div class="text-2xl sm:text-3xl font-bold text-[#0F0F0F] " style="font-family:var(--font-heading)">Sur mesure</div>
+                            <div class="text-2xl sm:text-3xl font-bold text-[#0F0F0F] " style="font-family:var(--font-heading)">{{ __('locations/web-development-company-worldwide.x_custom_price') }}</div>
                             <div class="text-xs sm:text-sm text-[#0F0F0F]/50 mt-1">{{ __('locations/web-development-company-worldwide.text_2') }}</div>
                         </div>
                         <div class="w-px h-10 bg-[#E0E0E0]"></div>
                         <div>
                             <div class="text-2xl sm:text-3xl font-bold text-[#0F0F0F] " style="font-family:var(--font-heading)">International</div>
-                            <div class="text-xs sm:text-sm text-[#0F0F0F]/50 mt-1">Pays Desservis</div>
+                            <div class="text-xs sm:text-sm text-[#0F0F0F]/50 mt-1">{{ __('locations/web-development-company-worldwide.x_countries_served') }}</div>
                         </div>
                         <div class="w-px h-10 bg-[#E0E0E0]"></div>
                         <div>
-                            <div class="text-2xl sm:text-3xl font-bold text-[#0F0F0F] " style="font-family:var(--font-heading)">Rapide</div>
+                            <div class="text-2xl sm:text-3xl font-bold text-[#0F0F0F] " style="font-family:var(--font-heading)">{{ __('locations/web-development-company-worldwide.x_fast') }}</div>
                             <div class="text-xs sm:text-sm text-[#0F0F0F]/50 mt-1">{{ __('locations/web-development-company-worldwide.text_448') }}</div>
                         </div>
                         <div class="w-px h-10 bg-[#E0E0E0]"></div>
                         <div>
-                            <div class="text-2xl sm:text-3xl font-bold text-[#0F0F0F] " style="font-family:var(--font-heading)">À distance</div>
+                            <div class="text-2xl sm:text-3xl font-bold text-[#0F0F0F] " style="font-family:var(--font-heading)">{{ __('locations/web-development-company-worldwide.x_remote') }}</div>
                             <div class="text-xs sm:text-sm text-[#0F0F0F]/50 mt-1">{{ __('locations/web-development-company-worldwide.text_3') }}</div>
                         </div>
                     </div>
@@ -218,7 +218,7 @@
                 {{-- Step 4 --}}
                 <div class="relative text-center">
                     <div class="w-16 h-16 rounded-full bg-[#0F0F0F] text-white flex items-center justify-center mx-auto mb-6 text-xl font-bold" style="font-family:var(--font-heading)">4</div>
-                    <h3 class="text-lg font-semibold text-[var(--text-primary)] mb-2">Lancement & Support</h3>
+                    <h3 class="text-lg font-semibold text-[var(--text-primary)] mb-2">{{ __('locations/web-development-company-worldwide.x_launch_support') }}</h3>
                     <p class="text-sm text-[#0F0F0F]/60 leading-relaxed">{{ __('locations/web-development-company-worldwide.text_26') }}</p>
                 </div>
             </div>
@@ -300,7 +300,7 @@
                             autoplay loop muted playsinline
                             preload="none" class="w-full h-full object-cover"></video>
                         <div class="absolute top-4 right-4 px-3 py-1.5 bg-white/20 backdrop-blur-md rounded-full border border-white/30">
-                            <span class="text-xs font-bold text-white tracking-wide uppercase">Beauté</span>
+                            <span class="text-xs font-bold text-white tracking-wide uppercase">{{ __('locations/web-development-company-worldwide.x_beauty') }}</span>
                         </div>
                     </div>
                     <div class="p-6">
@@ -328,7 +328,7 @@
             </div>
             <div class="text-center mt-12">
                 <a href="{{ route('our-work') }}" class="inline-flex items-center gap-2 px-8 py-3.5 rounded-full bg-[#0F0F0F] text-white font-medium text-sm hover:bg-[#0F0F0F]/90 transition-all duration-200">
-                    Voir Tous les Projets
+                    {{ __('locations/web-development-company-worldwide.x_view_all_projects') }}
                     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4">
                         <path d="M5 12h14"></path>
                         <path d="m12 5 7 7-7 7"></path>
@@ -383,7 +383,7 @@
     <section class="w-full py-24 md:py-32 bg-[#F5F5F5]">
         <div class="w-full mx-auto px-[var(--container-padding)] max-w-[var(--container-max)]">
             <div class="text-center mb-12">
-                <h2 class="text-3xl md:text-4xl font-semibold text-[var(--text-primary)] mb-3" style="font-family:var(--font-heading)">Explorer davantage</h2>
+                <h2 class="text-3xl md:text-4xl font-semibold text-[var(--text-primary)] mb-3" style="font-family:var(--font-heading)">{{ __('locations/web-development-company-worldwide.x_explore_more') }}</h2>
             </div>
             <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-4xl mx-auto">
                 <div class="group bg-white rounded-xl p-6 border border-[#E8E8E8] hover:border-[#00AEEF]/30 hover:shadow-md transition-all duration-300 card-link relative">
@@ -415,7 +415,7 @@
             <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
                 <a href="{{ route('get-quote') }}" class="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-white text-[#0F0F0F] font-semibold text-base hover:bg-white/90 transition-all duration-200">{{ __('locations/web-development-company-worldwide.sw_2158') }}</a>
                 <a href="{{ route('contact') }}" class="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-transparent text-white font-semibold text-base border border-white/20 hover:bg-white/10 transition-all duration-200">
-                    Contactez-Nous
+                    {{ __('locations/web-development-company-worldwide.x_contact_us') }}
                 </a>
             </div>
         </div>

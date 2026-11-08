@@ -273,4 +273,144 @@ return [
     'seo_fix_699d3be8' => 'Le Défi : les organismes de formation font face à des défis web uniques',
     'seo_fix_9e66bd29' => 'Adopté par les organismes de formation',
     'seo_fix_70013097' => 'Fonctionnalités essentielles pour les organismes de formation',
+    'x_accueil' => 'Accueil',
+    'x_e_learning_platform' => 'E-Learning
+Platform',
+    'x_accepte_actuellement' => 'Accepte Actuellement les',
+    'x_projets' => 'Projets',
+    'x_e_learning_platform_2' => '📚 E-Learning
+Platform,',
+    'x_voir_portfolio_e_learning' => 'Voir le Portfolio
+E-Learning',
+    'x_clients' => 'Clients',
+    'x_accompagnes' => 'accompagnés',
+    'x_pourquoi_nous_choisir' => 'Pourquoi Nous Choisir',
+    'x_pourquoi_choisir_codesommet_dans' => 'Pourquoi Choisir CodeSommet dans le secteur',
+    'x_expertise_locale_rencontre_standards' => 'L\'expertise locale rencontre les standards
+internationaux. Voici ce qui fait de nous le partenaire idéal en développement web dans le secteur',
+    'x_apprentissage_mobile_first' => 'Apprentissage
+Mobile-First',
+    'x_calendrier_lancement_2_5' => 'Calendrier de Lancement
+en 2-5 Jours',
+    'x_plateformes_lms_livrees_mesure' => 'Plateformes LMS livrées sur mesure',
+    'x_taux_completion_hausse' => 'Taux de complétion en hausse',
+    'x_etablissements_entreprises_accompagn' => 'Établissements et entreprises accompagnés',
+    'x_pas_branding_marque_blanche' => 'Pas de Branding en Marque Blanche',
+    'x_cela_vous_semble_familier' => 'Cela vous semble familier ? Nous avons résolu ces problèmes
+exacts pour de nombreuses',
+    'x_entreprises' => 'entreprises.',
+    'x_tout_ce_dont_entreprise' => 'Tout ce dont votre entreprise e-learning
+platform a besoin sur une seule plateforme',
+    'x_interface_intuitive_creation_cours' => 'Interface intuitive de création de cours
+par glisser-déposer pour les instructeurs',
+    'x_organisation_modules_par_glisser' => 'Organisation des modules par
+glisser-déposer avec leçons et sections imbriquées',
+    'x_support_multimedia_riche_video' => 'Support multimédia riche : vidéo,
+audio, PDF, présentations, packages SCORM',
+    'x_transcodage_video_automatise_streami' => 'Transcodage vidéo automatisé et
+streaming adaptatif pour tous les appareils',
+    'x_plus_populaire' => 'LE PLUS POPULAIRE',
+    'x_assistant_apprentissage_alimente_par' => 'Assistant d\'Apprentissage Alimenté par
+l\'IA',
+    'x_chatbot_intelligent_24_7' => 'Chatbot intelligent 24/7 pour le support
+étudiant et des recommandations personnalisées',
+    'x_reponses_instantanees_questions_cont' => 'Réponses instantanées aux
+questions sur le contenu des cours grâce à la technologie RAG',
+    'x_recommandations_parcours_apprentissa' => 'Recommandations de parcours
+d\'apprentissage personnalisées basées sur la progression et les
+objectifs',
+    'x_resolution_automatisee_doutes_consei' => 'Résolution automatisée des doutes
+et conseils d\'étude adaptés à chaque étudiant',
+    'x_support_multilingue_accessibilite_ap' => 'Support multilingue pour
+l\'accessibilité des apprenants du monde entier',
+    'x_assistant_apprentissage_alimente_par_2' => 'Assistant d\'Apprentissage Alimenté par l\'IA',
+    'x_barres_progression_visuelles' => 'Barres de progression
+visuelles',
+    'x_pipeline_inscription_etudiants_captu' => 'Pipeline d\'inscription des
+étudiants, de la capture de leads à la complétion du cours',
+    'x_campagnes_email_automatisees_integra' => 'Campagnes email automatisées pour
+l\'intégration, la réactivation et la montée en gamme',
+    'x_analytique_instructeurs_crm' => 'Analytique des Instructeurs et CRM',
+    'x_projets_reels_resultats_reels' => 'Projets réels, résultats réels. Découvrez
+comment nous avons aidé les entreprises en',
+    'x_education' => 'Éducation',
+    'x_centre_langues_allemand_avec' => 'Centre de langues allemand avec inscription en ligne',
+    'x_maroc_allemagne' => 'Maroc → Allemagne',
+    'x_plateforme_saas_gestion_associations' => 'Plateforme SaaS de gestion d\'associations',
+    'x_maroc' => 'Maroc',
+    'x_etape_1' => 'Étape 1',
+    'x_design_architecture_plateforme' => 'Design et Architecture de Plateforme',
+    'x_analyse_lms_concurrentielle' => 'Analyse LMS concurrentielle',
+    'x_conception_structure_cours' => 'Conception de la structure des
+cours',
+    'x_etape_2' => 'Étape 2',
+    'x_catalogue_cours_inscriptions' => 'Catalogue de cours et
+inscriptions',
+    'x_etape_3' => 'Étape 3',
+    'x_configuration_automatisation_email' => 'Configuration de l\'automatisation
+email',
+    'x_etape_4' => 'Étape 4',
+    'x_tests_cross_device' => 'Tests cross-device',
+    'x_configuration_analytique' => 'Configuration analytique',
+    'x_projet_site_web' => 'projet de site web ?',
+    'x_design_responsive_mobile_first' => 'Design responsive mobile-first',
+    'x_connectez_vous_whatsapp' => 'Connectez-vous
+sur WhatsApp',
+    'x_obtenir_devis_gratuit' => 'Obtenir
+Votre Devis Gratuit',
+    'x_ecrivez_nous_whatsapp' => 'Écrivez-nous sur WhatsApp',
+    'x_audit_seo' => 'Audit SEO',
+    'x_analyser_site_web_100' => 'Analyser Votre Site Web - 100%
+Gratuit',
+    'x_vs_autres' => 'vs
+Autres',
+    'x_autres' => 'Autres',
+    'x_agences' => 'Agences',
+    'x_agences_internationales' => 'Agences Internationales',
+    'x_specialisation_plateformes_apprentis' => 'Spécialisation plateformes
+d\'apprentissage',
+    'x_badges_points_classements' => 'Badges, points, classements',
+    'x_barre_progression_basique' => 'Barre de
+progression basique',
+    'x_rapports_basiques' => 'Rapports
+basiques',
+    'x_2_5_jours' => '2-5 jours',
+    'x_6_8_semaines' => '6-8
+semaines',
+    'x_12_16_semaines' => '12-16
+semaines',
+    'x_aucun_plateforme_qui_vous' => 'Aucun (plateforme qui vous appartient)',
+    'x_comparaison_indicative_avec_offres' => '* Comparaison indicative avec les offres généralement constatées en',
+    'x_entreprises_2' => 'Entreprises',
+    'x_ce_que_clients_disent' => 'Ce que Nos Clients Disent de Nous',
+    'x_ne_nous_croyez_pas' => 'Ne nous croyez pas sur parole. Écoutez les
+entreprises en',
+    'x_suivant_testimonials' => 'Suivant testimonials',
+    'x_aller_groupe_temoignages_1' => 'Aller au groupe de témoignages 1',
+    'x_aller_groupe_temoignages_2' => 'Aller au groupe de témoignages 2',
+    'x_londres' => 'Londres',
+    'x_royaume_uni' => 'Royaume-Uni',
+    'x_vous_cherchez_e_learning' => 'Vous cherchez e-learning
+platform',
+    'x_plateformes_cours_ligne' => 'Plateformes de Cours en Ligne',
+    'x_conseil_immigration' => 'Conseil en Immigration',
+    'x_sites_web_professionnels_consultants' => 'Sites web
+professionnels pour les consultants en visa et immigration avec suivi de dossiers et
+gestion de documents.',
+    'x_universites_enseignement_superieur' => 'Universités & Enseignement Supérieur',
+    'x_sites_universitaires_avec_portails' => 'Sites universitaires avec portails d\'admission, catalogues de programmes et espaces étudiants.',
+    'x_audit_gratuit_site_web' => 'Audit Gratuit de Site Web',
+    'x_contactez_nous' => 'Contactez-nous',
+    'x_contactez_nous_exigences_projet' => 'Contactez-nous pour les
+exigences de votre projet',
+    'x_explorez_tous_services_offres' => 'Explorez tous nos services et
+offres',
+    'x_rejoignez_entreprises_visionnaires_q' => 'Rejoignez les entreprises
+visionnaires qui ont choisi l\'excellence',
+    'x_analyser_mon_site_gratuitement' => 'Analyser Mon Site Gratuitement',
+    'x_analyser_site_web' => 'Analyser
+Votre Site Web',
+    'x_contactez' => 'Contactez
+notre',
+    'x_team' => 'team',
 ];

@@ -285,4 +285,118 @@ return [
     'faq_q8' => 'Pouvons-nous gérer plusieurs campus depuis un seul système ?',
     'seo_fix_a9722e23' => 'Vous avez des questions ? Nous avons les réponses. Voici les questions les plus courantes des universités et écoles supérieures.',
     'seo_fix_8781a6db' => 'Des résultats réels obtenus avec des universités et écoles supérieures',
+    'x_accueil' => 'Accueil',
+    'x_accepte_actuellement_les' => 'Accepte Actuellement les',
+    'x_projets' => 'Projets',
+    'x_universites_amp_enseignement_superieur' => 'Universités
+&amp; Enseignement Supérieur',
+    'x_universites_amp_enseignement_superieur_l2' => 'Universités &amp;
+Enseignement Supérieur',
+    'x_universites_amp_enseignement_superieur_l3' => 'Universités &amp;
+Enseignement
+Supérieur',
+    'x_universites_amp_enseignement_superieur_l4' => 'Universités
+&amp; Enseignement
+Supérieur',
+    'x_universites_amp_enseignement_superieur_l5' => 'Universités &amp; Enseignement
+Supérieur',
+    'x_voir_le_portfolio_universitaire' => 'Voir le Portfolio
+Universitaire',
+    'x_pourquoi_choisir_codesommet_dans_le' => 'Pourquoi Choisir CodeSommet dans le secteur',
+    'x_une_expertise_locale_alliee_a' => 'Une expertise locale alliée à des standards
+internationaux. Voici ce qui fait de nous le partenaire idéal en développement web dans le secteur',
+    'x_calendrier_de_lancement_en_2' => 'Calendrier de Lancement
+en 2-5 Jours',
+    'x_entreprises' => 'Entreprises',
+    'x_projets_livres_sur_mesure' => 'Projets livrés sur mesure',
+    'x_prospects_generes_pour_nos_clients' => 'Prospects générés pour nos clients',
+    'x_clients_accompagnes' => 'Clients accompagnés',
+    'x_cela_vous_semble_familier_nous' => 'Cela vous semble familier ? Nous avons résolu ces problèmes
+exacts pour de nombreuses',
+    'x_entreprises_2' => 'entreprises.',
+    'x_pour' => 'pour',
+    'x_sites_web' => 'Sites Web',
+    'x_suivi_du_statut_de_candidature' => 'Suivi du statut de
+candidature',
+    'x_catalogue_de_cours_amp_inscription' => 'Catalogue de Cours &amp; Inscription',
+    'x_inscription_aux_cours_en_ligne' => 'Inscription aux cours en
+ligne',
+    'x_portail_enseignants_amp_personnel' => 'Portail Enseignants &amp; Personnel',
+    'x_projets_reels_resultats_reels_decouvrez' => 'Projets réels, résultats réels. Découvrez
+comment nous avons aidé les entreprises en',
+    'x_education' => 'Éducation',
+    'x_centre_de_langues_allemand_avec' => 'Centre de langues allemand avec inscription en ligne',
+    'x_maroc_allemagne' => 'Maroc → Allemagne',
+    'x_plateforme_saas_de_gestion_d' => 'Plateforme SaaS de gestion d\'associations',
+    'x_maroc' => 'Maroc',
+    'x_entretiens_avec_les_parties_prenantes' => 'Entretiens avec les parties
+prenantes (admissions, IT, enseignants)',
+    'x_analyse_de_sites_web_universitaires' => 'Analyse de sites web
+universitaires concurrents',
+    'x_maquettes_responsive_mobile' => 'Maquettes responsive
+mobile',
+    'x_tests_amp_lancement' => 'Tests &amp; Lancement',
+    'x_tests_qa_amp_correction_de' => 'Tests QA &amp; correction de
+bugs',
+    'x_sessions_de_formation_du_personnel' => 'Sessions de formation du
+personnel',
+    'x_universites_amp_enseignement_superieur_2' => 'universités &amp;
+enseignement supérieur',
+    'x_universites_amp_enseignement_superieur_2_l2' => 'universités
+&amp; enseignement supérieur',
+    'x_design_responsive_mobile_first' => 'Design responsive mobile-first',
+    'x_connectez_sur_whatsapp' => 'Connectez
+sur WhatsApp',
+    'x_obtenir_votre_devis_gratuit' => 'Obtenir
+Votre Devis Gratuit',
+    'x_audit_seo' => 'Audit SEO',
+    'x_analyser_votre_site_web_100' => 'Analyser Votre Site Web - 100 %
+Gratuit',
+    'x_agences' => 'Agences',
+    'x_agences_internationales' => 'Agences Internationales',
+    'x_sites_web_universitaires_sur_mesure' => 'Sites web universitaires
+sur mesure',
+    'x_formulaires_basiques' => 'Formulaires
+basiques',
+    'x_pages_statiques' => 'Pages
+statiques',
+    'x_basique' => 'Basique',
+    'x_multilingue_multi_devises' => 'Multilingue + multi-devises',
+    'x_anglais_uniquement' => 'Anglais
+uniquement',
+    'x_selon_la_portee_du_projet' => 'Selon la portée du projet',
+    'x_8_12_semaines' => '8-12
+semaines',
+    'x_12_16_semaines' => '12-16
+semaines',
+    'x_comparaison_indicative_avec_les_offres' => '* Comparaison indicative avec les offres généralement constatées en',
+    'x_ne_nous_croyez_pas_sur' => 'Ne nous croyez pas sur parole. Écoutez les
+entreprises en',
+    'x_suivant_testimonials' => 'Suivant testimonials',
+    'x_pdg_chez_glamworlds' => 'PDG chez GlamWorlds',
+    'x_proprietaire_de_dental_pro' => 'Propriétaire de Dental Pro',
+    'x_aller_au_groupe_de_temoignages' => 'Aller au groupe de témoignages 1',
+    'x_aller_au_groupe_de_temoignages_2' => 'Aller au groupe de témoignages 2',
+    'x_questions_frequemment_posees_sur_le' => 'Questions Fréquemment Posées sur le Développement Web en',
+    'x_contactez_notre' => 'Contactez
+notre',
+    'x_londres' => 'Londres',
+    'x_royaume_uni' => 'Royaume-Uni',
+    'x_vous_cherchez' => 'Vous cherchez',
+    'x_plateformes_de_cours_en_ligne' => 'Plateformes de Cours en Ligne',
+    'x_education_edtech' => 'Éducation & EdTech',
+    'x_sites_web_d_ecoles_et' => 'Sites web d\'écoles et d\'établissements avec portails de candidature, gestion des admissions et espaces étudiants.',
+    'x_plateforme_e_learning' => 'Plateforme E-Learning',
+    'x_lms_sur_mesure_pour_ecoles' => 'LMS sur mesure pour écoles, centres de formation et entreprises : cours, suivi des apprenants et certifications.',
+    'x_audit_gratuit_de_site_web' => 'Audit Gratuit de Site Web',
+    'x_contactez_nous' => 'Contactez-nous',
+    'x_contactez_nous_pour_les_exigences' => 'Contactez-nous pour les
+exigences de votre projet',
+    'x_explorez_tous_nos_services_et' => 'Explorez tous nos services et
+offres',
+    'x_rejoignez_les_entreprises_visionnaires_q' => 'Rejoignez les entreprises
+visionnaires qui ont choisi l\'excellence',
+    'x_analyser_mon_site_gratuitement' => 'Analyser Mon Site Gratuitement',
+    'x_analyser_votre_site_web' => 'Analyser
+Votre Site Web',
 ];

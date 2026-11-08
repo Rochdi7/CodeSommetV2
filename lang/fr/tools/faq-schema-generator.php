@@ -72,4 +72,11 @@ R : Le délai dépend de la portée du projet : un site vitrine est généraleme
 Q : Proposez-vous la maintenance après la mise en ligne ?
 R : Oui, nous proposons des forfaits de maintenance mensuels incluant les mises à jour de sécurité, les sauvegardes régulières et le support technique.',
     'ml_543' => 'fermante. Pour WordPress, utilisez des plugins comme \'Insert Headers and Footers\' ou \'Schema Pro\'. Pour Shopify, modifiez votre fichier theme.liquid. Après l\'implémentation, validez avec l\'outil de test des résultats enrichis de Google.',
+    'x_outils_seo' => 'Outils SEO',
+    'x_effacer' => 'Effacer',
+    'x_copiez_code_html_genere_collez' => 'Copiez le code HTML généré et collez-le dans la section',
+    'x_essayer_gratuitement' => 'Essayer gratuitement',
+    'x_compteur_mots_caracteres' => 'Compteur de Mots &amp; Caractères',
+    'x_convertisseur_html_vers_texte_brut' => 'Convertisseur HTML vers Texte Brut',
+    'x_outils_gratuits' => 'Outils Gratuits',
 ];

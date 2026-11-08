@@ -77,8 +77,7 @@
                                     </svg></div>
                                 <div class="text-left">
                                     <div class="font-semibold text-[var(--text-primary)]">{{ __('contact.text_4') }}</div>
-                                    <div class="text-sm text-[var(--text-secondary)]">Expertise locale, standards
-                                        internationaux</div>
+                                    <div class="text-sm text-[var(--text-secondary)]">{{ __('contact.x_local_expertise') }}</div>
                                 </div>
                             </div>
                             <div class="flex items-center gap-3 justify-center lg:justify-start">
@@ -160,7 +159,7 @@
                     <div class="hidden lg:flex relative h-[400px] items-center justify-center"
                         style="transform:scale(0.95)">
                         <div class="absolute inset-0 bg-gradient-to-br from-[#00AEEF]/5 to-transparent rounded-3xl"></div>
-                        <img src="{{ asset('images/new-flyers/contact-web-development-agency.webp') }}" alt="Contactez CodeSommet"
+                        <img src="{{ asset('images/new-flyers/contact-web-development-agency.webp') }}" alt="{{ __('contact.x_img_alt') }}"
                             class="relative w-full max-w-md object-contain drop-shadow-2xl" loading="eager" />
                     </div>
                 </div>
@@ -227,9 +226,9 @@
                                 <path d="M12 6v6l4 2"></path>
                                 <circle cx="12" cy="12" r="10"></circle>
                             </svg></div>
-                        <h2 class="text-base font-semibold text-[var(--text-primary)] mb-2">Heures d'Ouverture</h2>
-                        <p class="text-xs text-[var(--text-secondary)] mb-2">Lun-Ven : 9h - 18h (GMT+1)</p>
-                        <p class="text-xs text-[var(--text-secondary)]">Sam : 10h - 14h (GMT+1)</p>
+                        <h2 class="text-base font-semibold text-[var(--text-primary)] mb-2">{{ __('contact.x_opening_hours') }}</h2>
+                        <p class="text-xs text-[var(--text-secondary)] mb-2">{{ __('contact.x_hours_weekdays') }}</p>
+                        <p class="text-xs text-[var(--text-secondary)]">{{ __('contact.x_hours_saturday') }}</p>
                     </div>
                 </div>
             </div>
@@ -346,25 +345,24 @@
                             <p class="text-sm sm:text-base text-[var(--text-secondary)]">{{ __('contact.text_23') }}</p>
                         </div>
                         <div class="mb-6 sm:mb-8 rounded-xl border border-[#00AEEF]/20 bg-[#00AEEF]/5 p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
-                            <p class="text-sm text-[var(--text-secondary)]">Vous avez
-                                besoin d'un devis chiffré précis plutôt que d'échanger d'abord ? <a href="{{ route('get-quote') }}"
-                                    class="text-[#00AEEF] font-medium hover:text-[#0071BC] transition-colors">demandez votre devis structuré</a>.
-                                Ou <a href="{{ route('our-work') }}"
-                                    class="text-[#00AEEF] font-medium hover:text-[#0071BC] transition-colors">voir des exemples de projets livrés</a>
-                                avant de nous écrire.
+                            <p class="text-sm text-[var(--text-secondary)]">{{ __('contact.x_need_quote') }} <a href="{{ route('get-quote') }}"
+                                    class="text-[#00AEEF] font-medium hover:text-[#0071BC] transition-colors">{{ __('contact.x_request_quote') }}</a>.
+                                {{ __('contact.x_or') }} <a href="{{ route('our-work') }}"
+                                    class="text-[#00AEEF] font-medium hover:text-[#0071BC] transition-colors">{{ __('contact.x_see_examples') }}</a>
+                                {{ __('contact.x_before_writing') }}
                             </p>
                         </div>
                         <form class="space-y-4 sm:space-y-6" method="POST" action="{{ route('contact.store') }}">
                             @csrf
                             {{-- Honeypot: hidden from users, bots fill it. --}}
                             <div style="position:absolute;left:-9999px" aria-hidden="true">
-                                <label>Ne pas remplir<input type="text" name="website" tabindex="-1" autocomplete="off" value="" /></label>
+                                <label>{{ __('contact.x_honeypot') }}<input type="text" name="website" tabindex="-1" autocomplete="off" value="" /></label>
                             </div>
                             <div><label for="name"
                                     class="block text-sm font-medium text-[var(--text-primary)] mb-2">{{ __('contact.label_162') }}
                                     <span class="text-[#00AEEF]">*</span></label><input type="text" id="name"
                                     class="w-full px-4 py-3 border border-gray-200 focus:outline-none focus:ring-2 focus:ring-[#00AEEF]/40 focus:border-[#00AEEF] transition-colors"
-                                    style="border-radius:10px" placeholder="Jean Dupont" name="name"
+                                    style="border-radius:10px" placeholder="{{ __('contact.x_name_placeholder') }}" name="name"
                                     value="{{ old('name') }}" /></div>
                             <div class="grid sm:grid-cols-2 gap-4 sm:gap-6">
                                 <div><label for="email"
@@ -631,14 +629,14 @@
         @if (session('contact_success'))
             <script>
                 document.addEventListener('DOMContentLoaded', function() {
-                    toastr.success(@json(session('contact_success')), 'Message envoyé !');
+                    toastr.success(@json(session('contact_success')), @json(__('contact.x_toast_sent')));
                 });
             </script>
         @endif
         @if (session('contact_error'))
             <script>
                 document.addEventListener('DOMContentLoaded', function() {
-                    toastr.error(@json(session('contact_error')), 'Erreur');
+                    toastr.error(@json(session('contact_error')), @json(__('contact.x_toast_error')));
                 });
             </script>
         @endif
@@ -646,7 +644,7 @@
             <script>
                 document.addEventListener('DOMContentLoaded', function() {
                     @foreach ($errors->all() as $error)
-                        toastr.error(@json($error), 'Erreur');
+                        toastr.error(@json($error), @json(__('contact.x_toast_error')));
                     @endforeach
                 });
             </script>

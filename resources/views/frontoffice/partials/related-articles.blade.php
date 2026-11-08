@@ -7,7 +7,8 @@
 --}}
 @php
     $relatedArticles = collect();
-    if (!empty($serviceSlug)) {
+    // Blog uniquement en français : aucun article proposé sur la version anglaise.
+    if (!empty($serviceSlug) && app()->getLocale() === config('localization.default', 'fr')) {
         $relatedArticles = \App\Models\BlogPost::published()
             ->with('category')
             ->where('content', 'like', '%/services/' . $serviceSlug . '%')
@@ -24,8 +25,8 @@
             <div class="max-w-7xl mx-auto px-4 md:px-6">
                 <div class="text-center mb-8 md:mb-10">
                     <h2 id="related-articles-heading" class="text-2xl md:text-3xl lg:text-4xl font-semibold text-[#0F0F0F] mb-3 px-4"
-                        style="font-family:var(--font-heading)">Articles liés</h2>
-                    <p class="text-base md:text-lg text-[#0F0F0F]/70 max-w-2xl mx-auto px-4">Guides et conseils de notre blog pour approfondir ce type de projet.</p>
+                        style="font-family:var(--font-heading)">{{ __('shared.x_related_title') }}</h2>
+                    <p class="text-base md:text-lg text-[#0F0F0F]/70 max-w-2xl mx-auto px-4">{{ __('shared.x_related_sub') }}</p>
                 </div>
                 <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
                     @foreach ($relatedArticles as $article)
@@ -46,7 +47,7 @@
                                     <div class="flex items-center gap-3 mb-3">
                                         <span class="text-xs text-[var(--text-tertiary)]">{{ $article->formatted_date }}</span>
                                         <span class="text-[var(--text-tertiary)]">&middot;</span>
-                                        <span class="text-xs text-[var(--text-tertiary)]">{{ $article->read_time }} de lecture</span>
+                                        <span class="text-xs text-[var(--text-tertiary)]">{{ $article->read_time }} {{ __('shared.x_read_time_suffix') }}</span>
                                     </div>
                                     <div class="text-lg font-semibold text-[var(--text-primary)] mb-2 group-hover:text-[#00AEEF] transition-colors line-clamp-2 hd-3"><a href="{{ route('blog.show', $article->slug) }}" class="stretched-link">{{ $article->title }}</a></div>
                                     <p class="text-sm text-[var(--text-secondary)] leading-relaxed line-clamp-2">{{ $article->excerpt }}</p>
@@ -58,7 +59,7 @@
                 </div>
                 <div class="text-center mt-8 md:mt-10"><a
                         class="inline-flex items-center gap-2 text-[#00AEEF] font-semibold hover:underline"
-                        href="{{ route('blog') }}">Voir tous les articles<svg
+                        href="{{ route('blog') }}">{{ __('shared.x_blog_see_all') }}<svg
                             xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
                             fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                             stroke-linejoin="round" class="lucide lucide-arrow-right w-4 h-4" aria-hidden="true">

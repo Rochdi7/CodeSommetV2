@@ -10,13 +10,14 @@
 (function () {
     'use strict';
 
+    var csT = window.csT || function (s, v) { if (v) { for (var k in v) { s = String(s).split('{' + k + '}').join(v[k]); } } return s; };
     function esc(s) {
         return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
             return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
         });
     }
 
-    function fmt(n) { return Number(n || 0).toLocaleString('fr-FR'); }
+    function fmt(n) { return Number(n || 0).toLocaleString(window.CS_LOCALE === 'en' ? 'en-US' : 'fr-FR'); }
 
     function pill(tone, label) {
         var cls = { ok: 'bg-green-50 text-green-700', warn: 'bg-orange-50 text-orange-700', bad: 'bg-red-50 text-red-700', muted: 'bg-gray-100 text-gray-700' }[tone];
@@ -46,12 +47,12 @@
 
     function coverage(d) {
         return d.truncated
-            ? d.pagesCrawled + ' page(s) explorée(s) (' + (d.stopReason === 'time_budget' ? 'budget de temps atteint' : 'limite de pages atteinte') + ') : les résultats portent sur cet échantillon, pas sur tout le site.'
-            : 'Exploration complète : ' + d.pagesCrawled + ' page(s) atteignable(s) par liens depuis la page de départ.';
+            ? csT('{n} page(s) explorée(s) ({reason}) : les résultats portent sur cet échantillon, pas sur tout le site.', { n: d.pagesCrawled, reason: (d.stopReason === 'time_budget' ? csT('budget de temps atteint') : csT('limite de pages atteinte')) })
+            : csT('Exploration complète : {n} page(s) atteignable(s) par liens depuis la page de départ.', { n: d.pagesCrawled });
     }
 
     function csvButton() {
-        return '<button type="button" data-site-scan-csv class="h-10 px-5 rounded-full border-2 border-[#00AEEF] text-[#00AEEF] text-sm font-medium hover:bg-[#00AEEF] hover:text-white transition-all duration-200">Exporter en CSV</button>';
+        return '<button type="button" data-site-scan-csv class="h-10 px-5 rounded-full border-2 border-[#00AEEF] text-[#00AEEF] text-sm font-medium hover:bg-[#00AEEF] hover:text-white transition-all duration-200">' + csT('Exporter en CSV') + '</button>';
     }
 
     function download(name, rows) {
@@ -68,62 +69,62 @@
     }
 
     var KIND = {
-        broken: ['bad', 'Lien cassé'],
-        server_error: ['bad', 'Erreur serveur'],
-        unreachable: ['bad', 'Injoignable'],
-        redirect: ['warn', 'Redirection'],
-        restricted: ['muted', 'Accès refusé aux robots (à vérifier)'],
-        unverifiable: ['muted', 'Non vérifiable (HEAD refusé)'],
-        refused: ['muted', 'Adresse non publique (non testée)']
+        broken: ['bad', csT('Lien cassé')],
+        server_error: ['bad', csT('Erreur serveur')],
+        unreachable: ['bad', csT('Injoignable')],
+        redirect: ['warn', csT('Redirection')],
+        restricted: ['muted', csT('Accès refusé aux robots (à vérifier)')],
+        unverifiable: ['muted', csT('Non vérifiable (HEAD refusé)')],
+        refused: ['muted', csT('Adresse non publique (non testée)')]
     };
 
     var RENDER = {
         'site-broken-links': function (d) {
             var c = d.counts;
-            var html = cards([[fmt(d.pagesCrawled), 'Pages explorées'], [fmt(d.linksFound), 'Liens trouvés'], [fmt(d.checked), 'Liens vérifiés'],
-                [fmt(c.broken + c.server_error + c.unreachable), 'Liens en erreur']]);
-            html += note(coverage(d) + (d.notChecked ? ' ' + d.notChecked + ' lien(s) au-delà de la limite de ' + d.limits.maxProbes + ' vérifications n\'ont pas été testés.' : '') +
-                (d.robotsBlocked ? ' ' + d.robotsBlocked + ' lien(s) interne(s) interdits par robots.txt n\'ont pas été demandés.' : ''));
-            if (!d.problems.length) return html + note('Aucun problème sur les liens vérifiés.');
-            html += table('Liens à corriger', ['URL', 'Problème', 'Type', 'Lié depuis'], d.problems.map(function (p) {
+            var html = cards([[fmt(d.pagesCrawled), csT('Pages explorées')], [fmt(d.linksFound), csT('Liens trouvés')], [fmt(d.checked), csT('Liens vérifiés')],
+                [fmt(c.broken + c.server_error + c.unreachable), csT('Liens en erreur')]]);
+            html += note(coverage(d) + (d.notChecked ? ' ' + csT('{n} lien(s) au-delà de la limite de {max} vérifications n\'ont pas été testés.', { n: d.notChecked, max: d.limits.maxProbes }) : '') +
+                (d.robotsBlocked ? ' ' + csT('{n} lien(s) interne(s) interdits par robots.txt n\'ont pas été demandés.', { n: d.robotsBlocked }) : ''));
+            if (!d.problems.length) return html + note(csT('Aucun problème sur les liens vérifiés.'));
+            html += table(csT('Liens à corriger'), ['URL', csT('Problème'), 'Type', csT('Lié depuis')], d.problems.map(function (p) {
                 var k = KIND[p.kind] || ['muted', p.kind];
                 return [urlCell(p.url) + (p.anchor ? '<div class="text-xs text-gray-500">« ' + esc(p.anchor) + ' »</div>' : ''),
                     pill(k[0], k[1]) + (p.status ? ' <span class="text-xs text-gray-500">HTTP ' + p.status + '</span>' : '') + (p.location ? '<div class="text-xs text-gray-500 break-all">→ ' + esc(p.location) + '</div>' : ''),
-                    p.internal ? 'Interne' : 'Externe',
-                    p.linkedFrom.map(urlCell).join('<br>') + (p.occurrences > p.linkedFrom.length ? '<div class="text-xs text-gray-500">' + p.occurrences + ' occurrence(s)</div>' : '')];
+                    p.internal ? csT('Interne') : csT('Externe'),
+                    p.linkedFrom.map(urlCell).join('<br>') + (p.occurrences > p.linkedFrom.length ? '<div class="text-xs text-gray-500">' + csT('{n} occurrence(s)', { n: p.occurrences }) + '</div>' : '')];
             }));
             return html + csvButton();
         },
         'site-duplicate-pages': function (d) {
-            var html = cards([[fmt(d.pagesCompared), 'Pages comparées'], [fmt(d.exact.length), 'Copies exactes'], [fmt(d.near.length), 'Quasi-doublons'], [fmt(d.duplicateTitles.length), 'Titres dupliqués']]);
-            html += note(coverage(d) + ' Seul le contenu principal est comparé (menus, en-tête et pied de page exclus). Quasi-doublon : au moins ' + d.limits.nearThreshold + ' % de passages de 5 mots en commun.');
+            var html = cards([[fmt(d.pagesCompared), csT('Pages comparées')], [fmt(d.exact.length), csT('Copies exactes')], [fmt(d.near.length), csT('Quasi-doublons')], [fmt(d.duplicateTitles.length), csT('Titres dupliqués')]]);
+            html += note(coverage(d) + ' ' + csT('Seul le contenu principal est comparé (menus, en-tête et pied de page exclus). Quasi-doublon : au moins {n} % de passages de 5 mots en commun.', { n: d.limits.nearThreshold }));
             var pairRow = function (p) {
                 return [urlCell(p.a), urlCell(p.b), p.similarity + ' %',
-                    p.canonicalized ? pill('ok', 'Canonical déjà en place') : (p.noindex ? pill('muted', 'Une page en noindex') : pill('warn', 'À traiter'))];
+                    p.canonicalized ? pill('ok', csT('Canonical déjà en place')) : (p.noindex ? pill('muted', csT('Une page en noindex')) : pill('warn', csT('À traiter')))];
             };
-            html += table('Copies exactes', ['Page', 'Copie', 'Similarité', 'Statut'], d.exact.map(pairRow));
-            html += table('Quasi-doublons', ['Page', 'Page proche', 'Similarité', 'Statut'], d.near.map(pairRow));
+            html += table(csT('Copies exactes'), ['Page', csT('Copie'), csT('Similarité'), csT('Statut')], d.exact.map(pairRow));
+            html += table(csT('Quasi-doublons'), ['Page', csT('Page proche'), csT('Similarité'), csT('Statut')], d.near.map(pairRow));
             var groupRows = function (groups) { return groups.map(function (g) { return [esc(g.value), g.urls.map(urlCell).join('<br>')]; }); };
-            html += table('Titres dupliqués', ['Titre', 'Pages'], groupRows(d.duplicateTitles));
-            html += table('Meta descriptions dupliquées', ['Description', 'Pages'], groupRows(d.duplicateDescriptions));
-            html += table('H1 dupliqués', ['H1', 'Pages'], groupRows(d.duplicateH1));
-            html += table('Pages à faible contenu (moins de ' + d.limits.thinWords + ' mots)', ['Page', 'Mots'], d.thin.map(function (t) { return [urlCell(t.url), fmt(t.words)]; }));
+            html += table(csT('Titres dupliqués'), [csT('Titre'), 'Pages'], groupRows(d.duplicateTitles));
+            html += table(csT('Meta descriptions dupliquées'), ['Description', 'Pages'], groupRows(d.duplicateDescriptions));
+            html += table(csT('H1 dupliqués'), ['H1', 'Pages'], groupRows(d.duplicateH1));
+            html += table(csT('Pages à faible contenu (moins de {n} mots)', { n: d.limits.thinWords }), ['Page', csT('Mots')], d.thin.map(function (t) { return [urlCell(t.url), fmt(t.words)]; }));
             if (!d.exact.length && !d.near.length && !d.duplicateTitles.length && !d.duplicateDescriptions.length && !d.duplicateH1.length) {
-                html += note('Aucun doublon détecté parmi les pages comparées.');
+                html += note(csT('Aucun doublon détecté parmi les pages comparées.'));
             }
             return html + csvButton();
         },
         'site-sitemap': function (d) {
-            var html = cards([[fmt(d.pagesCrawled), 'Pages explorées'], [fmt(d.urls.length), 'URL retenues'], [fmt(d.excluded.length), 'URL exclues'], [fmt(d.declaredSitemaps.length), 'Sitemaps déjà déclarés']]);
-            html += note(coverage(d) + ' Sont retenues les pages HTML en 200, indexables, autorisées par robots.txt et canoniques.');
+            var html = cards([[fmt(d.pagesCrawled), csT('Pages explorées')], [fmt(d.urls.length), csT('URL retenues')], [fmt(d.excluded.length), csT('URL exclues')], [fmt(d.declaredSitemaps.length), csT('Sitemaps déjà déclarés')]]);
+            html += note(coverage(d) + ' ' + csT('Sont retenues les pages HTML en 200, indexables, autorisées par robots.txt et canoniques.'));
             var area = document.querySelector('section.max-w-5xl textarea');
             if (area && d.urls.length) {
                 area.value = d.urls.join('\n');
                 area.dispatchEvent(new Event('input', { bubbles: true }));
-                html += '<p class="text-sm font-semibold text-green-700">' + d.urls.length + ' URL ajoutée(s) au champ du générateur ci-dessus : choisissez les options puis générez le fichier XML.</p>';
+                html += '<p class="text-sm font-semibold text-green-700">' + csT('{n} URL ajoutée(s) au champ du générateur ci-dessus : choisissez les options puis générez le fichier XML.', { n: d.urls.length }) + '</p>';
             }
-            if (d.declaredSitemaps.length) html += note('robots.txt déclare déjà : ' + d.declaredSitemaps.join(', '));
-            html += table('URL exclues du sitemap', ['URL', 'Raison'], d.excluded.map(function (e) { return [urlCell(e.url), esc(e.reason)]; }));
+            if (d.declaredSitemaps.length) html += note(csT('robots.txt déclare déjà : {list}', { list: d.declaredSitemaps.join(', ') }));
+            html += table(csT('URL exclues du sitemap'), ['URL', csT('Raison')], d.excluded.map(function (e) { return [urlCell(e.url), esc(e.reason)]; }));
             return html + csvButton();
         }
     };
@@ -170,15 +171,15 @@
         function start() {
             error.classList.add('hidden');
             var raw = input.value.trim();
-            if (!raw) { fail('Saisissez l\'adresse de la page de départ.'); return; }
+            if (!raw) { fail(csT('Saisissez l\'adresse de la page de départ.')); return; }
             if (!/^https?:\/\//i.test(raw)) raw = 'https://' + raw;
             var url;
-            try { url = new URL(raw); } catch (e) { fail('Cette adresse n\'est pas une URL valide.'); return; }
-            if (!/^https?:$/.test(url.protocol) || url.hostname.indexOf('.') === -1 && url.hostname.indexOf(':') === -1) { fail('Cette adresse n\'est pas une URL valide.'); return; }
+            try { url = new URL(raw); } catch (e) { fail(csT('Cette adresse n\'est pas une URL valide.')); return; }
+            if (!/^https?:$/.test(url.protocol) || url.hostname.indexOf('.') === -1 && url.hostname.indexOf(':') === -1) { fail(csT('Cette adresse n\'est pas une URL valide.')); return; }
 
             btn.disabled = true;
-            btn.textContent = 'Exploration en cours…';
-            setStatus('Exploration du site : cela peut prendre jusqu\'à 30 secondes.');
+            btn.textContent = csT('Exploration en cours…');
+            setStatus(csT('Exploration du site : cela peut prendre jusqu\'à 30 secondes.'));
             window.ToolRuns.start(slug, { url: url.toString() }).then(function (data) {
                 last = data;
                 results.innerHTML = RENDER[slug](data);
@@ -186,7 +187,7 @@
                 results.scrollIntoView({ behavior: 'smooth', block: 'start' });
                 if (window.CodeSommetTools && CodeSommetTools.incrementUsage) CodeSommetTools.incrementUsage(page, url.toString());
             }, function (e) {
-                fail(e.message || 'L\'analyse a échoué. Réessayez.');
+                fail(e.message || csT('L\'analyse a échoué. Réessayez.'));
             }).then(function () {
                 btn.disabled = false;
                 btn.textContent = label;

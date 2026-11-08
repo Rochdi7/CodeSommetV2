@@ -282,4 +282,131 @@ return [
     'faq_q8' => 'La plateforme peut-elle absorber un grand nombre de consultations simultanées ?',
     'seo_fix_6420dc14' => 'Vous avez des questions ? Nous avons les réponses. Voici les questions les plus courantes des acteurs de la télémédecine.',
     'seo_fix_674acb42' => 'Des résultats réels obtenus avec des acteurs de la télémédecine',
+    'x_accueil' => 'Accueil',
+    'x_accepte_actuellement_les' => 'Accepte Actuellement les',
+    'x_projets' => 'Projets',
+    'x_telemedecine_amp_virtual_care' => 'Télémédecine
+&amp; Virtual Care',
+    'x_telemedecine_amp_virtual_care_l2' => 'Télémédecine &amp;
+Virtual Care',
+    'x_telemedecine_amp_virtual_care_l3' => 'Télémédecine &amp;
+Virtual
+Care',
+    'x_telemedecine_amp_virtual_care_l4' => 'Télémédecine
+&amp; Virtual
+Care',
+    'x_telemedecine_amp_virtual_care_l5' => 'Télémédecine &amp; Virtual
+Care',
+    'x_cette_page_concerne_le_developpement' => 'Cette page concerne le développement d\'une',
+    'x_plateforme_de_telemedecine_complete' => 'plateforme de télémédecine complète',
+    'x_pensee_pour_les_cliniques_virtuelles' => ', pensée pour les cliniques virtuelles et les startups santé&nbsp;:
+vous êtes un cabinet ou une clinique cherchant un',
+    'x_site_vitrine_avec_telesante' => 'site vitrine avec télésanté',
+    'x_plutot_qu_une_plateforme_complete' => 'plutôt qu\'une plateforme complète ?',
+    'x_pourquoi_nous_choisir' => 'Pourquoi Nous Choisir',
+    'x_pourquoi_choisir_codesommet_dans_le' => 'Pourquoi Choisir CodeSommet dans le secteur',
+    'x_une_expertise_locale_alliee_a' => 'Une expertise locale alliée à des standards
+internationaux. Voici ce qui fait de nous le partenaire idéal en développement de plateforme dans
+le secteur',
+    'x_parcours_patient_complet' => 'Parcours Patient Complet',
+    'x_multilingue_et_multi_devises' => 'Multilingue et
+Multi-Devises',
+    'x_entreprises' => 'Entreprises',
+    'x_projets_livres_sur_mesure' => 'Projets livrés sur mesure',
+    'x_prospects_generes_pour_nos_clients' => 'Prospects générés pour nos clients',
+    'x_clients_accompagnes' => 'Clients accompagnés',
+    'x_les_rendez_vous_manques_coutent' => 'Les rendez-vous manqués coûtent cher aux cliniques virtuelles en
+revenus perdus. Les rappels manuels ne suffisent pas. Nos plateformes intègrent des rappels
+SMS/e-mail automatisés, le paiement avant consultation, la synchronisation des agendas et la
+reprogrammation en un clic pour limiter les absences.',
+    'x_les_medecins_recopient_a_la' => 'Les médecins recopient à la main leurs notes de consultation depuis les appels vidéo vers le dossier patient informatisé, et les patients accèdent difficilement à leurs dossiers ou à leurs ordonnances. La solution : des modèles de notes de consultation intégrés, une connexion automatisée au dossier patient informatisé (DPI) et un portail patient pour télécharger ordonnances, résultats d\'analyses et comptes rendus de consultation.',
+    'x_communication_patient_chaotique' => 'Communication Patient Chaotique',
+    'x_traitement_manuel_des_paiements_amp' => 'Traitement Manuel des Paiements &amp; Assurances',
+    'x_cela_vous_semble_familier_nous' => 'Cela vous semble familier ? Nous avons résolu ces problèmes
+exacts pour des entreprises du secteur',
+    'x_pour' => 'pour',
+    'x_plateformes' => 'Plateformes',
+    'x_enregistrement_automatique_de_consultati' => 'Enregistrement automatique de
+consultation &amp; notes',
+    'x_le_plus_populaire' => 'LE PLUS POPULAIRE',
+    'x_portail_patient' => 'Portail Patient',
+    'x_voir_l_historique_des_consultations' => 'Voir l\'historique des
+consultations &amp; prescriptions',
+    'x_classification_du_niveau_d_urgence' => 'Classification du niveau
+d\'urgence',
+    'x_tableau_de_bord_de_rendez' => 'Tableau de Bord de Rendez-vous &amp;
+Analytiques',
+    'x_synchronisation_de_calendrier_google_out' => 'Synchronisation de calendrier
+(Google/Outlook)',
+    'x_analytiques_de_revenus_amp_consultations' => 'Analytiques de revenus &amp;
+consultations',
+    'x_projets_reels_resultats_reels_decouvrez' => 'Projets réels, résultats réels. Découvrez
+comment nous avons aidé les entreprises en',
+    'x_sante' => 'Santé',
+    'x_boutique_en_ligne_de_materiel' => 'Boutique en ligne de matériel et pièces dentaires',
+    'x_maroc' => 'Maroc',
+    'x_plateforme_saas_de_gestion_d' => 'Plateforme SaaS de gestion d\'associations',
+    'x_calendrier_de_lancement_en_2' => 'Calendrier de Lancement en 2-5 Jours',
+    'x_etape_1' => 'Étape 1',
+    'x_etape_2' => 'Étape 2',
+    'x_tableau_de_bord_prestataire_pour' => 'Tableau de bord prestataire pour
+la gestion des rendez-vous virtuels',
+    'x_etape_3' => 'Étape 3',
+    'x_etape_4' => 'Étape 4',
+    'x_telemedecine_amp_soins_virtuels' => 'télémédecine &amp;
+soins
+virtuels',
+    'x_telemedecine_amp_soins_virtuels_l2' => 'télémédecine
+&amp; soins virtuels',
+    'x_design_responsive_mobile_first' => 'Design responsive mobile-first',
+    'x_connectez_vous_sur_whatsapp' => 'Connectez-vous
+sur WhatsApp',
+    'x_obtenir_votre_devis_gratuit' => 'Obtenir
+Votre Devis Gratuit',
+    'x_ecrivez_nous_sur_whatsapp' => 'Écrivez-nous sur WhatsApp',
+    'x_audit_seo' => 'Audit SEO',
+    'x_analyser_votre_site_web_100' => 'Analyser Votre Site Web - 100 %
+Gratuit',
+    'x_agences' => 'Agences',
+    'x_agences_internationales' => 'Agences Internationales',
+    'x_tiers_uniquement' => 'Tiers
+uniquement',
+    'x_2_5_jours' => '2-5 jours',
+    'x_6_8_semaines' => '6-8
+semaines',
+    'x_12_16_semaines' => '12-16
+semaines',
+    'x_support_hipaa_prioritaire' => 'Support HIPAA prioritaire',
+    'x_file_d_attente_standard' => 'File
+d\'attente standard',
+    'x_comparaison_indicative_avec_les_offres' => '* Comparaison indicative avec les offres généralement constatées en',
+    'x_ce_que_nos_clients_disent' => 'Ce que Nos Clients Disent de Nous',
+    'x_ne_nous_croyez_pas_sur' => 'Ne nous croyez pas sur parole. Écoutez les
+entreprises en',
+    'x_suivant_testimonials' => 'Suivant testimonials',
+    'x_aller_au_groupe_de_temoignages' => 'Aller au groupe de témoignages 1',
+    'x_aller_au_groupe_de_temoignages_2' => 'Aller au groupe de témoignages 2',
+    'x_questions_frequemment_posees_sur_le' => 'Questions Fréquemment Posées sur le Développement de
+Plateforme en',
+    'x_contactez_notre' => 'Contactez
+notre',
+    'x_londres' => 'Londres',
+    'x_royaume_uni' => 'Royaume-Uni',
+    'x_vous_cherchez' => 'Vous cherchez',
+    'x_conseil_en_immigration' => 'Conseil en Immigration',
+    'x_sites_web_professionnels_pour_les' => 'Sites web
+professionnels pour les consultants en visa et immigration avec suivi de dossiers et
+gestion de documents.',
+    'x_plateformes_saas' => 'Plateformes SaaS',
+    'x_audit_gratuit_de_site_web' => 'Audit Gratuit de Site Web',
+    'x_contactez_nous' => 'Contactez-nous',
+    'x_contactez_nous_pour_les_exigences' => 'Contactez-nous pour les
+exigences de votre projet',
+    'x_explorez_tous_nos_services_et' => 'Explorez tous nos services et
+offres',
+    'x_rejoignez_les_entreprises_visionnaires_q' => 'Rejoignez les entreprises
+visionnaires qui ont choisi l\'excellence',
+    'x_analyser_mon_site_gratuitement' => 'Analyser Mon Site Gratuitement',
+    'x_analyser_votre_site_web' => 'Analyser
+Votre Site Web',
 ];

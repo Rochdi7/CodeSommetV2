@@ -43,7 +43,7 @@ class NewsletterController extends Controller
             return response()->json([
                 'success' => true,
                 'already' => true,
-                'message' => 'Cette adresse est déjà inscrite à la newsletter.',
+                'message' => __('Cette adresse est déjà inscrite à la newsletter.'),
             ]);
         }
 
@@ -72,7 +72,7 @@ class NewsletterController extends Controller
         // Best-effort welcome email — the subscription itself must not fail
         // if mail delivery does.
         try {
-            Mail::to($subscriber->email)->send(new NewsletterWelcome($subscriber));
+            Mail::to($subscriber->email)->locale(app()->getLocale())->send(new NewsletterWelcome($subscriber));
         } catch (\Throwable $e) {
             Log::error('Newsletter subscriber #'.$subscriber->id.' welcome email failed: '.$e->getMessage());
         }

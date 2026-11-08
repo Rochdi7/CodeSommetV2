@@ -33,8 +33,8 @@
         </div>
         <div class="relative z-10 max-w-5xl mx-auto px-4 text-center">
             <nav class="flex items-center justify-center gap-2 text-sm text-gray-600 mb-8"><a
-                    class="hover:text-[#00AEEF] transition-colors" href="/">CodeSommet</a><span>/</span><a
-                    class="hover:text-[#00AEEF] transition-colors" href="/tools">Outils SEO</a><span>/</span><span
+                    class="hover:text-[#00AEEF] transition-colors" href="{{ lurl('/') }}">CodeSommet</a><span>/</span><a
+                    class="hover:text-[#00AEEF] transition-colors" href="{{ lurl('/tools') }}">{{ __('tools/crawl-visualizer.x_outils_seo') }}</a><span>/</span><span
                     class="text-black font-medium">{{ __('tools/crawl-visualizer.breadcrumb') }}</span></nav>
             <div class="mb-8">
                 <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-black mb-4 leading-tight">
@@ -108,7 +108,7 @@
                         <path d="M16 7h6v6" />
                         <path d="m22 7-8.5 8.5-5-5L2 17" />
                     </svg><span><span id="usage-counter-value" class="font-semibold text-[#00AEEF]">0</span>
-                        explorations réalisées</span></div>
+                        {{ __('tools/crawl-visualizer.x_explorations_realisees') }}</span></div>
                 <div id="tool-error" role="alert"
                     class="hidden p-4 bg-red-50 border border-red-200 rounded-lg text-red-700 text-sm"></div>
                 <div id="cv-progress" class="hidden space-y-2" aria-live="polite">
@@ -203,7 +203,7 @@
                         <option value="orphan">{{ __('tools/crawl-visualizer.filter_orphan') }}</option>
                         <option value="weak">{{ __('tools/crawl-visualizer.filter_weak') }}</option>
                     </select>
-                    <select id="cv-limit" aria-label="Nœuds affichés"
+                    <select id="cv-limit" aria-label="{{ __('tools/crawl-visualizer.x_nuds_affiches') }}"
                         class="h-10 px-3 rounded-lg bg-white border border-gray-200 text-sm text-black focus:border-[#00AEEF] focus:outline-none">
                         <option value="100">{{ __('tools/crawl-visualizer.limit_option', ['n' => 100]) }}</option>
                         <option value="250">{{ __('tools/crawl-visualizer.limit_option', ['n' => 250]) }}</option>
@@ -251,7 +251,7 @@
                             class="cv-toggle h-9 px-3 rounded-lg border text-xs font-semibold transition-colors">{{ __('tools/crawl-visualizer.' . $label) }}</button>
                     @endforeach
                 </div>
-                <ul class="flex flex-wrap cv-legend text-xs text-gray-600" aria-label="Légende" data-cv-layouts="tree force 3d">
+                <ul class="flex flex-wrap cv-legend text-xs text-gray-600" aria-label="{{ __('tools/crawl-visualizer.x_legende') }}" data-cv-layouts="tree force 3d">
                     <li class="flex items-center gap-1.5" data-cv-legend="index"><span class="cv-dot cv-dot--indexable"></span>{{ __('tools/crawl-visualizer.legend_indexable') }}</li>
                     <li class="flex items-center gap-1.5" data-cv-legend="index"><span class="cv-dot cv-dot--nonindexable"></span>{{ __('tools/crawl-visualizer.legend_nonindexable') }}</li>
                     <li class="flex items-center gap-1.5" data-cv-legend="linking" style="display:none"><span class="cv-dot cv-dot--link-weak"></span>{{ __('tools/crawl-visualizer.legend_link_weak') }}</li>
@@ -364,7 +364,7 @@
                 </div>
                 <div class="mt-6 text-center">
                     <p class="text-sm text-gray-600 mb-2">{{ __('tools/crawl-visualizer.faq_more') }}</p><a
-                        href="/contact"
+                        href="{{ lurl('/contact') }}"
                         class="text-[#00AEEF] font-semibold hover:underline inline-flex items-center gap-2 text-sm md:text-base">{{ __('tools/crawl-visualizer.faq_contact') }}<svg
                             class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
@@ -402,7 +402,7 @@
                                 </svg>
                             </div>
                         </div>
-                        <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="/tools/{{ $slug }}" class="stretched-link">{{ __('tools/crawl-visualizer.' . $title) }}</a></div>
+                        <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="{{ lurl('/tools/'.$slug) }}" class="stretched-link">{{ __('tools/crawl-visualizer.' . $title) }}</a></div>
                         <p class="text-sm text-gray-600 leading-relaxed mb-4">{{ __('tools/crawl-visualizer.' . $desc) }}</p>
                         <div
                             class="flex items-center gap-2 text-[#00AEEF] font-semibold text-sm group-hover:gap-3 transition-all">
@@ -422,7 +422,7 @@
             </div>
             <div class="text-center"><a
                     class="inline-flex items-center gap-2 px-6 py-3 border-2 border-[#00AEEF] text-[#00AEEF] rounded-full font-semibold hover:bg-[#00AEEF] hover:text-white transition-colors"
-                    href="/tools">{{ __('tools/crawl-visualizer.browse') }} <!-- -->{{ \App\Support\ToolsCatalog::count() }}<!-- --> Outils Gratuits<svg
+                    href="{{ lurl('/tools') }}">{{ __('tools/crawl-visualizer.browse') }} <!-- -->{{ \App\Support\ToolsCatalog::count() }}<!-- --> {{ __('tools/crawl-visualizer.x_outils_gratuits') }}<svg
                         xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
                         fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                         stroke-linejoin="round" class="lucide lucide-arrow-right w-4 h-4" aria-hidden="true">

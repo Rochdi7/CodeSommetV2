@@ -29,8 +29,8 @@
         </div>
         <div class="relative z-10 max-w-5xl mx-auto px-4 text-center">
             <nav class="flex items-center justify-center gap-2 text-sm text-gray-600 mb-8"><a
-                    class="hover:text-[#00AEEF] transition-colors" href="/">CodeSommet</a><span>/</span><a
-                    class="hover:text-[#00AEEF] transition-colors" href="/tools">Outils SEO</a><span>/</span><span
+                    class="hover:text-[#00AEEF] transition-colors" href="{{ lurl('/') }}">CodeSommet</a><span>/</span><a
+                    class="hover:text-[#00AEEF] transition-colors" href="{{ lurl('/tools') }}">{{ __('tools/schema-generator.x_breadcrumb_tools') }}</a><span>/</span><span
                     class="text-black font-medium">{{ __('tools/schema-generator.text_0') }}</span></nav>
             <div class="mb-8">
                 <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-black mb-4 leading-tight">
@@ -67,16 +67,16 @@
                 </div>
             </div>
             <div class="space-y-4">
-                <div class="space-y-2"><label class="block text-sm font-medium text-black">Titre<span
+                <div class="space-y-2"><label class="block text-sm font-medium text-black">{{ __('tools/schema-generator.x_label_title') }}<span
                             class="text-[#00AEEF] ml-1">*</span></label>
-                    <div class="relative"><input type="text" placeholder="The Complete Guide to SEO in 2026"
+                    <div class="relative"><input type="text" placeholder="{{ __('tools/schema-generator.x_ph_title') }}"
                             required=""
                             class="h-12 w-full px-4 rounded-lg bg-white border border-gray-200 text-black placeholder:text-gray-400 transition-all duration-200 focus:border-[#00AEEF] focus:ring-2 focus:ring-[#00AEEF]/20 focus:outline-none disabled:bg-gray-50 disabled:cursor-not-allowed disabled:opacity-60"
                             value="" /></div>
                 </div>
-                <div class="space-y-2"><label class="block text-sm font-medium text-black">Description</label>
+                <div class="space-y-2"><label class="block text-sm font-medium text-black">{{ __('tools/schema-generator.x_label_description') }}</label>
                     <div class="relative"><input type="text"
-                            placeholder="A comprehensive guide to search engine optimization..."
+                            placeholder="{{ __('tools/schema-generator.x_ph_description') }}"
                             class="h-12 w-full px-4 rounded-lg bg-white border border-gray-200 text-black placeholder:text-gray-400 transition-all duration-200 focus:border-[#00AEEF] focus:ring-2 focus:ring-[#00AEEF]/20 focus:outline-none disabled:bg-gray-50 disabled:cursor-not-allowed disabled:opacity-60"
                             value="" /></div>
                     <p class="text-sm text-gray-500">{{ __('tools/schema-generator.text_4') }}</p>
@@ -103,7 +103,7 @@
                 </div>
                 <div class="space-y-2"><label
                         class="block text-sm font-medium text-black">{{ __('tools/schema-generator.text_6') }}</label>
-                    <div class="relative"><input type="text" placeholder="Your Company Name"
+                    <div class="relative"><input type="text" placeholder="{{ __('tools/schema-generator.x_ph_company') }}"
                             class="h-12 w-full px-4 rounded-lg bg-white border border-gray-200 text-black placeholder:text-gray-400 transition-all duration-200 focus:border-[#00AEEF] focus:ring-2 focus:ring-[#00AEEF]/20 focus:outline-none disabled:bg-gray-50 disabled:cursor-not-allowed disabled:opacity-60"
                             value="" /></div>
                 </div>
@@ -182,9 +182,7 @@
                         </button>
                         <div class="faq-answer hidden px-4 pb-6 text-sm text-gray-700 leading-relaxed"
                             style="padding-left:3.5rem">
-                            <p>LInsert Headers and Footers' ou ajoutez au header.php de votre thème. Pour Next.js/React,
-                                ajoutez à votre composant Head ou utilisez dangerouslySetInnerHTML. Pour les sites HTML,
-                                collez directement dans la balise
+                            <p>{{ __('tools/schema-generator.x_install_wp') }}
 
                                 <head>{{ __('tools/schema-generator.ml_534') }}
                             </p>
@@ -254,16 +252,16 @@
                         <div class="faq-answer hidden px-4 pb-6 text-sm text-gray-700 leading-relaxed"
                             style="padding-left:3.5rem">
                             <p>{{ __('tools/schema-generator.text_19') }}</p>
-                            <p class="mt-3">Si votre page inclut une section de questions fréquentes, utilisez notre
+                            <p class="mt-3">{{ __('tools/schema-generator.x_faq_before') }}
                                 <a href="{{ route('tool', 'faq-schema-generator') }}"
-                                    class="text-[#00AEEF] font-semibold hover:underline">générateur de schéma FAQ dédié</a>
-                                pour créer ce bloc séparément avant de le combiner avec vos autres types de schema.</p>
+                                    class="text-[#00AEEF] font-semibold hover:underline">{{ __('tools/schema-generator.x_faq_link') }}</a>
+                                {{ __('tools/schema-generator.x_faq_after') }}</p>
                         </div>
                     </div>
                 </div>
                 <div class="mt-6 text-center">
                     <p class="text-sm text-gray-600 mb-2">{{ __('tools/schema-generator.text_20') }}</p><a
-                        href="/contact"
+                        href="{{ lurl('/contact') }}"
                         class="text-[#00AEEF] font-semibold hover:underline inline-flex items-center gap-2 text-sm md:text-base">{{ __('tools/schema-generator.text_21') }}<svg
                             class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
@@ -296,11 +294,11 @@
                             </svg>
                         </div>
                     </div>
-                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="/tools/local-business-schema" class="stretched-link">Générateur de Schema Entreprise Locale</a></div>
+                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="{{ lurl('/tools/local-business-schema') }}" class="stretched-link">{{ __('tools/schema-generator.x_rel_local_business') }}</a></div>
                     <p class="text-sm text-gray-600 leading-relaxed mb-4">{{ __('tools/schema-generator.text_24') }}</p>
                     <div
                         class="flex items-center gap-2 text-[#00AEEF] font-semibold text-sm group-hover:gap-3 transition-all">
-                        <span>Essayez gratuitement</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
+                        <span>{{ __('tools/schema-generator.x_try_free') }}</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
                             height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                             stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right w-4 h-4"
                             aria-hidden="true">
@@ -309,7 +307,7 @@
                         </svg>
                     </div>
                     <div class="absolute top-4 right-4"><span
-                            class="inline-block px-2 py-1 text-xs font-medium bg-gray-100 text-gray-600 rounded-full capitalize">seo</span>
+                            class="inline-block px-2 py-1 text-xs font-medium bg-gray-100 text-gray-600 rounded-full capitalize">{{ __('tools/schema-generator.x_cat_seo') }}</span>
                     </div>
                 </div><div class="cs-plain group relative bg-white rounded-xl border border-gray-200 p-6 hover:border-[#00AEEF] hover:shadow-lg transition-all duration-300 hover:-translate-y-1 card-link">
                     <div class="mb-4">
@@ -326,12 +324,12 @@
                             </svg>
                         </div>
                     </div>
-                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="/tools/og-preview-generator" class="stretched-link">{{ __('tools/schema-generator.text_25') }}</a></div>
+                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="{{ lurl('/tools/og-preview-generator') }}" class="stretched-link">{{ __('tools/schema-generator.text_25') }}</a></div>
                     <p class="text-sm text-gray-600 leading-relaxed mb-4">{{ __('tools.ml_551') }}
                     </p>
                     <div
                         class="flex items-center gap-2 text-[#00AEEF] font-semibold text-sm group-hover:gap-3 transition-all">
-                        <span>Essayez gratuitement</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
+                        <span>{{ __('tools/schema-generator.x_try_free') }}</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
                             height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                             stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right w-4 h-4"
                             aria-hidden="true">
@@ -340,7 +338,7 @@
                         </svg>
                     </div>
                     <div class="absolute top-4 right-4"><span
-                            class="inline-block px-2 py-1 text-xs font-medium bg-gray-100 text-gray-600 rounded-full capitalize">seo</span>
+                            class="inline-block px-2 py-1 text-xs font-medium bg-gray-100 text-gray-600 rounded-full capitalize">{{ __('tools/schema-generator.x_cat_seo') }}</span>
                     </div>
                 </div><div class="cs-plain group relative bg-white rounded-xl border border-gray-200 p-6 hover:border-[#00AEEF] hover:shadow-lg transition-all duration-300 hover:-translate-y-1 card-link">
                     <div class="mb-4">
@@ -359,12 +357,11 @@
                             </svg>
                         </div>
                     </div>
-                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="/tools/heading-analyzer" class="stretched-link">{{ __('tools/schema-generator.text_26') }}</a></div>
-                    <p class="text-sm text-gray-600 leading-relaxed mb-4">Arbre visuel H1-H6 avec validation
-                                SEO</p>
+                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="{{ lurl('/tools/heading-analyzer') }}" class="stretched-link">{{ __('tools/schema-generator.text_26') }}</a></div>
+                    <p class="text-sm text-gray-600 leading-relaxed mb-4">{{ __('tools/schema-generator.x_heading_tree_desc') }}</p>
                     <div
                         class="flex items-center gap-2 text-[#00AEEF] font-semibold text-sm group-hover:gap-3 transition-all">
-                        <span>Essayez gratuitement</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
+                        <span>{{ __('tools/schema-generator.x_try_free') }}</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
                             height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                             stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right w-4 h-4"
                             aria-hidden="true">
@@ -373,7 +370,7 @@
                         </svg>
                     </div>
                     <div class="absolute top-4 right-4"><span
-                            class="inline-block px-2 py-1 text-xs font-medium bg-gray-100 text-gray-600 rounded-full capitalize">seo</span>
+                            class="inline-block px-2 py-1 text-xs font-medium bg-gray-100 text-gray-600 rounded-full capitalize">{{ __('tools/schema-generator.x_cat_seo') }}</span>
                     </div>
                 </div><div class="cs-plain group relative bg-white rounded-xl border border-gray-200 p-6 hover:border-[#00AEEF] hover:shadow-lg transition-all duration-300 hover:-translate-y-1 card-link">
                     <div class="mb-4">
@@ -390,13 +387,11 @@
                                     </svg>
                         </div>
                     </div>
-                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="/tools/json-formatter" class="stretched-link">Formateur/Validateur JSON</a></div>
-                    <p class="text-sm text-gray-600 leading-relaxed mb-4">Formatez, validez et minifiez du
-                                JSON
-                                avec coloration syntaxique</p>
+                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="{{ lurl('/tools/json-formatter') }}" class="stretched-link">{{ __('tools/schema-generator.x_rel_json_formatter') }}</a></div>
+                    <p class="text-sm text-gray-600 leading-relaxed mb-4">{{ __('tools/schema-generator.x_json_formatter_desc') }}</p>
                     <div
                         class="flex items-center gap-2 text-[#00AEEF] font-semibold text-sm group-hover:gap-3 transition-all">
-                        <span>Essayez gratuitement</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
+                        <span>{{ __('tools/schema-generator.x_try_free') }}</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
                             height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                             stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right w-4 h-4"
                             aria-hidden="true">
@@ -405,12 +400,12 @@
                         </svg>
                     </div>
                     <div class="absolute top-4 right-4"><span
-                            class="inline-block px-2 py-1 text-xs font-medium bg-gray-100 text-gray-600 rounded-full capitalize">content</span>
+                            class="inline-block px-2 py-1 text-xs font-medium bg-gray-100 text-gray-600 rounded-full capitalize">{{ __('tools/schema-generator.x_cat_content') }}</span>
                     </div>
                 </div></div>
             <div class="text-center"><a
                     class="inline-flex items-center gap-2 px-6 py-3 border-2 border-[#00AEEF] text-[#00AEEF] rounded-full font-semibold hover:bg-[#00AEEF] hover:text-white transition-colors"
-                    href="/tools">{{ __('tools/schema-generator.text_27') }} <!-- -->{{ \App\Support\ToolsCatalog::count() }}<!-- --> Outils Gratuits<svg
+                    href="{{ lurl('/tools') }}">{{ __('tools/schema-generator.text_27') }} <!-- -->{{ \App\Support\ToolsCatalog::count() }}<!-- --> {{ __('tools/schema-generator.x_free_tools') }}<svg
                         xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
                         fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                         stroke-linejoin="round" class="lucide lucide-arrow-right w-4 h-4" aria-hidden="true">

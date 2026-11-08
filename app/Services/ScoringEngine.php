@@ -27,6 +27,9 @@ class ScoringEngine
 
     private float $startedAt;
 
+    /** Rubrique appliquée aux contrôles suivants (audit complet). */
+    private ?string $section = null;
+
     /** @var list<string> */
     private array $limitations = [];
 
@@ -49,13 +52,53 @@ class ScoringEngine
      */
     public function add(string $name, string $status, string $message, int $points = 0, int $max = 0): self
     {
-        $this->checks[] = [
+        $check = [
             'name' => $name,
             'status' => $status,
             'message' => $message,
             'points' => max(0, min($points, $max)),
             'max' => max(0, $max),
         ];
+        // Clé additive : absente pour les outils qui n'utilisent pas de rubriques.
+        if ($this->section !== null) {
+            $check['category'] = $this->section;
+        }
+        $this->checks[] = $check;
+
+        return $this;
+    }
+
+    /**
+     * Rubrique des contrôles ajoutés ensuite (null pour arrêter).
+     */
+    public function section(?string $key): self
+    {
+        $this->section = $key;
+
+        return $this;
+    }
+
+    /**
+     * Complète le dernier contrôle : comment corriger, et les éléments
+     * concernés (URL, fichiers…). Clés additives.
+     *
+     * @param  list<string>  $details
+     */
+    public function explain(?string $fix, array $details = []): self
+    {
+        $i = array_key_last($this->checks);
+        if ($i === null) {
+            return $this;
+        }
+        if ($fix !== null && $fix !== '' && $this->checks[$i]['status'] !== 'pass') {
+            $this->checks[$i]['fix'] = $fix;
+        }
+        if ($details !== []) {
+            $this->checks[$i]['details'] = array_values(array_slice(array_map(fn ($d) => mb_substr((string) $d, 0, 300), $details), 0, 12));
+            if (count($details) > 12) {
+                $this->checks[$i]['detailsMore'] = count($details) - 12;
+            }
+        }
 
         return $this;
     }

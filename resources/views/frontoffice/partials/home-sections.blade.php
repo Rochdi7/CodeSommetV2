@@ -2,8 +2,8 @@
 <section id="process" class="py-16 md:py-24 bg-[#F5F5F5] relative overflow-hidden">
     <div class="max-w-7xl mx-auto px-4 md:px-6">
         <div class="text-center mb-12 md:mb-16">
-            <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold mb-3 md:mb-4" style="font-family: var(--font-heading);">Comment Commencer en 3 étapes Simples</h2>
-            <p class="text-base md:text-lg text-[var(--text-secondary)] max-w-2xl mx-auto px-4">Du premier appel à la livraison du projet, voyez exactement comment nous travaillons ensemble</p>
+            <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold mb-3 md:mb-4" style="font-family: var(--font-heading);">{{ __('shared.x_hs_h2') }}</h2>
+            <p class="text-base md:text-lg text-[var(--text-secondary)] max-w-2xl mx-auto px-4">{{ __('shared.x_hs_sub') }}</p>
         </div>
 
         {{-- Mobile : cartes empilées avec visuels intégrés --}}
@@ -11,7 +11,7 @@
             {{-- étape 1 : choisissez votre formule --}}
             <div id="mob-step1" class="bg-white rounded-3xl p-6 shadow-lg overflow-hidden">
                 <div class="mb-6">
-                    <div class="inline-block px-4 py-1.5 rounded-full text-sm font-semibold bg-[var(--text-primary)] text-white">Étape 1</div>
+                    <div class="inline-block px-4 py-1.5 rounded-full text-sm font-semibold bg-[var(--text-primary)] text-white">{{ __('shared.x_lps_step1') }}</div>
                 </div>
                 <div class="mb-6 overflow-hidden relative" style="height: 320px;">
                     <div class="absolute inset-0 flex items-center justify-center">
@@ -19,12 +19,12 @@
                             <div class="relative" style="height: 320px;">
                                 {{-- Retainer card (behind, tilted) --}}
                                 <div id="mob-retainer" class="absolute top-1/2 left-1/2 bg-white rounded-2xl border border-gray-200 shadow-lg" style="width: 200px; height: 270px; padding: 16px; transform: translateX(-50%) translateY(-50%) rotate(0deg) scale(0.9); opacity: 0;">
-                                    <p class="font-semibold mb-3 italic text-base" style="font-family: var(--font-heading);">Retainer</p>
+                                    <p class="font-semibold mb-3 italic text-base" style="font-family: var(--font-heading);">{{ __('shared.x_hs_retainer') }}</p>
                                     <div class="space-y-1.5 text-xs text-gray-600">
-                                        <div class="py-1.5 px-2.5 bg-gray-50 rounded-xl italic">1 projet actif</div>
-                                        <div class="py-1.5 px-2.5 bg-gray-50 rounded-xl italic">Révisions illimitées</div>
-                                        <div class="py-1.5 px-2.5 bg-gray-50 rounded-xl italic">Design &amp; développement</div>
-                                        <div class="py-1.5 px-2.5 bg-gray-50 rounded-xl italic">SEO &amp; contenu</div>
+                                        <div class="py-1.5 px-2.5 bg-gray-50 rounded-xl italic">{{ __('shared.x_lps_one_project') }}</div>
+                                        <div class="py-1.5 px-2.5 bg-gray-50 rounded-xl italic">{{ __('shared.x_lps_unlimited_revisions') }}</div>
+                                        <div class="py-1.5 px-2.5 bg-gray-50 rounded-xl italic">{!! __('shared.x_hs_design_dev') !!}</div>
+                                        <div class="py-1.5 px-2.5 bg-gray-50 rounded-xl italic">{!! __('shared.x_hs_seo_content') !!}</div>
                                     </div>
                                 </div>
                                 {{-- Développement de Site Web card (front) --}}
@@ -35,15 +35,15 @@
                                             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" class="text-white">
                                                 <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
                                             </svg>
-                                            <span class="text-xs text-white/90 font-medium italic">Recommandé</span>
+                                            <span class="text-xs text-white/90 font-medium italic">{{ __('shared.x_lps_recommended') }}</span>
                                         </div>
-                                        <p class="font-semibold mb-3 text-white italic text-lg" style="font-family: var(--font-heading);">Développement de Site Web</p>
+                                        <p class="font-semibold mb-3 text-white italic text-lg" style="font-family: var(--font-heading);">{{ __('shared.x_lps_website_dev') }}</p>
                                         <div class="space-y-1.5 text-xs">
-                                            <div class="text-white/90 py-1.5 px-2.5 bg-white/10 rounded-xl backdrop-blur-sm italic">Site web sur mesure</div>
-                                            <div class="text-white/90 py-1.5 px-2.5 bg-white/10 rounded-xl backdrop-blur-sm italic">Design UI/UX & identité visuelle</div>
-                                            <div class="text-white/90 py-1.5 px-2.5 bg-white/10 rounded-xl backdrop-blur-sm italic">Optimisation SEO</div>
-                                            <div class="text-white/90 py-1.5 px-2.5 bg-white/10 rounded-xl backdrop-blur-sm italic">Vitrine en 2-5 jours</div>
-                                            <div id="mob-book-btn" class="w-full py-1.5 px-2.5 rounded-xl font-medium text-center text-xs bg-white text-gray-900">Demandez un Devis Gratuit</div>
+                                            <div class="text-white/90 py-1.5 px-2.5 bg-white/10 rounded-xl backdrop-blur-sm italic">{{ __('shared.x_hs_custom_website') }}</div>
+                                            <div class="text-white/90 py-1.5 px-2.5 bg-white/10 rounded-xl backdrop-blur-sm italic">{!! __('shared.x_hs_uiux_identity') !!}</div>
+                                            <div class="text-white/90 py-1.5 px-2.5 bg-white/10 rounded-xl backdrop-blur-sm italic">{{ __('shared.x_lps_seo_opt') }}</div>
+                                            <div class="text-white/90 py-1.5 px-2.5 bg-white/10 rounded-xl backdrop-blur-sm italic">{{ __('shared.x_hs_showcase_days') }}</div>
+                                            <div id="mob-book-btn" class="w-full py-1.5 px-2.5 rounded-xl font-medium text-center text-xs bg-white text-gray-900">{{ __('shared.x_hs_request_quote') }}</div>
                                         </div>
                                     </div>
                                     {{-- "You have done your part" state --}}
@@ -52,7 +52,7 @@
                                             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" class="text-white">
                                                 <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
                                             </svg>
-                                            <span class="text-xs text-white/90 font-medium">Recommandé</span>
+                                            <span class="text-xs text-white/90 font-medium">{{ __('shared.x_lps_recommended') }}</span>
                                         </div>
                                         <div class="flex justify-center mb-4">
                                             <svg width="40" height="40" viewBox="0 0 24 24" fill="none" class="text-white process-spin-icon">
@@ -60,9 +60,9 @@
                                             </svg>
                                         </div>
                                         <div class="text-center space-y-2">
-                                            <p class="font-bold text-white leading-snug text-base" style="font-family: var(--font-heading);">Vous avez fait<br>votre part</p>
+                                            <p class="font-bold text-white leading-snug text-base" style="font-family: var(--font-heading);">{!! __('shared.x_lps_your_part') !!}</p>
                                             <div class="bg-white/10 backdrop-blur-sm rounded-xl px-3 py-2">
-                                                <p class="text-white font-medium text-sm">C'est notre tour maintenant</p>
+                                                <p class="text-white font-medium text-sm">{{ __('shared.x_hs_our_turn') }}</p>
                                             </div>
                                         </div>
                                     </div>
@@ -78,48 +78,48 @@
                     </div>
                 </div>
                 <div class="space-y-2">
-                    <p class="text-xl font-semibold text-[var(--text-primary)]" style="font-family: var(--font-heading);">Choisissez Votre Formule</p>
-                    <p class="text-base text-gray-600 leading-relaxed">Site vitrine, e-commerce ou forfait mensuel : choisissez la formule qui correspond à votre projet</p>
+                    <p class="text-xl font-semibold text-[var(--text-primary)]" style="font-family: var(--font-heading);">{{ __('shared.x_hs_choose_plan') }}</p>
+                    <p class="text-base text-gray-600 leading-relaxed">{{ __('shared.x_hs_choose_plan_desc') }}</p>
                 </div>
             </div>
 
             {{-- étape 2 : soumettez votre demande --}}
             <div id="mob-step2" class="bg-white rounded-3xl p-6 shadow-lg overflow-hidden">
                 <div class="mb-6">
-                    <div class="inline-block px-4 py-1.5 rounded-full text-sm font-semibold bg-[var(--text-primary)] text-white">Étape 2</div>
+                    <div class="inline-block px-4 py-1.5 rounded-full text-sm font-semibold bg-[var(--text-primary)] text-white">{{ __('shared.x_lps_step2') }}</div>
                 </div>
                 <div class="mb-6 overflow-hidden relative" style="height: 400px;">
                     <div class="max-w-full mx-auto absolute inset-0 flex items-center justify-center" style="max-width: 300px;">
                         <div id="mob-backlog-card" class="bg-white rounded-2xl shadow-xl border border-gray-200 w-full p-5" style="transform: rotate(-3deg);">
-                            <p class="font-semibold text-lg mb-4 text-gray-900" style="font-family: var(--font-heading);">Vos Tâches de Design</p>
+                            <p class="font-semibold text-lg mb-4 text-gray-900" style="font-family: var(--font-heading);">{{ __('shared.x_hs_design_tasks') }}</p>
                             <div id="mob-backlog-list" class="space-y-2 relative">
                                 <div class="mob-backlog-item flex items-center justify-between p-3 rounded-xl border-2 border-gray-200 bg-gray-50">
                                     <div class="flex items-center gap-2">
                                         <div class="w-4 h-4 rounded border-2 border-gray-300 flex-shrink-0"></div>
-                                        <span class="text-xs font-medium text-gray-700">Création du site vitrine</span>
+                                        <span class="text-xs font-medium text-gray-700">{{ __('shared.x_hs_backlog_cr_ation_du_site_vitrine') }}</span>
                                     </div>
-                                    <span class="text-xs px-2 py-0.5 rounded-full bg-gray-200 text-gray-600 font-medium">Demande</span>
+                                    <span class="text-xs px-2 py-0.5 rounded-full bg-gray-200 text-gray-600 font-medium">{{ __('shared.x_hs_tag_demande') }}</span>
                                 </div>
                                 <div class="mob-backlog-item flex items-center justify-between p-3 rounded-xl border-2 border-gray-200 bg-gray-50">
                                     <div class="flex items-center gap-2">
                                         <div class="w-4 h-4 rounded border-2 border-gray-300 flex-shrink-0"></div>
-                                        <span class="text-xs font-medium text-gray-700">Design identité visuelle</span>
+                                        <span class="text-xs font-medium text-gray-700">{{ __('shared.x_hs_backlog_design_identit_visuelle') }}</span>
                                     </div>
-                                    <span class="text-xs px-2 py-0.5 rounded-full bg-gray-200 text-gray-600 font-medium">Demande</span>
+                                    <span class="text-xs px-2 py-0.5 rounded-full bg-gray-200 text-gray-600 font-medium">{{ __('shared.x_hs_tag_demande') }}</span>
                                 </div>
                                 <div class="mob-backlog-item flex items-center justify-between p-3 rounded-xl border-2 border-gray-300 bg-gray-50">
                                     <div class="flex items-center gap-2">
                                         <div class="w-4 h-4 rounded border-2 border-gray-300 flex-shrink-0"></div>
-                                        <span class="text-xs font-medium text-gray-700">Optimisation SEO On-Page</span>
+                                        <span class="text-xs font-medium text-gray-700">{{ __('shared.x_hs_backlog_optimisation_seo_on_page') }}</span>
                                     </div>
-                                    <span class="text-xs px-2 py-0.5 rounded-full bg-[#00AEEF]/10 text-[#006BB3] font-medium">Urgent</span>
+                                    <span class="text-xs px-2 py-0.5 rounded-full bg-[#00AEEF]/10 text-[#006BB3] font-medium">{{ __('shared.x_hs_tag_urgent') }}</span>
                                 </div>
                                 <div class="mob-backlog-item flex items-center justify-between p-3 rounded-xl border-2 border-gray-200 bg-gray-50">
                                     <div class="flex items-center gap-2">
                                         <div class="w-4 h-4 rounded border-2 border-gray-300 flex-shrink-0"></div>
-                                        <span class="text-xs font-medium text-gray-700">Nouveau Logo</span>
+                                        <span class="text-xs font-medium text-gray-700">{{ __('shared.x_hs_backlog_nouveau_logo') }}</span>
                                     </div>
-                                    <span class="text-xs px-2 py-0.5 rounded-full bg-gray-200 text-gray-600 font-medium">Demande</span>
+                                    <span class="text-xs px-2 py-0.5 rounded-full bg-gray-200 text-gray-600 font-medium">{{ __('shared.x_hs_tag_demande') }}</span>
                                 </div>
                                 {{-- Animated cursor --}}
                                 <div id="mob-backlog-cursor" class="absolute pointer-events-none z-20" style="left:20px; top:20px; opacity:0;">
@@ -132,15 +132,15 @@
                     </div>
                 </div>
                 <div class="space-y-2">
-                    <p class="text-xl font-semibold text-[var(--text-primary)]" style="font-family: var(--font-heading);">Soumettez Votre Demande</p>
-                    <p class="text-base text-gray-600 leading-relaxed">Décrivez ce dont vous avez besoin, nous mettons vos tâches en priorité</p>
+                    <p class="text-xl font-semibold text-[var(--text-primary)]" style="font-family: var(--font-heading);">{{ __('shared.x_hs_submit_request') }}</p>
+                    <p class="text-base text-gray-600 leading-relaxed">{{ __('shared.x_hs_submit_request_desc') }}</p>
                 </div>
             </div>
 
             {{-- étape 3 : regardez-nous livrer --}}
             <div id="mob-step3" class="bg-white rounded-3xl p-6 shadow-lg overflow-hidden">
                 <div class="mb-6">
-                    <div class="inline-block px-4 py-1.5 rounded-full text-sm font-semibold bg-[var(--text-primary)] text-white">Étape 3</div>
+                    <div class="inline-block px-4 py-1.5 rounded-full text-sm font-semibold bg-[var(--text-primary)] text-white">{{ __('shared.x_lps_step3') }}</div>
                 </div>
                 <div class="mb-6 overflow-hidden relative" style="height: 400px;">
                     <div class="max-w-full mx-auto absolute inset-0 flex items-center justify-center" style="max-width: 300px;">
@@ -153,12 +153,12 @@
                                     </svg>
                                 </div>
                                 <div>
-                                    <p class="font-semibold text-gray-900 text-sm" style="font-family: var(--font-heading);">Tâches du Projet</p>
-                                    <p class="text-xs text-gray-500">Vos tâches de design</p>
+                                    <p class="font-semibold text-gray-900 text-sm" style="font-family: var(--font-heading);">{{ __('shared.x_hs_project_tasks') }}</p>
+                                    <p class="text-xs text-gray-500">{{ __('shared.x_hs_design_tasks_lc') }}</p>
                                 </div>
                             </div>
                             <div id="mob-checklist-list" class="space-y-2 relative">
-                                @foreach(['Designer la Page d\'Accueil', 'Créer l\'Identité de Marque', 'Développer le Site Web', 'Lancement & Livraison'] as $task)
+                                @foreach([__('shared.x_hs_task_designer_la_page_daccueil'), __('shared.x_hs_task_cr_er_lidentit_de_marque'), __('shared.x_hs_task_d_velopper_le_site_web'), __('shared.x_hs_task_lancement_livraison')] as $task)
                                 <div class="mob-checklist-item flex items-center gap-2 rounded-xl p-2">
                                     <div class="mob-check-box w-5 h-5 rounded-md border-2 border-gray-300 flex items-center justify-center flex-shrink-0">
                                         <svg class="mob-check-icon w-3.5 h-3.5 text-white" viewBox="0 0 24 24" fill="none" style="opacity:0; transform:scale(0);">
@@ -177,7 +177,7 @@
                             </div>
                             <div class="pt-4 border-t border-gray-100 mt-4">
                                 <div class="flex items-center justify-between mb-2">
-                                    <span class="text-xs font-medium text-gray-600">Progression</span>
+                                    <span class="text-xs font-medium text-gray-600">{{ __('shared.x_lps_progress') }}</span>
                                     <span id="mob-progress-count" class="text-xs font-semibold text-gray-900">0/4</span>
                                 </div>
                                 <div class="w-full bg-gray-100 rounded-full overflow-hidden h-1.5">
@@ -188,8 +188,8 @@
                     </div>
                 </div>
                 <div class="space-y-2">
-                    <p class="text-xl font-semibold text-[var(--text-primary)]" style="font-family: var(--font-heading);">Regardez-nous Livrer</p>
-                    <p class="text-base text-gray-600 leading-relaxed">Votre projet avance, vous suivez chaque étape en direct</p>
+                    <p class="text-xl font-semibold text-[var(--text-primary)]" style="font-family: var(--font-heading);">{{ __('shared.x_hs_watch_deliver') }}</p>
+                    <p class="text-base text-gray-600 leading-relaxed">{{ __('shared.x_hs_watch_deliver_desc') }}</p>
                 </div>
             </div>
         </div>
@@ -203,12 +203,12 @@
                     <div class="relative w-full max-w-md mx-auto" style="height:450px">
                         {{-- Retainer card (behind, tilted) --}}
                         <div id="plan-card-retainer" class="absolute top-1/2 left-1/2 bg-white rounded-3xl border border-gray-200 shadow-lg" style="width:300px;height:400px;padding:28px;transform:translateX(-90%) translateY(-35%) rotate(-8deg)">
-                            <p class="font-semibold mb-6 italic text-2xl" style="font-family:var(--font-heading)">Retainer</p>
+                            <p class="font-semibold mb-6 italic text-2xl" style="font-family:var(--font-heading)">{{ __('shared.x_hs_retainer') }}</p>
                             <div class="space-y-3 text-sm text-gray-600">
-                                <div class="py-2 px-4 bg-gray-50 rounded-xl italic">1 projet actif</div>
-                                <div class="py-2 px-4 bg-gray-50 rounded-xl italic">Révisions illimitées</div>
-                                <div class="py-2 px-4 bg-gray-50 rounded-xl italic">Design &amp; développement</div>
-                                <div class="py-2 px-4 bg-gray-50 rounded-xl italic">SEO &amp; contenu</div>
+                                <div class="py-2 px-4 bg-gray-50 rounded-xl italic">{{ __('shared.x_lps_one_project') }}</div>
+                                <div class="py-2 px-4 bg-gray-50 rounded-xl italic">{{ __('shared.x_lps_unlimited_revisions') }}</div>
+                                <div class="py-2 px-4 bg-gray-50 rounded-xl italic">{!! __('shared.x_hs_design_dev') !!}</div>
+                                <div class="py-2 px-4 bg-gray-50 rounded-xl italic">{!! __('shared.x_hs_seo_content') !!}</div>
                             </div>
                         </div>
                         {{-- Développement de Site Web card (front) --}}
@@ -219,15 +219,15 @@
                                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" class="text-white">
                                         <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
                                     </svg>
-                                    <span class="text-xs text-white/90 font-medium italic">Recommandé</span>
+                                    <span class="text-xs text-white/90 font-medium italic">{{ __('shared.x_lps_recommended') }}</span>
                                 </div>
-                                <p class="font-semibold mb-6 text-white italic text-3xl" style="font-family:var(--font-heading)">Développement de Site Web</p>
+                                <p class="font-semibold mb-6 text-white italic text-3xl" style="font-family:var(--font-heading)">{{ __('shared.x_lps_website_dev') }}</p>
                                 <div class="space-y-3 text-sm">
-                                    <div class="text-white/90 py-2 px-4 bg-white/10 rounded-xl backdrop-blur-sm italic">Site web sur mesure</div>
-                                    <div class="text-white/90 py-2 px-4 bg-white/10 rounded-xl backdrop-blur-sm italic">Design UI/UX & identité visuelle</div>
-                                    <div class="text-white/90 py-2 px-4 bg-white/10 rounded-xl backdrop-blur-sm italic">Optimisation SEO</div>
-                                    <div class="text-white/90 py-2 px-4 bg-white/10 rounded-xl backdrop-blur-sm italic">Vitrine en 2-5 jours</div>
-                                    <div id="plan-book-btn" class="w-full py-3 px-4 rounded-xl font-medium text-center transition-colors bg-white text-gray-900">Demandez un Devis Gratuit</div>
+                                    <div class="text-white/90 py-2 px-4 bg-white/10 rounded-xl backdrop-blur-sm italic">{{ __('shared.x_hs_custom_website') }}</div>
+                                    <div class="text-white/90 py-2 px-4 bg-white/10 rounded-xl backdrop-blur-sm italic">{!! __('shared.x_hs_uiux_identity') !!}</div>
+                                    <div class="text-white/90 py-2 px-4 bg-white/10 rounded-xl backdrop-blur-sm italic">{{ __('shared.x_lps_seo_opt') }}</div>
+                                    <div class="text-white/90 py-2 px-4 bg-white/10 rounded-xl backdrop-blur-sm italic">{{ __('shared.x_hs_showcase_days') }}</div>
+                                    <div id="plan-book-btn" class="w-full py-3 px-4 rounded-xl font-medium text-center transition-colors bg-white text-gray-900">{{ __('shared.x_hs_request_quote') }}</div>
                                 </div>
                             </div>
                             {{-- "You have done your part" state (hidden initially) --}}
@@ -236,7 +236,7 @@
                                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" class="text-white">
                                         <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
                                     </svg>
-                                    <span class="text-xs text-white/90 font-medium">Recommandé</span>
+                                    <span class="text-xs text-white/90 font-medium">{{ __('shared.x_lps_recommended') }}</span>
                                 </div>
                                 <div class="flex justify-center mb-8">
                                     <svg width="64" height="64" viewBox="0 0 24 24" fill="none" class="text-white process-spin-icon">
@@ -244,9 +244,9 @@
                                     </svg>
                                 </div>
                                 <div class="text-center space-y-4">
-                                    <p class="font-bold text-white leading-snug text-2xl" style="font-family:var(--font-heading)">Vous avez fait<br>votre part</p>
+                                    <p class="font-bold text-white leading-snug text-2xl" style="font-family:var(--font-heading)">{!! __('shared.x_lps_your_part') !!}</p>
                                     <div class="bg-white/10 backdrop-blur-sm rounded-xl px-6 py-4">
-                                        <p class="text-white font-medium text-base">C'est notre tour maintenant</p>
+                                        <p class="text-white font-medium text-base">{{ __('shared.x_hs_our_turn') }}</p>
                                     </div>
                                 </div>
                             </div>
@@ -263,13 +263,13 @@
                 {{-- STATE 2: Design Backlogs card (Step 2) --}}
                 <div id="process-card-2" class="process-card-state absolute inset-0 flex items-center justify-center transition-all duration-700 ease-out opacity-0 pointer-events-none" style="transform:translateY(30px)">
                     <div class="bg-white rounded-3xl shadow-xl border border-gray-200 w-full max-w-md p-6" style="transform:rotate(-5deg)">
-                        <p class="font-semibold text-xl mb-4 text-gray-900" style="font-family:var(--font-heading)">Vos Tâches de Design</p>
+                        <p class="font-semibold text-xl mb-4 text-gray-900" style="font-family:var(--font-heading)">{{ __('shared.x_hs_design_tasks') }}</p>
                         <div class="space-y-3 relative backlog-list">
                             @foreach([
-                            ['title' => 'Création du site vitrine', 'tag' => 'Demande', 'urgent' => false],
-                            ['title' => 'Design identité visuelle', 'tag' => 'Demande', 'urgent' => false],
-                            ['title' => 'Optimisation SEO On-Page', 'tag' => 'Urgent', 'urgent' => true],
-                            ['title' => 'Nouveau Logo', 'tag' => 'Demande', 'urgent' => false],
+                            ['title' => __('shared.x_hs_backlog_cr_ation_du_site_vitrine'), 'tag' => __('shared.x_hs_tag_demande'), 'urgent' => false],
+                            ['title' => __('shared.x_hs_backlog_design_identit_visuelle'), 'tag' => __('shared.x_hs_tag_demande'), 'urgent' => false],
+                            ['title' => __('shared.x_hs_backlog_optimisation_seo_on_page'), 'tag' => __('shared.x_hs_tag_urgent'), 'urgent' => true],
+                            ['title' => __('shared.x_hs_backlog_nouveau_logo'), 'tag' => __('shared.x_hs_tag_demande'), 'urgent' => false],
                             ] as $task)
                             <div class="backlog-item flex items-center justify-between p-4 rounded-xl border-2 {{ $task['urgent'] ? 'border-gray-300' : 'border-gray-200' }} bg-gray-50">
                                 <div class="flex items-center gap-3">
@@ -300,12 +300,12 @@
                                 </svg>
                             </div>
                             <div>
-                                <p class="font-semibold text-gray-900 text-base" style="font-family:var(--font-heading)">Tâches du Projet</p>
-                                <p class="text-xs text-gray-500">Vos tâches de design</p>
+                                <p class="font-semibold text-gray-900 text-base" style="font-family:var(--font-heading)">{{ __('shared.x_hs_project_tasks') }}</p>
+                                <p class="text-xs text-gray-500">{{ __('shared.x_hs_design_tasks_lc') }}</p>
                             </div>
                         </div>
                         <div class="space-y-3 relative checklist-list">
-                            @foreach(['Designer la Page d\'Accueil', 'Créer l\'Identité de Marque', 'Développer le Site Web', 'Lancement & Livraison'] as $task)
+                            @foreach([__('shared.x_hs_task_designer_la_page_daccueil'), __('shared.x_hs_task_cr_er_lidentit_de_marque'), __('shared.x_hs_task_d_velopper_le_site_web'), __('shared.x_hs_task_lancement_livraison')] as $task)
                             <div class="checklist-item flex items-center gap-3 rounded-xl hover:bg-gray-50 transition-colors p-3">
                                 <div class="checklist-box w-6 h-6 rounded-md border-2 border-gray-300 flex items-center justify-center flex-shrink-0 transition-all duration-300">
                                     <svg class="checklist-check w-4 h-4 text-white" viewBox="0 0 24 24" fill="none" style="opacity:0;transform:scale(0)">
@@ -324,7 +324,7 @@
                         </div>
                         <div class="pt-4 border-t border-gray-100 mt-6">
                             <div class="flex items-center justify-between mb-2">
-                                <span class="text-xs font-medium text-gray-600">Progression</span>
+                                <span class="text-xs font-medium text-gray-600">{{ __('shared.x_lps_progress') }}</span>
                                 <span class="text-xs font-semibold text-gray-900">4/4</span>
                             </div>
                             <div class="w-full bg-gray-100 rounded-full overflow-hidden h-2">
@@ -339,25 +339,25 @@
             <div class="space-y-4">
                 <div class="process-step relative p-6 rounded-xl cursor-pointer transition-all duration-300 bg-white shadow-lg scale-[1.02]" data-step="1">
                     <div class="space-y-2.5">
-                        <div class="process-step-badge inline-block px-4 py-1.5 rounded-full text-sm font-semibold transition-colors duration-300 bg-[var(--text-primary)] text-white">Étape 1</div>
-                        <h3 class="process-step-title text-xl font-semibold transition-colors duration-300 text-[var(--text-primary)]" style="font-family:var(--font-heading)">Choisissez Votre Formule</h3>
-                        <p class="process-step-desc text-base leading-relaxed transition-colors duration-300 text-gray-600">Sélectionnez Développement de Site Web ou le forfait mensuel adapté à vos besoins</p>
+                        <div class="process-step-badge inline-block px-4 py-1.5 rounded-full text-sm font-semibold transition-colors duration-300 bg-[var(--text-primary)] text-white">{{ __('shared.x_lps_step1') }}</div>
+                        <h3 class="process-step-title text-xl font-semibold transition-colors duration-300 text-[var(--text-primary)]" style="font-family:var(--font-heading)">{{ __('shared.x_hs_choose_plan') }}</h3>
+                        <p class="process-step-desc text-base leading-relaxed transition-colors duration-300 text-gray-600">{{ __('shared.x_hs_choose_plan_desc2') }}</p>
                     </div>
                     <div class="process-step-bar absolute left-0 top-1/2 -translate-y-1/2 w-1 h-12 bg-[var(--text-primary)] rounded-r-full transition-opacity duration-300 opacity-100"></div>
                 </div>
                 <div class="process-step relative p-6 rounded-xl cursor-pointer transition-all duration-300 bg-gray-50 hover:bg-white hover:shadow-md" data-step="2">
                     <div class="space-y-2.5">
-                        <div class="process-step-badge inline-block px-4 py-1.5 rounded-full text-sm font-semibold transition-colors duration-300 bg-gray-200 text-gray-600">Étape 2</div>
-                        <h3 class="process-step-title text-xl font-semibold transition-colors duration-300 text-gray-700" style="font-family:var(--font-heading)">Soumettez Votre Demande</h3>
-                        <p class="process-step-desc text-base leading-relaxed transition-colors duration-300 text-gray-500">Partagez vos besoins et nous prioriserons vos tâches</p>
+                        <div class="process-step-badge inline-block px-4 py-1.5 rounded-full text-sm font-semibold transition-colors duration-300 bg-gray-200 text-gray-600">{{ __('shared.x_lps_step2') }}</div>
+                        <h3 class="process-step-title text-xl font-semibold transition-colors duration-300 text-gray-700" style="font-family:var(--font-heading)">{{ __('shared.x_hs_submit_request') }}</h3>
+                        <p class="process-step-desc text-base leading-relaxed transition-colors duration-300 text-gray-500">{{ __('shared.x_lps_send_request_desc') }}</p>
                     </div>
                     <div class="process-step-bar absolute left-0 top-1/2 -translate-y-1/2 w-1 h-12 bg-[var(--text-primary)] rounded-r-full transition-opacity duration-300 opacity-0"></div>
                 </div>
                 <div class="process-step relative p-6 rounded-xl cursor-pointer transition-all duration-300 bg-gray-50 hover:bg-white hover:shadow-md" data-step="3">
                     <div class="space-y-2.5">
-                        <div class="process-step-badge inline-block px-4 py-1.5 rounded-full text-sm font-semibold transition-colors duration-300 bg-gray-200 text-gray-600">Étape 3</div>
-                        <h3 class="process-step-title text-xl font-semibold transition-colors duration-300 text-gray-700" style="font-family:var(--font-heading)">Regardez-nous Livrer</h3>
-                        <p class="process-step-desc text-base leading-relaxed transition-colors duration-300 text-gray-500">Suivez l'avancement en temps réel pendant que nous réalisons votre projet</p>
+                        <div class="process-step-badge inline-block px-4 py-1.5 rounded-full text-sm font-semibold transition-colors duration-300 bg-gray-200 text-gray-600">{{ __('shared.x_lps_step3') }}</div>
+                        <h3 class="process-step-title text-xl font-semibold transition-colors duration-300 text-gray-700" style="font-family:var(--font-heading)">{{ __('shared.x_hs_watch_deliver') }}</h3>
+                        <p class="process-step-desc text-base leading-relaxed transition-colors duration-300 text-gray-500">{{ __('shared.x_lps_track_desc') }}</p>
                     </div>
                     <div class="process-step-bar absolute left-0 top-1/2 -translate-y-1/2 w-1 h-12 bg-[var(--text-primary)] rounded-r-full transition-opacity duration-300 opacity-0"></div>
                 </div>
@@ -372,22 +372,22 @@
 {{-- ============================================== --}}
 @php
 $comparisons = [
-['label' => 'Investissement', 'codesommet' => 'Tarification sur mesure', 'designer' => 'Coûts salariaux élevés', 'agency' => 'Tarifs premium'],
-['label' => 'Rapidité de Livraison', 'codesommet' => '2 à 5 jours (vitrine)', 'designer' => '2-3 semaines', 'agency' => '3-6 mois'],
-['label' => 'Garantie Qualité', 'codesommet' => 'Révisions illimitées', 'designer' => 'Qualité variable', 'agency' => '2-3 cycles de révision'],
-['label' => 'Délai de Démarrage', 'codesommet' => 'Devis gratuit & immédiat', 'designer' => '4-8 semaines de recrutement', 'agency' => '2-4 semaines de lancement'],
-['label' => 'Périmètre', 'codesommet' => 'Solution complète clé en main', 'designer' => 'Limité aux compétences', 'agency' => 'Nécessite souvent plusieurs prestataires'],
-['label' => 'Technologie', 'codesommet' => 'Dernières IA &amp; frameworks', 'designer' => 'Dépend de l\'individu', 'agency' => 'Varie selon l\'agence'],
-['label' => 'Spécialisation Sectorielle', 'codesommet' => 'Expertise spécialisée', 'designer' => 'Connaissances générales', 'agency' => 'Touche-à-tout'],
-['label' => 'Flexibilité', 'codesommet' => 'Pause ou annulation à tout moment', 'designer' => 'Engagement à long terme', 'agency' => 'Pénalités contractuelles'],
+['label' => __('shared.x_hs_cmp_1_label'), 'codesommet' => __('shared.x_hs_cmp_1_codesommet'), 'designer' => __('shared.x_hs_cmp_1_designer'), 'agency' => __('shared.x_hs_cmp_1_agency')],
+['label' => __('shared.x_hs_cmp_2_label'), 'codesommet' => __('shared.x_hs_cmp_2_codesommet'), 'designer' => __('shared.x_hs_cmp_2_designer'), 'agency' => __('shared.x_hs_cmp_2_agency')],
+['label' => __('shared.x_hs_cmp_3_label'), 'codesommet' => __('shared.x_hs_cmp_3_codesommet'), 'designer' => __('shared.x_hs_cmp_3_designer'), 'agency' => __('shared.x_hs_cmp_3_agency')],
+['label' => __('shared.x_hs_cmp_4_label'), 'codesommet' => __('shared.x_hs_cmp_4_codesommet'), 'designer' => __('shared.x_hs_cmp_4_designer'), 'agency' => __('shared.x_hs_cmp_4_agency')],
+['label' => __('shared.x_hs_cmp_5_label'), 'codesommet' => __('shared.x_hs_cmp_5_codesommet'), 'designer' => __('shared.x_hs_cmp_5_designer'), 'agency' => __('shared.x_hs_cmp_5_agency')],
+['label' => __('shared.x_hs_cmp_6_label'), 'codesommet' => __('shared.x_hs_cmp_6_codesommet'), 'designer' => __('shared.x_hs_cmp_6_designer'), 'agency' => __('shared.x_hs_cmp_6_agency')],
+['label' => __('shared.x_hs_cmp_7_label'), 'codesommet' => __('shared.x_hs_cmp_7_codesommet'), 'designer' => __('shared.x_hs_cmp_7_designer'), 'agency' => __('shared.x_hs_cmp_7_agency')],
+['label' => __('shared.x_hs_cmp_8_label'), 'codesommet' => __('shared.x_hs_cmp_8_codesommet'), 'designer' => __('shared.x_hs_cmp_8_designer'), 'agency' => __('shared.x_hs_cmp_8_agency')],
 ];
 @endphp
 <section class="py-24 bg-[#F5F5F5]">
     <div class="max-w-7xl mx-auto px-6">
         {{-- Section Header --}}
         <div class="text-center mb-16">
-            <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold mb-4" style="font-family: var(--font-heading);">Le Choix d'Investissement Intelligent</h2>
-            <p class="text-lg text-[var(--text-secondary)] max-w-2xl mx-auto">Création de site web avec CodeSommet, designer à temps plein ou agence traditionnelle : comparez délais, périmètre et mode de tarification. <a href="{{ route('get-quote') }}" class="text-[var(--color-primary-orange)] font-semibold hover:underline">Demandez Votre Devis Gratuit</a></p>
+            <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold mb-4" style="font-family: var(--font-heading);">{{ __('shared.x_hs_smart_choice') }}</h2>
+            <p class="text-lg text-[var(--text-secondary)] max-w-2xl mx-auto">{{ __('shared.x_hs_smart_choice_sub') }} <a href="{{ route('get-quote') }}" class="text-[var(--color-primary-orange)] font-semibold hover:underline">{{ __('shared.x_hs_request_your_quote') }}</a></p>
         </div>
 
         {{-- Single responsive table: fixed px columns + horizontal scroll on
@@ -408,10 +408,10 @@ $comparisons = [
                         </div>
                     </div>
                     <div>
-                        <div class="text-lg lg:text-xl font-bold" style="font-family: var(--font-heading);">Designer à temps plein</div>
+                        <div class="text-lg lg:text-xl font-bold" style="font-family: var(--font-heading);">{{ __('shared.x_hs_fulltime_designer') }}</div>
                     </div>
                     <div>
-                        <div class="text-lg lg:text-xl font-bold" style="font-family: var(--font-heading);">Autres agences</div>
+                        <div class="text-lg lg:text-xl font-bold" style="font-family: var(--font-heading);">{{ __('shared.x_hs_other_agencies') }}</div>
                     </div>
                 </div>
                 {{-- Table body --}}
@@ -465,18 +465,18 @@ $comparisons = [
 <section class="w-full py-24 md:py-32 bg-[#F5F5F5]">
     <div class="w-full mx-auto px-[var(--container-padding)] max-w-[var(--container-max)]">
         <div class="text-center mb-16">
-            <h2 class="font-heading font-semibold tracking-tight text-[var(--text-3xl)] md:text-[var(--text-4xl)] lg:text-[var(--text-5xl)] mb-4 max-w-4xl mx-auto text-3xl md:text-4xl lg:text-5xl">6 Problèmes Courants de Sites Web que Nous Résolvons</h2>
-            <p class="font-body leading-relaxed font-normal text-[var(--text-secondary)] max-w-2xl mx-auto">Ce que notre agence digitale au Maroc corrige le plus souvent sur les sites existants de ses clients</p>
+            <h2 class="font-heading font-semibold tracking-tight text-[var(--text-3xl)] md:text-[var(--text-4xl)] lg:text-[var(--text-5xl)] mb-4 max-w-4xl mx-auto text-3xl md:text-4xl lg:text-5xl">{{ __('shared.x_hs_problems_h2') }}</h2>
+            <p class="font-body leading-relaxed font-normal text-[var(--text-secondary)] max-w-2xl mx-auto">{{ __('shared.x_hs_problems_sub') }}</p>
         </div>
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             @php
             $problems = [
-            ['title' => '1. Mauvaise Expérience Utilisateur', 'problem' => 'Chargement lent, navigation confuse et design obsolète qui frustrent les visiteurs.', 'solution' => 'Performance ultra-rapide, UX intuitive et design moderne qui ravit les utilisateurs.'],
-            ['title' => '2. Pas d\'Intégration IA', 'problem' => 'Vous passez à côté des capacités IA que vos concurrents utilisent déjà.', 'solution' => 'Chatbots intelligents, recherche IA, automatisation et fonctionnalités intelligentes intégrées.'],
-            ['title' => '3. Des Mois d\'Attente', 'problem' => 'Les agences traditionnelles prennent 3-6 mois pendant que vous perdez des opportunités.', 'solution' => 'Vitrine livrée en 2 à 5 jours, et même en 2 jours avec notre formule express. E-commerce ou SaaS : première version en ligne en 2 à 5 jours. Commencez à croître immédiatement.'],
-            ['title' => '4. Image de Marque Non Professionnelle', 'problem' => 'Votre site web ne reflète pas la vraie valeur et l\'expertise de votre entreprise.', 'solution' => 'Design premium qui établit l\'autorité et inspire confiance instantanément.'],
-            ['title' => '5. Tarification Opaque', 'problem' => 'Les agences cachent les coûts jusqu\'à ce que vous soyez engagé.', 'solution' => 'Processus transparent. Vous savez exactement ce que vous obtenez avant de vous engager.'],
-            ['title' => '6. Faible Taux de Conversion', 'problem' => 'Le trafic ne convertit pas. Les visiteurs naviguent mais ne passent pas à l\'action.', 'solution' => 'CTAs stratégiques, formulaires optimisés et design orienté conversion.'],
+            ['title' => __('shared.x_hs_prob_1_title'), 'problem' => __('shared.x_hs_prob_1_problem'), 'solution' => __('shared.x_hs_prob_1_solution')],
+            ['title' => __('shared.x_hs_prob_2_title'), 'problem' => __('shared.x_hs_prob_2_problem'), 'solution' => __('shared.x_hs_prob_2_solution')],
+            ['title' => __('shared.x_hs_prob_3_title'), 'problem' => __('shared.x_hs_prob_3_problem'), 'solution' => __('shared.x_hs_prob_3_solution')],
+            ['title' => __('shared.x_hs_prob_4_title'), 'problem' => __('shared.x_hs_prob_4_problem'), 'solution' => __('shared.x_hs_prob_4_solution')],
+            ['title' => __('shared.x_hs_prob_5_title'), 'problem' => __('shared.x_hs_prob_5_problem'), 'solution' => __('shared.x_hs_prob_5_solution')],
+            ['title' => __('shared.x_hs_prob_6_title'), 'problem' => __('shared.x_hs_prob_6_problem'), 'solution' => __('shared.x_hs_prob_6_solution')],
             ];
             @endphp
 
@@ -489,12 +489,12 @@ $comparisons = [
                             <div>
                                 <div class="hd-3 text-base font-semibold text-[var(--text-primary)] mb-3">{{ $item['title'] }}</div>
                                 <div class="hidden md:block bg-[#F8F8F8] rounded-lg px-4 py-2 mb-3">
-                                    <p class="text-xs font-medium text-center text-[var(--text-primary)]">Problème</p>
+                                    <p class="text-xs font-medium text-center text-[var(--text-primary)]">{{ __('shared.x_hs_problem') }}</p>
                                 </div>
                                 <p class="text-sm text-[var(--text-secondary)] leading-normal">{{ $item['problem'] }}</p>
                             </div>
                             <button class="md:hidden bg-[#F8F8F8] rounded-lg px-4 py-2 hover:bg-[#ECECEC] transition-colors">
-                                <p class="text-xs font-medium text-center text-[var(--text-primary)]">Appuyez pour résoudre</p>
+                                <p class="text-xs font-medium text-center text-[var(--text-primary)]">{{ __('shared.x_hs_tap_solve') }}</p>
                             </button>
                         </div>
                     </div>
@@ -503,12 +503,12 @@ $comparisons = [
                         <div class="w-full h-full bg-[#1A1A1A] rounded-2xl p-5 flex flex-col justify-between">
                             <div>
                                 <div class="hidden md:block bg-[#2A2A2A] rounded-lg px-4 py-2 mb-3">
-                                    <p class="text-xs font-medium text-center text-white">Solution</p>
+                                    <p class="text-xs font-medium text-center text-white">{{ __('shared.x_hs_solution') }}</p>
                                 </div>
                                 <p class="text-sm text-[#CCCCCC] leading-normal">{{ $item['solution'] }}</p>
                             </div>
                             <button class="md:hidden bg-[#2A2A2A] rounded-lg px-4 py-2 hover:bg-[#3A3A3A] transition-colors">
-                                <p class="text-xs font-medium text-center text-white">Appuyez pour fermer</p>
+                                <p class="text-xs font-medium text-center text-white">{{ __('shared.x_hs_tap_close') }}</p>
                             </button>
                         </div>
                     </div>
@@ -524,8 +524,8 @@ $comparisons = [
 <section id="pricing" class="relative w-full py-16 md:py-24 bg-[#F5F5F5]">
     <div class="max-w-7xl mx-auto px-4">
         <div class="text-center mb-12 md:mb-16">
-            <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight text-black mb-4" style="font-family:var(--font-heading)">Solutions Personnalisées, Conçues pour Vous</h2>
-            <p class="text-lg md:text-xl text-black/70 max-w-3xl mx-auto">Site vitrine, e-commerce ou plateforme sur mesure : le prix de la création de votre site web au Maroc est établi sur devis, après un appel découverte gratuit</p>
+            <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight text-black mb-4" style="font-family:var(--font-heading)">{{ __('shared.x_hs_pricing_h2') }}</h2>
+            <p class="text-lg md:text-xl text-black/70 max-w-3xl mx-auto">{{ __('shared.x_hs_pricing_sub') }}</p>
         </div>
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-8 max-w-6xl mx-auto">
             {{-- Développement de Site Web Card --}}
@@ -535,7 +535,7 @@ $comparisons = [
                         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-trending-up w-4 h-4" aria-hidden="true">
                             <path d="M16 7h6v6"></path>
                             <path d="m22 7-8.5 8.5-5-5L2 17"></path>
-                        </svg>Recommandé
+                        </svg>{{ __('shared.x_lps_recommended') }}
                     </div>
                 </div>
                 <div class="relative rounded-[20px] p-6 md:p-8 mb-3 bg-[#1a1a1a] border border-transparent">
@@ -548,14 +548,14 @@ $comparisons = [
                                     <line x1="12" x2="12" y1="17" y2="21"></line>
                                 </svg>
                             </div>
-                            <h3 class="text-3xl md:text-4xl font-bold text-white">Développement de Site Web</h3>
+                            <h3 class="text-3xl md:text-4xl font-bold text-white">{{ __('shared.x_lps_website_dev') }}</h3>
                         </div>
                     </div>
                     <div class="mb-6 p-4 rounded-2xl bg-white/5">
-                        <p class="text-white/70">Site vitrine en 2-5 jours (express en 2 jours possible), e-commerce ou SaaS : première version en 2-5 jours. Dépôt de 40% pour démarrer, solde à la livraison.</p>
+                        <p class="text-white/70">{{ __('shared.x_hs_web_card_desc') }}</p>
                     </div>
                     <div class="divide-y divide-white/10">
-                        @foreach(['Sites vitrine, e-commerce & SaaS sur mesure', 'Applications mobiles (Flutter) & CRM', 'Design UI/UX responsive mobile-first', 'Identité visuelle & création de logo', 'SEO On-Page & Off-Page avancé', 'Intégration Shopify, WordPress, Laravel', 'Intégration de paiement prête', 'Analytics & suivi des conversions'] as $feature)
+                        @foreach([__('shared.x_hs_feature_sites_vitrine_e_commerce_saa'), __('shared.x_hs_feature_applications_mobiles_flutter'), __('shared.x_hs_feature_design_ui_ux_responsive_mobi'), __('shared.x_hs_feature_identit_visuelle_cr_ation_de'), __('shared.x_hs_feature_seo_on_page_off_page_avanc'), __('shared.x_hs_feature_int_gration_shopify_wordpres'), __('shared.x_hs_feature_int_gration_de_paiement_pr_t'), __('shared.x_hs_feature_analytics_suivi_des_conversi')] as $feature)
                         <div class="flex items-start gap-3 py-3">
                             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check w-5 h-5 text-white/50 mt-0.5 flex-shrink-0" aria-hidden="true">
                                 <path d="M20 6 9 17l-5-5"></path>
@@ -567,23 +567,23 @@ $comparisons = [
                             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check w-5 h-5 text-green-400 mt-0.5 flex-shrink-0" aria-hidden="true">
                                 <path d="M20 6 9 17l-5-5"></path>
                             </svg>
-                            <span class="text-green-400 font-medium">Hébergement gratuit pendant 3 mois inclus</span>
+                            <span class="text-green-400 font-medium">{{ __('shared.x_hs_free_hosting') }}</span>
                         </div>
                     </div>
                 </div>
                 <div class="px-6 md:px-8 pb-3">
                     <div class="mb-6">
                         <div class="flex flex-col">
-                            <span class="text-lg md:text-xl font-medium text-white/70 mb-1">Investissement</span>
+                            <span class="text-lg md:text-xl font-medium text-white/70 mb-1">{{ __('shared.x_hs_investment') }}</span>
                             <div class="flex items-end gap-2">
-                                <span class="text-3xl md:text-4xl font-bold">Devis Personnalisé</span>
+                                <span class="text-3xl md:text-4xl font-bold">{{ __('shared.x_hs_custom_quote') }}</span>
                             </div>
-                            <p class="text-white/60 text-sm mt-2">Adapté à la portée et aux objectifs de votre projet</p>
+                            <p class="text-white/60 text-sm mt-2">{{ __('shared.x_hs_scope_fit') }}</p>
                         </div>
                     </div>
                     <div class="svc-cta-row flex flex-col sm:flex-row gap-3">
-                        <a class="flex-1 h-11 px-5 rounded-full inline-flex items-center justify-center whitespace-nowrap bg-white text-black text-sm font-semibold hover:bg-white/90 transition-colors" href="{{ route('get-quote') }}">Obtenez Votre Devis Gratuit</a>
-                        <a href="https://api.whatsapp.com/send?phone=212632582096&amp;text=Hi%20CodeSommet!%20I'd%20like%20to%20discuss%20a%20website%20development%20project.%20Can%20we%20schedule%20a%20call?" target="_blank" rel="noopener noreferrer" class="flex-1 h-11 px-5 rounded-full inline-flex items-center justify-center whitespace-nowrap border-2 border-white/20 text-white text-sm font-semibold hover:bg-white/10 transition-colors">Discuter de mon projet web</a>
+                        <a class="flex-1 h-11 px-5 rounded-full inline-flex items-center justify-center whitespace-nowrap bg-white text-black text-sm font-semibold hover:bg-white/90 transition-colors" href="{{ route('get-quote') }}">{{ __('shared.x_cta_banner_quote') }}</a>
+                        <a href="https://api.whatsapp.com/send?phone=212632582096&amp;text=Hi%20CodeSommet!%20I'd%20like%20to%20discuss%20a%20website%20development%20project.%20Can%20we%20schedule%20a%20call?" target="_blank" rel="noopener noreferrer" class="flex-1 h-11 px-5 rounded-full inline-flex items-center justify-center whitespace-nowrap border-2 border-white/20 text-white text-sm font-semibold hover:bg-white/10 transition-colors">{{ __('shared.x_hs_discuss_web') }}</a>
                     </div>
                 </div>
             </div>
@@ -610,13 +610,13 @@ $comparisons = [
                                     <line x1="15.41" x2="8.59" y1="6.51" y2="10.49"></line>
                                 </svg>
                             </div>
-                            <h3 class="text-3xl md:text-4xl font-bold text-black">Retainer <span id="retainer-social-label" class="text-[var(--color-primary-orange)] hidden">+Social</span></h3>
+                            <h3 class="text-3xl md:text-4xl font-bold text-black">{{ __('shared.x_hs_retainer') }} <span id="retainer-social-label" class="text-[var(--color-primary-orange)] hidden">+Social</span></h3>
                         </div>
-                        <button id="retainer-toggle-btn" onclick="toggleRetainerSocial()" role="switch" aria-checked="false" aria-label="Inclure les Réseaux Sociaux" class="flex items-center rounded-full transition-all duration-400 ease-out gap-0 p-0 bg-transparent" style="margin-top: 9px;">
+                        <button id="retainer-toggle-btn" onclick="toggleRetainerSocial()" role="switch" aria-checked="false" aria-label="{{ __('shared.x_hs_include_social') }}" class="flex items-center rounded-full transition-all duration-400 ease-out gap-0 p-0 bg-transparent" style="margin-top: 9px;">
                             <div id="retainer-toggle-track" class="relative rounded-full transition-all duration-400 ease-out w-14 h-7 bg-black/20">
                                 <div id="retainer-toggle-dot" class="absolute top-0.5 w-6 h-6 rounded-full bg-white transition-all duration-400 ease-out left-0.5"></div>
                             </div>
-                            <span id="retainer-toggle-text" class="text-sm whitespace-nowrap overflow-hidden transition-all duration-400 ease-out ml-2">Inclure les Réseaux Sociaux</span>
+                            <span id="retainer-toggle-text" class="text-sm whitespace-nowrap overflow-hidden transition-all duration-400 ease-out ml-2">{{ __('shared.x_hs_include_social') }}</span>
                         </button>
                     </div>
                     {{-- Description --}}
@@ -627,7 +627,7 @@ $comparisons = [
                             <path d="M22 4h-4"></path>
                             <circle cx="4" cy="20" r="2"></circle>
                         </svg>
-                        <p id="retainer-desc-text" class="text-black/70 transition-all duration-300">Parfait pour les startups, PME et grandes entreprises souhaitant une présence digitale continue avec développement, SEO et marketing.</p>
+                        <p id="retainer-desc-text" class="text-black/70 transition-all duration-300">{{ __('shared.x_hs_retainer_desc') }}</p>
                     </div>
                     {{-- Features list --}}
                     <div class="divide-y divide-black/10">
@@ -641,7 +641,7 @@ $comparisons = [
                                     <line x1="8.59" x2="15.42" y1="13.51" y2="17.49"></line>
                                     <line x1="15.41" x2="8.59" y1="6.51" y2="10.49"></line>
                                 </svg>
-                                <span class="text-[var(--color-primary-orange)]">Gestion professionnelle des réseaux sociaux</span>
+                                <span class="text-[var(--color-primary-orange)]">{{ __('shared.x_hs_social_mgmt') }}</span>
                             </div>
                             <div class="flex items-start gap-3 py-3">
                                 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sparkles w-5 h-5 text-[var(--color-primary-orange)] mt-0.5 flex-shrink-0" aria-hidden="true">
@@ -650,7 +650,7 @@ $comparisons = [
                                     <path d="M22 4h-4"></path>
                                     <circle cx="4" cy="20" r="2"></circle>
                                 </svg>
-                                <span class="text-[var(--color-primary-orange)]">Création de contenu pour toutes les plateformes</span>
+                                <span class="text-[var(--color-primary-orange)]">{{ __('shared.x_hs_social_content') }}</span>
                             </div>
                             <div class="flex items-start gap-3 py-3">
                                 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calendar w-5 h-5 text-[var(--color-primary-orange)] mt-0.5 flex-shrink-0" aria-hidden="true">
@@ -659,7 +659,7 @@ $comparisons = [
                                     <rect width="18" height="18" x="3" y="4" rx="2"></rect>
                                     <path d="M3 10h18"></path>
                                 </svg>
-                                <span class="text-[var(--color-primary-orange)]">Publication stratégique & planification</span>
+                                <span class="text-[var(--color-primary-orange)]">{!! __('shared.x_hs_social_publish') !!}</span>
                             </div>
                             <div class="flex items-start gap-3 py-3">
                                 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chart-column w-5 h-5 text-[var(--color-primary-orange)] mt-0.5 flex-shrink-0" aria-hidden="true">
@@ -668,11 +668,11 @@ $comparisons = [
                                     <path d="M13 17V5"></path>
                                     <path d="M8 17v-3"></path>
                                 </svg>
-                                <span class="text-[var(--color-primary-orange)]">Rapports mensuels d'analytics & de croissance</span>
+                                <span class="text-[var(--color-primary-orange)]">{!! __('shared.x_hs_social_reports') !!}</span>
                             </div>
                         </div>
                         {{-- Base retainer features --}}
-                        @foreach(['1 projet actif à la fois', 'Cycles de révisions multiples jusqu\'à la perfection', 'Développement full-stack (React, Laravel, Shopify...)', 'SEO professionnel & marketing digital', 'Communication directe & suivi de projet', 'Maintenance, sécurité & hébergement inclus'] as $feature)
+                        @foreach([__('shared.x_hs_feature_1_projet_actif_la_fois'), __('shared.x_hs_feature_cycles_de_r_visions_multiple'), __('shared.x_hs_feature_d_veloppement_full_stack_rea'), __('shared.x_hs_feature_seo_professionnel_marketing'), __('shared.x_hs_feature_communication_directe_suivi'), __('shared.x_hs_feature_maintenance_s_curit_h_bergem')] as $feature)
                         <div class="flex items-start gap-3 py-3">
                             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check w-5 h-5 text-black/40 mt-0.5 flex-shrink-0" aria-hidden="true">
                                 <path d="M20 6 9 17l-5-5"></path>
@@ -685,16 +685,16 @@ $comparisons = [
                 <div class="px-6 md:px-8 pb-3">
                     <div class="mb-6">
                         <div class="flex flex-col">
-                            <span class="text-lg md:text-xl font-medium text-black/60 mb-1">Investissement</span>
+                            <span class="text-lg md:text-xl font-medium text-black/60 mb-1">{{ __('shared.x_hs_investment') }}</span>
                             <div class="flex items-end gap-2">
-                                <span class="text-3xl md:text-4xl font-bold">Contactez-nous pour un devis sur mesure</span>
+                                <span class="text-3xl md:text-4xl font-bold">{{ __('shared.x_hs_contact_custom_quote') }}</span>
                             </div>
-                            <p class="text-black/60 text-sm mt-2">Pause ou annulation à tout moment</p>
+                            <p class="text-black/60 text-sm mt-2">{{ __('shared.x_hs_cmp_8_codesommet') }}</p>
                         </div>
                     </div>
                     <div class="svc-cta-row flex flex-col sm:flex-row gap-3">
-                        <button data-cal-link="code-sommet/new-client-meeting" data-cal-namespace="new-client-meeting" data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}' class="flex-1 h-11 px-5 rounded-full inline-flex items-center justify-center whitespace-nowrap bg-black text-white text-sm font-semibold hover:bg-black/90 transition-colors">Réserver un Appel Découverte</button>
-                        <a href="https://api.whatsapp.com/send?phone=212632582096&amp;text=Hi%20CodeSommet!%20I'd%20like%20to%20learn%20about%20your%20retainer%20plans.%20Can%20we%20schedule%20a%20call?" target="_blank" rel="noopener noreferrer" class="flex-1 h-11 px-5 rounded-full inline-flex items-center justify-center whitespace-nowrap border-2 border-black/20 text-black text-sm font-semibold hover:bg-black/5 transition-colors">Échanger sur le retainer</a>
+                        <button data-cal-link="code-sommet/new-client-meeting" data-cal-namespace="new-client-meeting" data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}' class="flex-1 h-11 px-5 rounded-full inline-flex items-center justify-center whitespace-nowrap bg-black text-white text-sm font-semibold hover:bg-black/90 transition-colors">{{ __('shared.x_fcta_book_call') }}</button>
+                        <a href="https://api.whatsapp.com/send?phone=212632582096&amp;text=Hi%20CodeSommet!%20I'd%20like%20to%20learn%20about%20your%20retainer%20plans.%20Can%20we%20schedule%20a%20call?" target="_blank" rel="noopener noreferrer" class="flex-1 h-11 px-5 rounded-full inline-flex items-center justify-center whitespace-nowrap border-2 border-black/20 text-black text-sm font-semibold hover:bg-black/5 transition-colors">{{ __('shared.x_hs_discuss_retainer') }}</a>
                     </div>
                 </div>
             </div>
@@ -737,7 +737,7 @@ $comparisons = [
                         toggleText.style.marginLeft = '0';
                         descIcon.classList.remove('hidden', 'text-black/40');
                         descIcon.classList.add('text-[var(--color-primary-orange)]');
-                        descText.textContent = 'Transformation digitale complète avec gestion des réseaux sociaux, création de contenu et stratégie marketing.';
+                        descText.textContent = @json(__('shared.x_hs_retainer_desc_social'));
                         socialFeatures.classList.remove('hidden');
                     } else {
                         // Deactivate social
@@ -760,7 +760,7 @@ $comparisons = [
                         toggleText.classList.add('ml-2');
                         descIcon.classList.add('hidden', 'text-black/40');
                         descIcon.classList.remove('text-[var(--color-primary-orange)]');
-                        descText.textContent = 'Parfait pour les startups, PME et grandes entreprises souhaitant une présence digitale continue avec développement, SEO et marketing.';
+                        descText.textContent = @json(__('shared.x_hs_retainer_desc'));
                         socialFeatures.classList.add('hidden');
                     }
                 }
@@ -775,8 +775,8 @@ $comparisons = [
     <div class="max-w-7xl mx-auto relative">
         <div class="relative overflow-hidden rounded-[24px] md:rounded-[32px] px-6 py-8 md:py-12 isolate bg-black" style="z-index: 1;">
             <div class="relative z-10 text-center space-y-4 md:space-y-6">
-                <h2 class="text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight text-white" style="font-family: var(--font-display);">Un Mois Trop Chargé ? Mettez en Pause à Tout Moment.</h2>
-                <p class="text-base md:text-lg text-white/60 max-w-2xl mx-auto">Zéro pénalité. Reprenez quand vous voulez. Votre abonnement, vos règles.</p>
+                <h2 class="text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight text-white" style="font-family: var(--font-display);">{{ __('shared.x_hs_pause_h2') }}</h2>
+                <p class="text-base md:text-lg text-white/60 max-w-2xl mx-auto">{{ __('shared.x_hs_pause_sub') }}</p>
                 <div class="flex justify-center pt-2">
                     <button data-cal-link="code-sommet/new-client-meeting" data-cal-namespace="new-client-meeting" data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}' class="group relative inline-flex items-center gap-3 px-8 py-4 bg-white rounded-full hover:bg-gray-50 transition-all duration-300 shadow-lg hover:shadow-xl">
                         <div class="relative z-10 flex-shrink-0">
@@ -784,7 +784,7 @@ $comparisons = [
                                 <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"></path>
                             </svg>
                         </div>
-                        <span class="relative z-10 text-base md:text-lg font-medium tracking-tight text-black">Commencez Sans Risque Aujourd'hui</span>
+                        <span class="relative z-10 text-base md:text-lg font-medium tracking-tight text-black">{{ __('shared.x_hs_start_risk_free') }}</span>
                     </button>
                 </div>
             </div>

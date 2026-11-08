@@ -29,8 +29,8 @@
         </div>
         <div class="relative z-10 max-w-5xl mx-auto px-4 text-center">
             <nav class="flex items-center justify-center gap-2 text-sm text-gray-600 mb-8"><a
-                    class="hover:text-[#00AEEF] transition-colors" href="/">CodeSommet</a><span>/</span><a
-                    class="hover:text-[#00AEEF] transition-colors" href="/tools">Outils SEO</a><span>/</span><span
+                    class="hover:text-[#00AEEF] transition-colors" href="{{ lurl('/') }}">CodeSommet</a><span>/</span><a
+                    class="hover:text-[#00AEEF] transition-colors" href="{{ lurl('/tools') }}">{{ __('tools/ssl-certificate-checker.x_breadcrumb_tools') }}</a><span>/</span><span
                     class="text-black font-medium">{{ __('tools/ssl-certificate-checker.text_0') }}</span></nav>
             <div class="mb-8">
                 <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-black mb-4 leading-tight">
@@ -95,7 +95,7 @@
                         </ul>
                     </div>
                 </div>
-                <p class="text-sm text-gray-600 mt-4">Pour une vue d'ensemble complète de la sécurité et de la configuration de votre nom de domaine, essayez aussi notre <a href="{{ route('tool', 'domain-health-checker') }}" class="text-[#00AEEF] font-semibold hover:underline">vérificateur de santé de domaine (DNS, SSL, on-page)</a>.</p>
+                <p class="text-sm text-gray-600 mt-4">{{ __('tools/ssl-certificate-checker.x_domain_health_before') }} <a href="{{ route('tool', 'domain-health-checker') }}" class="text-[#00AEEF] font-semibold hover:underline">{{ __('tools/ssl-certificate-checker.x_domain_health_link') }}</a>.</p>
             </div>
         </div>
     </section>
@@ -130,7 +130,7 @@
                         </svg></div>
                 </button>
                 <div class="faq-answer hidden px-4 pb-6 text-sm text-gray-700 leading-relaxed" style="padding-left:3.5rem">
-                    <p>{{ __('tools/ssl-certificate-checker.text_20') }} Pensez aussi à mettre en place un <a href="{{ route('tool', 'redirect-checker') }}" class="text-[#00AEEF] font-semibold hover:underline">vérificateur de redirections HTTP vers HTTPS</a> pour vous assurer que tout le trafic non sécurisé est bien redirigé.</p>
+                    <p>{{ __('tools/ssl-certificate-checker.text_20') }} {{ __('tools/ssl-certificate-checker.x_redirect_before') }} <a href="{{ route('tool', 'redirect-checker') }}" class="text-[#00AEEF] font-semibold hover:underline">{{ __('tools/ssl-certificate-checker.x_redirect_link') }}</a> {{ __('tools/ssl-certificate-checker.x_redirect_after') }}</p>
                 </div>
             </div>
             <div class="border-b border-gray-200 last:border-0"><button
@@ -235,7 +235,7 @@
             </div>
         </div>
         <div class="mt-6 text-center">
-            <p class="text-sm text-gray-600 mb-2">{{ __('tools/ssl-certificate-checker.text_30') }}</p><a href="/contact"
+            <p class="text-sm text-gray-600 mb-2">{{ __('tools/ssl-certificate-checker.text_30') }}</p><a href="{{ lurl('/contact') }}"
                 class="text-[#00AEEF] font-semibold hover:underline inline-flex items-center gap-2 text-sm md:text-base">{{ __('tools/ssl-certificate-checker.text_31') }}<svg
                     class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M17 8l4 4m0 0l-4 4m4-4H3">

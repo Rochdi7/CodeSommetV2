@@ -43,4 +43,10 @@ return [
     'text_32' => 'Réserver un Appel Découverte',
     'text_33' => '50+ projets réussis • Livraison en 48h • Sans engagement',
     'label_133' => 'URL du site web',
+    'x_outils_seo' => 'Outils SEO',
+    'x_verificateur_liens_casses' => 'Vérificateur de Liens Cassés',
+    'x_essayer_gratuitement' => 'Essayer gratuitement',
+    'x_analyseur_texte_alt_images' => 'Analyseur de Texte Alt d\'Images',
+    'x_validateur_sitemap' => 'Validateur de Sitemap',
+    'x_outils_gratuits' => 'Outils Gratuits',
 ];

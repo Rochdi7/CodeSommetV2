@@ -3,6 +3,7 @@
 namespace App\Http\Controllers;
 
 use App\Models\BlogPost;
+use App\Support\Localizer;
 use Illuminate\Http\Response;
 use Illuminate\Support\Facades\File;
 use Spatie\Sitemap\Sitemap;
@@ -14,6 +15,10 @@ use Spatie\Sitemap\Tags\Url;
  * N'inclut que des URL canoniques, publiques et indexables (statut 200) :
  * pages cœur, légales, services, villes, outils, études de cas et articles
  * de blog publiés. Exclut l'admin, la preview du blog et l'API.
+ *
+ * Chaque page existe en FR (racine, slugs français) et en EN (/en) : les deux
+ * URL sont listées, avec les alternatives hreflang réciproques (fr, en,
+ * x-default = FR). Le blog n'existe qu'en français.
  */
 class SitemapController extends Controller
 {
@@ -23,7 +28,9 @@ class SitemapController extends Controller
         $sitemap = Sitemap::create();
 
         foreach ($this->staticPaths() as $path) {
-            $sitemap->add(Url::create($base.$path));
+            foreach ($this->localizedTags($path) as $tag) {
+                $sitemap->add($tag);
+            }
         }
 
         // Pages vidéo (watch pages) + extension sitemap vidéo Google.
@@ -33,12 +40,13 @@ class SitemapController extends Controller
                 continue;
             }
             $seconds = (int) preg_replace('/\D/', '', $video['duration']);
-            $sitemap->add(
-                Url::create($base.'/our-work/'.$slug.'/video')
+            foreach ($this->localizedTags('/our-work/'.$slug.'/video') as $locale => $tag) {
+              $sitemap->add(
+                $tag
                     ->addVideo(
                         asset($video['thumbnail']),
-                        __("videos.{$slug}.name"),
-                        __("videos.{$slug}.description"),
+                        trans("videos.{$slug}.name", [], $locale),
+                        trans("videos.{$slug}.description", [], $locale),
                         asset($video['file']),
                         null,
                         [
@@ -47,7 +55,8 @@ class SitemapController extends Controller
                             'family_friendly' => 'yes',
                         ]
                     )
-            );
+              );
+            }
         }
 
         // Articles publiés — lastmod réel (date de dernière modification).
@@ -62,11 +71,41 @@ class SitemapController extends Controller
     }
 
     /**
+     * Une balise <url> par langue pour un chemin interne, chacune portant les
+     * alternatives hreflang de toutes les langues + x-default.
+     *
+     * @return array<string, Url> locale => tag
+     */
+    private function localizedTags(string $internal): array
+    {
+        $alternates = Localizer::alternates($internal);
+        if ($alternates === []) {
+            return [Localizer::defaultLocale() => Url::create(Localizer::absolute($internal))];
+        }
+
+        $tags = [];
+        foreach ($alternates as $locale => $url) {
+            $tag = Url::create($url);
+            if (count($alternates) > 1) {
+                foreach ($alternates as $altLocale => $altUrl) {
+                    $tag->addAlternate($altUrl, config("localization.locales.{$altLocale}.hreflang", $altLocale));
+                }
+                $tag->addAlternate($alternates[Localizer::defaultLocale()], 'x-default');
+            }
+            $tags[$locale] = $tag;
+        }
+
+        return $tags;
+    }
+
+    /**
+     * Chemins internes (routes) des pages statiques.
+     *
      * @return list<string>
      */
     private function staticPaths(): array
     {
-        $paths = ['', '/about', '/contact', '/get-quote', '/our-work', '/industries', '/locations', '/tools', '/blog'];
+        $paths = ['/', '/about', '/contact', '/get-quote', '/our-work', '/industries', '/locations', '/tools', '/blog'];
 
         foreach (config('pages.legal', []) as $slug) {
             $paths[] = "/legal/{$slug}";

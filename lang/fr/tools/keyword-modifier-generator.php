@@ -41,4 +41,18 @@ return [
     ],
     'card_title' => 'Générateur de Variantes de Mots-Clés',
     'card_desc' => 'Questions, comparaisons, intentions et variantes locales d\'un mot-clé, sans volume inventé',
+    'x_creation_site_web_agence_seo' => 'création site web
+agence seo',
+    'x_francais' => 'Français',
+    'x_familles_variantes' => 'Familles de variantes',
+    'x_questions' => 'Questions',
+    'x_information' => 'Information',
+    'x_comparaison_avis' => 'Comparaison & avis',
+    'x_achat_prix' => 'Achat & prix',
+    'x_prepositions' => 'Prépositions',
+    'x_local' => 'Local',
+    'x_variantes_generees_par_combinaison_modif' => 'Variantes générées par combinaison de modificateurs : aucun volume de recherche n\'est affiché ni estimé. Vérifiez les idées retenues dans la Search Console ou le planificateur de mots-clés.',
+    'x_variantes' => 'Variantes',
+    'x_mots_cles_depart' => 'Mots-clés de départ',
+    'x_familles' => 'Familles',
 ];

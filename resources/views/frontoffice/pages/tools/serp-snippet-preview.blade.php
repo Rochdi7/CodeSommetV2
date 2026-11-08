@@ -13,14 +13,14 @@
     </div>
     <div class="space-y-2">
         <div class="flex items-center justify-between gap-2"><label for="sp-title" class="block text-sm font-medium text-black">{{ $t('label_title') }}<span class="text-[#00AEEF] ml-1">*</span></label>
-            <span id="sp-title-count" class="text-xs text-gray-500">0 car. · 0 px</span></div>
+            <span id="sp-title-count" class="text-xs text-gray-500">{{ __('tools/serp-snippet-preview.x_count_zero') }}</span></div>
         <input id="sp-title" type="text" required maxlength="300" placeholder="{{ $t('placeholder_title') }}"
             class="h-12 w-full px-4 rounded-lg bg-white border border-gray-200 text-black placeholder:text-gray-400 transition-all duration-200 focus:border-[#00AEEF] focus:ring-2 focus:ring-[#00AEEF]/20 focus:outline-none" />
         <div class="tv-meter"><div id="sp-title-meter" class="tv-meter-bar tv-meter-bar--ok" style="width:0%"></div></div>
     </div>
     <div class="space-y-2">
         <div class="flex items-center justify-between gap-2"><label for="sp-description" class="block text-sm font-medium text-black">{{ $t('label_description') }}</label>
-            <span id="sp-description-count" class="text-xs text-gray-500">0 car. · 0 px</span></div>
+            <span id="sp-description-count" class="text-xs text-gray-500">{{ __('tools/serp-snippet-preview.x_count_zero') }}</span></div>
         <textarea id="sp-description" rows="3" maxlength="1000" placeholder="{{ $t('placeholder_description') }}"
             class="w-full px-4 py-3 rounded-lg bg-white border border-gray-200 text-black placeholder:text-gray-400 focus:border-[#00AEEF] focus:ring-2 focus:ring-[#00AEEF]/20 focus:outline-none resize-y"></textarea>
         <div class="tv-meter"><div id="sp-description-meter" class="tv-meter-bar tv-meter-bar--ok" style="width:0%"></div></div>
@@ -41,17 +41,17 @@
     <div class="grid lg:grid-cols-5 gap-6">
         <div class="lg:col-span-3 bg-white rounded-xl border border-gray-200 p-4 md:p-6">
             <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
-                <div role="tablist" aria-label="Appareil" class="tv-tabs">
-                    <button type="button" role="tab" id="sp-tab-desktop" aria-selected="true" aria-controls="sp-panel-desktop" class="tv-tab">Ordinateur</button>
-                    <button type="button" role="tab" id="sp-tab-mobile" aria-selected="false" aria-controls="sp-panel-mobile" class="tv-tab">Mobile</button>
+                <div role="tablist" aria-label="{{ __('tools/serp-snippet-preview.x_device') }}" class="tv-tabs">
+                    <button type="button" role="tab" id="sp-tab-desktop" aria-selected="true" aria-controls="sp-panel-desktop" class="tv-tab">{{ __('tools/serp-snippet-preview.x_tab_desktop') }}</button>
+                    <button type="button" role="tab" id="sp-tab-mobile" aria-selected="false" aria-controls="sp-panel-mobile" class="tv-tab">{{ __('tools/serp-snippet-preview.x_tab_mobile') }}</button>
                 </div>
-                <button type="button" id="sp-dark" aria-pressed="false" class="tv-toggle h-9 px-3 rounded-lg text-xs font-semibold">Mode sombre</button>
+                <button type="button" id="sp-dark" aria-pressed="false" class="tv-toggle h-9 px-3 rounded-lg text-xs font-semibold">{{ __('tools/serp-snippet-preview.x_dark_mode') }}</button>
             </div>
             <div id="sp-panel-desktop" role="tabpanel" aria-labelledby="sp-tab-desktop"><div id="sp-preview-desktop" class="tv-serp"></div></div>
             <div id="sp-panel-mobile" role="tabpanel" aria-labelledby="sp-tab-mobile" class="hidden"><div id="sp-preview-mobile" class="tv-serp tv-serp--mobile"></div></div>
         </div>
         <div class="lg:col-span-2 bg-white rounded-xl border border-gray-200 p-4 md:p-6">
-            <h2 class="text-lg font-semibold text-gray-900 mb-2">Vérifications</h2>
+            <h2 class="text-lg font-semibold text-gray-900 mb-2">{{ __('tools/serp-snippet-preview.x_checks') }}</h2>
             <div id="sp-checks"></div>
         </div>
     </div>

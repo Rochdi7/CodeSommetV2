@@ -33,7 +33,7 @@
                 <div class="grid lg:grid-cols-1 gap-6 lg:gap-8 items-center">
                     <div class="space-y-6 lg:space-y-8 text-center">
                         <nav class="flex items-center justify-center gap-2 text-xs text-gray-400" aria-label="Breadcrumb"><a
-                                class="hover:text-gray-600 transition-colors" aria-label="Accueil"
+                                class="hover:text-gray-600 transition-colors" aria-label="{{ __('services/saas-platform-development-agency.x_accueil') }}"
                                 href="{{ route('home') }}"><svg xmlns="http://www.w3.org/2000/svg" width="24"
                                     height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                                     stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-house w-3 h-3"
@@ -43,16 +43,15 @@
                                         d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z">
                                     </path>
                                 </svg><span class="sr-only">CodeSommet</span></a><span>/</span><a class="hover:text-gray-600 transition-colors"
-                                href="/#industries">Industries</a><span>/</span><span class="text-gray-600">SaaS &amp;
-                                Logiciels B2B</span></nav>
+                                href="{{ lurl('/#industries') }}">Industries</a><span>/</span><span class="text-gray-600">{!! __('services/saas-platform-development-agency.x_saas_amp_logiciels_b2b') !!}</span></nav>
                         <div class="flex justify-center">
                             <div class="inline-flex items-center gap-2 px-4 py-2 bg-[#22C55E]/10 rounded-full">
                                 <div class="relative">
                                     <div class="w-2 h-2 bg-[#22C55E] rounded-full"></div>
                                     <div class="absolute inset-0 w-2 h-2 bg-[#22C55E] rounded-full animate-ping opacity-75">
                                     </div>
-                                </div><span class="text-xs sm:text-sm font-medium text-[#22C55E]">Accepte Actuellement les
-                                    <!-- -->SaaS &amp; Logiciels B2B<!-- --> Projets</span><span
+                                </div><span class="text-xs sm:text-sm font-medium text-[#22C55E]">{{ __('services/saas-platform-development-agency.x_accepte_actuellement_les') }}
+                                    <!-- -->{!! __('services/saas-platform-development-agency.x_saas_amp_logiciels_b2b_l2') !!}<!-- --> {{ __('services/saas-platform-development-agency.x_projets') }}</span><span
                                     class="text-xs sm:text-sm text-[#0F0F0F]/40">•</span><svg
                                     xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
                                     fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
@@ -62,8 +61,7 @@
                                         d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0">
                                     </path>
                                     <circle cx="12" cy="10" r="3"></circle>
-                                </svg><span class="text-xs sm:text-sm text-[#0F0F0F]/70">💼<!-- --> <!-- -->SaaS &amp;
-                                    Logiciels B2B<!-- -->,
+                                </svg><span class="text-xs sm:text-sm text-[#0F0F0F]/70">💼<!-- --> <!-- -->{!! __('services/saas-platform-development-agency.x_saas_amp_logiciels_b2b') !!}<!-- -->,
                                     <!-- -->{{ __('services/saas-platform-development-agency.text_0') }}</span>
                             </div>
                         </div>
@@ -84,9 +82,8 @@
                                                 class="jsx-5c81c8c63985dc3f absolute w-3 h-3 -bottom-[6px] -left-[6px]"></span><span
                                                 style="background-color:var(--color-primary-orange)"
                                                 class="jsx-5c81c8c63985dc3f absolute w-3 h-3 -bottom-[6px] -right-[6px]"></span></span><span
-                                            class="jsx-5c81c8c63985dc3f inline-block opacity-0 pointer-events-none" aria-hidden="true" data-sizer="TABLEAUX DE BORD UTILISATEURS"></span><span
-                                            class="jsx-5c81c8c63985dc3f absolute inset-0 inline-flex items-center justify-center animate-[textFadeIn_0.3s_ease-in-out,textReveal_1.2s_cubic-bezier(0.22,1,0.36,1)]">TABLEAUX
-                                            DE BORD UTILISATEURS</span></span></span>
+                                            class="jsx-5c81c8c63985dc3f inline-block opacity-0 pointer-events-none" aria-hidden="true" data-sizer="{{ \Illuminate\Support\Str::squish(__('services/saas-platform-development-agency.x_tableaux_de_bord_utilisateurs')) }}"></span><span
+                                            class="jsx-5c81c8c63985dc3f absolute inset-0 inline-flex items-center justify-center animate-[textFadeIn_0.3s_ease-in-out,textReveal_1.2s_cubic-bezier(0.22,1,0.36,1)]">{{ __('services/saas-platform-development-agency.x_tableaux_de_bord_utilisateurs') }}</span></span></span>
                             </h1>
                             <p
                                 class="text-sm sm:text-base lg:text-lg text-[var(--text-secondary)] leading-relaxed max-w-3xl mx-auto">
@@ -114,8 +111,7 @@
                                     <path d="m12 5 7 7-7 7"></path>
                                 </svg></a><a
                                 class="group relative inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full border-2 border-[#0F0F0F]/20 hover:border-[#00AEEF] hover:bg-[#00AEEF]/5 transition-all w-full sm:w-auto"
-                                href="#portfolio"><span class="text-[15px] font-semibold text-[#0F0F0F]">Voir le Portfolio
-                                    SaaS</span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                href="#portfolio"><span class="text-[15px] font-semibold text-[#0F0F0F]">{{ __('services/saas-platform-development-agency.x_voir_le_portfolio_saas') }}</span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
                                     viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                                     stroke-linecap="round" stroke-linejoin="round"
                                     class="lucide lucide-arrow-right w-5 h-5 text-[#0F0F0F] group-hover:translate-x-1 transition-transform"
@@ -127,8 +123,7 @@
                             <div class="flex items-center gap-2">
                                 <div class="w-2 h-2 rounded-full bg-[#00AEEF]"></div><span
                                     class="font-semibold text-[#0F0F0F]">{{ __('services/saas-platform-development-agency.text_2') }}
-                                    <!-- -->SaaS &amp; Logiciels
-                                    B2B</span>
+                                    <!-- -->{!! __('services/saas-platform-development-agency.x_saas_amp_logiciels_b2b_l3') !!}</span>
                             </div>
                             <div class="w-px h-4 bg-[#0F0F0F]/20"></div>
                             <div class="flex items-center gap-2">
@@ -139,8 +134,7 @@
                             <div class="flex items-center gap-2">
                                 <div class="w-2 h-2 rounded-full bg-[#00AEEF]"></div><span
                                     class="font-semibold text-[#0F0F0F]">{{ __('services/saas-platform-development-agency.text_3') }}
-                                    <!-- -->SaaS &amp; Logiciels
-                                    B2B<!-- --></span>
+                                    <!-- -->{!! __('services/saas-platform-development-agency.x_saas_amp_logiciels_b2b_l3') !!}<!-- --></span>
                             </div>
                         </div>
                     </div>
@@ -161,11 +155,11 @@
                             <path d="M20 2v4"></path>
                             <path d="M22 4h-4"></path>
                             <circle cx="4" cy="20" r="2"></circle>
-                        </svg>Pourquoi Nous Choisir
+                        </svg>{{ __('services/saas-platform-development-agency.x_pourquoi_nous_choisir') }}
                     </div>
                     <h2 class="font-heading font-semibold tracking-tight text-[var(--text-3xl)] md:text-[var(--text-4xl)] lg:text-[var(--text-5xl)] mb-4"
-                        style="font-family:var(--font-heading)">Pourquoi Choisir CodeSommet dans le secteur
-                        <!-- -->SaaS &amp; Logiciels B2B<!-- -->?
+                        style="font-family:var(--font-heading)">{{ __('services/saas-platform-development-agency.x_pourquoi_choisir_codesommet_dans_le') }}
+                        <!-- -->{!! __('services/saas-platform-development-agency.x_saas_amp_logiciels_b2b_l2') !!}<!-- -->?
                     </h2>
                     <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">
                         {{ __('services/saas-platform-development-agency.sw_2422') }}</p>
@@ -191,8 +185,7 @@
                                             </svg>
                                         </div>
                                     </div>
-                                    <h3 class="text-xl font-bold text-gray-900 mb-3 flex-shrink-0">Une Part Importante de Nos Clients est
-                                        dans le SaaS</h3>
+                                    <h3 class="text-xl font-bold text-gray-900 mb-3 flex-shrink-0">{{ __('services/saas-platform-development-agency.x_une_part_importante_de_nos') }}</h3>
                                     <p class="text-gray-600 text-sm leading-relaxed flex-grow">
                                         {{ __('services/saas-platform-development-agency.ml_905') }}</p>
                                     <div class="mt-6 pt-6 border-t border-gray-50 flex-shrink-0"></div>
@@ -259,8 +252,7 @@
                                             </svg>
                                         </div>
                                     </div>
-                                    <h3 class="text-xl font-bold text-gray-900 mb-3 flex-shrink-0">Parcours Utilisateur
-                                        Complet</h3>
+                                    <h3 class="text-xl font-bold text-gray-900 mb-3 flex-shrink-0">{{ __('services/saas-platform-development-agency.x_parcours_utilisateur_complet') }}</h3>
                                     <p class="text-gray-600 text-sm leading-relaxed flex-grow">
                                         {{ __('services/saas-platform-development-agency.ml_908') }}</p>
                                     <div class="mt-6 pt-6 border-t border-gray-50 flex-shrink-0"></div>
@@ -316,8 +308,7 @@
                                             </svg>
                                         </div>
                                     </div>
-                                    <h3 class="text-xl font-bold text-gray-900 mb-3 flex-shrink-0">Architecture
-                                        Multi-Tenant</h3>
+                                    <h3 class="text-xl font-bold text-gray-900 mb-3 flex-shrink-0">{{ __('services/saas-platform-development-agency.x_architecture_multi_tenant') }}</h3>
                                     <p class="text-gray-600 text-sm leading-relaxed flex-grow">
                                         {{ __('services/saas-platform-development-agency.ml_911') }}</p>
                                     <div class="mt-6 pt-6 border-t border-gray-50 flex-shrink-0"></div>
@@ -361,29 +352,27 @@
                 <div class="text-center">
                     <h2 class="font-heading font-semibold tracking-tight text-[var(--text-3xl)] md:text-[var(--text-4xl)] lg:text-[var(--text-5xl)] mb-8"
                         style="font-family:var(--font-heading)">
-                        {{ __('services/saas-platform-development-agency.text_4') }} <!-- -->SaaS &amp; Logiciels
-                        B2B<!-- -->
-                        Entreprises</h2>
+                        {{ __('services/saas-platform-development-agency.text_4') }} <!-- -->{!! __('services/saas-platform-development-agency.x_saas_amp_logiciels_b2b_l3') !!}<!-- -->
+                        {{ __('services/saas-platform-development-agency.x_entreprises') }}</h2>
                     <div
                         class="flex flex-wrap items-center justify-center gap-3 md:gap-6 lg:gap-8 text-sm md:text-base lg:text-lg mb-6">
                         <div class="flex items-center gap-2">
                             <div class="w-1.5 h-1.5 md:w-2 md:h-2 rounded-full bg-[#00AEEF] flex-shrink-0"></div><span
-                                class="font-semibold text-[#0F0F0F] whitespace-nowrap">Projets livrés sur mesure</span>
+                                class="font-semibold text-[#0F0F0F] whitespace-nowrap">{{ __('services/saas-platform-development-agency.x_projets_livres_sur_mesure') }}</span>
                         </div>
                         <div class="hidden sm:block w-px h-4 bg-[#0F0F0F]/20"></div>
                         <div class="flex items-center gap-2">
                             <div class="w-1.5 h-1.5 md:w-2 md:h-2 rounded-full bg-[#00AEEF] flex-shrink-0"></div><span
-                                class="font-semibold text-[#0F0F0F] whitespace-nowrap">Prospects générés pour nos clients</span>
+                                class="font-semibold text-[#0F0F0F] whitespace-nowrap">{{ __('services/saas-platform-development-agency.x_prospects_generes_pour_nos_clients') }}</span>
                         </div>
                         <div class="hidden sm:block w-px h-4 bg-[#0F0F0F]/20"></div>
                         <div class="flex items-center gap-2">
                             <div class="w-1.5 h-1.5 md:w-2 md:h-2 rounded-full bg-[#00AEEF] flex-shrink-0"></div><span
-                                class="font-semibold text-[#0F0F0F] whitespace-nowrap">Clients accompagnés</span>
+                                class="font-semibold text-[#0F0F0F] whitespace-nowrap">{{ __('services/saas-platform-development-agency.x_clients_accompagnes') }}</span>
                         </div>
                     </div>
                     <p class="text-xs md:text-sm text-[#0F0F0F]/60 max-w-xl mx-auto px-4">
-                        {{ __('services/saas-platform-development-agency.text_9') }} <!-- -->SaaS
-                        &amp; Logiciels B2B<!-- --> {{ __('services/saas-platform-development-agency.text_10') }}</p>
+                        {{ __('services/saas-platform-development-agency.text_9') }} <!-- -->{!! __('services/saas-platform-development-agency.x_saas_amp_logiciels_b2b_l4') !!}<!-- --> {{ __('services/saas-platform-development-agency.text_10') }}</p>
                 </div>
             </div>
         </section>
@@ -402,8 +391,7 @@
                     </div>
                     <h2 class="font-heading font-semibold tracking-tight text-[var(--text-3xl)] md:text-[var(--text-4xl)] lg:text-[var(--text-5xl)] mb-4"
                         style="font-family:var(--font-heading)">
-                        {{ __('services/saas-platform-development-agency.text_11') }}<!-- -->: <!-- -->SaaS &amp; Logiciels
-                        B2B<!-- -->{{ __('services/saas-platform-development-agency.ml_915') }}</h2>
+                        {{ __('services/saas-platform-development-agency.text_11') }}<!-- -->: <!-- -->{!! __('services/saas-platform-development-agency.x_saas_amp_logiciels_b2b_l3') !!}<!-- -->{{ __('services/saas-platform-development-agency.ml_915') }}</h2>
                     <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">
                         {{ __('services/saas-platform-development-agency.ml_916') }}</p>
                 </div>
@@ -469,7 +457,7 @@
                                 </svg>
                             </div>
                             <h3 class="text-lg md:text-xl font-semibold mb-2 md:mb-3 text-[#0F0F0F]"
-                                style="font-family:var(--font-heading)">Aucune Analytique sur le Comportement Utilisateur
+                                style="font-family:var(--font-heading)">{{ __('services/saas-platform-development-agency.x_aucune_analytique_sur_le_comportement') }}
                             </h3>
                             <p class="text-[#0F0F0F]/70 leading-relaxed text-xs md:text-sm"
                                 style="font-family:var(--font-body)">
@@ -568,16 +556,13 @@
                             <path d="M20 2v4"></path>
                             <path d="M22 4h-4"></path>
                             <circle cx="4" cy="20" r="2"></circle>
-                        </svg>{{ __('services/saas-platform-development-agency.text_17') }} <!-- -->SaaS &amp; Logiciels
-                        B2B
+                        </svg>{{ __('services/saas-platform-development-agency.text_17') }} <!-- -->{!! __('services/saas-platform-development-agency.x_saas_amp_logiciels_b2b_l3') !!}
                     </div>
                     <h2 class="font-heading font-semibold tracking-tight text-[var(--text-3xl)] md:text-[var(--text-4xl)] lg:text-[var(--text-5xl)] mb-4"
                         style="font-family:var(--font-heading)">
                         {{ __('services/saas-platform-development-agency.text_18') }}<!-- -->
-                        {{ __('services/saas-platform-development-agency.text_177') }} <!-- -->SaaS
-                        &amp; Logiciels B2B<!-- --> Sites Web</h2>
-                    <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">Tout ce dont votre entreprise SaaS &amp;
-                        logiciels B2B a besoin en une seule plateforme</p>
+                        {{ __('services/saas-platform-development-agency.text_177') }} <!-- -->{!! __('services/saas-platform-development-agency.x_saas_amp_logiciels_b2b_l4') !!}<!-- --> {{ __('services/saas-platform-development-agency.x_sites_web') }}</h2>
+                    <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">{!! __('services/saas-platform-development-agency.x_tout_ce_dont_votre_entreprise') !!}</p>
                 </div>
                 <div class="space-y-12">
                     <div>
@@ -612,8 +597,7 @@
                                                     <circle cx="12" cy="12" r="10"></circle>
                                                     <path d="m9 12 2 2 4-4"></path>
                                                 </svg><span class="text-sm md:text-base text-[#0F0F0F]/80 leading-relaxed"
-                                                    style="font-family:var(--font-body)">Widgets &amp; mises en page
-                                                    personnalisables</span></li>
+                                                    style="font-family:var(--font-body)">{!! __('services/saas-platform-development-agency.x_widgets_amp_mises_en_page') !!}</span></li>
                                             <li class="flex items-start gap-2 md:gap-3"><svg
                                                     xmlns="http://www.w3.org/2000/svg" width="24" height="24"
                                                     viewBox="0 0 24 24" fill="none" stroke="currentColor"
@@ -634,8 +618,7 @@
                                                     <circle cx="12" cy="12" r="10"></circle>
                                                     <path d="m9 12 2 2 4-4"></path>
                                                 </svg><span class="text-sm md:text-base text-[#0F0F0F]/80 leading-relaxed"
-                                                    style="font-family:var(--font-body)">Export de rapports (CSV,
-                                                    PDF)</span></li>
+                                                    style="font-family:var(--font-body)">{{ __('services/saas-platform-development-agency.x_export_de_rapports_csv_pdf') }}</span></li>
                                         </ul>
                                     </div>
                                     <div
@@ -652,7 +635,7 @@
                                                 <path d="M20 2v4"></path>
                                                 <path d="M22 4h-4"></path>
                                                 <circle cx="4" cy="20" r="2"></circle>
-                                            </svg>LE PLUS POPULAIRE
+                                            </svg>{{ __('services/saas-platform-development-agency.x_le_plus_populaire') }}
                                         </div><img src="{{ asset('images/saas/saas-user-dashboard.webp') }}"
                                             alt="User Dashboard" class="absolute inset-0 w-full h-full object-contain" />
                                     </div>
@@ -666,7 +649,7 @@
                                 <div class="svc-feat flex flex-col md:flex-row md:flex-row-reverse gap-0">
                                     <div class="flex-1 p-6 md:p-10 lg:p-12 relative overflow-hidden">
                                         <h3 class="text-2xl md:text-3xl lg:text-4xl font-bold mb-3 md:mb-4 text-[#0F0F0F] relative z-10"
-                                            style="font-family:var(--font-heading)">Panneau d'Administration</h3>
+                                            style="font-family:var(--font-heading)">{{ __('services/saas-platform-development-agency.x_panneau_d_administration') }}</h3>
                                         <p class="text-base md:text-lg text-[#0F0F0F]/70 mb-6 md:mb-8 leading-relaxed relative z-10 max-w-lg"
                                             style="font-family:var(--font-body)">
                                             {{ __('services/saas-platform-development-agency.ml_926') }}</p>
@@ -769,8 +752,7 @@
                                                     <circle cx="12" cy="12" r="10"></circle>
                                                     <path d="m9 12 2 2 4-4"></path>
                                                 </svg><span class="text-sm md:text-base text-[#0F0F0F]/80 leading-relaxed"
-                                                    style="font-family:var(--font-body)">Terrain de jeu API
-                                                    interactif</span></li>
+                                                    style="font-family:var(--font-body)">{{ __('services/saas-platform-development-agency.x_terrain_de_jeu_api_interactif') }}</span></li>
                                             <li class="flex items-start gap-2 md:gap-3"><svg
                                                     xmlns="http://www.w3.org/2000/svg" width="24" height="24"
                                                     viewBox="0 0 24 24" fill="none" stroke="currentColor"
@@ -828,8 +810,7 @@
                                                     <circle cx="12" cy="12" r="10"></circle>
                                                     <path d="m9 12 2 2 4-4"></path>
                                                 </svg><span class="text-sm md:text-base text-[#0F0F0F]/80 leading-relaxed"
-                                                    style="font-family:var(--font-body)">Plusieurs niveaux de
-                                                    tarification</span></li>
+                                                    style="font-family:var(--font-body)">{{ __('services/saas-platform-development-agency.x_plusieurs_niveaux_de_tarification') }}</span></li>
                                             <li class="flex items-start gap-2 md:gap-3"><svg
                                                     xmlns="http://www.w3.org/2000/svg" width="24" height="24"
                                                     viewBox="0 0 24 24" fill="none" stroke="currentColor"
@@ -888,16 +869,13 @@
                             stroke-linejoin="round" class="lucide lucide-briefcase w-4 h-4 mr-2" aria-hidden="true">
                             <path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
                             <rect width="20" height="14" x="2" y="6" rx="2"></rect>
-                        </svg>{{ __('services/saas-platform-development-agency.text_22') }} <!-- -->SaaS &amp; Logiciels
-                        B2B
+                        </svg>{{ __('services/saas-platform-development-agency.text_22') }} <!-- -->{!! __('services/saas-platform-development-agency.x_saas_amp_logiciels_b2b_l3') !!}
                     </div>
                     <h2 class="font-heading font-semibold tracking-tight text-[var(--text-3xl)] md:text-[var(--text-4xl)] lg:text-[var(--text-5xl)] mb-4"
                         style="font-family:var(--font-heading)">
-                        {{ __('services/saas-platform-development-agency.text_23') }} <!-- -->SaaS &amp; Logiciels B2B
+                        {{ __('services/saas-platform-development-agency.text_23') }} <!-- -->{!! __('services/saas-platform-development-agency.x_saas_amp_logiciels_b2b_l2') !!}
                     </h2>
-                    <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">Projets réels, résultats réels. Découvrez
-                        comment nous avons aidé les entreprises en <!-- -->SaaS &amp; Logiciels
-                        B2B<!-- -->{{ __('services/saas-platform-development-agency.ml_939') }}</p>
+                    <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">{{ __('services/saas-platform-development-agency.x_projets_reels_resultats_reels_decouvrez') }} <!-- -->{!! __('services/saas-platform-development-agency.x_saas_amp_logiciels_b2b_l3') !!}<!-- -->{{ __('services/saas-platform-development-agency.ml_939') }}</p>
                 </div>
                 <div class="grid md:grid-cols-2 gap-8 lg:gap-10 mb-10">
                     <div><div class="block card-link relative">
@@ -914,8 +892,8 @@
                                 </div>
                                 <div class="px-5 py-4">
                                     <div class="text-xl font-semibold text-[var(--text-primary)] mb-1.5 hd-3"><a href="{{ route('case-study', 'mon-asso') }}" class="stretched-link">Mon Asso</a></div>
-                                    <p class="text-sm text-[var(--text-secondary)] leading-relaxed mb-2">Plateforme SaaS de gestion d'associations</p>
-                                    <p class="text-sm text-[var(--text-secondary)] leading-relaxed opacity-80">Maroc</p>
+                                    <p class="text-sm text-[var(--text-secondary)] leading-relaxed mb-2">{{ __('services/saas-platform-development-agency.x_plateforme_saas_de_gestion_d') }}</p>
+                                    <p class="text-sm text-[var(--text-secondary)] leading-relaxed opacity-80">{{ __('services/saas-platform-development-agency.x_maroc') }}</p>
                                 </div>
                             </div>
                         </div></div><div><div class="block card-link relative">
@@ -932,8 +910,8 @@
                                 </div>
                                 <div class="px-5 py-4">
                                     <div class="text-xl font-semibold text-[var(--text-primary)] mb-1.5 hd-3"><a href="{{ route('case-study', 'hssabek') }}" class="stretched-link">Hssabek</a></div>
-                                    <p class="text-sm text-[var(--text-secondary)] leading-relaxed mb-2">SaaS multi-tenant de facturation</p>
-                                    <p class="text-sm text-[var(--text-secondary)] leading-relaxed opacity-80">Maroc</p>
+                                    <p class="text-sm text-[var(--text-secondary)] leading-relaxed mb-2">{{ __('services/saas-platform-development-agency.x_saas_multi_tenant_de_facturation') }}</p>
+                                    <p class="text-sm text-[var(--text-secondary)] leading-relaxed opacity-80">{{ __('services/saas-platform-development-agency.x_maroc') }}</p>
                                 </div>
                             </div>
                         </div></div>                </div>
@@ -952,13 +930,12 @@
                             <path d="M16 2v4"></path>
                             <rect width="18" height="18" x="3" y="4" rx="2"></rect>
                             <path d="M3 10h18"></path>
-                        </svg>Calendrier de Lancement en 2-5 Jours
+                        </svg>{{ __('services/saas-platform-development-agency.x_calendrier_de_lancement_en_2') }}
                     </div>
                     <h2 class="font-heading font-semibold tracking-tight text-[var(--text-3xl)] md:text-[var(--text-4xl)] lg:text-[var(--text-5xl)] mb-4"
                         style="font-family:var(--font-heading)">
                         {{ __('services/saas-platform-development-agency.text_24') }}<!-- -->
-                        {{ __('services/saas-platform-development-agency.text_181') }} <!-- -->SaaS
-                        &amp; Logiciels B2B</h2>
+                        {{ __('services/saas-platform-development-agency.text_181') }} <!-- -->{!! __('services/saas-platform-development-agency.x_saas_amp_logiciels_b2b_l4') !!}</h2>
                     <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">
                         {{ __('services/saas-platform-development-agency.ml_943') }}</p>
                 </div>
@@ -992,7 +969,7 @@
                                                 <path d="M16 2v4"></path>
                                                 <rect width="18" height="18" x="3" y="4" rx="2"></rect>
                                                 <path d="M3 10h18"></path>
-                                            </svg>Étape 1
+                                            </svg>{{ __('services/saas-platform-development-agency.x_etape_1') }}
                                         </div>
                                         <h3 class="text-lg md:text-xl lg:text-2xl font-semibold text-[#0F0F0F] mb-3 md:mb-4"
                                             style="font-family:var(--font-heading)">
@@ -1007,8 +984,7 @@
                                                     <circle cx="12" cy="12" r="10"></circle>
                                                     <path d="m9 12 2 2 4-4"></path>
                                                 </svg><span class="text-xs md:text-sm text-[#0F0F0F]/70"
-                                                    style="font-family:var(--font-body)">Rapport d'analyse
-                                                    concurrentielle</span></li>
+                                                    style="font-family:var(--font-body)">{{ __('services/saas-platform-development-agency.x_rapport_d_analyse_concurrentielle') }}</span></li>
                                             <li class="flex items-start gap-2"><svg xmlns="http://www.w3.org/2000/svg"
                                                     width="24" height="24" viewBox="0 0 24 24" fill="none"
                                                     stroke="currentColor" stroke-width="2" stroke-linecap="round"
@@ -1018,8 +994,7 @@
                                                     <circle cx="12" cy="12" r="10"></circle>
                                                     <path d="m9 12 2 2 4-4"></path>
                                                 </svg><span class="text-xs md:text-sm text-[#0F0F0F]/70"
-                                                    style="font-family:var(--font-body)">Cartographie des personas
-                                                    utilisateurs &amp; parcours</span></li>
+                                                    style="font-family:var(--font-body)">{!! __('services/saas-platform-development-agency.x_cartographie_des_personas_utilisateurs_a') !!}</span></li>
                                             <li class="flex items-start gap-2"><svg xmlns="http://www.w3.org/2000/svg"
                                                     width="24" height="24" viewBox="0 0 24 24" fill="none"
                                                     stroke="currentColor" stroke-width="2" stroke-linecap="round"
@@ -1095,7 +1070,7 @@
                                                 <path d="M16 2v4"></path>
                                                 <rect width="18" height="18" x="3" y="4" rx="2"></rect>
                                                 <path d="M3 10h18"></path>
-                                            </svg>Étape 2
+                                            </svg>{{ __('services/saas-platform-development-agency.x_etape_2') }}
                                         </div>
                                         <h3 class="text-lg md:text-xl lg:text-2xl font-semibold text-[#0F0F0F] mb-3 md:mb-4"
                                             style="font-family:var(--font-heading)">
@@ -1110,8 +1085,7 @@
                                                     <circle cx="12" cy="12" r="10"></circle>
                                                     <path d="m9 12 2 2 4-4"></path>
                                                 </svg><span class="text-xs md:text-sm text-[#0F0F0F]/70"
-                                                    style="font-family:var(--font-body)">Maquettes fil de fer pour les
-                                                    flux utilisateur &amp; admin</span></li>
+                                                    style="font-family:var(--font-body)">{!! __('services/saas-platform-development-agency.x_maquettes_fil_de_fer_pour') !!}</span></li>
                                             <li class="flex items-start gap-2"><svg xmlns="http://www.w3.org/2000/svg"
                                                     width="24" height="24" viewBox="0 0 24 24" fill="none"
                                                     stroke="currentColor" stroke-width="2" stroke-linecap="round"
@@ -1132,7 +1106,7 @@
                                                     <circle cx="12" cy="12" r="10"></circle>
                                                     <path d="m9 12 2 2 4-4"></path>
                                                 </svg><span class="text-xs md:text-sm text-[#0F0F0F]/70"
-                                                    style="font-family:var(--font-body)">Design responsive mobile</span>
+                                                    style="font-family:var(--font-body)">{{ __('services/saas-platform-development-agency.x_design_responsive_mobile') }}</span>
                                             </li>
                                         </ul>
                                     </div>
@@ -1194,7 +1168,7 @@
                                                 <path d="M16 2v4"></path>
                                                 <rect width="18" height="18" x="3" y="4" rx="2"></rect>
                                                 <path d="M3 10h18"></path>
-                                            </svg>Étape 3
+                                            </svg>{{ __('services/saas-platform-development-agency.x_etape_3') }}
                                         </div>
                                         <h3 class="text-lg md:text-xl lg:text-2xl font-semibold text-[#0F0F0F] mb-3 md:mb-4"
                                             style="font-family:var(--font-heading)">
@@ -1294,10 +1268,10 @@
                                                 <path d="M16 2v4"></path>
                                                 <rect width="18" height="18" x="3" y="4" rx="2"></rect>
                                                 <path d="M3 10h18"></path>
-                                            </svg>Étape 4
+                                            </svg>{{ __('services/saas-platform-development-agency.x_etape_4') }}
                                         </div>
                                         <h3 class="text-lg md:text-xl lg:text-2xl font-semibold text-[#0F0F0F] mb-3 md:mb-4"
-                                            style="font-family:var(--font-heading)">Tests &amp; Lancement</h3>
+                                            style="font-family:var(--font-heading)">{!! __('services/saas-platform-development-agency.x_tests_amp_lancement') !!}</h3>
                                         <ul class="space-y-2">
                                             <li class="flex items-start gap-2"><svg xmlns="http://www.w3.org/2000/svg"
                                                     width="24" height="24" viewBox="0 0 24 24" fill="none"
@@ -1308,8 +1282,7 @@
                                                     <circle cx="12" cy="12" r="10"></circle>
                                                     <path d="m9 12 2 2 4-4"></path>
                                                 </svg><span class="text-xs md:text-sm text-[#0F0F0F]/70"
-                                                    style="font-family:var(--font-body)">Tests de charge &amp;
-                                                    optimisation des performances</span></li>
+                                                    style="font-family:var(--font-body)">{!! __('services/saas-platform-development-agency.x_tests_de_charge_amp_optimisation') !!}</span></li>
                                             <li class="flex items-start gap-2"><svg xmlns="http://www.w3.org/2000/svg"
                                                     width="24" height="24" viewBox="0 0 24 24" fill="none"
                                                     stroke="currentColor" stroke-width="2" stroke-linecap="round"
@@ -1372,8 +1345,7 @@
                 <div class="text-center mt-12 md:mt-16 pt-8 md:pt-12 border-t border-[#0F0F0F]/8">
                     <p class="text-lg md:text-xl font-semibold text-[#0F0F0F] mb-5 md:mb-6 max-w-2xl mx-auto px-4"
                         style="font-family:var(--font-heading)">
-                        {{ __('services/saas-platform-development-agency.text_27') }} <!-- -->SaaS &amp; logiciels
-                        B2B<!-- --> {{ __('services/saas-platform-development-agency.text_187') }}</p><a
+                        {{ __('services/saas-platform-development-agency.text_27') }} <!-- -->{!! __('services/saas-platform-development-agency.x_saas_amp_logiciels_b2b_2') !!}<!-- --> {{ __('services/saas-platform-development-agency.text_187') }}</p><a
                         class="h-10 px-6 text-base rounded-full inline-flex items-center justify-center font-medium transition-all duration-200 bg-gradient-to-r from-[var(--color-primary-orange)] to-[var(--color-orange-hover)] text-white hover:text-white shadow-[0_4px_16px_rgba(0,174,239,0.25)] hover:shadow-[0_6px_24px_rgba(0,174,239,0.35)] hover:-translate-y-0.5 [&amp;&gt;*]:text-white [&amp;&gt;*]:hover:text-white h-11 md:h-12 px-6 md:px-8 text-sm md:text-base"
                         style="color:white"
                         href="https://app.cal.eu/code-sommet/new-client-meeting">{{ __('services/saas-platform-development-agency.ml_951') }}</a>
@@ -1453,7 +1425,7 @@
                                         class="lucide lucide-check w-5 h-5 text-white/50 mt-0.5 flex-shrink-0"
                                         aria-hidden="true">
                                         <path d="M20 6 9 17l-5-5"></path>
-                                    </svg><span class="text-white/80">Design responsive mobile-first</span></div>
+                                    </svg><span class="text-white/80">{{ __('services/saas-platform-development-agency.x_design_responsive_mobile_first') }}</span></div>
                                 <div class="flex items-start gap-3 py-3"><svg xmlns="http://www.w3.org/2000/svg"
                                         width="24" height="24" viewBox="0 0 24 24" fill="none"
                                         stroke="currentColor" stroke-width="2" stroke-linecap="round"
@@ -1532,8 +1504,7 @@
                                     href="{{ route('get-quote') }}">{{ __('services/saas-platform-development-agency.text_36') }}</a><a
                                     href="https://api.whatsapp.com/send?phone=212632582096&amp;text=Hi%20CodeSommet!%20I'm%20interested%20in%20learning%20more%20about%20your%20web%20development%20services."
                                     target="_blank" rel="noopener noreferrer"
-                                    class="flex-1 h-11 px-5 rounded-full inline-flex items-center justify-center whitespace-nowrap border-2 border-white/20 text-white text-sm font-semibold hover:bg-white/10 transition-colors">Connectez-vous
-                                    sur WhatsApp</a></div>
+                                    class="flex-1 h-11 px-5 rounded-full inline-flex items-center justify-center whitespace-nowrap border-2 border-white/20 text-white text-sm font-semibold hover:bg-white/10 transition-colors">{{ __('services/saas-platform-development-agency.x_connectez_vous_sur_whatsapp') }}</a></div>
                         </div>
                     </div>
                     <div class="relative bg-white rounded-[32px] p-3 text-black border border-black/10">
@@ -1679,10 +1650,8 @@
                                         class="text-lg md:text-xl font-medium text-black/60 mb-1">{{ __('services/saas-platform-development-agency.text_45') }}</span>
                                     <div class="flex items-end gap-2">
                                         <div class="relative overflow-hidden" style="height:fit-content"><span
-                                                class="text-5xl md:text-6xl font-bold block transition-all duration-500 ease-in-out translate-y-full opacity-0 absolute top-0 left-0">Obtenir
-                                                Votre Devis Gratuit</span><span
-                                                class="text-5xl md:text-6xl font-bold block transition-all duration-500 ease-in-out translate-y-0 opacity-100">Obtenir
-                                                Votre Devis Gratuit</span></div>
+                                                class="text-5xl md:text-6xl font-bold block transition-all duration-500 ease-in-out translate-y-full opacity-0 absolute top-0 left-0">{{ __('services/saas-platform-development-agency.x_obtenir_votre_devis_gratuit') }}</span><span
+                                                class="text-5xl md:text-6xl font-bold block transition-all duration-500 ease-in-out translate-y-0 opacity-100">{{ __('services/saas-platform-development-agency.x_obtenir_votre_devis_gratuit') }}</span></div>
                                     </div>
                                     <p class="text-black/60 text-sm mt-2">
                                         {{ __('services/saas-platform-development-agency.text_46') }}</p>
@@ -1693,7 +1662,7 @@
                                     class="flex-1 h-11 px-5 rounded-full inline-flex items-center justify-center whitespace-nowrap bg-black text-white text-sm font-semibold hover:bg-black/90 transition-colors">{{ __('services/saas-platform-development-agency.ml_962') }}</button><a
                                     href="https://api.whatsapp.com/send?phone=212632582096&amp;text=Hi%20CodeSommet!%20I'm%20interested%20in%20learning%20more%20about%20your%20web%20development%20services."
                                     target="_blank" rel="noopener noreferrer"
-                                    class="svc-wa-btn flex-1 h-11 px-5 rounded-full inline-flex items-center justify-center gap-2 whitespace-nowrap text-sm font-semibold transition-colors"><svg class="svc-wa-btn__icon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884a9.82 9.82 0 0 1 6.988 2.896 9.82 9.82 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.82 11.82 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.88 11.88 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.82 11.82 0 0 0 20.465 3.49"/></svg>Écrivez-nous sur WhatsApp</a></div>
+                                    class="svc-wa-btn flex-1 h-11 px-5 rounded-full inline-flex items-center justify-center gap-2 whitespace-nowrap text-sm font-semibold transition-colors"><svg class="svc-wa-btn__icon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884a9.82 9.82 0 0 1 6.988 2.896 9.82 9.82 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.82 11.82 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.88 11.88 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.82 11.82 0 0 0 20.465 3.49"/></svg>{{ __('services/saas-platform-development-agency.x_ecrivez_nous_sur_whatsapp') }}</a></div>
                         </div>
                     </div>
                 </div>
@@ -1721,7 +1690,7 @@
                             {{ __('services/saas-platform-development-agency.ml_964') }}</p>
                         <div class="flex flex-wrap gap-3 justify-center mb-4">
                             <div class="flex items-center gap-2 text-sm text-[var(--text-secondary)]">
-                                <div class="w-1.5 h-1.5 rounded-full bg-[#22C55E]"></div><span>Audit SEO</span>
+                                <div class="w-1.5 h-1.5 rounded-full bg-[#22C55E]"></div><span>{{ __('services/saas-platform-development-agency.x_audit_seo') }}</span>
                             </div>
                             <div class="flex items-center gap-2 text-sm text-[var(--text-secondary)]">
                                 <div class="w-1.5 h-1.5 rounded-full bg-[#22C55E]"></div>
@@ -1737,8 +1706,7 @@
                             </div>
                         </div><a
                             class="inline-flex items-center gap-3 px-8 py-4 rounded-full bg-[#00AEEF] hover:bg-[#0071BC] text-white font-medium transition-all shadow-[0_4px_20px_rgba(0,174,239,0.25)] hover:shadow-[0_6px_24px_rgba(0,174,239,0.35)] hover:scale-105"
-                            href="{{ route('tool', 'website-analyzer') }}"><span>Analyser Votre Site Web - Entièrement
-                                Gratuit</span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                            href="{{ route('tool', 'website-analyzer') }}"><span>{{ __('services/saas-platform-development-agency.x_analyser_votre_site_web_entierement') }}</span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
                                 viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                                 stroke-linecap="round" stroke-linejoin="round"
                                 class="lucide lucide-arrow-right w-5 h-5" aria-hidden="true">
@@ -1761,14 +1729,13 @@
                             stroke-linejoin="round" class="lucide lucide-trending-up w-4 h-4 mr-2" aria-hidden="true">
                             <path d="M16 7h6v6"></path>
                             <path d="m22 7-8.5 8.5-5-5L2 17"></path>
-                        </svg>Pourquoi Nous Choisir
+                        </svg>{{ __('services/saas-platform-development-agency.x_pourquoi_nous_choisir') }}
                     </div>
                     <h2 class="font-heading font-semibold tracking-tight text-[var(--text-3xl)] md:text-[var(--text-4xl)] lg:text-[var(--text-5xl)] mb-4"
-                        style="font-family:var(--font-heading)">CodeSommet <!-- -->SaaS &amp; Logiciels B2B<!-- -->
-                        vs Autres</h2>
+                        style="font-family:var(--font-heading)">CodeSommet <!-- -->{!! __('services/saas-platform-development-agency.x_saas_amp_logiciels_b2b_l2') !!}<!-- -->
+                        {{ __('services/saas-platform-development-agency.x_vs_autres') }}</h2>
                     <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">
-                        {{ __('services/saas-platform-development-agency.text_48') }} <!-- -->SaaS &amp; Logiciels
-                        B2B<!-- -->{{ __('services/saas-platform-development-agency.ml_968') }}</p>
+                        {{ __('services/saas-platform-development-agency.text_48') }} <!-- -->{!! __('services/saas-platform-development-agency.x_saas_amp_logiciels_b2b_l3') !!}<!-- -->{{ __('services/saas-platform-development-agency.ml_968') }}</p>
                 </div>
                 <div class="max-w-5xl mx-auto">
                     <div class="overflow-x-auto -mx-4 md:mx-0 px-4 md:px-0">
@@ -1782,13 +1749,13 @@
                                         class="inline-flex items-center justify-center gap-1 md:gap-2 px-2 md:px-3 py-1 md:py-1.5 bg-[#00AEEF]/10 rounded-full max-w-full">
                                         <div class="w-1.5 h-1.5 md:w-2 md:h-2 rounded-full bg-[#00AEEF] flex-shrink-0"></div><span
                                             class="font-bold text-xs md:text-sm text-[#00AEEF] text-center leading-tight break-words">CodeSommet
-                                            <!-- -->SaaS &amp; Logiciels B2B</span>
+                                            <!-- -->{!! __('services/saas-platform-development-agency.x_saas_amp_logiciels_b2b_l2') !!}</span>
                                     </div>
                                 </div>
                                 <div class="p-3 md:p-4 text-center font-semibold text-[#0F0F0F]/60 text-xs md:text-sm break-words leading-tight">
-                                    Autres <!-- -->SaaS &amp; Logiciels B2B<!-- --> Agences</div>
+                                    {{ __('services/saas-platform-development-agency.x_autres') }} <!-- -->{!! __('services/saas-platform-development-agency.x_saas_amp_logiciels_b2b_l2') !!}<!-- --> {{ __('services/saas-platform-development-agency.x_agences') }}</div>
                                 <div class="p-3 md:p-4 text-center font-semibold text-[#0F0F0F]/60 text-xs md:text-sm break-words leading-tight">
-                                    Agences Internationales</div>
+                                    {{ __('services/saas-platform-development-agency.x_agences_internationales') }}</div>
                             </div>
                             <div
                                 class="grid grid-cols-4 border-b border-[#0F0F0F]/5 hover:bg-[#F8F8F8]/50 transition-colors bg-white">
@@ -1806,8 +1773,7 @@
                             </div>
                             <div
                                 class="grid grid-cols-4 border-b border-[#0F0F0F]/5 hover:bg-[#F8F8F8]/50 transition-colors bg-[#F8F8F8]/30">
-                                <div class="p-3 md:p-4 font-medium text-xs md:text-sm text-[#0F0F0F]">Tableau de Bord
-                                    &amp; Panneau d'Administration</div>
+                                <div class="p-3 md:p-4 font-medium text-xs md:text-sm text-[#0F0F0F]">{!! __('services/saas-platform-development-agency.x_tableau_de_bord_amp_panneau') !!}</div>
                                 <div class="p-3 md:p-4 text-center bg-[#00AEEF]/5"><svg
                                         xmlns="http://www.w3.org/2000/svg" width="24" height="24"
                                         viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
@@ -1831,15 +1797,14 @@
                                 <div class="p-3 md:p-4 text-center bg-[#00AEEF]/5"><span
                                         class="text-sm font-bold text-[#0F0F0F]">{{ __('services/saas-platform-development-agency.text_190') }}</span>
                                 </div>
-                                <div class="p-3 md:p-4 text-center"><span class="text-sm text-[#0F0F0F]/60">REST
-                                        uniquement</span></div>
+                                <div class="p-3 md:p-4 text-center"><span class="text-sm text-[#0F0F0F]/60">{{ __('services/saas-platform-development-agency.x_rest_uniquement') }}</span></div>
                                 <div class="p-3 md:p-4 text-center"><span
                                         class="text-sm text-[#0F0F0F]/60">{{ __('services/saas-platform-development-agency.ml_975') }}</span>
                                 </div>
                             </div>
                             <div
                                 class="grid grid-cols-4 border-b border-[#0F0F0F]/5 hover:bg-[#F8F8F8]/50 transition-colors bg-[#F8F8F8]/30">
-                                <div class="p-3 md:p-4 font-medium text-xs md:text-sm text-[#0F0F0F]">Analytiques IA</div>
+                                <div class="p-3 md:p-4 font-medium text-xs md:text-sm text-[#0F0F0F]">{{ __('services/saas-platform-development-agency.x_analytiques_ia') }}</div>
                                 <div class="p-3 md:p-4 text-center bg-[#00AEEF]/5"><span
                                         class="text-sm font-bold text-[#0F0F0F]">{{ __('services/saas-platform-development-agency.text_51') }}</span>
                                 </div>
@@ -1863,8 +1828,7 @@
                                     {{ __('services/saas-platform-development-agency.ml_977') }}</div>
                                 <div class="p-3 md:p-4 text-center bg-[#00AEEF]/5"><span
                                         class="text-sm font-bold text-[#0F0F0F]">Stripe, Paddle, Chargebee</span></div>
-                                <div class="p-3 md:p-4 text-center"><span class="text-sm text-[#0F0F0F]/60">Stripe
-                                        uniquement</span></div>
+                                <div class="p-3 md:p-4 text-center"><span class="text-sm text-[#0F0F0F]/60">{{ __('services/saas-platform-development-agency.x_stripe_uniquement') }}</span></div>
                                 <div class="p-3 md:p-4 text-center"><span
                                         class="text-sm text-[#0F0F0F]/60">{{ __('services/saas-platform-development-agency.ml_978') }}</span>
                                 </div>
@@ -1888,11 +1852,9 @@
                                 <div class="p-3 md:p-4 font-medium text-xs md:text-sm text-[#0F0F0F]">
                                     {{ __('services/saas-platform-development-agency.ml_981') }}</div>
                                 <div class="p-3 md:p-4 text-center bg-[#00AEEF]/5"><span
-                                        class="text-sm font-bold text-[#0F0F0F]">2-5 jours (MVP)</span></div>
-                                <div class="p-3 md:p-4 text-center"><span class="text-sm text-[#0F0F0F]/60">Plusieurs
-                                        semaines</span></div>
-                                <div class="p-3 md:p-4 text-center"><span class="text-sm text-[#0F0F0F]/60">Plusieurs
-                                        mois</span></div>
+                                        class="text-sm font-bold text-[#0F0F0F]">{{ __('services/saas-platform-development-agency.x_2_5_jours_mvp') }}</span></div>
+                                <div class="p-3 md:p-4 text-center"><span class="text-sm text-[#0F0F0F]/60">{{ __('services/saas-platform-development-agency.x_plusieurs_semaines') }}</span></div>
+                                <div class="p-3 md:p-4 text-center"><span class="text-sm text-[#0F0F0F]/60">{{ __('services/saas-platform-development-agency.x_plusieurs_mois') }}</span></div>
                             </div>
                             <div
                                 class="grid grid-cols-4 border-b border-[#0F0F0F]/5 hover:bg-[#F8F8F8]/50 transition-colors bg-[#F8F8F8]/30">
@@ -1903,8 +1865,7 @@
                                 <div class="p-3 md:p-4 text-center"><span
                                         class="text-sm text-[#0F0F0F]/60">{{ __('services/saas-platform-development-agency.text_54') }}</span>
                                 </div>
-                                <div class="p-3 md:p-4 text-center"><span class="text-sm text-[#0F0F0F]/60">Non
-                                        inclus</span></div>
+                                <div class="p-3 md:p-4 text-center"><span class="text-sm text-[#0F0F0F]/60">{{ __('services/saas-platform-development-agency.x_non_inclus') }}</span></div>
                             </div>
                         </div>
                     </div>
@@ -1919,8 +1880,7 @@
                                 class="lucide lucide-circle-check w-4 h-4" aria-hidden="true">
                                 <circle cx="12" cy="12" r="10"></circle>
                                 <path d="m9 12 2 2 4-4"></path>
-                            </svg>{{ __('services/saas-platform-development-agency.text_55') }} <!-- -->SaaS &amp;
-                            Logiciels B2B<!-- --> Entreprises
+                            </svg>{{ __('services/saas-platform-development-agency.text_55') }} <!-- -->{!! __('services/saas-platform-development-agency.x_saas_amp_logiciels_b2b') !!}<!-- --> {{ __('services/saas-platform-development-agency.x_entreprises') }}
                         </div>
                     </div>
                 </div>
@@ -1938,14 +1898,12 @@
                             <path
                                 d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z">
                             </path>
-                        </svg>Ce que Nos Clients Disent de Nous
+                        </svg>{{ __('services/saas-platform-development-agency.x_ce_que_nos_clients_disent') }}
                     </div>
                     <h2 class="font-heading font-semibold tracking-tight text-[var(--text-3xl)] md:text-[var(--text-4xl)] lg:text-[var(--text-5xl)] mb-4"
                         style="font-family:var(--font-heading)">
                         {{ __('services/saas-platform-development-agency.text_56') }}</h2>
-                    <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">Ne nous croyez pas sur parole. Écoutez les
-                        entreprises en <!-- -->SaaS &amp; Logiciels
-                        B2B<!-- -->{{ __('services/saas-platform-development-agency.ml_983') }}</p>
+                    <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">{{ __('services/saas-platform-development-agency.x_ne_nous_croyez_pas_sur') }} <!-- -->{!! __('services/saas-platform-development-agency.x_saas_amp_logiciels_b2b_l3') !!}<!-- -->{{ __('services/saas-platform-development-agency.ml_983') }}</p>
                 </div>
                 <div class="relative max-w-5xl mx-auto"><button
                         class="absolute left-0 top-1/2 -translate-y-1/2 -translate-x-4 lg:-translate-x-12 z-10 w-12 h-12 bg-white rounded-full shadow-lg hover:shadow-xl border border-[#0F0F0F]/10 hover:border-[#00AEEF]/30 flex items-center justify-center transition-all duration-300 hover:scale-110"
@@ -1956,7 +1914,7 @@
                             <path d="m15 18-6-6 6-6"></path>
                         </svg></button><button
                         class="absolute right-0 top-1/2 -translate-y-1/2 translate-x-4 lg:translate-x-12 z-10 w-12 h-12 bg-white rounded-full shadow-lg hover:shadow-xl border border-[#0F0F0F]/10 hover:border-[#00AEEF]/30 flex items-center justify-center transition-all duration-300 hover:scale-110"
-                        aria-label="Suivant testimonials"><svg xmlns="http://www.w3.org/2000/svg" width="24"
+                        aria-label="{{ __('services/saas-platform-development-agency.x_suivant_testimonials') }}"><svg xmlns="http://www.w3.org/2000/svg" width="24"
                             height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                             stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"
                             class="lucide lucide-chevron-right w-6 h-6 text-[#00AEEF]" aria-hidden="true">
@@ -2280,10 +2238,10 @@
                     <div class="flex justify-center items-center gap-3 mt-8"><button
                             class="testimonial-dot transition-all duration-300 rounded-full"
                             style="width:12px;height:12px;background:#00AEEF;transform:scale(1.25)" data-dot="0"
-                            aria-label="Aller au groupe de témoignages 1"></button><button
+                            aria-label="{{ __('services/saas-platform-development-agency.x_aller_au_groupe_de_temoignages') }}"></button><button
                             class="testimonial-dot transition-all duration-300 rounded-full"
                             style="width:10px;height:10px;background:rgba(15,15,15,0.25)" data-dot="1"
-                            aria-label="Aller au groupe de témoignages 2"></button></div>
+                            aria-label="{{ __('services/saas-platform-development-agency.x_aller_au_groupe_de_temoignages_2') }}"></button></div>
                 </div>
                 <div class="mt-10 text-center">
                     <p class="text-sm text-[#0F0F0F]/60">
@@ -2302,7 +2260,7 @@
                 var wrapper = container.closest('.relative.max-w-5xl');
                 var dots = wrapper.querySelectorAll('.testimonial-dot');
                 var prevBtn = wrapper.querySelector('[aria-label="Previous testimonials"]');
-                var nextBtn = wrapper.querySelector('[aria-label="Suivant testimonials"]');
+                var nextBtn = wrapper.querySelector('[aria-label="{{ __('services/saas-platform-development-agency.x_suivant_testimonials') }}"]');
                 var current = 0;
                 var total = slides.length;
 
@@ -2536,8 +2494,7 @@
                     <p class="text-sm text-[#0F0F0F]/60 mb-2">
                         {{ __('services/saas-platform-development-agency.text_61') }}</p><a
                         href="{{ route('contact') }}"
-                        class="text-[#00AEEF] font-semibold hover:underline inline-flex items-center gap-2">Contactez
-                        notre <!-- -->SaaS &amp; Logiciels B2B<!-- -->
+                        class="text-[#00AEEF] font-semibold hover:underline inline-flex items-center gap-2">{{ __('services/saas-platform-development-agency.x_contactez_notre') }} <!-- -->{!! __('services/saas-platform-development-agency.x_saas_amp_logiciels_b2b_l2') !!}<!-- -->
                         {{ __('services/saas-platform-development-agency.text_62') }}<svg class="w-4 h-4"
                             fill="none" viewBox="0 0 24 24" stroke="currentColor">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
@@ -2621,7 +2578,7 @@
                                             Casablanca</a></div>
                                         <p class="text-xs md:text-sm text-[#0F0F0F]/60 flex items-center gap-1 truncate">
                                             <span>{{ __('services/saas-platform-development-agency.text_493') }}</span><span
-                                                class="truncate">Maroc</span>
+                                                class="truncate">{{ __('services/saas-platform-development-agency.x_maroc') }}</span>
                                         </p>
                                     </div>
                                 </div><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
@@ -2686,10 +2643,10 @@
                                     </div>
                                     <div class="min-w-0 flex-1">
                                         <div class="text-sm md:text-base font-semibold text-[#0F0F0F] group-hover:text-[#00AEEF] transition-colors truncate hd-3"><a href="{{ route('location', 'london') }}" class="stretched-link">
-                                            Londres</a></div>
+                                            {{ __('services/saas-platform-development-agency.x_londres') }}</a></div>
                                         <p class="text-xs md:text-sm text-[#0F0F0F]/60 flex items-center gap-1 truncate">
                                             <span>{{ __('services/saas-platform-development-agency.text_495') }}</span><span
-                                                class="truncate">Royaume-Uni</span>
+                                                class="truncate">{{ __('services/saas-platform-development-agency.x_royaume_uni') }}</span>
                                         </p>
                                     </div>
                                 </div><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
@@ -2757,7 +2714,7 @@
                                             Marrakech</a></div>
                                         <p class="text-xs md:text-sm text-[#0F0F0F]/60 flex items-center gap-1 truncate">
                                             <span>{{ __('services/saas-platform-development-agency.text_497') }}</span><span
-                                                class="truncate">Maroc</span>
+                                                class="truncate">{{ __('services/saas-platform-development-agency.x_maroc') }}</span>
                                         </p>
                                     </div>
                                 </div><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
@@ -2772,11 +2729,10 @@
                         </div></div>
                 </div>
                 <div class="text-center pt-5 md:pt-6 border-t border-[#0F0F0F]/8">
-                    <p class="text-sm md:text-base text-[#0F0F0F]/70 mb-3 md:mb-4 px-4">Vous cherchez <!-- -->SaaS &amp;
-                        logiciels B2B<!-- --> {{ __('services/saas-platform-development-agency.text_65') }}</p>
+                    <p class="text-sm md:text-base text-[#0F0F0F]/70 mb-3 md:mb-4 px-4">{{ __('services/saas-platform-development-agency.x_vous_cherchez') }} <!-- -->{!! __('services/saas-platform-development-agency.x_saas_amp_logiciels_b2b_2_l2') !!}<!-- --> {{ __('services/saas-platform-development-agency.text_65') }}</p>
                     <div class="flex flex-wrap items-center justify-center gap-3 md:gap-4 px-4"><a
                             class="inline-flex items-center gap-2 text-[#00AEEF] font-semibold hover:underline"
-                            href="/#locations"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                            href="{{ lurl('/#locations') }}"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
                                 viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                                 stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-map-pin w-4 h-4"
                                 aria-hidden="true">
@@ -2856,9 +2812,9 @@
                                 </div>
                                 <div class="flex-1 min-w-0">
                                     <div class="text-base md:text-lg font-semibold text-[#0F0F0F] group-hover:text-[#00AEEF] transition-colors truncate hd-3"><a href="{{ route('service', 'real-estate-website-development') }}" class="stretched-link">
-                                        Immobilier</a></div>
+                                        {{ __('services/saas-platform-development-agency.x_immobilier') }}</a></div>
                                     <p class="text-xs md:text-sm text-[#0F0F0F]/60 mt-1 line-clamp-2">
-                                        Portails immobiliers et sites d'agences avec annonces, recherche avancée et prise de contact qualifiée.</p>
+                                        {{ __('services/saas-platform-development-agency.x_portails_immobiliers_et_sites_d') }}</p>
                                 </div>
                             </div><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
                                 viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
@@ -2884,7 +2840,7 @@
                                     <div class="text-base md:text-lg font-semibold text-[#0F0F0F] group-hover:text-[#00AEEF] transition-colors truncate hd-3"><a href="{{ route('service', 'ecommerce-website-development') }}" class="stretched-link">
                                         E-commerce</a></div>
                                     <p class="text-xs md:text-sm text-[#0F0F0F]/60 mt-1 line-clamp-2">
-                                        Boutiques en ligne sur mesure avec paiement sécurisé, gestion de catalogue et parcours d'achat optimisé pour la conversion.</p>
+                                        {{ __('services/saas-platform-development-agency.x_boutiques_en_ligne_sur_mesure') }}</p>
                                 </div>
                             </div><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
                                 viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
@@ -2987,7 +2943,7 @@
                     </div></div>
                 <div class="text-center mt-8 md:mt-10"><a
                         class="inline-flex items-center gap-2 text-[#00AEEF] font-semibold hover:underline"
-                        href="/#industries">{{ __('services/saas-platform-development-agency.text_69') }}<svg
+                        href="{{ lurl('/#industries') }}">{{ __('services/saas-platform-development-agency.text_69') }}<svg
                             xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
                             fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                             stroke-linejoin="round" class="lucide lucide-arrow-right w-4 h-4" aria-hidden="true">
@@ -3026,7 +2982,7 @@
                                     <path d="M2 12h20"></path>
                                 </svg></div>
                             <div class="text-lg font-semibold text-[var(--text-primary)] mb-2 group-hover:text-[#00AEEF] transition-colors hd-3"><a href="{{ route('tool', 'website-analyzer') }}" class="stretched-link">
-                                Audit Gratuit de Site Web</a></div>
+                                {{ __('services/saas-platform-development-agency.x_audit_gratuit_de_site_web') }}</a></div>
                             <p class="text-sm text-[var(--text-secondary)] mb-4 flex-grow">
                                 {{ __('services/saas-platform-development-agency.ml_1010') }}</p>
                             <div
@@ -3116,9 +3072,8 @@
                                     <rect x="2" y="4" width="20" height="16" rx="2"></rect>
                                 </svg></div>
                             <div class="text-lg font-semibold text-[var(--text-primary)] mb-2 group-hover:text-[#00AEEF] transition-colors hd-3"><a href="{{ route('contact') }}" class="stretched-link">
-                                Contactez-nous</a></div>
-                            <p class="text-sm text-[var(--text-secondary)] mb-4 flex-grow">Contactez-nous pour les
-                                exigences de votre projet</p>
+                                {{ __('services/saas-platform-development-agency.x_contactez_nous') }}</a></div>
+                            <p class="text-sm text-[var(--text-secondary)] mb-4 flex-grow">{{ __('services/saas-platform-development-agency.x_contactez_nous_pour_les_exigences') }}</p>
                             <div
                                 class="flex items-center text-sm font-medium group-hover:text-[#00AEEF] transition-colors">
                                 <span
@@ -3146,8 +3101,7 @@
                                 </svg></div>
                             <div class="text-lg font-semibold text-[var(--text-primary)] mb-2 group-hover:text-[#00AEEF] transition-colors hd-3"><a href="{{ route('home') }}" class="stretched-link">
                                 {{ __('services/saas-platform-development-agency.ml_1015') }}</a></div>
-                            <p class="text-sm text-[var(--text-secondary)] mb-4 flex-grow">Explorez tous nos services et
-                                offres</p>
+                            <p class="text-sm text-[var(--text-secondary)] mb-4 flex-grow">{{ __('services/saas-platform-development-agency.x_explorez_tous_nos_services_et') }}</p>
                             <div
                                 class="flex items-center text-sm font-medium group-hover:text-[#00AEEF] transition-colors">
                                 <span
@@ -3189,8 +3143,7 @@
                         <h2 class="mx-auto max-w-4xl px-2 text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold tracking-tight text-white"
                             style="font-family:var(--font-display)">
                             {{ __('services/saas-platform-development-agency.ml_1016') }}</h2>
-                        <p class="cta-elite__sub">Rejoignez les entreprises
-                            visionnaires qui ont choisi l'excellence</p>
+                        <p class="cta-elite__sub">{{ __('services/saas-platform-development-agency.x_rejoignez_les_entreprises_visionnaires_q') }}</p>
                         <div class="cta-elite__actions flex flex-col items-center gap-4">
                             <div class="flex flex-col sm:flex-row items-center gap-4 md:hidden"><a target="_blank"
                                     rel="noopener noreferrer"
@@ -3242,7 +3195,7 @@
                                             <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"></path>
                                         </svg></div><span
                                         class="relative z-10 text-base md:text-lg font-medium tracking-tight text-white"
-                                        style="font-family:Inter, sans-serif;font-weight:500;letter-spacing:-0.04em">Analyser Mon Site Gratuitement</span>
+                                        style="font-family:Inter, sans-serif;font-weight:500;letter-spacing:-0.04em">{{ __('services/saas-platform-development-agency.x_analyser_mon_site_gratuitement') }}</span>
                                 </a></div>
                             <div class="hidden md:flex flex-row items-center gap-4"><button
                                     data-cal-link="code-sommet/new-client-meeting" data-cal-namespace="new-client-meeting"
@@ -3294,8 +3247,7 @@
                                             <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"></path>
                                         </svg></div><span
                                         class="relative z-10 text-base md:text-lg font-medium tracking-tight text-white"
-                                        style="font-family:Inter, sans-serif;font-weight:500;letter-spacing:-0.04em">Analyser
-                                        Votre Site Web</span>
+                                        style="font-family:Inter, sans-serif;font-weight:500;letter-spacing:-0.04em">{{ __('services/saas-platform-development-agency.x_analyser_votre_site_web') }}</span>
                                 </a></div>
                         </div>
                         <p class="cta-elite__note">

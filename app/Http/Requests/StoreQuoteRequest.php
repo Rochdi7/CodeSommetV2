@@ -67,7 +67,7 @@ class StoreQuoteRequest extends FormRequest
                     'ip' => $this->ip(),
                 ]);
 
-                $validator->errors()->add('description', 'Votre demande a été refusée. Merci de la reformuler sans lien ni code.');
+                $validator->errors()->add('description', __('Votre demande a été refusée. Merci de la reformuler sans lien ni code.'));
             }
         });
     }
@@ -75,9 +75,9 @@ class StoreQuoteRequest extends FormRequest
     public function messages(): array
     {
         return [
-            'fullName.required' => 'Le nom complet est obligatoire.',
-            'email.required' => 'L\'adresse e-mail est obligatoire.',
-            'email.email' => 'Veuillez entrer une adresse e-mail valide.',
+            'fullName.required' => __('Le nom complet est obligatoire.'),
+            'email.required' => __('L\'adresse e-mail est obligatoire.'),
+            'email.email' => __('Veuillez entrer une adresse e-mail valide.'),
         ];
     }
 }

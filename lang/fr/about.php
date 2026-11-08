@@ -95,4 +95,39 @@ return [
     'attr_1579' => 'Cérémonie de Remise de Prix de l\'Équipe CodeSommet',
     'attr_1580' => 'Sortie Piscine de l\'Équipe CodeSommet',
     'attr_1581' => 'Mosquée Koutoubia à Marrakech, arrière-plan du bureau CodeSommet',
+    'x_another_fact' => 'Cliquez pour un Autre
+Fait',
+    'x_get_started' => 'Commencer',
+    'x_custom_quote' => 'obtenir un devis personnalisé',
+    'x_our_mission' => 'Notre Mission',
+    'x_end_to_end' => 'Service complet de bout
+en bout',
+    'x_why_badge' => 'Pourquoi CodeSommet ?',
+    'x_why_p1' => 'Du développement web
+au branding en passant par le SEO - nous faisons tout.',
+    'x_why_p2' => 'Contactez-nous pour une consultation
+gratuite et
+discutons de votre projet.',
+    'x_traditional_agencies' => 'Agences Traditionnelles',
+    'x_fullstack' => 'Solutions digitales full-stack',
+    'x_expertise_list' => 'Expertise web, mobile, branding &amp;
+SEO',
+    'x_partner_quote' => '&quot;Votre partenaire digital de confiance au
+Maroc depuis
+2018. Contactez-nous pour discuter de votre projet.&quot;',
+    'x_team_experts' => 'Experts Web, Mobile &amp; SaaS',
+    'x_together' => 'Ensemble, nous avons livré de nombreux projets
+exceptionnels
+depuis 2018 —',
+    'x_see_projects' => 'découvrez nos projets livrés',
+    'x_stat_many' => 'Nombreux',
+    'x_stat_priority' => 'Priorité',
+    'x_stat_satisfaction' => 'Satisfaction Client',
+    'x_our_location' => 'Notre Localisation',
+    'x_flag_morocco' => 'Drapeau du Maroc',
+    'x_hq' => 'Marrakech (Bureau Principal)',
+    'x_city_country' => 'Marrakech, Maroc',
+    'x_analyze_free' => 'Analyser Mon Site Gratuitement',
+    'x_analyze_site' => 'Analyser
+Votre Site Web',
 ];

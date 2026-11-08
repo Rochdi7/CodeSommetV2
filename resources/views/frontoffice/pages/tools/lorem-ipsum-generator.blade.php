@@ -29,8 +29,8 @@
         </div>
         <div class="relative z-10 max-w-5xl mx-auto px-4 text-center">
             <nav class="flex items-center justify-center gap-2 text-sm text-gray-600 mb-8"><a
-                    class="hover:text-[#00AEEF] transition-colors" href="/">CodeSommet</a><span>/</span><a
-                    class="hover:text-[#00AEEF] transition-colors" href="/tools">Outils SEO</a><span>/</span><span
+                    class="hover:text-[#00AEEF] transition-colors" href="{{ lurl('/') }}">CodeSommet</a><span>/</span><a
+                    class="hover:text-[#00AEEF] transition-colors" href="{{ lurl('/tools') }}">{{ __('tools/lorem-ipsum-generator.x_breadcrumb_tools') }}</a><span>/</span><span
                     class="text-black font-medium">{{ __('tools/lorem-ipsum-generator.text_0') }}</span></nav>
             <div class="mb-8">
                 <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-black mb-4 leading-tight">
@@ -69,8 +69,7 @@
                     </div>
                     <div class="flex items-center gap-3 p-4 bg-gray-50 rounded-lg"><input type="checkbox" id="classicStart"
                             class="w-5 h-5 rounded accent-[#00AEEF] cursor-pointer" checked="" /><label
-                            for="classicStart" class="text-sm text-gray-700 cursor-pointer">Start with classic &quot;Lorem
-                            ipsum dolor sit amet...&quot;</label></div><button
+                            for="classicStart" class="text-sm text-gray-700 cursor-pointer">{!! __('tools/lorem-ipsum-generator.x_classic_start') !!}</label></div><button
                         class="inline-flex items-center justify-center font-medium transition-all duration-200 cursor-pointer disabled:pointer-events-none disabled:opacity-50 relative overflow-hidden transform-gpu focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--focus-ring)] focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--bg-primary)] bg-gradient-to-r from-[var(--color-primary-orange)] to-[var(--color-orange-hover)] text-white shadow-[0_8px_20px_rgba(0,174,239,0.3),0_4px_10px_rgba(0,174,239,0.2)] hover:-translate-y-0.5 hover:shadow-[0_12px_30px_rgba(0,174,239,0.4),0_6px_15px_rgba(0,174,239,0.3)] active:translate-y-0 active:shadow-[0_4px_15px_rgba(0,174,239,0.3)] h-10 px-6 text-base rounded-full w-full"
                         tabindex="0">{{ __('tools/lorem-ipsum-generator.text_5') }}</button>
                 </div>
@@ -80,7 +79,7 @@
                 <div class="space-y-4 text-sm text-gray-700">
                     <p>{{ __('tools/lorem-ipsum-generator.text_7') }}</p>
                     <div class="space-y-2">
-                        <h3 class="font-semibold text-gray-900">Cas d'Utilisation Courants :</h3>
+                        <h3 class="font-semibold text-gray-900">{{ __('tools/lorem-ipsum-generator.x_use_cases_title') }}</h3>
                         <ul class="list-disc list-inside space-y-1 text-gray-600">
                             <li>{{ __('tools/lorem-ipsum-generator.text_144') }}</li>
                             <li>{{ __('tools/lorem-ipsum-generator.text_145') }}</li>
@@ -88,11 +87,10 @@
                             <li>{{ __('tools/lorem-ipsum-generator.text_9') }}</li>
                             <li>{{ __('tools/lorem-ipsum-generator.text_10') }}</li>
                         </ul>
-                        <p class="text-gray-600">Une fois votre texte de remplissage généré, utilisez notre <a
+                        <p class="text-gray-600">{{ __('tools/lorem-ipsum-generator.x_more_1') }} <a
                                 href="{{ route('tool', 'text-case-converter') }}"
-                                class="text-[#00AEEF] hover:underline font-medium">convertisseur de casse de texte</a>
-                            pour tester différents styles de casse (majuscules, minuscules, titre) dans vos maquettes
-                            et wireframes.</p>
+                                class="text-[#00AEEF] hover:underline font-medium">{{ __('tools/lorem-ipsum-generator.x_more_link') }}</a>
+                            {{ __('tools/lorem-ipsum-generator.x_more_2') }}</p>
                     </div>
                     <div class="space-y-2">
                         <h3 class="font-semibold text-gray-900">{{ __('tools/lorem-ipsum-generator.text_11') }}</h3>
@@ -278,7 +276,7 @@
                 </div>
                 <div class="mt-6 text-center">
                     <p class="text-sm text-gray-600 mb-2">{{ __('tools/lorem-ipsum-generator.text_31') }}</p><a
-                        href="/contact"
+                        href="{{ lurl('/contact') }}"
                         class="text-[#00AEEF] font-semibold hover:underline inline-flex items-center gap-2 text-sm md:text-base">{{ __('tools/lorem-ipsum-generator.text_32') }}<svg
                             class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
@@ -310,12 +308,12 @@
                             </svg>
                         </div>
                     </div>
-                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="/tools/readability-analyzer" class="stretched-link">{{ __('tools/lorem-ipsum-generator.text_35') }}</a></div>
+                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="{{ lurl('/tools/readability-analyzer') }}" class="stretched-link">{{ __('tools/lorem-ipsum-generator.text_35') }}</a></div>
                     <p class="text-sm text-gray-600 leading-relaxed mb-4">{{ __('tools/lorem-ipsum-generator.text_36') }}
                     </p>
                     <div
                         class="flex items-center gap-2 text-[#00AEEF] font-semibold text-sm group-hover:gap-3 transition-all">
-                        <span>Essayer gratuitement</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
+                        <span>{{ __('tools/lorem-ipsum-generator.x_try_free') }}</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
                             height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                             stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right w-4 h-4"
                             aria-hidden="true">
@@ -324,7 +322,7 @@
                         </svg>
                     </div>
                     <div class="absolute top-4 right-4"><span
-                            class="inline-block px-2 py-1 text-xs font-medium bg-gray-100 text-gray-600 rounded-full capitalize">content</span>
+                            class="inline-block px-2 py-1 text-xs font-medium bg-gray-100 text-gray-600 rounded-full capitalize">{{ __('tools/lorem-ipsum-generator.x_cat_content') }}</span>
                     </div>
                 </div><div class="cs-plain group relative bg-white rounded-xl border border-gray-200 p-6 hover:border-[#00AEEF] hover:shadow-lg transition-all duration-300 hover:-translate-y-1 card-link">
                     <div class="mb-4">
@@ -340,12 +338,12 @@
                             </svg>
                         </div>
                     </div>
-                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="/tools/word-counter" class="stretched-link">Compteur de Mots &amp; Caractères</a></div>
+                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="{{ lurl('/tools/word-counter') }}" class="stretched-link">{!! __('tools/lorem-ipsum-generator.x_rel_word_counter') !!}</a></div>
                     <p class="text-sm text-gray-600 leading-relaxed mb-4">{{ __('tools/lorem-ipsum-generator.text_37') }}
                     </p>
                     <div
                         class="flex items-center gap-2 text-[#00AEEF] font-semibold text-sm group-hover:gap-3 transition-all">
-                        <span>Essayer gratuitement</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
+                        <span>{{ __('tools/lorem-ipsum-generator.x_try_free') }}</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
                             height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                             stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right w-4 h-4"
                             aria-hidden="true">
@@ -354,7 +352,7 @@
                         </svg>
                     </div>
                     <div class="absolute top-4 right-4"><span
-                            class="inline-block px-2 py-1 text-xs font-medium bg-gray-100 text-gray-600 rounded-full capitalize">content</span>
+                            class="inline-block px-2 py-1 text-xs font-medium bg-gray-100 text-gray-600 rounded-full capitalize">{{ __('tools/lorem-ipsum-generator.x_cat_content') }}</span>
                     </div>
                 </div><div class="cs-plain group relative bg-white rounded-xl border border-gray-200 p-6 hover:border-[#00AEEF] hover:shadow-lg transition-all duration-300 hover:-translate-y-1 card-link">
                     <div class="mb-4">
@@ -371,12 +369,12 @@
                             </svg>
                         </div>
                     </div>
-                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="/tools/html-to-text" class="stretched-link">Convertisseur HTML vers Texte Brut</a></div>
+                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="{{ lurl('/tools/html-to-text') }}" class="stretched-link">{{ __('tools/lorem-ipsum-generator.x_rel_html_to_text') }}</a></div>
                     <p class="text-sm text-gray-600 leading-relaxed mb-4">{{ __('tools/lorem-ipsum-generator.text_38') }}
                     </p>
                     <div
                         class="flex items-center gap-2 text-[#00AEEF] font-semibold text-sm group-hover:gap-3 transition-all">
-                        <span>Essayer gratuitement</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
+                        <span>{{ __('tools/lorem-ipsum-generator.x_try_free') }}</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
                             height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                             stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right w-4 h-4"
                             aria-hidden="true">
@@ -385,12 +383,12 @@
                         </svg>
                     </div>
                     <div class="absolute top-4 right-4"><span
-                            class="inline-block px-2 py-1 text-xs font-medium bg-gray-100 text-gray-600 rounded-full capitalize">content</span>
+                            class="inline-block px-2 py-1 text-xs font-medium bg-gray-100 text-gray-600 rounded-full capitalize">{{ __('tools/lorem-ipsum-generator.x_cat_content') }}</span>
                     </div>
                 </div></div>
             <div class="text-center"><a
                     class="inline-flex items-center gap-2 px-6 py-3 border-2 border-[#00AEEF] text-[#00AEEF] rounded-full font-semibold hover:bg-[#00AEEF] hover:text-white transition-colors"
-                    href="/tools">{{ __('tools/lorem-ipsum-generator.text_39') }} <!-- -->{{ \App\Support\ToolsCatalog::count() }}<!-- --> Outils Gratuits<svg
+                    href="{{ lurl('/tools') }}">{{ __('tools/lorem-ipsum-generator.text_39') }} <!-- -->{{ \App\Support\ToolsCatalog::count() }}<!-- --> {{ __('tools/lorem-ipsum-generator.x_free_tools') }}<svg
                         xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
                         fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                         stroke-linejoin="round" class="lucide lucide-arrow-right w-4 h-4" aria-hidden="true">

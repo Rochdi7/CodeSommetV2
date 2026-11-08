@@ -33,7 +33,7 @@
                 <div class="grid lg:grid-cols-1 gap-6 lg:gap-8 items-center">
                     <div class="space-y-6 lg:space-y-8 text-center">
                         <nav class="flex items-center justify-center gap-2 text-xs text-gray-400" aria-label="Breadcrumb"><a
-                                class="hover:text-gray-600 transition-colors" aria-label="Accueil"
+                                class="hover:text-gray-600 transition-colors" aria-label="{{ __('locations/web-development-company-berlin.x_accueil') }}"
                                 href="{{ route('home') }}"><svg xmlns="http://www.w3.org/2000/svg" width="24"
                                     height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                                     stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-house w-3 h-3"
@@ -43,7 +43,7 @@
                                         d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z">
                                     </path>
                                 </svg><span class="sr-only">CodeSommet</span></a><span>/</span><a class="hover:text-gray-600 transition-colors"
-                                href="{{ route('locations') }}">Emplacements</a><span>/</span><span
+                                href="{{ route('locations') }}">{{ __('locations/web-development-company-berlin.x_emplacements') }}</a><span>/</span><span
                                 class="text-gray-600">Berlin</span></nav>
                         <div class="flex justify-center">
                             <div class="inline-flex items-center gap-2 px-4 py-2 bg-[#22C55E]/10 rounded-full">
@@ -51,8 +51,7 @@
                                     <div class="w-2 h-2 bg-[#22C55E] rounded-full"></div>
                                     <div class="absolute inset-0 w-2 h-2 bg-[#22C55E] rounded-full animate-ping opacity-75">
                                     </div>
-                                </div><span class="text-xs sm:text-sm font-medium text-[#22C55E]">Nouveaux projets acceptés
-                                    à Berlin</span><span
+                                </div><span class="text-xs sm:text-sm font-medium text-[#22C55E]">{{ __('locations/web-development-company-berlin.x_nouveaux_projets_acceptes_a') }}</span><span
                                     class="text-xs sm:text-sm text-[#0F0F0F]/40">•</span><svg
                                     xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
                                     fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
@@ -64,7 +63,7 @@
                                     <circle cx="12" cy="10" r="3"></circle>
                                 </svg><span
                                     class="text-xs sm:text-sm text-[#0F0F0F]/70">{{ __('locations/web-development-company-berlin.text_472') }}<!-- -->
-                                    <!-- -->Berlin<!-- -->, <!-- -->Allemagne</span>
+                                    <!-- -->Berlin<!-- -->, <!-- -->{{ __('locations/web-development-company-berlin.x_allemagne') }}</span>
                             </div>
                         </div>
                         <div class="space-y-6">
@@ -84,8 +83,8 @@
                                                 class="jsx-5c81c8c63985dc3f absolute w-3 h-3 -bottom-[6px] -left-[6px]"></span><span
                                                 style="background-color:var(--color-primary-orange)"
                                                 class="jsx-5c81c8c63985dc3f absolute w-3 h-3 -bottom-[6px] -right-[6px]"></span></span><span
-                                            class="jsx-5c81c8c63985dc3f inline-block opacity-0 pointer-events-none" aria-hidden="true" data-sizer="des Tableaux de Bord SaaS"></span><span
-                                            class="jsx-5c81c8c63985dc3f absolute inset-0 inline-flex items-center justify-center animate-[textFadeIn_0.3s_ease-in-out,textReveal_1.2s_cubic-bezier(0.22,1,0.36,1)]">des Tableaux de Bord SaaS</span></span></span></h1>
+                                            class="jsx-5c81c8c63985dc3f inline-block opacity-0 pointer-events-none" aria-hidden="true" data-sizer="{{ __('locations/web-development-company-berlin.x_des_tableaux_de_bord') }}"></span><span
+                                            class="jsx-5c81c8c63985dc3f absolute inset-0 inline-flex items-center justify-center animate-[textFadeIn_0.3s_ease-in-out,textReveal_1.2s_cubic-bezier(0.22,1,0.36,1)]">{{ __('locations/web-development-company-berlin.x_des_tableaux_de_bord') }}</span></span></span></h1>
                             <p
                                 class="text-sm sm:text-base lg:text-lg text-[var(--text-secondary)] leading-relaxed max-w-3xl mx-auto">
                                 {{ __('locations/web-development-company-berlin.ml_878') }}</p>
@@ -114,8 +113,7 @@
                                     <path d="m12 5 7 7-7 7"></path>
                                 </svg></a><a
                                 class="group relative inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full border-2 border-[#0F0F0F]/20 hover:border-[#00AEEF] hover:bg-[#00AEEF]/5 transition-all w-full sm:w-auto"
-                                href="#pricing"><span class="text-[15px] font-semibold text-[#0F0F0F]">Voir Nos
-                                    Tarifs</span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                href="#pricing"><span class="text-[15px] font-semibold text-[#0F0F0F]">{{ __('locations/web-development-company-berlin.x_voir_nos_tarifs') }}</span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
                                     viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                                     stroke-linecap="round" stroke-linejoin="round"
                                     class="lucide lucide-arrow-right w-5 h-5 text-[#0F0F0F] group-hover:translate-x-1 transition-transform"
@@ -158,7 +156,7 @@
                             <path d="M20 2v4"></path>
                             <path d="M22 4h-4"></path>
                             <circle cx="4" cy="20" r="2"></circle>
-                        </svg>Pourquoi Nous Choisir
+                        </svg>{{ __('locations/web-development-company-berlin.x_pourquoi_nous_choisir') }}
                     </div>
                     <h2 class="font-heading font-semibold tracking-tight text-[var(--text-3xl)] md:text-[var(--text-4xl)] lg:text-[var(--text-5xl)] mb-4"
                         style="font-family:var(--font-heading)">{{ __('locations/web-development-company-berlin.text_3') }}
@@ -344,8 +342,7 @@
                                             </svg>
                                         </div>
                                     </div>
-                                    <h3 class="text-xl font-bold text-gray-900 mb-3 flex-shrink-0">Stack Technologique
-                                        Moderne</h3>
+                                    <h3 class="text-xl font-bold text-gray-900 mb-3 flex-shrink-0">{{ __('locations/web-development-company-berlin.x_stack_technologique_moderne') }}</h3>
                                     <p class="text-gray-600 text-sm leading-relaxed flex-grow">
                                         {{ __('locations/web-development-company-berlin.ml_888') }}</p>
                                     <div class="mt-6 pt-6 border-t border-gray-50 flex-shrink-0"></div>
@@ -370,12 +367,12 @@
                         <div class="hidden sm:block w-px h-4 bg-[#0F0F0F]/20"></div>
                         <div class="flex items-center gap-2">
                             <div class="w-1.5 h-1.5 md:w-2 md:h-2 rounded-full bg-[#00AEEF] flex-shrink-0"></div><span
-                                class="font-semibold text-[#0F0F0F] whitespace-nowrap">Sites pensés pour la conversion</span>
+                                class="font-semibold text-[#0F0F0F] whitespace-nowrap">{{ __('locations/web-development-company-berlin.x_sites_penses_pour_la') }}</span>
                         </div>
                         <div class="hidden sm:block w-px h-4 bg-[#0F0F0F]/20"></div>
                         <div class="flex items-center gap-2">
                             <div class="w-1.5 h-1.5 md:w-2 md:h-2 rounded-full bg-[#00AEEF] flex-shrink-0"></div><span
-                                class="font-semibold text-[#0F0F0F] whitespace-nowrap">Clients dans plusieurs pays</span>
+                                class="font-semibold text-[#0F0F0F] whitespace-nowrap">{{ __('locations/web-development-company-berlin.x_clients_dans_plusieurs_pays') }}</span>
                         </div>
                     </div>
                     <p class="text-xs md:text-sm text-[#0F0F0F]/60 max-w-xl mx-auto px-4">{{ __('locations/web-development-company-berlin.seo_fix_26b98be9') }}</p>
@@ -398,7 +395,7 @@
                             <path d="M10 10h4"></path>
                             <path d="M10 14h4"></path>
                             <path d="M10 18h4"></path>
-                        </svg>Expertise Sectorielle
+                        </svg>{{ __('locations/web-development-company-berlin.x_expertise_sectorielle') }}
                     </div>
                     <h2 class="font-heading font-semibold tracking-tight text-[var(--text-3xl)] md:text-[var(--text-4xl)] lg:text-[var(--text-5xl)] mb-4"
                         style="font-family:var(--font-heading)">{{ __('locations/web-development-company-berlin.seo_fix_0633c959') }}</h2>
@@ -412,7 +409,7 @@
                                 <div class="relative h-72 overflow-hidden rounded-[14px] bg-[#F3F4F6] flex-shrink-0">
                                     <div
                                         class="absolute top-0 left-0 right-0 h-[115%] flex items-end justify-center translate-y-[10%]">
-                                        <img alt="FinTech illustration" loading="lazy" width="500" height="500"
+                                        <img alt="{{ __('locations/web-development-company-berlin.x_fintech_illustration') }}" loading="lazy" width="500" height="500"
                                             decoding="async" class="w-full h-full object-contain object-bottom px-4"
                                             src="{{ asset('images/new-flyers/fintech-website-development-secure-payments.webp') }}" style="color: transparent;">
                                     </div>
@@ -427,13 +424,11 @@
                                                 style="color: rgb(255, 101, 0);">•</span><span>{{ __('locations/web-development-company-berlin.ml_892') }}</span>
                                         </li>
                                         <li class="flex items-start text-xs text-[var(--text-secondary)]"><span
-                                                class="mr-2" style="color: rgb(255, 101, 0);">•</span><span>Plateformes
-                                                de trading</span></li>
+                                                class="mr-2" style="color: rgb(255, 101, 0);">•</span><span>{{ __('locations/web-development-company-berlin.x_plateformes_de_trading') }}</span></li>
                                         <li class="flex items-start text-xs text-[var(--text-secondary)]"><span
-                                                class="mr-2" style="color: rgb(255, 101, 0);">•</span><span>Applications
-                                                wallet</span></li>
+                                                class="mr-2" style="color: rgb(255, 101, 0);">•</span><span>{{ __('locations/web-development-company-berlin.x_applications_wallet') }}</span></li>
                                     </ul><a class="inline-flex items-center text-sm font-medium hover:underline mt-auto"
-                                        href="/our-work/glamworlds"
+                                        href="{{ lurl('/our-work/glamworlds') }}"
                                         style="color: rgb(255, 101, 0);">{{ __('locations/web-development-company-berlin.text_8') }}<svg
                                             class="w-4 h-4 ml-1" fill="none" viewBox="0 0 24 24"
                                             stroke="currentColor">
@@ -451,7 +446,7 @@
                                 <div class="relative h-72 overflow-hidden rounded-[14px] bg-[#F3F4F6] flex-shrink-0">
                                     <div
                                         class="absolute top-0 left-0 right-0 h-[115%] flex items-end justify-center translate-y-[10%]">
-                                        <img alt="Legal Practice illustration" loading="lazy" width="500"
+                                        <img alt="{{ __('locations/web-development-company-berlin.x_legal_practice_illustration') }}" loading="lazy" width="500"
                                             height="500" decoding="async"
                                             class="w-full h-full object-contain object-bottom px-4"
                                             src="{{ asset('images/new-flyers/legal-practice-website-development.webp') }}"
@@ -459,22 +454,17 @@
                                     </div>
                                 </div>
                                 <div class="px-5 py-4 flex flex-col flex-grow">
-                                    <div class="text-xl font-semibold text-[var(--text-primary)] mb-1.5 hd-3">Cabinet Juridique
+                                    <div class="text-xl font-semibold text-[var(--text-primary)] mb-1.5 hd-3">{{ __('locations/web-development-company-berlin.x_cabinet_juridique') }}
                                     </div>
-                                    <p class="text-sm text-[var(--text-secondary)] leading-relaxed mb-3 line-clamp-2">Sites
-                                        web professionnels pour cabinets d'avocats avec gestion des dossiers et portails
-                                        clients</p>
+                                    <p class="text-sm text-[var(--text-secondary)] leading-relaxed mb-3 line-clamp-2">{{ __('locations/web-development-company-berlin.x_sites_web_professionnels_pour') }}</p>
                                     <ul class="space-y-1.5 mb-4 flex-grow">
                                         <li class="flex items-start text-xs text-[var(--text-secondary)]"><span
-                                                class="mr-2" style="color: rgb(255, 101, 0);">•</span><span>Gestion des
-                                                dossiers</span></li>
+                                                class="mr-2" style="color: rgb(255, 101, 0);">•</span><span>{{ __('locations/web-development-company-berlin.x_gestion_des_dossiers') }}</span></li>
                                         <li class="flex items-start text-xs text-[var(--text-secondary)]"><span
-                                                class="mr-2" style="color: rgb(255, 101, 0);">•</span><span>Portails
-                                                clients</span></li>
+                                                class="mr-2" style="color: rgb(255, 101, 0);">•</span><span>{{ __('locations/web-development-company-berlin.x_portails_clients') }}</span></li>
                                         <li class="flex items-start text-xs text-[var(--text-secondary)]"><span
                                                 class="mr-2"
-                                                style="color: rgb(255, 101, 0);">•</span><span>Automatisation
-                                                documentaire</span></li>
+                                                style="color: rgb(255, 101, 0);">•</span><span>{{ __('locations/web-development-company-berlin.x_automatisation_documentaire') }}</span></li>
                                     </ul>
                                 </div>
                             </div>
@@ -487,21 +477,20 @@
                                 <div class="relative h-72 overflow-hidden rounded-[14px] bg-[#F3F4F6] flex-shrink-0">
                                     <div
                                         class="absolute top-0 left-0 right-0 h-[115%] flex items-end justify-center translate-y-[10%]">
-                                        <img alt="Consulting Firms illustration" loading="lazy" width="500"
+                                        <img alt="{{ __('locations/web-development-company-berlin.x_consulting_firms_illustration') }}" loading="lazy" width="500"
                                             height="500" decoding="async"
                                             class="w-full h-full object-contain object-bottom px-4"
                                             src="{{ asset('images/new-flyers/consulting-firm-website-development.webp') }}" style="color: transparent;">
                                     </div>
                                 </div>
                                 <div class="px-5 py-4 flex flex-col flex-grow">
-                                    <div class="text-xl font-semibold text-[var(--text-primary)] mb-1.5 hd-3">Cabinets de Conseil
+                                    <div class="text-xl font-semibold text-[var(--text-primary)] mb-1.5 hd-3">{{ __('locations/web-development-company-berlin.x_cabinets_de_conseil') }}
                                     </div>
                                     <p class="text-sm text-[var(--text-secondary)] leading-relaxed mb-3 line-clamp-2">
                                         {{ __('locations/web-development-company-berlin.ml_893') }}</p>
                                     <ul class="space-y-1.5 mb-4 flex-grow">
                                         <li class="flex items-start text-xs text-[var(--text-secondary)]"><span
-                                                class="mr-2" style="color: rgb(255, 101, 0);">•</span><span>Portfolio de
-                                                services</span></li>
+                                                class="mr-2" style="color: rgb(255, 101, 0);">•</span><span>{{ __('locations/web-development-company-berlin.x_portfolio_de_services') }}</span></li>
                                         <li class="flex items-start text-xs text-[var(--text-secondary)]"><span
                                                 class="mr-2"
                                                 style="color: rgb(255, 101, 0);">•</span><span>{{ __('locations/web-development-company-berlin.ml_894') }}</span>
@@ -522,7 +511,7 @@
                                 <div class="relative h-72 overflow-hidden rounded-[14px] bg-[#F3F4F6] flex-shrink-0">
                                     <div
                                         class="absolute top-0 left-0 right-0 h-[115%] flex items-end justify-center translate-y-[10%]">
-                                        <img alt="Healthcare illustration" loading="lazy" width="500" height="500"
+                                        <img alt="{{ __('locations/web-development-company-berlin.x_healthcare_illustration') }}" loading="lazy" width="500" height="500"
                                             decoding="async" class="w-full h-full object-contain object-bottom px-4"
                                             src="{{ asset('images/new-flyers/healthcare-website-development-doctor.webp') }}" style="color: transparent;">
                                     </div>
@@ -534,8 +523,7 @@
                                         {{ __('locations/web-development-company-berlin.ml_896') }}</p>
                                     <ul class="space-y-1.5 mb-4 flex-grow">
                                         <li class="flex items-start text-xs text-[var(--text-secondary)]"><span
-                                                class="mr-2" style="color: rgb(255, 101, 0);">•</span><span>Portails
-                                                patients</span></li>
+                                                class="mr-2" style="color: rgb(255, 101, 0);">•</span><span>{{ __('locations/web-development-company-berlin.x_portails_patients') }}</span></li>
                                         <li class="flex items-start text-xs text-[var(--text-secondary)]"><span
                                                 class="mr-2"
                                                 style="color: rgb(255, 101, 0);">•</span><span>{{ __('locations/web-development-company-berlin.ml_897') }}</span>
@@ -545,7 +533,7 @@
                                                 style="color: rgb(255, 101, 0);">•</span><span>{{ __('locations/web-development-company-berlin.ml_898') }}</span>
                                         </li>
                                     </ul><a class="inline-flex items-center text-sm font-medium hover:underline mt-auto"
-                                        href="/our-work/dental-pro"
+                                        href="{{ lurl('/our-work/dental-pro') }}"
                                         style="color: rgb(255, 101, 0);">{{ __('locations/web-development-company-berlin.sw_2868') }}</a>
                                 </div>
                             </div>
@@ -558,7 +546,7 @@
                                 <div class="relative h-72 overflow-hidden rounded-[14px] bg-[#F3F4F6] flex-shrink-0">
                                     <div
                                         class="absolute top-0 left-0 right-0 h-[115%] flex items-end justify-center translate-y-[10%]">
-                                        <img alt="Real Estate illustration" loading="lazy" width="500" height="500"
+                                        <img alt="{{ __('locations/web-development-company-berlin.x_real_estate_illustration') }}" loading="lazy" width="500" height="500"
                                             decoding="async" class="w-full h-full object-contain object-bottom px-4"
                                             src="{{ asset('images/new-flyers/real-estate-website-development.webp') }}" style="color: transparent;">
                                     </div>
@@ -574,11 +562,9 @@
                                                 style="color: rgb(255, 101, 0);">•</span><span>{{ __('locations/web-development-company-berlin.ml_900') }}</span>
                                         </li>
                                         <li class="flex items-start text-xs text-[var(--text-secondary)]"><span
-                                                class="mr-2" style="color: rgb(255, 101, 0);">•</span><span>Visites
-                                                virtuelles</span></li>
+                                                class="mr-2" style="color: rgb(255, 101, 0);">•</span><span>{{ __('locations/web-development-company-berlin.x_visites_virtuelles') }}</span></li>
                                         <li class="flex items-start text-xs text-[var(--text-secondary)]"><span
-                                                class="mr-2" style="color: rgb(255, 101, 0);">•</span><span>Tableaux de
-                                                bord agents</span></li>
+                                                class="mr-2" style="color: rgb(255, 101, 0);">•</span><span>{{ __('locations/web-development-company-berlin.x_tableaux_de_bord_agents') }}</span></li>
                                     </ul>
                                 </div>
                             </div>
@@ -591,7 +577,7 @@
                                 <div class="relative h-72 overflow-hidden rounded-[14px] bg-[#F3F4F6] flex-shrink-0">
                                     <div
                                         class="absolute top-0 left-0 right-0 h-[115%] flex items-end justify-center translate-y-[10%]">
-                                        <img alt="SaaS Platforms illustration" loading="lazy" width="500"
+                                        <img alt="{{ __('locations/web-development-company-berlin.x_saas_platforms_illustration') }}" loading="lazy" width="500"
                                             height="500" decoding="async"
                                             class="w-full h-full object-contain object-bottom px-4"
                                             src="{{ asset('images/new-flyers/saas-platform-development.webp') }}"
@@ -599,25 +585,23 @@
                                     </div>
                                 </div>
                                 <div class="px-5 py-4 flex flex-col flex-grow">
-                                    <div class="text-xl font-semibold text-[var(--text-primary)] mb-1.5 hd-3">Plateformes SaaS
+                                    <div class="text-xl font-semibold text-[var(--text-primary)] mb-1.5 hd-3">{{ __('locations/web-development-company-berlin.x_plateformes_saas') }}
                                     </div>
                                     <p class="text-sm text-[var(--text-secondary)] leading-relaxed mb-3 line-clamp-2">
                                         {{ __('locations/web-development-company-berlin.ml_901') }}</p>
                                     <ul class="space-y-1.5 mb-4 flex-grow">
                                         <li class="flex items-start text-xs text-[var(--text-secondary)]"><span
                                                 class="mr-2"
-                                                style="color: rgb(255, 101, 0);">•</span><span>Authentification
-                                                utilisateur</span></li>
+                                                style="color: rgb(255, 101, 0);">•</span><span>{{ __('locations/web-development-company-berlin.x_authentification_utilisateur') }}</span></li>
                                         <li class="flex items-start text-xs text-[var(--text-secondary)]"><span
-                                                class="mr-2" style="color: rgb(255, 101, 0);">•</span><span>Facturation
-                                                par abonnement</span></li>
+                                                class="mr-2" style="color: rgb(255, 101, 0);">•</span><span>{{ __('locations/web-development-company-berlin.x_facturation_par_abonnement') }}</span></li>
                                         <li class="flex items-start text-xs text-[var(--text-secondary)]"><span
                                                 class="mr-2"
                                                 style="color: rgb(255, 101, 0);">•</span><span>{{ __('locations/web-development-company-berlin.text_10') }}</span>
                                         </li>
                                     </ul><a class="inline-flex items-center text-sm font-medium hover:underline mt-auto"
                                         href="{{ route('service', 'saas-platform-development') }}"
-                                        style="color: rgb(255, 101, 0);">Nos tableaux de bord SaaS<svg
+                                        style="color: rgb(255, 101, 0);">{{ __('locations/web-development-company-berlin.x_nos_tableaux_de_bord') }}<svg
                                             class="w-4 h-4 ml-1" fill="none" viewBox="0 0 24 24"
                                             stroke="currentColor">
                                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
@@ -682,7 +666,7 @@
                                 <div class="px-5 py-4">
                                     <div class="text-xl font-semibold text-[var(--text-primary)] mb-1.5 hd-3"><a href="{{ route('case-study', 'mon-asso') }}" class="stretched-link">Mon Asso
                                     </a></div>
-                                    <p class="text-sm text-[var(--text-secondary)] leading-relaxed opacity-80">Maroc</p>
+                                    <p class="text-sm text-[var(--text-secondary)] leading-relaxed opacity-80">{{ __('locations/web-development-company-berlin.x_maroc') }}</p>
                                 </div>
                             </div>
                         </div></div>
@@ -708,7 +692,7 @@
                                 </div>
                                 <div class="px-5 py-4">
                                     <div class="text-xl font-semibold text-[var(--text-primary)] mb-1.5 hd-3"><a href="{{ route('case-study', 'gls-sprachenzentrum') }}" class="stretched-link">GLS Sprachenzentrum</a></div>
-                                    <p class="text-sm text-[var(--text-secondary)] leading-relaxed opacity-80">Allemagne</p>
+                                    <p class="text-sm text-[var(--text-secondary)] leading-relaxed opacity-80">{{ __('locations/web-development-company-berlin.x_allemagne') }}</p>
                                 </div>
                             </div>
                         </div></div>
@@ -734,7 +718,7 @@
                                 </div>
                                 <div class="px-5 py-4">
                                     <div class="text-xl font-semibold text-[var(--text-primary)] mb-1.5 hd-3"><a href="{{ route('case-study', 'morocco-quest') }}" class="stretched-link">Morocco Quest</a></div>
-                                    <p class="text-sm text-[var(--text-secondary)] leading-relaxed opacity-80">Maroc</p>
+                                    <p class="text-sm text-[var(--text-secondary)] leading-relaxed opacity-80">{{ __('locations/web-development-company-berlin.x_maroc') }}</p>
                                 </div>
                             </div>
                         </div></div>
@@ -789,14 +773,14 @@
                         <div class="flex items-center gap-2"><span
                                 class="font-semibold text-[#0F0F0F]">{{ __('locations/web-development-company-berlin.ml_905') }}</span>
                         </div><span>•</span>
-                        <div class="flex items-center gap-2"><span>Fintech / Banque</span></div><span>•</span>
+                        <div class="flex items-center gap-2"><span>{{ __('locations/web-development-company-berlin.x_fintech_banque') }}</span></div><span>•</span>
                         <div class="flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" width="24"
                                 height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                 stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
                                 class="lucide lucide-clock w-4 h-4 text-[#00AEEF]" aria-hidden="true">
                                 <path d="M12 6v6l4 2"></path>
                                 <circle cx="12" cy="12" r="10"></circle>
-                            </svg><span>Délai adapté à la portée du projet</span></div>
+                            </svg><span>{{ __('locations/web-development-company-berlin.x_delai_adapte_a_la') }}</span></div>
                     </div>
                 </div>
                 <div class="relative w-full max-w-5xl mx-auto mb-12">
@@ -842,8 +826,7 @@
                                     <path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"></path>
                                     <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"></path>
                                 </svg></div>
-                            <div class="text-xl font-bold text-[#0F0F0F] hd-3" style="font-family:var(--font-heading)">Notre
-                                Solution</div>
+                            <div class="text-xl font-bold text-[#0F0F0F] hd-3" style="font-family:var(--font-heading)">{{ __('locations/web-development-company-berlin.x_notre_solution') }}</div>
                         </div>
                         <p class="text-[#0F0F0F]/70 leading-relaxed">
                             {{ __('locations/web-development-company-berlin.ml_908') }}</p>
@@ -851,7 +834,7 @@
                 </div>
                 <div class="bg-gradient-to-br from-[#00AEEF] to-[#0071BC] rounded-3xl p-8 md:p-10 text-white mb-12">
                     <div class="text-2xl md:text-3xl font-bold mb-6 text-center text-black hd-3"
-                        style="font-family:var(--font-heading)">Impact Mesurable</div>
+                        style="font-family:var(--font-heading)">{{ __('locations/web-development-company-berlin.x_impact_mesurable') }}</div>
                     <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
                         <div class="flex items-start gap-3"><svg xmlns="http://www.w3.org/2000/svg" width="24"
                                 height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
@@ -907,8 +890,7 @@
                             class="px-4 py-2 bg-[#F8F8F8] border border-[#0F0F0F]/10 rounded-full text-sm font-medium text-[#0F0F0F] hover:border-[#00AEEF]/30 hover:bg-[#00AEEF]/5 transition-all">{{ __('locations/web-development-company-berlin.ml_912') }}</span><span
                             class="px-4 py-2 bg-[#F8F8F8] border border-[#0F0F0F]/10 rounded-full text-sm font-medium text-[#0F0F0F] hover:border-[#00AEEF]/30 hover:bg-[#00AEEF]/5 transition-all">OCR</span><span
                             class="px-4 py-2 bg-[#F8F8F8] border border-[#0F0F0F]/10 rounded-full text-sm font-medium text-[#0F0F0F] hover:border-[#00AEEF]/30 hover:bg-[#00AEEF]/5 transition-all">AWS</span><span
-                            class="px-4 py-2 bg-[#F8F8F8] border border-[#0F0F0F]/10 rounded-full text-sm font-medium text-[#0F0F0F] hover:border-[#00AEEF]/30 hover:bg-[#00AEEF]/5 transition-all">Applications
-                            Mobiles</span></div>
+                            class="px-4 py-2 bg-[#F8F8F8] border border-[#0F0F0F]/10 rounded-full text-sm font-medium text-[#0F0F0F] hover:border-[#00AEEF]/30 hover:bg-[#00AEEF]/5 transition-all">{{ __('locations/web-development-company-berlin.x_applications_mobiles') }}</span></div>
                 </div>
             </div>
         </section>
@@ -982,7 +964,7 @@
                                         class="lucide lucide-check w-5 h-5 text-white/50 mt-0.5 flex-shrink-0"
                                         aria-hidden="true">
                                         <path d="M20 6 9 17l-5-5"></path>
-                                    </svg><span class="text-white/80">Design responsive mobile-first</span></div>
+                                    </svg><span class="text-white/80">{{ __('locations/web-development-company-berlin.x_design_responsive_mobile_first') }}</span></div>
                                 <div class="flex items-start gap-3 py-3"><svg xmlns="http://www.w3.org/2000/svg"
                                         width="24" height="24" viewBox="0 0 24 24" fill="none"
                                         stroke="currentColor" stroke-width="2" stroke-linecap="round"
@@ -1010,8 +992,7 @@
                                         class="lucide lucide-check w-5 h-5 text-white/50 mt-0.5 flex-shrink-0"
                                         aria-hidden="true">
                                         <path d="M20 6 9 17l-5-5"></path>
-                                    </svg><span class="text-white/80">Authentification &amp; gestion des
-                                        utilisateurs</span></div>
+                                    </svg><span class="text-white/80">{!! __('locations/web-development-company-berlin.x_authentification_amp_gestion_des') !!}</span></div>
                                 <div class="flex items-start gap-3 py-3"><svg xmlns="http://www.w3.org/2000/svg"
                                         width="24" height="24" viewBox="0 0 24 24" fill="none"
                                         stroke="currentColor" stroke-width="2" stroke-linecap="round"
@@ -1061,8 +1042,7 @@
                                     href="{{ route('get-quote') }}">{{ __('locations/web-development-company-berlin.text_32') }}</a><a
                                     href="https://api.whatsapp.com/send?phone=212632582096&amp;text=Hi%20CodeSommet!%20I'm%20interested%20in%20learning%20more%20about%20your%20web%20development%20services."
                                     target="_blank" rel="noopener noreferrer"
-                                    class="flex-1 h-11 px-5 rounded-full inline-flex items-center justify-center whitespace-nowrap border-2 border-white/20 text-white text-sm font-semibold hover:bg-white/10 transition-colors">Connectez-vous
-                                    sur WhatsApp</a></div>
+                                    class="flex-1 h-11 px-5 rounded-full inline-flex items-center justify-center whitespace-nowrap border-2 border-white/20 text-white text-sm font-semibold hover:bg-white/10 transition-colors">{{ __('locations/web-development-company-berlin.x_connectez_vous_sur_whatsapp') }}</a></div>
                         </div>
                     </div>
                     <div class="relative bg-white rounded-[32px] p-3 text-black border border-black/10">
@@ -1079,7 +1059,7 @@
                                             <path d="M6 16c5 0 7-8 12-8a4 4 0 0 1 0 8c-5 0-7-8-12-8a4 4 0 1 0 0 8"></path>
                                         </svg>
                                     </div>
-                                    <h3 class="text-3xl md:text-4xl font-bold text-black">Forfait Mensuel</h3>
+                                    <h3 class="text-3xl md:text-4xl font-bold text-black">{{ __('locations/web-development-company-berlin.x_forfait_mensuel') }}</h3>
                                 </div><button
                                     class="flex items-center rounded-full transition-all duration-400 ease-out gap-2 px-4 py-2 bg-black/10 hover:bg-black/20"
                                     style="margin-top:0">
@@ -1222,7 +1202,7 @@
                                     class="flex-1 h-11 px-5 rounded-full inline-flex items-center justify-center whitespace-nowrap bg-black text-white text-sm font-semibold hover:bg-black/90 transition-colors">{{ __('locations/web-development-company-berlin.ml_923') }}</button><a
                                     href="https://api.whatsapp.com/send?phone=212632582096&amp;text=Hi%20CodeSommet!%20I'm%20interested%20in%20learning%20more%20about%20your%20web%20development%20services."
                                     target="_blank" rel="noopener noreferrer"
-                                    class="svc-wa-btn flex-1 h-11 px-5 rounded-full inline-flex items-center justify-center gap-2 whitespace-nowrap text-sm font-semibold transition-colors"><svg class="svc-wa-btn__icon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884a9.82 9.82 0 0 1 6.988 2.896 9.82 9.82 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.82 11.82 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.88 11.88 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.82 11.82 0 0 0 20.465 3.49"/></svg>Écrivez-nous sur WhatsApp</a></div>
+                                    class="svc-wa-btn flex-1 h-11 px-5 rounded-full inline-flex items-center justify-center gap-2 whitespace-nowrap text-sm font-semibold transition-colors"><svg class="svc-wa-btn__icon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884a9.82 9.82 0 0 1 6.988 2.896 9.82 9.82 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.82 11.82 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.88 11.88 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.82 11.82 0 0 0 20.465 3.49"/></svg>{{ __('locations/web-development-company-berlin.x_ecrivez_nous_sur_whatsapp') }}</a></div>
                         </div>
                     </div>
                 </div>
@@ -1250,7 +1230,7 @@
                             {{ __('locations/web-development-company-berlin.ml_924') }}</p>
                         <div class="flex flex-wrap gap-3 justify-center mb-4">
                             <div class="flex items-center gap-2 text-sm text-[var(--text-secondary)]">
-                                <div class="w-1.5 h-1.5 rounded-full bg-[#22C55E]"></div><span>Audit SEO</span>
+                                <div class="w-1.5 h-1.5 rounded-full bg-[#22C55E]"></div><span>{{ __('locations/web-development-company-berlin.x_audit_seo') }}</span>
                             </div>
                             <div class="flex items-center gap-2 text-sm text-[var(--text-secondary)]">
                                 <div class="w-1.5 h-1.5 rounded-full bg-[#22C55E]"></div>
@@ -1266,8 +1246,7 @@
                             </div>
                         </div><a
                             class="inline-flex items-center gap-3 px-8 py-4 rounded-full bg-[#00AEEF] hover:bg-[#0071BC] text-white font-medium transition-all shadow-[0_4px_20px_rgba(0,174,239,0.25)] hover:shadow-[0_6px_24px_rgba(0,174,239,0.35)] hover:scale-105"
-                            href="{{ route('tool', 'website-analyzer') }}"><span>Analyser Votre Site Web - 100%
-                                Gratuit</span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                            href="{{ route('tool', 'website-analyzer') }}"><span>{{ __('locations/web-development-company-berlin.x_analyser_votre_site_web') }}</span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
                                 viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                                 stroke-linecap="round" stroke-linejoin="round"
                                 class="lucide lucide-arrow-right w-5 h-5" aria-hidden="true">
@@ -1290,7 +1269,7 @@
                             stroke-linejoin="round" class="lucide lucide-trending-up w-4 h-4 mr-2" aria-hidden="true">
                             <path d="M16 7h6v6"></path>
                             <path d="m22 7-8.5 8.5-5-5L2 17"></path>
-                        </svg>Pourquoi Nous Choisir
+                        </svg>{{ __('locations/web-development-company-berlin.x_pourquoi_nous_choisir') }}
                     </div>
                     <h2 class="font-heading font-semibold tracking-tight text-[var(--text-3xl)] md:text-[var(--text-4xl)] lg:text-[var(--text-5xl)] mb-4"
                         style="font-family:var(--font-heading)">CodeSommet <!-- -->Berlin<!-- -->
@@ -1313,9 +1292,9 @@
                                     </div>
                                 </div>
                                 <div class="p-3 md:p-4 text-center font-semibold text-[#0F0F0F]/60 text-xs md:text-sm break-words leading-tight">
-                                    Autres agences à Berlin</div>
+                                    {{ __('locations/web-development-company-berlin.x_autres_agences_a_berlin') }}</div>
                                 <div class="p-3 md:p-4 text-center font-semibold text-[#0F0F0F]/60 text-xs md:text-sm break-words leading-tight">
-                                    Agences Internationales</div>
+                                    {{ __('locations/web-development-company-berlin.x_agences_internationales') }}</div>
                             </div>
                             <div
                                 class="grid grid-cols-4 border-b border-[#0F0F0F]/5 hover:bg-[#F8F8F8]/50 transition-colors bg-white">
@@ -1373,8 +1352,7 @@
                             </div>
                             <div
                                 class="grid grid-cols-4 border-b border-[#0F0F0F]/5 hover:bg-[#F8F8F8]/50 transition-colors bg-white">
-                                <div class="p-3 md:p-4 font-medium text-xs md:text-sm text-[#0F0F0F]">Expertise Tableau de
-                                    Bord</div>
+                                <div class="p-3 md:p-4 font-medium text-xs md:text-sm text-[#0F0F0F]">{{ __('locations/web-development-company-berlin.x_expertise_tableau_de_bord') }}</div>
                                 <div class="p-3 md:p-4 text-center bg-[#00AEEF]/5"><svg
                                         xmlns="http://www.w3.org/2000/svg" width="24" height="24"
                                         viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
@@ -1461,8 +1439,7 @@
                             </div>
                             <div
                                 class="grid grid-cols-4 border-b border-[#0F0F0F]/5 hover:bg-[#F8F8F8]/50 transition-colors bg-[#F8F8F8]/30">
-                                <div class="p-3 md:p-4 font-medium text-xs md:text-sm text-[#0F0F0F]">Stack Technologique
-                                    Moderne</div>
+                                <div class="p-3 md:p-4 font-medium text-xs md:text-sm text-[#0F0F0F]">{{ __('locations/web-development-company-berlin.x_stack_technologique_moderne') }}</div>
                                 <div class="p-3 md:p-4 text-center bg-[#00AEEF]/5"><svg
                                         xmlns="http://www.w3.org/2000/svg" width="24" height="24"
                                         viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
@@ -1487,8 +1464,7 @@
                             </div>
                             <div
                                 class="grid grid-cols-4 border-b border-[#0F0F0F]/5 hover:bg-[#F8F8F8]/50 transition-colors bg-white">
-                                <div class="p-3 md:p-4 font-medium text-xs md:text-sm text-[#0F0F0F]">Tarification
-                                    Forfaitaire</div>
+                                <div class="p-3 md:p-4 font-medium text-xs md:text-sm text-[#0F0F0F]">{{ __('locations/web-development-company-berlin.x_tarification_forfaitaire') }}</div>
                                 <div class="p-3 md:p-4 text-center bg-[#00AEEF]/5"><svg
                                         xmlns="http://www.w3.org/2000/svg" width="24" height="24"
                                         viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
@@ -1525,7 +1501,7 @@
                                 class="lucide lucide-circle-check w-4 h-4" aria-hidden="true">
                                 <circle cx="12" cy="12" r="10"></circle>
                                 <path d="m9 12 2 2 4-4"></path>
-                            </svg>{{ __('locations/web-development-company-berlin.text_53') }} les entreprises de Berlin
+                            </svg>{{ __('locations/web-development-company-berlin.text_53') }} {{ __('locations/web-development-company-berlin.x_les_entreprises_de_berlin') }}
                         </div>
                     </div>
                 </div>
@@ -1547,8 +1523,7 @@
                     </div>
                     <h2 class="font-heading font-semibold tracking-tight text-[var(--text-3xl)] md:text-[var(--text-4xl)] lg:text-[var(--text-5xl)] mb-4"
                         style="font-family:var(--font-heading)">{{ __('locations/web-development-company-berlin.seo_fix_83ae2ffc') }}</h2>
-                    <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">Ne vous fiez pas seulement à notre parole.
-                        Écoutez les entreprises de
+                    <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">{{ __('locations/web-development-company-berlin.x_ne_vous_fiez_pas') }}
                         <!-- -->Berlin<!-- -->{{ __('locations/web-development-company-berlin.ml_940') }}
                     </p>
                 </div>
@@ -1562,7 +1537,7 @@
                             <path d="m15 18-6-6 6-6"></path>
                         </svg></button><button
                         class="absolute right-0 top-1/2 -translate-y-1/2 translate-x-4 lg:translate-x-12 z-10 w-12 h-12 bg-white rounded-full shadow-lg hover:shadow-xl border border-[#0F0F0F]/10 hover:border-[#00AEEF]/30 flex items-center justify-center transition-all duration-300 hover:scale-110"
-                        aria-label="Suivant testimonials"><svg xmlns="http://www.w3.org/2000/svg" width="24"
+                        aria-label="{{ __('locations/web-development-company-berlin.x_suivant_testimonials') }}"><svg xmlns="http://www.w3.org/2000/svg" width="24"
                             height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                             stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"
                             class="lucide lucide-chevron-right w-6 h-6 text-[#00AEEF]" aria-hidden="true">
@@ -1884,10 +1859,10 @@
                     <div class="flex justify-center items-center gap-3 mt-8"><button
                             class="testimonial-dot transition-all duration-300 rounded-full"
                             style="width:12px;height:12px;background:#00AEEF;transform:scale(1.25)" data-dot="0"
-                            aria-label="Aller au groupe de témoignages 1"></button><button
+                            aria-label="{{ __('locations/web-development-company-berlin.x_aller_au_groupe_de') }}"></button><button
                             class="testimonial-dot transition-all duration-300 rounded-full"
                             style="width:10px;height:10px;background:rgba(15,15,15,0.25)" data-dot="1"
-                            aria-label="Aller au groupe de témoignages 2"></button></div>
+                            aria-label="{{ __('locations/web-development-company-berlin.x_aller_au_groupe_de_2') }}"></button></div>
                 </div>
                 <div class="mt-10 text-center">
                     <p class="text-sm text-[#0F0F0F]/60">
@@ -1907,7 +1882,7 @@
                 var dots = wrapper ? wrapper.querySelectorAll('.testimonial-dot') : [];
                 var prevBtn = wrapper ? wrapper.querySelector(
                     '[aria-label="{{ __('locations/web-development-company-berlin.aria_69') }}"]') : null;
-                var nextBtn = wrapper ? wrapper.querySelector('[aria-label="Suivant testimonials"]') : null;
+                var nextBtn = wrapper ? wrapper.querySelector('[aria-label="{{ __('locations/web-development-company-berlin.x_suivant_testimonials') }}"]') : null;
                 var current = 0;
                 var total = slides.length;
 
@@ -2072,8 +2047,7 @@
                     <p class="text-sm text-[#0F0F0F]/60 mb-2">
                         {{ __('locations/web-development-company-berlin.text_57') }}</p><a
                         href="{{ route('contact') }}"
-                        class="text-[#00AEEF] font-semibold hover:underline inline-flex items-center gap-2">Contactez
-                        notre {{ __('locations/web-development-company-berlin.text_58') }}<svg
+                        class="text-[#00AEEF] font-semibold hover:underline inline-flex items-center gap-2">{{ __('locations/web-development-company-berlin.x_contactez_notre') }} {{ __('locations/web-development-company-berlin.text_58') }}<svg
                             class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
                                 d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
@@ -2108,8 +2082,8 @@
                                 </div>
                                 <div class="min-w-0 flex-1">
                                     <div class="text-base md:text-lg font-semibold text-[var(--text-primary)] group-hover:text-[#00AEEF] transition-colors truncate hd-3"><a href="{{ route('location', 'copenhagen') }}" class="stretched-link">
-                                        Copenhague</a></div>
-                                    <p class="text-xs md:text-sm text-[var(--text-secondary)] mt-1 truncate">Danemark</p>
+                                        {{ __('locations/web-development-company-berlin.x_copenhague') }}</a></div>
+                                    <p class="text-xs md:text-sm text-[var(--text-secondary)] mt-1 truncate">{{ __('locations/web-development-company-berlin.x_danemark') }}</p>
                                 </div>
                             </div><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
                                 viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
@@ -2139,7 +2113,7 @@
                                 <div class="min-w-0 flex-1">
                                     <div class="text-base md:text-lg font-semibold text-[var(--text-primary)] group-hover:text-[#00AEEF] transition-colors truncate hd-3"><a href="{{ route('location', 'amsterdam') }}" class="stretched-link">
                                         Amsterdam</a></div>
-                                    <p class="text-xs md:text-sm text-[var(--text-secondary)] mt-1 truncate">Pays-Bas</p>
+                                    <p class="text-xs md:text-sm text-[var(--text-secondary)] mt-1 truncate">{{ __('locations/web-development-company-berlin.x_pays_bas') }}</p>
                                 </div>
                             </div><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
                                 viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
@@ -2169,7 +2143,7 @@
                                 <div class="min-w-0 flex-1">
                                     <div class="text-base md:text-lg font-semibold text-[var(--text-primary)] group-hover:text-[#00AEEF] transition-colors truncate hd-3"><a href="{{ route('location', 'stockholm') }}" class="stretched-link">
                                         Stockholm</a></div>
-                                    <p class="text-xs md:text-sm text-[var(--text-secondary)] mt-1 truncate">Suède</p>
+                                    <p class="text-xs md:text-sm text-[var(--text-secondary)] mt-1 truncate">{{ __('locations/web-development-company-berlin.x_suede') }}</p>
                                 </div>
                             </div><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
                                 viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
@@ -2198,8 +2172,8 @@
                                 </div>
                                 <div class="min-w-0 flex-1">
                                     <div class="text-base md:text-lg font-semibold text-[var(--text-primary)] group-hover:text-[#00AEEF] transition-colors truncate hd-3"><a href="{{ route('location', 'brussels') }}" class="stretched-link">
-                                        Bruxelles</a></div>
-                                    <p class="text-xs md:text-sm text-[var(--text-secondary)] mt-1 truncate">Belgique</p>
+                                        {{ __('locations/web-development-company-berlin.x_bruxelles') }}</a></div>
+                                    <p class="text-xs md:text-sm text-[var(--text-secondary)] mt-1 truncate">{{ __('locations/web-development-company-berlin.x_belgique') }}</p>
                                 </div>
                             </div><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
                                 viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
@@ -2229,7 +2203,7 @@
                                 <div class="min-w-0 flex-1">
                                     <div class="text-base md:text-lg font-semibold text-[var(--text-primary)] group-hover:text-[#00AEEF] transition-colors truncate hd-3"><a href="{{ route('location', 'zurich') }}" class="stretched-link">
                                         Zurich</a></div>
-                                    <p class="text-xs md:text-sm text-[var(--text-secondary)] mt-1 truncate">Suisse</p>
+                                    <p class="text-xs md:text-sm text-[var(--text-secondary)] mt-1 truncate">{{ __('locations/web-development-company-berlin.x_suisse') }}</p>
                                 </div>
                             </div><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
                                 viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
@@ -2304,7 +2278,7 @@
                                     <path d="M2 12h20"></path>
                                 </svg></div>
                             <div class="text-lg font-semibold text-[var(--text-primary)] mb-2 group-hover:text-[#00AEEF] transition-colors hd-3"><a href="{{ route('tool', 'website-analyzer') }}" class="stretched-link">
-                                Audit Gratuit de Site Web</a></div>
+                                {{ __('locations/web-development-company-berlin.x_audit_gratuit_de_site') }}</a></div>
                             <p class="text-sm text-[var(--text-secondary)] mb-4 flex-grow">
                                 {{ __('locations/web-development-company-berlin.ml_953') }}</p>
                             <div
@@ -2334,7 +2308,7 @@
                                     </path>
                                 </svg></div>
                             <div class="text-lg font-semibold text-[var(--text-primary)] mb-2 group-hover:text-[#00AEEF] transition-colors hd-3"><a href="{{ route('our-work') }}" class="stretched-link">
-                                Voir Nos Projets</a></div>
+                                {{ __('locations/web-development-company-berlin.x_voir_nos_projets') }}</a></div>
                             <p class="text-sm text-[var(--text-secondary)] mb-4 flex-grow">
                                 {{ __('locations/web-development-company-berlin.ml_954') }}</p>
                             <div
@@ -2394,9 +2368,8 @@
                                     <rect x="2" y="4" width="20" height="16" rx="2"></rect>
                                 </svg></div>
                             <div class="text-lg font-semibold text-[var(--text-primary)] mb-2 group-hover:text-[#00AEEF] transition-colors hd-3"><a href="{{ route('contact') }}" class="stretched-link">
-                                Nous Contacter</a></div>
-                            <p class="text-sm text-[var(--text-secondary)] mb-4 flex-grow">Contactez-nous pour les
-                                exigences de votre projet</p>
+                                {{ __('locations/web-development-company-berlin.x_nous_contacter') }}</a></div>
+                            <p class="text-sm text-[var(--text-secondary)] mb-4 flex-grow">{{ __('locations/web-development-company-berlin.x_contactez_nous_pour_les') }}</p>
                             <div
                                 class="flex items-center text-sm font-medium group-hover:text-[#00AEEF] transition-colors">
                                 <span
@@ -2424,8 +2397,7 @@
                                 </svg></div>
                             <div class="text-lg font-semibold text-[var(--text-primary)] mb-2 group-hover:text-[#00AEEF] transition-colors hd-3"><a href="{{ route('home') }}" class="stretched-link">
                                 {{ __('locations/web-development-company-berlin.ml_957') }}</a></div>
-                            <p class="text-sm text-[var(--text-secondary)] mb-4 flex-grow">Explorez tous nos services et
-                                offres</p>
+                            <p class="text-sm text-[var(--text-secondary)] mb-4 flex-grow">{{ __('locations/web-development-company-berlin.x_explorez_tous_nos_services') }}</p>
                             <div
                                 class="flex items-center text-sm font-medium group-hover:text-[#00AEEF] transition-colors">
                                 <span
@@ -2467,8 +2439,7 @@
                         <h2 class="mx-auto max-w-4xl px-2 text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold tracking-tight text-white"
                             style="font-family:var(--font-display)">
                             {{ __('locations/web-development-company-berlin.text_67') }}</h2>
-                        <p class="cta-elite__sub">Rejoignez les entreprises
-                            visionnaires qui ont choisi l'excellence</p>
+                        <p class="cta-elite__sub">{{ __('locations/web-development-company-berlin.x_rejoignez_les_entreprises_visionnaires') }}</p>
                         <div class="cta-elite__actions flex flex-col items-center gap-4">
                             <div class="flex flex-col sm:flex-row items-center gap-4 md:hidden"><a target="_blank"
                                     rel="noopener noreferrer"
@@ -2523,7 +2494,7 @@
                                             <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"></path>
                                         </svg></div><span
                                         class="relative z-10 text-base md:text-lg font-medium tracking-tight text-white"
-                                        style="font-family:Inter, sans-serif;font-weight:500;letter-spacing:-0.04em">Analyser Mon Site Gratuitement</span>
+                                        style="font-family:Inter, sans-serif;font-weight:500;letter-spacing:-0.04em">{{ __('locations/web-development-company-berlin.x_analyser_mon_site_gratuitement') }}</span>
                                 </a></div>
                             <div class="hidden md:flex flex-row items-center gap-4"><button
                                     data-cal-link="code-sommet/new-client-meeting"
@@ -2576,12 +2547,10 @@
                                             <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"></path>
                                         </svg></div><span
                                         class="relative z-10 text-base md:text-lg font-medium tracking-tight text-white"
-                                        style="font-family:Inter, sans-serif;font-weight:500;letter-spacing:-0.04em">Analyser
-                                        Votre Site Web</span>
+                                        style="font-family:Inter, sans-serif;font-weight:500;letter-spacing:-0.04em">{{ __('locations/web-development-company-berlin.x_analyser_votre_site_web_2') }}</span>
                                 </a></div>
                         </div>
-                        <p class="cta-elite__note">Discutons de comment l'IA et le design moderne
-                            peuvent propulser votre entreprise</p>
+                        <p class="cta-elite__note">{{ __('locations/web-development-company-berlin.x_discutons_de_comment_l') }}</p>
                         <div class="cta-elite__mq">
                             @include('frontoffice.partials.cta-marquee')
                         </div>

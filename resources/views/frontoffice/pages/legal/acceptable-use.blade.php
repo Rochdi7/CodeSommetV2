@@ -39,14 +39,13 @@
                     </svg><span class="text-sm font-medium text-[#0F0F0F]">{{ __('legal/acceptable-use.text_0') }}</span>
                 </div>
                 <h1 class="text-4xl md:text-5xl lg:text-6xl font-semibold text-[#0F0F0F] leading-tight"
-                    style="font-family:var(--font-heading)">Politique d'Utilisation Acceptable</h1>
+                    style="font-family:var(--font-heading)">{{ __('legal/acceptable-use.x_aup_title') }}</h1>
                 <p class="text-lg md:text-xl text-[#0F0F0F]/70 max-w-2xl mx-auto">{{ __('legal/acceptable-use.text_1') }}
                 </p>
                 <div class="flex flex-wrap justify-center gap-3 pt-4"><a href="#permitted-uses"
                         class="px-4 py-2 text-sm font-medium text-[#00AEEF] hover:bg-[#00AEEF]/5 rounded-lg transition-colors">{{ __('legal/acceptable-use.text_2') }}</a><a
                         href="#prohibited-uses"
-                        class="px-4 py-2 text-sm font-medium text-[#00AEEF] hover:bg-[#00AEEF]/5 rounded-lg transition-colors">Utilisations
-                        interdites</a><a href="#violations"
+                        class="px-4 py-2 text-sm font-medium text-[#00AEEF] hover:bg-[#00AEEF]/5 rounded-lg transition-colors">{{ __('legal/acceptable-use.x_nav_prohibited_uses') }}</a><a href="#violations"
                         class="px-4 py-2 text-sm font-medium text-[#00AEEF] hover:bg-[#00AEEF]/5 rounded-lg transition-colors">Violations</a>
                 </div>
             </div>
@@ -61,7 +60,7 @@
                     <div class="prose prose-lg max-w-none text-[#0F0F0F]/70 space-y-4">
                         <p>{{ __('legal/acceptable-use.text_3') }}</p>
                         <p>{{ __('legal/acceptable-use.text_4') }} <a class="text-[#00AEEF] hover:underline"
-                                href="{{ route('terms-of-service') }}">Conditions Générales d'Utilisation</a>
+                                href="{{ route('terms-of-service') }}">{{ __('legal/acceptable-use.x_link_terms_full') }}</a>
                             {{ __('legal/acceptable-use.text_5') }}</p>
                         <div
                             class="
@@ -111,12 +110,12 @@
                         <ul class="list-disc pl-6 space-y-3">
                             <li><strong>{{ __('legal/acceptable-use.text_9') }}</strong>
                                 {{ __('legal/acceptable-use.text_10') }}</li>
-                            <li><strong>E-commerce :</strong> {{ __('legal/acceptable-use.text_11') }}</li>
+                            <li><strong>{{ __('legal/acceptable-use.x_label_ecommerce') }}</strong> {{ __('legal/acceptable-use.text_11') }}</li>
                             <li><strong>{{ __('legal/acceptable-use.text_226') }}</strong>
                                 {{ __('legal/acceptable-use.text_12') }}</li>
                             <li><strong>{{ __('legal/acceptable-use.text_13') }}</strong>
                                 {{ __('legal/acceptable-use.text_14') }}</li>
-                            <li><strong>Services professionnels :</strong> {{ __('legal/acceptable-use.text_15') }}</li>
+                            <li><strong>{{ __('legal/acceptable-use.x_label_professional_services') }}</strong> {{ __('legal/acceptable-use.text_15') }}</li>
                             <li><strong>{{ __('legal/acceptable-use.text_16') }}</strong>
                                 {{ __('legal/acceptable-use.text_17') }}</li>
                             <li><strong>{{ __('legal/acceptable-use.text_18') }}</strong>
@@ -155,7 +154,7 @@
                                 <path d="m9 9 6 6"></path>
                             </svg></div>
                         <h2 class="text-2xl md:text-3xl font-semibold text-[#0F0F0F]"
-                            style="font-family:var(--font-heading)">Utilisations interdites</h2>
+                            style="font-family:var(--font-heading)">{{ __('legal/acceptable-use.x_prohibited_uses') }}</h2>
                     </div>
                     <div class="space-y-6 text-[#0F0F0F]/70">
                         <p class="font-medium text-[#0F0F0F]">{{ __('legal/acceptable-use.text_21') }}</p>
@@ -366,7 +365,7 @@
                                                 <path d="m15 9-6 6"></path>
                                                 <path d="m9 9 6 6"></path>
                                             </svg></div>
-                                        <h3 class="text-lg font-semibold text-[#0F0F0F]">6. Pratiques trompeuses</h3>
+                                        <h3 class="text-lg font-semibold text-[#0F0F0F]">{{ __('legal/acceptable-use.x_deceptive_practices') }}</h3>
                                     </div>
                                     <div class="text-[#0F0F0F]/80">
                                         <ul class="list-disc pl-6 space-y-2">
@@ -408,7 +407,7 @@
                                         <ul class="list-disc pl-6 space-y-2">
                                             <li>{{ __('legal/acceptable-use.text_57') }}</li>
                                             <li>{{ __('legal/acceptable-use.text_58') }}</li>
-                                            <li>Images intimes non consensuelles (&quot;revenge porn&quot;)</li>
+                                            <li>{!! __('legal/acceptable-use.x_revenge_porn') !!}</li>
                                             <li>{{ __('legal/acceptable-use.text_59') }}</li>
                                         </ul>
                                         <p class="mt-3 text-sm font-medium text-[#0F0F0F]">
@@ -488,10 +487,10 @@
                                 {{ __('legal/acceptable-use.text_73') }}</li>
                             <li><strong>{{ __('legal/acceptable-use.text_74') }}</strong>
                                 {{ __('legal/acceptable-use.text_75') }}</li>
-                            <li><strong>Signalement rapide :</strong> {{ __('legal/acceptable-use.text_76') }}</li>
+                            <li><strong>{{ __('legal/acceptable-use.x_label_prompt_reporting') }}</strong> {{ __('legal/acceptable-use.text_76') }}</li>
                             <li><strong>{{ __('legal/acceptable-use.text_77') }}</strong>
                                 {{ __('legal/acceptable-use.text_78') }}</li>
-                            <li><strong>Services tiers :</strong> {{ __('legal/acceptable-use.text_79') }}</li>
+                            <li><strong>{{ __('legal/acceptable-use.x_label_third_party_services') }}</strong> {{ __('legal/acceptable-use.text_79') }}</li>
                         </ul>
                         <div class="bg-[#00AEEF]/5 rounded-lg p-6 border border-[#00AEEF]/20 mt-4">
                             <h3 class="font-semibold text-[#0F0F0F] mb-2">{{ __('legal/acceptable-use.text_80') }}</h3>
@@ -547,7 +546,7 @@
                                                 <line x1="12" x2="12.01" y1="16" y2="16">
                                                 </line>
                                             </svg></div>
-                                        <h3 class="text-lg font-semibold text-[#0F0F0F]">1. Avertissement</h3>
+                                        <h3 class="text-lg font-semibold text-[#0F0F0F]">{{ __('legal/acceptable-use.x_warning') }}</h3>
                                     </div>
                                     <div class="text-[#0F0F0F]/80">
                                         <p>{{ __('legal/acceptable-use.text_88') }}</p>
@@ -712,7 +711,7 @@
                             </div>
                         </div>
                         <div class="bg-[#F8F8F8] rounded-lg p-6 border border-[#0F0F0F]/10">
-                            <p class="font-semibold text-[#0F0F0F] mb-2">Notes importantes :</p>
+                            <p class="font-semibold text-[#0F0F0F] mb-2">{{ __('legal/acceptable-use.x_important_notes') }}</p>
                             <ul class="list-disc pl-6 space-y-1 text-sm">
                                 <li>{{ __('legal/acceptable-use.text_96') }}</li>
                                 <li>{{ __('legal/acceptable-use.text_97') }}</li>
@@ -745,7 +744,7 @@
                                     href="mailto:codesommet@gmail.com"
                                     class="text-[#00AEEF] hover:underline font-medium">{{ __('legal/acceptable-use.text_438') }}</a>
                                 {{ __('legal/acceptable-use.text_104') }}</p>
-                            <p class="mb-2 font-medium text-[#0F0F0F]">Veuillez inclure :</p>
+                            <p class="mb-2 font-medium text-[#0F0F0F]">{{ __('legal/acceptable-use.x_please_include') }}</p>
                             <ul class="list-disc pl-6 space-y-1 text-sm">
                                 <li>{{ __('legal/acceptable-use.text_236') }}</li>
                                 <li>{{ __('legal/acceptable-use.text_105') }}</li>
@@ -772,7 +771,7 @@
                                     <path d="m9 9 6 6"></path>
                                 </svg></div>
                             <div class="flex-1 text-sm text-[#0F0F0F]/80">
-                                <p class="font-medium text-[#0F0F0F] mb-1">Signalements urgents</p>
+                                <p class="font-medium text-[#0F0F0F] mb-1">{{ __('legal/acceptable-use.x_urgent_reports') }}</p>
                                 <p class="text-sm">{{ __('legal/acceptable-use.text_110') }}</p>
                             </div>
                         </div>
@@ -814,7 +813,7 @@
                                 <p>{{ __('legal/acceptable-use.text_120') }}</p>
                             </div>
                             <div class="space-y-2">
-                                <p><strong>Email :</strong> <a href="mailto:codesommet@gmail.com"
+                                <p><strong>{{ __('legal/acceptable-use.x_label_email') }}</strong> <a href="mailto:codesommet@gmail.com"
                                         class="text-[#00AEEF] hover:underline">{{ __('legal/acceptable-use.text_439') }}</a>
                                 </p>
                                 <p><strong>{{ __('legal/acceptable-use.text_121') }}</strong> <a href="tel:+212632582096"
@@ -824,8 +823,8 @@
                                         class="text-[#00AEEF] hover:underline">+212 6 32 58 20 96</a></p>
                             </div>
                             <div>
-                                <p><strong>{{ __('legal/acceptable-use.text_123') }}</strong> Maroc</p>
-                                <p><strong>{{ __('legal/acceptable-use.text_124') }}</strong> Monde entier</p>
+                                <p><strong>{{ __('legal/acceptable-use.text_123') }}</strong> {{ __('legal/acceptable-use.x_location_morocco') }}</p>
+                                <p><strong>{{ __('legal/acceptable-use.text_124') }}</strong> {{ __('legal/acceptable-use.x_location_worldwide') }}</p>
                             </div>
                             <div class="pt-3 border-t border-[#0F0F0F]/10">
                                 <p class="text-sm">{{ __('legal/acceptable-use.text_125') }}</p>
@@ -834,12 +833,12 @@
                     </div>
                 </div>
                 <div class="mt-12 text-center">
-                    <p class="text-[#0F0F0F]/70 mb-4">Documents juridiques connexes :</p>
+                    <p class="text-[#0F0F0F]/70 mb-4">{{ __('legal/acceptable-use.x_related_docs') }}</p>
                     <div class="flex flex-wrap justify-center gap-3"><a
                             class="px-6 py-3 text-sm font-medium text-[#00AEEF] border-2 border-[#00AEEF] hover:bg-[#00AEEF] hover:text-white rounded-full transition-colors"
                             href="{{ route('privacy-policy') }}">{{ __('legal/acceptable-use.text_126') }}</a><a
                             class="px-6 py-3 text-sm font-medium text-[#00AEEF] border-2 border-[#00AEEF] hover:bg-[#00AEEF] hover:text-white rounded-full transition-colors"
-                            href="{{ route('terms-of-service') }}">Conditions d'Utilisation</a><a
+                            href="{{ route('terms-of-service') }}">{{ __('legal/acceptable-use.x_link_terms') }}</a><a
                             class="px-6 py-3 text-sm font-medium text-[#00AEEF] border-2 border-[#00AEEF] hover:bg-[#00AEEF] hover:text-white rounded-full transition-colors"
                             href="{{ route('cookie-policy') }}">{{ __('legal/acceptable-use.text_237') }}</a><a
                             class="px-6 py-3 text-sm font-medium text-[#00AEEF] border-2 border-[#00AEEF] hover:text-white rounded-full transition-colors"

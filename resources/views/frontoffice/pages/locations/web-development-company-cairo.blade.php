@@ -33,7 +33,7 @@
                 <div class="grid lg:grid-cols-1 gap-6 lg:gap-8 items-center">
                     <div class="space-y-6 lg:space-y-8 text-center">
                         <nav class="flex items-center justify-center gap-2 text-xs text-gray-400" aria-label="Breadcrumb"><a
-                                class="hover:text-gray-600 transition-colors" aria-label="Accueil"
+                                class="hover:text-gray-600 transition-colors" aria-label="{{ __('locations/web-development-company-cairo.x_home') }}"
                                 href="{{ route('home') }}"><svg xmlns="http://www.w3.org/2000/svg" width="24"
                                     height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                                     stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-house w-3 h-3"
@@ -43,16 +43,15 @@
                                         d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z">
                                     </path>
                                 </svg><span class="sr-only">CodeSommet</span></a><span>/</span><a class="hover:text-gray-600 transition-colors"
-                                href="{{ route('locations') }}">Emplacements</a><span>/</span><span
-                                class="text-gray-600">Le Caire</span></nav>
+                                href="{{ route('locations') }}">{{ __('locations/web-development-company-cairo.x_locations') }}</a><span>/</span><span
+                                class="text-gray-600">{{ __('locations/web-development-company-cairo.x_cairo') }}</span></nav>
                         <div class="flex justify-center">
                             <div class="inline-flex items-center gap-2 px-4 py-2 bg-[#22C55E]/10 rounded-full">
                                 <div class="relative">
                                     <div class="w-2 h-2 bg-[#22C55E] rounded-full"></div>
                                     <div class="absolute inset-0 w-2 h-2 bg-[#22C55E] rounded-full animate-ping opacity-75">
                                     </div>
-                                </div><span class="text-xs sm:text-sm font-medium text-[#22C55E]">Nouveaux projets acceptés
-                                    au Caire</span><span
+                                </div><span class="text-xs sm:text-sm font-medium text-[#22C55E]">{{ __('locations/web-development-company-cairo.x_hero_badge') }}</span><span
                                     class="text-xs sm:text-sm text-[#0F0F0F]/40">•</span><svg
                                     xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
                                     fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
@@ -64,7 +63,7 @@
                                     <circle cx="12" cy="10" r="3"></circle>
                                 </svg><span
                                     class="text-xs sm:text-sm text-[#0F0F0F]/70">{{ __('locations/web-development-company-cairo.text_474') }}<!-- -->
-                                    <!-- -->Le Caire<!-- -->,
+                                    <!-- -->{{ __('locations/web-development-company-cairo.x_cairo') }}<!-- -->,
                                     <!-- -->{{ __('locations/web-development-company-cairo.text_0') }}</span>
                             </div>
                         </div>
@@ -85,8 +84,8 @@
                                                 class="jsx-5c81c8c63985dc3f absolute w-3 h-3 -bottom-[6px] -left-[6px]"></span><span
                                                 style="background-color:var(--color-primary-orange)"
                                                 class="jsx-5c81c8c63985dc3f absolute w-3 h-3 -bottom-[6px] -right-[6px]"></span></span><span
-                                            class="jsx-5c81c8c63985dc3f inline-block opacity-0 pointer-events-none" aria-hidden="true" data-sizer="LA CROISSANCE DES ENTREPRISES AU CAIRE"></span><span
-                                            class="jsx-5c81c8c63985dc3f absolute inset-0 inline-flex items-center justify-center animate-[textFadeIn_0.3s_ease-in-out,textReveal_1.2s_cubic-bezier(0.22,1,0.36,1)]">LA CROISSANCE DES ENTREPRISES AU CAIRE</span></span></span></h1>
+                                            class="jsx-5c81c8c63985dc3f inline-block opacity-0 pointer-events-none" aria-hidden="true" data-sizer="{{ __('locations/web-development-company-cairo.x_hero_growth') }}"></span><span
+                                            class="jsx-5c81c8c63985dc3f absolute inset-0 inline-flex items-center justify-center animate-[textFadeIn_0.3s_ease-in-out,textReveal_1.2s_cubic-bezier(0.22,1,0.36,1)]">{{ __('locations/web-development-company-cairo.x_hero_growth') }}</span></span></span></h1>
                             <p
                                 class="text-sm sm:text-base lg:text-lg text-[var(--text-secondary)] leading-relaxed max-w-3xl mx-auto">
                                 {{ __('locations/web-development-company-cairo.ml_880') }}</p>
@@ -115,8 +114,7 @@
                                     <path d="m12 5 7 7-7 7"></path>
                                 </svg></a><a
                                 class="group relative inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full border-2 border-[#0F0F0F]/20 hover:border-[#00AEEF] hover:bg-[#00AEEF]/5 transition-all w-full sm:w-auto"
-                                href="#portfolio"><span class="text-[15px] font-semibold text-[#0F0F0F]">Voir le Portfolio
-                                    Le Caire</span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                href="#portfolio"><span class="text-[15px] font-semibold text-[#0F0F0F]">{{ __('locations/web-development-company-cairo.x_view_portfolio') }}</span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
                                     viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                                     stroke-linecap="round" stroke-linejoin="round"
                                     class="lucide lucide-arrow-right w-5 h-5 text-[#0F0F0F] group-hover:translate-x-1 transition-transform"
@@ -138,7 +136,7 @@
                             <div class="flex items-center gap-2">
                                 <div class="w-2 h-2 rounded-full bg-[#00AEEF]"></div><span
                                     class="font-semibold text-[#0F0F0F]">{{ __('locations/web-development-company-cairo.text_3') }}
-                                    <!-- -->Caire<!-- --></span>
+                                    <!-- -->{{ __('locations/web-development-company-cairo.x_cairo_short') }}<!-- --></span>
                             </div>
                         </div>
                     </div>
@@ -159,7 +157,7 @@
                             <path d="M20 2v4"></path>
                             <path d="M22 4h-4"></path>
                             <circle cx="4" cy="20" r="2"></circle>
-                        </svg>Pourquoi Nous Choisir
+                        </svg>{{ __('locations/web-development-company-cairo.x_why_choose_us') }}
                     </div>
                     <h2 class="font-heading font-semibold tracking-tight text-[var(--text-3xl)] md:text-[var(--text-4xl)] lg:text-[var(--text-5xl)] mb-4"
                         style="font-family:var(--font-heading)">{{ __('locations/web-development-company-cairo.seo_fix_2ae61ad8') }}</h2>
@@ -281,8 +279,7 @@
                                             </svg>
                                         </div>
                                     </div>
-                                    <h3 class="text-xl font-bold text-gray-900 mb-3 flex-shrink-0">Service Complet de Bout
-                                        en Bout</h3>
+                                    <h3 class="text-xl font-bold text-gray-900 mb-3 flex-shrink-0">{{ __('locations/web-development-company-cairo.x_end_to_end') }}</h3>
                                     <p class="text-gray-600 text-sm leading-relaxed flex-grow">
                                         {{ __('locations/web-development-company-cairo.ml_887') }}</p>
                                     <div class="mt-6 pt-6 border-t border-gray-50 flex-shrink-0"></div>
@@ -343,8 +340,7 @@
                                             </svg>
                                         </div>
                                     </div>
-                                    <h3 class="text-xl font-bold text-gray-900 mb-3 flex-shrink-0">Stack Technologique
-                                        Moderne</h3>
+                                    <h3 class="text-xl font-bold text-gray-900 mb-3 flex-shrink-0">{{ __('locations/web-development-company-cairo.x_modern_stack') }}</h3>
                                     <p class="text-gray-600 text-sm leading-relaxed flex-grow">
                                         {{ __('locations/web-development-company-cairo.ml_890') }}</p>
                                     <div class="mt-6 pt-6 border-t border-gray-50 flex-shrink-0"></div>
@@ -360,7 +356,7 @@
                 <div class="text-center">
                     <h2 class="font-heading font-semibold tracking-tight text-[var(--text-3xl)] md:text-[var(--text-4xl)] lg:text-[var(--text-5xl)] mb-8"
                         style="font-family:var(--font-heading)">{{ __('locations/web-development-company-cairo.text_5') }}
-                        <!-- -->Caire<!-- -->
+                        <!-- -->{{ __('locations/web-development-company-cairo.x_cairo_short') }}<!-- -->
                     </h2>
                     <div
                         class="flex flex-wrap items-center justify-center gap-3 md:gap-6 lg:gap-8 text-sm md:text-base lg:text-lg mb-6">
@@ -371,12 +367,12 @@
                         <div class="hidden sm:block w-px h-4 bg-[#0F0F0F]/20"></div>
                         <div class="flex items-center gap-2">
                             <div class="w-1.5 h-1.5 md:w-2 md:h-2 rounded-full bg-[#00AEEF] flex-shrink-0"></div><span
-                                class="font-semibold text-[#0F0F0F] whitespace-nowrap">Prospects générés</span>
+                                class="font-semibold text-[#0F0F0F] whitespace-nowrap">{{ __('locations/web-development-company-cairo.x_leads_generated') }}</span>
                         </div>
                         <div class="hidden sm:block w-px h-4 bg-[#0F0F0F]/20"></div>
                         <div class="flex items-center gap-2">
                             <div class="w-1.5 h-1.5 md:w-2 md:h-2 rounded-full bg-[#00AEEF] flex-shrink-0"></div><span
-                                class="font-semibold text-[#0F0F0F] whitespace-nowrap">Clients accompagnés</span>
+                                class="font-semibold text-[#0F0F0F] whitespace-nowrap">{{ __('locations/web-development-company-cairo.x_clients_supported') }}</span>
                         </div>
                     </div>
                     <p class="text-xs md:text-sm text-[#0F0F0F]/60 max-w-xl mx-auto px-4">{{ __('locations/web-development-company-cairo.seo_fix_c3cb3c93') }}</p>
@@ -399,7 +395,7 @@
                             <path d="M10 10h4"></path>
                             <path d="M10 14h4"></path>
                             <path d="M10 18h4"></path>
-                        </svg>Expertise Sectorielle
+                        </svg>{{ __('locations/web-development-company-cairo.x_industry_expertise') }}
                     </div>
                     <h2 class="font-heading font-semibold tracking-tight text-[var(--text-3xl)] md:text-[var(--text-4xl)] lg:text-[var(--text-5xl)] mb-4"
                         style="font-family:var(--font-heading)">{{ __('locations/web-development-company-cairo.seo_fix_6df154bf') }}</h2>
@@ -428,13 +424,11 @@
                                                 style="color: rgb(255, 101, 0);">•</span><span>{{ __('locations/web-development-company-cairo.ml_894') }}</span>
                                         </li>
                                         <li class="flex items-start text-xs text-[var(--text-secondary)]"><span
-                                                class="mr-2" style="color: rgb(255, 101, 0);">•</span><span>Plateformes
-                                                de trading</span></li>
+                                                class="mr-2" style="color: rgb(255, 101, 0);">•</span><span>{{ __('locations/web-development-company-cairo.x_trading_platforms') }}</span></li>
                                         <li class="flex items-start text-xs text-[var(--text-secondary)]"><span
-                                                class="mr-2" style="color: rgb(255, 101, 0);">•</span><span>Applications
-                                                wallet</span></li>
+                                                class="mr-2" style="color: rgb(255, 101, 0);">•</span><span>{{ __('locations/web-development-company-cairo.x_wallet_apps') }}</span></li>
                                     </ul><a class="inline-flex items-center text-sm font-medium hover:underline mt-auto"
-                                        href="/our-work/glamworlds"
+                                        href="{{ lurl('/our-work/glamworlds') }}"
                                         style="color: rgb(255, 101, 0);">{{ __('locations/web-development-company-cairo.text_9') }}<svg
                                             class="w-4 h-4 ml-1" fill="none" viewBox="0 0 24 24"
                                             stroke="currentColor">
@@ -460,22 +454,17 @@
                                     </div>
                                 </div>
                                 <div class="px-5 py-4 flex flex-col flex-grow">
-                                    <div class="text-xl font-semibold text-[var(--text-primary)] mb-1.5 hd-3">Cabinet Juridique
+                                    <div class="text-xl font-semibold text-[var(--text-primary)] mb-1.5 hd-3">{{ __('locations/web-development-company-cairo.x_legal_practice') }}
                                     </div>
-                                    <p class="text-sm text-[var(--text-secondary)] leading-relaxed mb-3 line-clamp-2">Sites
-                                        web professionnels pour cabinets d'avocats avec gestion des dossiers et portails
-                                        clients</p>
+                                    <p class="text-sm text-[var(--text-secondary)] leading-relaxed mb-3 line-clamp-2">{{ __('locations/web-development-company-cairo.x_legal_desc') }}</p>
                                     <ul class="space-y-1.5 mb-4 flex-grow">
                                         <li class="flex items-start text-xs text-[var(--text-secondary)]"><span
-                                                class="mr-2" style="color: rgb(255, 101, 0);">•</span><span>Gestion des
-                                                dossiers</span></li>
+                                                class="mr-2" style="color: rgb(255, 101, 0);">•</span><span>{{ __('locations/web-development-company-cairo.x_case_management') }}</span></li>
                                         <li class="flex items-start text-xs text-[var(--text-secondary)]"><span
-                                                class="mr-2" style="color: rgb(255, 101, 0);">•</span><span>Portails
-                                                clients</span></li>
+                                                class="mr-2" style="color: rgb(255, 101, 0);">•</span><span>{{ __('locations/web-development-company-cairo.x_client_portals') }}</span></li>
                                         <li class="flex items-start text-xs text-[var(--text-secondary)]"><span
                                                 class="mr-2"
-                                                style="color: rgb(255, 101, 0);">•</span><span>Automatisation
-                                                documentaire</span></li>
+                                                style="color: rgb(255, 101, 0);">•</span><span>{{ __('locations/web-development-company-cairo.x_document_automation') }}</span></li>
                                     </ul>
                                 </div>
                             </div>
@@ -495,14 +484,13 @@
                                     </div>
                                 </div>
                                 <div class="px-5 py-4 flex flex-col flex-grow">
-                                    <div class="text-xl font-semibold text-[var(--text-primary)] mb-1.5 hd-3">Cabinets de Conseil
+                                    <div class="text-xl font-semibold text-[var(--text-primary)] mb-1.5 hd-3">{{ __('locations/web-development-company-cairo.x_consulting_firms') }}
                                     </div>
                                     <p class="text-sm text-[var(--text-secondary)] leading-relaxed mb-3 line-clamp-2">
                                         {{ __('locations/web-development-company-cairo.ml_895') }}</p>
                                     <ul class="space-y-1.5 mb-4 flex-grow">
                                         <li class="flex items-start text-xs text-[var(--text-secondary)]"><span
-                                                class="mr-2" style="color: rgb(255, 101, 0);">•</span><span>Portfolio de
-                                                services</span></li>
+                                                class="mr-2" style="color: rgb(255, 101, 0);">•</span><span>{{ __('locations/web-development-company-cairo.x_service_portfolio') }}</span></li>
                                         <li class="flex items-start text-xs text-[var(--text-secondary)]"><span
                                                 class="mr-2"
                                                 style="color: rgb(255, 101, 0);">•</span><span>{{ __('locations/web-development-company-cairo.ml_896') }}</span>
@@ -535,8 +523,7 @@
                                         {{ __('locations/web-development-company-cairo.ml_898') }}</p>
                                     <ul class="space-y-1.5 mb-4 flex-grow">
                                         <li class="flex items-start text-xs text-[var(--text-secondary)]"><span
-                                                class="mr-2" style="color: rgb(255, 101, 0);">•</span><span>Portails
-                                                patients</span></li>
+                                                class="mr-2" style="color: rgb(255, 101, 0);">•</span><span>{{ __('locations/web-development-company-cairo.x_patient_portals') }}</span></li>
                                         <li class="flex items-start text-xs text-[var(--text-secondary)]"><span
                                                 class="mr-2"
                                                 style="color: rgb(255, 101, 0);">•</span><span>{{ __('locations/web-development-company-cairo.ml_899') }}</span>
@@ -546,7 +533,7 @@
                                                 style="color: rgb(255, 101, 0);">•</span><span>{{ __('locations/web-development-company-cairo.ml_900') }}</span>
                                         </li>
                                     </ul><a class="inline-flex items-center text-sm font-medium hover:underline mt-auto"
-                                        href="/our-work/dental-pro"
+                                        href="{{ lurl('/our-work/dental-pro') }}"
                                         style="color: rgb(255, 101, 0);">{{ __('locations/web-development-company-cairo.sw_2868') }}</a>
                                 </div>
                             </div>
@@ -575,11 +562,9 @@
                                                 style="color: rgb(255, 101, 0);">•</span><span>{{ __('locations/web-development-company-cairo.ml_902') }}</span>
                                         </li>
                                         <li class="flex items-start text-xs text-[var(--text-secondary)]"><span
-                                                class="mr-2" style="color: rgb(255, 101, 0);">•</span><span>Visites
-                                                virtuelles</span></li>
+                                                class="mr-2" style="color: rgb(255, 101, 0);">•</span><span>{{ __('locations/web-development-company-cairo.x_virtual_tours') }}</span></li>
                                         <li class="flex items-start text-xs text-[var(--text-secondary)]"><span
-                                                class="mr-2" style="color: rgb(255, 101, 0);">•</span><span>Tableaux de
-                                                bord agents</span></li>
+                                                class="mr-2" style="color: rgb(255, 101, 0);">•</span><span>{{ __('locations/web-development-company-cairo.x_agent_dashboards') }}</span></li>
                                     </ul>
                                 </div>
                             </div>
@@ -600,18 +585,16 @@
                                     </div>
                                 </div>
                                 <div class="px-5 py-4 flex flex-col flex-grow">
-                                    <div class="text-xl font-semibold text-[var(--text-primary)] mb-1.5 hd-3">Plateformes SaaS
+                                    <div class="text-xl font-semibold text-[var(--text-primary)] mb-1.5 hd-3">{{ __('locations/web-development-company-cairo.x_saas_platforms') }}
                                     </div>
                                     <p class="text-sm text-[var(--text-secondary)] leading-relaxed mb-3 line-clamp-2">
                                         {{ __('locations/web-development-company-cairo.ml_903') }}</p>
                                     <ul class="space-y-1.5 mb-4 flex-grow">
                                         <li class="flex items-start text-xs text-[var(--text-secondary)]"><span
                                                 class="mr-2"
-                                                style="color: rgb(255, 101, 0);">•</span><span>Authentification
-                                                utilisateur</span></li>
+                                                style="color: rgb(255, 101, 0);">•</span><span>{{ __('locations/web-development-company-cairo.x_user_authentication') }}</span></li>
                                         <li class="flex items-start text-xs text-[var(--text-secondary)]"><span
-                                                class="mr-2" style="color: rgb(255, 101, 0);">•</span><span>Facturation
-                                                par abonnement</span></li>
+                                                class="mr-2" style="color: rgb(255, 101, 0);">•</span><span>{{ __('locations/web-development-company-cairo.x_subscription_billing') }}</span></li>
                                         <li class="flex items-start text-xs text-[var(--text-secondary)]"><span
                                                 class="mr-2"
                                                 style="color: rgb(255, 101, 0);">•</span><span>{{ __('locations/web-development-company-cairo.text_11') }}</span>
@@ -662,7 +645,7 @@
                                     <div
                                         class="absolute top-5 right-5 px-3 py-1.5 bg-white/20 backdrop-blur-md rounded-full border border-white/30">
                                         <span
-                                            class="text-xs font-bold text-white tracking-wide uppercase">Beauté</span>
+                                            class="text-xs font-bold text-white tracking-wide uppercase">{{ __('locations/web-development-company-cairo.x_beauty') }}</span>
                                     </div>
                                     <div class="absolute top-5 left-5 px-3 py-1.5 bg-[#22C55E] rounded-full"><span
                                             class="text-xs font-bold text-white tracking-wide flex items-center gap-1.5"><svg
@@ -674,7 +657,7 @@
                                 </div>
                                 <div class="px-5 py-4">
                                     <div class="text-xl font-semibold text-[var(--text-primary)] mb-1.5 hd-3"><a href="{{ route('case-study', 'glamworlds') }}" class="stretched-link">GlamWorlds</a></div>
-                                    <p class="text-sm text-[var(--text-secondary)] leading-relaxed opacity-80">Maroc</p>
+                                    <p class="text-sm text-[var(--text-secondary)] leading-relaxed opacity-80">{{ __('locations/web-development-company-cairo.x_morocco') }}</p>
                                 </div>
                             </div>
                         </div></div>
@@ -701,7 +684,7 @@
                                 <div class="px-5 py-4">
                                     <div class="text-xl font-semibold text-[var(--text-primary)] mb-1.5 hd-3"><a href="{{ route('case-study', 'mon-asso') }}" class="stretched-link">Mon Asso
                                     </a></div>
-                                    <p class="text-sm text-[var(--text-secondary)] leading-relaxed opacity-80">Maroc</p>
+                                    <p class="text-sm text-[var(--text-secondary)] leading-relaxed opacity-80">{{ __('locations/web-development-company-cairo.x_morocco') }}</p>
                                 </div>
                             </div>
                         </div></div>
@@ -727,7 +710,7 @@
                                 </div>
                                 <div class="px-5 py-4">
                                     <div class="text-xl font-semibold text-[var(--text-primary)] mb-1.5 hd-3"><a href="{{ route('case-study', 'morocco-quest') }}" class="stretched-link">Morocco Quest</a></div>
-                                    <p class="text-sm text-[var(--text-secondary)] leading-relaxed opacity-80">Maroc</p>
+                                    <p class="text-sm text-[var(--text-secondary)] leading-relaxed opacity-80">{{ __('locations/web-development-company-cairo.x_morocco') }}</p>
                                 </div>
                             </div>
                         </div></div>
@@ -795,12 +778,12 @@
                             </svg><span>4 months</span></div>
                     </div>
                 </div>
-                <div class="relative w-full max-w-5xl mx-auto mb-12">
-                    <div class="relative aspect-[16/9]"><img
+                <div class="relative w-full max-w-xl mx-auto mb-12">
+                    <div class="relative" style="aspect-ratio:620/376"><img
                             alt="{{ __('locations/web-development-company-cairo.attr_1459') }}" decoding="async"
                             class="object-contain"
                             style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;color:transparent"
-                            sizes="100vw" src="{{ asset('images/new-flyers/proptech-real-estate-platform-development.webp') }}" /></div>
+                            loading="lazy" src="{{ asset('images/new-flyers/proptech-real-estate-platform-development.webp') }}" /></div>
                 </div>
                 <div class="grid lg:grid-cols-2 gap-8 mb-12">
                     <div
@@ -838,18 +821,17 @@
                                     <path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"></path>
                                     <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"></path>
                                 </svg></div>
-                            <div class="text-xl font-bold text-[#0F0F0F] hd-3" style="font-family:var(--font-heading)">Notre
-                                Solution</div>
+                            <div class="text-xl font-bold text-[#0F0F0F] hd-3" style="font-family:var(--font-heading)">{{ __('locations/web-development-company-cairo.x_our_solution') }}</div>
                         </div>
                         <p class="text-[#0F0F0F]/70 leading-relaxed">
-                            {{ __('locations/web-development-company-cairo.ml_910') }} Découvrez notre approche de
+                            {{ __('locations/web-development-company-cairo.ml_910') }} {{ __('locations/web-development-company-cairo.x_discover_approach') }}
                             <a href="{{ route('service', 'real-estate-website-development') }}"
-                                class="text-[#00AEEF] font-semibold hover:underline">conception de plateformes immobilières</a> pour le marché égyptien.</p>
+                                class="text-[#00AEEF] font-semibold hover:underline">{{ __('locations/web-development-company-cairo.x_link_real_estate') }}</a> {{ __('locations/web-development-company-cairo.x_for_egyptian_market') }}</p>
                     </div>
                 </div>
                 <div class="bg-gradient-to-br from-[#00AEEF] to-[#0071BC] rounded-3xl p-8 md:p-10 text-white mb-12">
                     <div class="text-2xl md:text-3xl font-bold mb-6 text-center text-black hd-3"
-                        style="font-family:var(--font-heading)">Impact Mesurable</div>
+                        style="font-family:var(--font-heading)">{{ __('locations/web-development-company-cairo.x_measurable_impact') }}</div>
                     <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
                         <div class="flex items-start gap-3"><svg xmlns="http://www.w3.org/2000/svg" width="24"
                                 height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
@@ -900,14 +882,12 @@
                             class="px-4 py-2 bg-[#F8F8F8] border border-[#0F0F0F]/10 rounded-full text-sm font-medium text-[#0F0F0F] hover:border-[#00AEEF]/30 hover:bg-[#00AEEF]/5 transition-all">Next.js</span><span
                             class="px-4 py-2 bg-[#F8F8F8] border border-[#0F0F0F]/10 rounded-full text-sm font-medium text-[#0F0F0F] hover:border-[#00AEEF]/30 hover:bg-[#00AEEF]/5 transition-all">React</span><span
                             class="px-4 py-2 bg-[#F8F8F8] border border-[#0F0F0F]/10 rounded-full text-sm font-medium text-[#0F0F0F] hover:border-[#00AEEF]/30 hover:bg-[#00AEEF]/5 transition-all">Supabase</span><span
-                            class="px-4 py-2 bg-[#F8F8F8] border border-[#0F0F0F]/10 rounded-full text-sm font-medium text-[#0F0F0F] hover:border-[#00AEEF]/30 hover:bg-[#00AEEF]/5 transition-all">API
-                            WhatsApp Business</span><span
+                            class="px-4 py-2 bg-[#F8F8F8] border border-[#0F0F0F]/10 rounded-full text-sm font-medium text-[#0F0F0F] hover:border-[#00AEEF]/30 hover:bg-[#00AEEF]/5 transition-all">{{ __('locations/web-development-company-cairo.x_whatsapp_business_api') }}</span><span
                             class="px-4 py-2 bg-[#F8F8F8] border border-[#0F0F0F]/10 rounded-full text-sm font-medium text-[#0F0F0F] hover:border-[#00AEEF]/30 hover:bg-[#00AEEF]/5 transition-all">Network
                             International</span><span
                             class="px-4 py-2 bg-[#F8F8F8] border border-[#0F0F0F]/10 rounded-full text-sm font-medium text-[#0F0F0F] hover:border-[#00AEEF]/30 hover:bg-[#00AEEF]/5 transition-all">Google
                             Maps API</span><span
-                            class="px-4 py-2 bg-[#F8F8F8] border border-[#0F0F0F]/10 rounded-full text-sm font-medium text-[#0F0F0F] hover:border-[#00AEEF]/30 hover:bg-[#00AEEF]/5 transition-all">Recherche
-                            IA</span></div>
+                            class="px-4 py-2 bg-[#F8F8F8] border border-[#0F0F0F]/10 rounded-full text-sm font-medium text-[#0F0F0F] hover:border-[#00AEEF]/30 hover:bg-[#00AEEF]/5 transition-all">{{ __('locations/web-development-company-cairo.x_ai_search') }}</span></div>
                 </div>
             </div>
         </section>
@@ -981,7 +961,7 @@
                                         class="lucide lucide-check w-5 h-5 text-white/50 mt-0.5 flex-shrink-0"
                                         aria-hidden="true">
                                         <path d="M20 6 9 17l-5-5"></path>
-                                    </svg><span class="text-white/80">Design responsive mobile-first</span></div>
+                                    </svg><span class="text-white/80">{{ __('locations/web-development-company-cairo.x_mobile_first_design') }}</span></div>
                                 <div class="flex items-start gap-3 py-3"><svg xmlns="http://www.w3.org/2000/svg"
                                         width="24" height="24" viewBox="0 0 24 24" fill="none"
                                         stroke="currentColor" stroke-width="2" stroke-linecap="round"
@@ -1009,8 +989,7 @@
                                         class="lucide lucide-check w-5 h-5 text-white/50 mt-0.5 flex-shrink-0"
                                         aria-hidden="true">
                                         <path d="M20 6 9 17l-5-5"></path>
-                                    </svg><span class="text-white/80">Authentification &amp; gestion des
-                                        utilisateurs</span></div>
+                                    </svg><span class="text-white/80">{!! __('locations/web-development-company-cairo.x_auth_user_management') !!}</span></div>
                                 <div class="flex items-start gap-3 py-3"><svg xmlns="http://www.w3.org/2000/svg"
                                         width="24" height="24" viewBox="0 0 24 24" fill="none"
                                         stroke="currentColor" stroke-width="2" stroke-linecap="round"
@@ -1060,8 +1039,7 @@
                                     href="{{ route('get-quote') }}">{{ __('locations/web-development-company-cairo.text_31') }}</a><a
                                     href="https://api.whatsapp.com/send?phone=212632582096&amp;text=Hi%20CodeSommet!%20I'm%20interested%20in%20learning%20more%20about%20your%20web%20development%20services."
                                     target="_blank" rel="noopener noreferrer"
-                                    class="flex-1 h-11 px-5 rounded-full inline-flex items-center justify-center whitespace-nowrap border-2 border-white/20 text-white text-sm font-semibold hover:bg-white/10 transition-colors">Connectez-vous
-                                    sur WhatsApp</a></div>
+                                    class="flex-1 h-11 px-5 rounded-full inline-flex items-center justify-center whitespace-nowrap border-2 border-white/20 text-white text-sm font-semibold hover:bg-white/10 transition-colors">{{ __('locations/web-development-company-cairo.x_connect_whatsapp') }}</a></div>
                         </div>
                     </div>
                     <div class="relative bg-white rounded-[32px] p-3 text-black border border-black/10">
@@ -1078,7 +1056,7 @@
                                             <path d="M6 16c5 0 7-8 12-8a4 4 0 0 1 0 8c-5 0-7-8-12-8a4 4 0 1 0 0 8"></path>
                                         </svg>
                                     </div>
-                                    <h3 class="text-3xl md:text-4xl font-bold text-black">Forfait Mensuel</h3>
+                                    <h3 class="text-3xl md:text-4xl font-bold text-black">{{ __('locations/web-development-company-cairo.x_monthly_plan') }}</h3>
                                 </div><button
                                     class="flex items-center rounded-full transition-all duration-400 ease-out gap-2 px-4 py-2 bg-black/10 hover:bg-black/20"
                                     style="margin-top:0">
@@ -1221,7 +1199,7 @@
                                     class="flex-1 h-11 px-5 rounded-full inline-flex items-center justify-center whitespace-nowrap bg-black text-white text-sm font-semibold hover:bg-black/90 transition-colors">{{ __('locations/web-development-company-cairo.ml_926') }}</button><a
                                     href="https://api.whatsapp.com/send?phone=212632582096&amp;text=Hi%20CodeSommet!%20I'm%20interested%20in%20learning%20more%20about%20your%20web%20development%20services."
                                     target="_blank" rel="noopener noreferrer"
-                                    class="svc-wa-btn flex-1 h-11 px-5 rounded-full inline-flex items-center justify-center gap-2 whitespace-nowrap text-sm font-semibold transition-colors"><svg class="svc-wa-btn__icon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884a9.82 9.82 0 0 1 6.988 2.896 9.82 9.82 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.82 11.82 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.88 11.88 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.82 11.82 0 0 0 20.465 3.49"/></svg>Écrivez-nous sur WhatsApp</a></div>
+                                    class="svc-wa-btn flex-1 h-11 px-5 rounded-full inline-flex items-center justify-center gap-2 whitespace-nowrap text-sm font-semibold transition-colors"><svg class="svc-wa-btn__icon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884a9.82 9.82 0 0 1 6.988 2.896 9.82 9.82 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.82 11.82 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.88 11.88 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.82 11.82 0 0 0 20.465 3.49"/></svg>{{ __('locations/web-development-company-cairo.x_write_whatsapp') }}</a></div>
                         </div>
                     </div>
                 </div>
@@ -1249,7 +1227,7 @@
                             {{ __('locations/web-development-company-cairo.ml_927') }}</p>
                         <div class="flex flex-wrap gap-3 justify-center mb-4">
                             <div class="flex items-center gap-2 text-sm text-[var(--text-secondary)]">
-                                <div class="w-1.5 h-1.5 rounded-full bg-[#22C55E]"></div><span>Audit SEO</span>
+                                <div class="w-1.5 h-1.5 rounded-full bg-[#22C55E]"></div><span>{{ __('locations/web-development-company-cairo.x_seo_audit') }}</span>
                             </div>
                             <div class="flex items-center gap-2 text-sm text-[var(--text-secondary)]">
                                 <div class="w-1.5 h-1.5 rounded-full bg-[#22C55E]"></div>
@@ -1265,8 +1243,7 @@
                             </div>
                         </div><a
                             class="inline-flex items-center gap-3 px-8 py-4 rounded-full bg-[#00AEEF] hover:bg-[#0071BC] text-white font-medium transition-all shadow-[0_4px_20px_rgba(0,174,239,0.25)] hover:shadow-[0_6px_24px_rgba(0,174,239,0.35)] hover:scale-105"
-                            href="{{ route('tool', 'website-analyzer') }}"><span>Analyser Votre Site Web - 100%
-                                Gratuit</span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                            href="{{ route('tool', 'website-analyzer') }}"><span>{{ __('locations/web-development-company-cairo.x_analyze_website_free') }}</span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
                                 viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                                 stroke-linecap="round" stroke-linejoin="round"
                                 class="lucide lucide-arrow-right w-5 h-5" aria-hidden="true">
@@ -1289,10 +1266,10 @@
                             stroke-linejoin="round" class="lucide lucide-trending-up w-4 h-4 mr-2" aria-hidden="true">
                             <path d="M16 7h6v6"></path>
                             <path d="m22 7-8.5 8.5-5-5L2 17"></path>
-                        </svg>Pourquoi Nous Choisir
+                        </svg>{{ __('locations/web-development-company-cairo.x_why_choose_us') }}
                     </div>
                     <h2 class="font-heading font-semibold tracking-tight text-[var(--text-3xl)] md:text-[var(--text-4xl)] lg:text-[var(--text-5xl)] mb-4"
-                        style="font-family:var(--font-heading)">CodeSommet <!-- -->Le Caire<!-- -->
+                        style="font-family:var(--font-heading)">CodeSommet <!-- -->{{ __('locations/web-development-company-cairo.x_cairo') }}<!-- -->
                         {{ __('locations/web-development-company-cairo.text_45') }}</h2>
                     <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">{{ __('locations/web-development-company-cairo.seo_fix_673ed7c5') }}</p>
                 </div>
@@ -1308,13 +1285,13 @@
                                         class="inline-flex items-center justify-center gap-1 md:gap-2 px-2 md:px-3 py-1 md:py-1.5 bg-[#00AEEF]/10 rounded-full max-w-full">
                                         <div class="w-1.5 h-1.5 md:w-2 md:h-2 rounded-full bg-[#00AEEF] flex-shrink-0"></div><span
                                             class="font-bold text-xs md:text-sm text-[#00AEEF] text-center leading-tight break-words">CodeSommet
-                                            <!-- -->Le Caire</span>
+                                            <!-- -->{{ __('locations/web-development-company-cairo.x_cairo') }}</span>
                                     </div>
                                 </div>
                                 <div class="p-3 md:p-4 text-center font-semibold text-[#0F0F0F]/60 text-xs md:text-sm break-words leading-tight">
-                                    Autres agences au Caire</div>
+                                    {{ __('locations/web-development-company-cairo.x_other_agencies') }}</div>
                                 <div class="p-3 md:p-4 text-center font-semibold text-[#0F0F0F]/60 text-xs md:text-sm break-words leading-tight">
-                                    Agences Internationales</div>
+                                    {{ __('locations/web-development-company-cairo.x_international_agencies') }}</div>
                             </div>
                             <div
                                 class="grid grid-cols-4 border-b border-[#0F0F0F]/5 hover:bg-[#F8F8F8]/50 transition-colors bg-white">
@@ -1372,8 +1349,7 @@
                             </div>
                             <div
                                 class="grid grid-cols-4 border-b border-[#0F0F0F]/5 hover:bg-[#F8F8F8]/50 transition-colors bg-white">
-                                <div class="p-3 md:p-4 font-medium text-xs md:text-sm text-[#0F0F0F]">Expertise Tableau de
-                                    Bord</div>
+                                <div class="p-3 md:p-4 font-medium text-xs md:text-sm text-[#0F0F0F]">{{ __('locations/web-development-company-cairo.x_dashboard_expertise') }}</div>
                                 <div class="p-3 md:p-4 text-center bg-[#00AEEF]/5"><svg
                                         xmlns="http://www.w3.org/2000/svg" width="24" height="24"
                                         viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
@@ -1474,8 +1450,7 @@
                             </div>
                             <div
                                 class="grid grid-cols-4 border-b border-[#0F0F0F]/5 hover:bg-[#F8F8F8]/50 transition-colors bg-white">
-                                <div class="p-3 md:p-4 font-medium text-xs md:text-sm text-[#0F0F0F]">Stack Technologique
-                                    Moderne</div>
+                                <div class="p-3 md:p-4 font-medium text-xs md:text-sm text-[#0F0F0F]">{{ __('locations/web-development-company-cairo.x_modern_stack_2') }}</div>
                                 <div class="p-3 md:p-4 text-center bg-[#00AEEF]/5"><svg
                                         xmlns="http://www.w3.org/2000/svg" width="24" height="24"
                                         viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
@@ -1500,8 +1475,7 @@
                             </div>
                             <div
                                 class="grid grid-cols-4 border-b border-[#0F0F0F]/5 hover:bg-[#F8F8F8]/50 transition-colors bg-[#F8F8F8]/30">
-                                <div class="p-3 md:p-4 font-medium text-xs md:text-sm text-[#0F0F0F]">Tarification
-                                    Forfaitaire</div>
+                                <div class="p-3 md:p-4 font-medium text-xs md:text-sm text-[#0F0F0F]">{{ __('locations/web-development-company-cairo.x_flat_pricing') }}</div>
                                 <div class="p-3 md:p-4 text-center bg-[#00AEEF]/5"><svg
                                         xmlns="http://www.w3.org/2000/svg" width="24" height="24"
                                         viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
@@ -1538,7 +1512,7 @@
                                 class="lucide lucide-circle-check w-4 h-4" aria-hidden="true">
                                 <circle cx="12" cy="12" r="10"></circle>
                                 <path d="m9 12 2 2 4-4"></path>
-                            </svg>{{ __('locations/web-development-company-cairo.text_52') }} les entreprises du Caire
+                            </svg>{{ __('locations/web-development-company-cairo.text_52') }} {{ __('locations/web-development-company-cairo.x_businesses_in') }}
                         </div>
                     </div>
                 </div>
@@ -1572,7 +1546,7 @@
                             <path d="m15 18-6-6 6-6"></path>
                         </svg></button><button
                         class="absolute right-0 top-1/2 -translate-y-1/2 translate-x-4 lg:translate-x-12 z-10 w-12 h-12 bg-white rounded-full shadow-lg hover:shadow-xl border border-[#0F0F0F]/10 hover:border-[#00AEEF]/30 flex items-center justify-center transition-all duration-300 hover:scale-110"
-                        aria-label="Suivant testimonials"><svg xmlns="http://www.w3.org/2000/svg" width="24"
+                        aria-label="{{ __('locations/web-development-company-cairo.x_next_testimonials') }}"><svg xmlns="http://www.w3.org/2000/svg" width="24"
                             height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                             stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"
                             class="lucide lucide-chevron-right w-6 h-6 text-[#00AEEF]" aria-hidden="true">
@@ -1894,10 +1868,10 @@
                     <div class="flex justify-center items-center gap-3 mt-8"><button
                             class="testimonial-dot transition-all duration-300 rounded-full"
                             style="width:12px;height:12px;background:#00AEEF;transform:scale(1.25)" data-dot="0"
-                            aria-label="Aller au groupe de témoignages 1"></button><button
+                            aria-label="{{ __('locations/web-development-company-cairo.x_go_testimonial_group_1') }}"></button><button
                             class="testimonial-dot transition-all duration-300 rounded-full"
                             style="width:10px;height:10px;background:rgba(15,15,15,0.25)" data-dot="1"
-                            aria-label="Aller au groupe de témoignages 2"></button></div>
+                            aria-label="{{ __('locations/web-development-company-cairo.x_go_testimonial_group_2') }}"></button></div>
                 </div>
                 <div class="mt-10 text-center">
                     <p class="text-sm text-[#0F0F0F]/60">
@@ -1917,7 +1891,7 @@
                 var dots = wrapper ? wrapper.querySelectorAll('.testimonial-dot') : [];
                 var prevBtn = wrapper ? wrapper.querySelector(
                     '[aria-label="{{ __('locations/web-development-company-cairo.aria_70') }}"]') : null;
-                var nextBtn = wrapper ? wrapper.querySelector('[aria-label="Suivant testimonials"]') : null;
+                var nextBtn = wrapper ? wrapper.querySelector('[aria-label="{{ __('locations/web-development-company-cairo.x_next_testimonials') }}"]') : null;
                 var current = 0;
                 var total = slides.length;
 
@@ -2083,8 +2057,7 @@
                     <p class="text-sm text-[#0F0F0F]/60 mb-2">
                         {{ __('locations/web-development-company-cairo.text_57') }}</p><a
                         href="{{ route('contact') }}"
-                        class="text-[#00AEEF] font-semibold hover:underline inline-flex items-center gap-2">Contactez
-                        notre {{ __('locations/web-development-company-cairo.text_58') }}<svg
+                        class="text-[#00AEEF] font-semibold hover:underline inline-flex items-center gap-2">{{ __('locations/web-development-company-cairo.x_contact_our') }} {{ __('locations/web-development-company-cairo.text_58') }}<svg
                             class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
                                 d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
@@ -2099,10 +2072,9 @@
                         style="font-family:var(--font-heading)">
                         {{ __('locations/web-development-company-cairo.text_59') }}</h2>
                     <p class="text-base md:text-lg text-[var(--text-secondary)] max-w-2xl mx-auto px-4">
-                        {{ __('locations/web-development-company-cairo.ml_951') }} Vous êtes basé plus à l'ouest ? Notre
+                        {{ __('locations/web-development-company-cairo.ml_951') }} {{ __('locations/web-development-company-cairo.x_based_further_west') }}
                         <a href="{{ route('location', 'tunis') }}"
-                            class="text-[#00AEEF] font-semibold hover:underline">agence web à Tunis</a> accompagne
-                        aussi les entreprises d'Afrique du Nord.</p>
+                            class="text-[#00AEEF] font-semibold hover:underline">{{ __('locations/web-development-company-cairo.x_link_tunis_agency') }}</a> {{ __('locations/web-development-company-cairo.x_also_serves_north_africa') }}</p>
                 </div>
                 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 md:gap-4"><div class="cs-plain group bg-white rounded-2xl p-4 md:p-6 hover:shadow-lg transition-all duration-300 hover:-translate-y-1 border border-gray-100 card-link">
                         <div class="flex items-start justify-between gap-2">
@@ -2123,7 +2095,7 @@
                                 <div class="min-w-0 flex-1">
                                     <div class="text-base md:text-lg font-semibold text-[var(--text-primary)] group-hover:text-[#00AEEF] transition-colors truncate hd-3"><a href="{{ route('location', 'tunis') }}" class="stretched-link">
                                         Tunis</a></div>
-                                    <p class="text-xs md:text-sm text-[var(--text-secondary)] mt-1 truncate">Tunisie</p>
+                                    <p class="text-xs md:text-sm text-[var(--text-secondary)] mt-1 truncate">{{ __('locations/web-development-company-cairo.x_tunisia') }}</p>
                                 </div>
                             </div><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
                                 viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
@@ -2199,7 +2171,7 @@
                                     <path d="M2 12h20"></path>
                                 </svg></div>
                             <div class="text-lg font-semibold text-[var(--text-primary)] mb-2 group-hover:text-[#00AEEF] transition-colors hd-3"><a href="{{ route('tool', 'website-analyzer') }}" class="stretched-link">
-                                Audit Gratuit de Site Web</a></div>
+                                {{ __('locations/web-development-company-cairo.x_free_website_audit') }}</a></div>
                             <p class="text-sm text-[var(--text-secondary)] mb-4 flex-grow">
                                 {{ __('locations/web-development-company-cairo.ml_953') }}</p>
                             <div
@@ -2229,7 +2201,7 @@
                                     </path>
                                 </svg></div>
                             <div class="text-lg font-semibold text-[var(--text-primary)] mb-2 group-hover:text-[#00AEEF] transition-colors hd-3"><a href="{{ route('our-work') }}" class="stretched-link">
-                                Voir Nos Projets</a></div>
+                                {{ __('locations/web-development-company-cairo.x_view_projects') }}</a></div>
                             <p class="text-sm text-[var(--text-secondary)] mb-4 flex-grow">
                                 {{ __('locations/web-development-company-cairo.ml_954') }}</p>
                             <div
@@ -2289,9 +2261,8 @@
                                     <rect x="2" y="4" width="20" height="16" rx="2"></rect>
                                 </svg></div>
                             <div class="text-lg font-semibold text-[var(--text-primary)] mb-2 group-hover:text-[#00AEEF] transition-colors hd-3"><a href="{{ route('contact') }}" class="stretched-link">
-                                Nous Contacter</a></div>
-                            <p class="text-sm text-[var(--text-secondary)] mb-4 flex-grow">Contactez-nous pour les
-                                exigences de votre projet</p>
+                                {{ __('locations/web-development-company-cairo.x_contact_us_cta') }}</a></div>
+                            <p class="text-sm text-[var(--text-secondary)] mb-4 flex-grow">{{ __('locations/web-development-company-cairo.x_contact_requirements') }}</p>
                             <div
                                 class="flex items-center text-sm font-medium group-hover:text-[#00AEEF] transition-colors">
                                 <span
@@ -2319,8 +2290,7 @@
                                 </svg></div>
                             <div class="text-lg font-semibold text-[var(--text-primary)] mb-2 group-hover:text-[#00AEEF] transition-colors hd-3"><a href="{{ route('home') }}" class="stretched-link">
                                 {{ __('locations/web-development-company-cairo.ml_957') }}</a></div>
-                            <p class="text-sm text-[var(--text-secondary)] mb-4 flex-grow">Explorez tous nos services et
-                                offres</p>
+                            <p class="text-sm text-[var(--text-secondary)] mb-4 flex-grow">{{ __('locations/web-development-company-cairo.x_explore_services') }}</p>
                             <div
                                 class="flex items-center text-sm font-medium group-hover:text-[#00AEEF] transition-colors">
                                 <span
@@ -2362,8 +2332,7 @@
                         <h2 class="mx-auto max-w-4xl px-2 text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold tracking-tight text-white"
                             style="font-family:var(--font-display)">
                             {{ __('locations/web-development-company-cairo.text_68') }}</h2>
-                        <p class="cta-elite__sub">Rejoignez les entreprises
-                            visionnaires qui ont choisi l'excellence</p>
+                        <p class="cta-elite__sub">{{ __('locations/web-development-company-cairo.x_join_visionary') }}</p>
                         <div class="cta-elite__actions flex flex-col items-center gap-4">
                             <div class="flex flex-col sm:flex-row items-center gap-4 md:hidden"><a target="_blank"
                                     rel="noopener noreferrer"
@@ -2418,7 +2387,7 @@
                                             <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"></path>
                                         </svg></div><span
                                         class="relative z-10 text-base md:text-lg font-medium tracking-tight text-white"
-                                        style="font-family:Inter, sans-serif;font-weight:500;letter-spacing:-0.04em">Analyser Mon Site Gratuitement</span>
+                                        style="font-family:Inter, sans-serif;font-weight:500;letter-spacing:-0.04em">{{ __('locations/web-development-company-cairo.x_analyze_my_site_free') }}</span>
                                 </a></div>
                             <div class="hidden md:flex flex-row items-center gap-4"><button
                                     data-cal-link="code-sommet/new-client-meeting"
@@ -2471,12 +2440,10 @@
                                             <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"></path>
                                         </svg></div><span
                                         class="relative z-10 text-base md:text-lg font-medium tracking-tight text-white"
-                                        style="font-family:Inter, sans-serif;font-weight:500;letter-spacing:-0.04em">Analyser
-                                        Votre Site Web</span>
+                                        style="font-family:Inter, sans-serif;font-weight:500;letter-spacing:-0.04em">{{ __('locations/web-development-company-cairo.x_analyze_your_website') }}</span>
                                 </a></div>
                         </div>
-                        <p class="cta-elite__note">Discutons de comment l'IA et le design moderne
-                            peuvent propulser votre entreprise</p>
+                        <p class="cta-elite__note">{{ __('locations/web-development-company-cairo.x_lets_discuss_ai') }}</p>
                         <div class="cta-elite__mq">
                             @include('frontoffice.partials.cta-marquee')
                         </div>

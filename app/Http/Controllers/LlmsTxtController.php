@@ -2,6 +2,7 @@
 
 namespace App\Http\Controllers;
 
+use App\Support\Localizer;
 use Illuminate\Http\Response;
 use Illuminate\Support\Str;
 
@@ -17,15 +18,15 @@ class LlmsTxtController extends Controller
         $base = rtrim(config('app.url'), '/');
 
         $services = collect(config('pages.services', []))
-            ->map(fn (string $slug) => '- ['.$this->title("services/{$slug}-agency", $slug)."]({$base}/services/{$slug})")
+            ->map(fn (string $slug) => $this->item("services/{$slug}-agency", $slug, "/services/{$slug}"))
             ->implode("\n");
 
         $cities = collect(config('pages.cities', []))
-            ->map(fn (string $slug) => '- ['.$this->title("locations/web-development-company-{$slug}", $slug)."]({$base}/web-development-company/{$slug})")
+            ->map(fn (string $slug) => $this->item("locations/web-development-company-{$slug}", $slug, "/web-development-company/{$slug}"))
             ->implode("\n");
 
         $legal = collect(config('pages.legal', []))
-            ->map(fn (string $slug) => '- ['.$this->title("legal/{$slug}", $slug)."]({$base}/legal/{$slug})")
+            ->map(fn (string $slug) => $this->item("legal/{$slug}", $slug, "/legal/{$slug}"))
             ->implode("\n");
 
         $content = $this->render($base, $services, $cities, $legal);
@@ -33,9 +34,22 @@ class LlmsTxtController extends Controller
         return response($content, 200, ['Content-Type' => 'text/plain; charset=UTF-8']);
     }
 
-    private function title(string $key, string $fallbackSlug): string
+    /** URL publique absolue d'un chemin interne dans une langue (FR : slug français, EN : /en/…). */
+    private function url(string $internal, string $locale): string
     {
-        $full = __("{$key}.title");
+        return Localizer::absolute(Localizer::localizePath($internal, $locale));
+    }
+
+    /** Entrée de liste : titre + URL FR, puis la version anglaise. */
+    private function item(string $key, string $slug, string $internal): string
+    {
+        return '- ['.$this->title($key, $slug, 'fr').']('.$this->url($internal, 'fr').')'
+            .' — English: ['.$this->title($key, $slug, 'en').']('.$this->url($internal, 'en').')';
+    }
+
+    private function title(string $key, string $fallbackSlug, string $locale = 'fr'): string
+    {
+        $full = trans("{$key}.title", [], $locale);
         if (! is_string($full) || $full === "{$key}.title") {
             return Str::headline($fallbackSlug);
         }
@@ -45,6 +59,12 @@ class LlmsTxtController extends Controller
 
     private function render(string $base, string $services, string $cities, string $legal): string
     {
+        $enHome = $this->url('/', 'en');
+        $toolsFr = $this->url('/tools', 'fr');
+        $toolsEn = $this->url('/tools', 'en');
+        $workFr = $this->url('/our-work', 'fr');
+        $workEn = $this->url('/our-work', 'en');
+
         return <<<TXT
 # CodeSommet
 
@@ -60,6 +80,7 @@ class LlmsTxtController extends Controller
 - Website: {$base}
 - Contact: codesommet@gmail.com / +212 632 582 096
 - Languages: French (primary), English, Arabic
+- French site: {$base} — English site: {$enHome}
 
 ## Services
 
@@ -83,15 +104,17 @@ landing pages for these markets:
 ## Free tools
 
 CodeSommet publishes 40+ free SEO and web-development tools (word counter,
-schema generator, page speed analyzer, and more) at {$base}/tools.
+schema generator, page speed analyzer, and more) at {$toolsFr}
+(English: {$toolsEn}).
 
 ## Case studies
 
-Real client project write-ups are available at {$base}/our-work.
+Real client project write-ups are available at {$workFr}
+(English: {$workEn}).
 
 ## Blog
 
-Articles on web development, SEO, and design are published at {$base}/blog.
+Articles on web development, SEO, and design are published (in French) at {$base}/blog.
 
 ## Legal
 

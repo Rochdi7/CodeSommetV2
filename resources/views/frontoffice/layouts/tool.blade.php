@@ -46,8 +46,8 @@
         </div>
         <div class="relative z-10 max-w-5xl mx-auto px-4 text-center">
             <nav class="flex items-center justify-center gap-2 text-sm text-gray-600 mb-8"><a
-                    class="hover:text-[#00AEEF] transition-colors" href="/">CodeSommet</a><span>/</span><a
-                    class="hover:text-[#00AEEF] transition-colors" href="/tools">Outils SEO</a><span>/</span><span
+                    class="hover:text-[#00AEEF] transition-colors" href="{{ lurl('/') }}">CodeSommet</a><span>/</span><a
+                    class="hover:text-[#00AEEF] transition-colors" href="{{ lurl('/tools') }}">{{ __('tool-ui.x_breadcrumb_tools') }}</a><span>/</span><span
                     class="text-black font-medium">{{ $t('breadcrumb') }}</span></nav>
             <div class="mb-8">
                 <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-black mb-4 leading-tight">{{ $t('h1') }}</h1>
@@ -58,7 +58,7 @@
                 <div class="relative">
                     <div class="w-2 h-2 bg-green-500 rounded-full"></div>
                     <div class="absolute inset-0 w-2 h-2 bg-green-500 rounded-full animate-ping opacity-75"></div>
-                </div><span class="text-green-700 font-medium">Gratuit • Aucune inscription requise</span>
+                </div><span class="text-green-700 font-medium">{{ __('tool-ui.x_free_badge') }}</span>
             </div>
         </div>
     </section>
@@ -84,18 +84,18 @@
         @yield('tool_results')
         <div class="flex flex-wrap gap-2 mt-4" id="tv-exports">
             <button type="button" data-tv-export="copy"
-                class="h-10 px-4 rounded-lg border border-gray-200 bg-white text-sm font-medium text-gray-800 hover:border-[#00AEEF] hover:text-[#00AEEF] transition-colors">Copier le résumé</button>
+                class="h-10 px-4 rounded-lg border border-gray-200 bg-white text-sm font-medium text-gray-800 hover:border-[#00AEEF] hover:text-[#00AEEF] transition-colors">{{ __('tool-ui.x_export_copy') }}</button>
             <button type="button" data-tv-export="csv"
-                class="h-10 px-4 rounded-lg border border-gray-200 bg-white text-sm font-medium text-gray-800 hover:border-[#00AEEF] hover:text-[#00AEEF] transition-colors">Télécharger CSV</button>
+                class="h-10 px-4 rounded-lg border border-gray-200 bg-white text-sm font-medium text-gray-800 hover:border-[#00AEEF] hover:text-[#00AEEF] transition-colors">{{ __('tool-ui.x_export_csv') }}</button>
             <button type="button" data-tv-export="json"
-                class="h-10 px-4 rounded-lg border border-gray-200 bg-white text-sm font-medium text-gray-800 hover:border-[#00AEEF] hover:text-[#00AEEF] transition-colors">Télécharger JSON</button>
+                class="h-10 px-4 rounded-lg border border-gray-200 bg-white text-sm font-medium text-gray-800 hover:border-[#00AEEF] hover:text-[#00AEEF] transition-colors">{{ __('tool-ui.x_export_json') }}</button>
         </div>
     </section>
 
     <section class="max-w-5xl mx-auto px-4 pb-12">
         <div class="space-y-8">
             <div class="bg-gradient-to-br from-gray-50 to-white rounded-2xl border-2 border-gray-200 p-6">
-                <h2 class="text-lg font-semibold text-gray-900 mb-4">Comment Utiliser Cet Outil</h2>
+                <h2 class="text-lg font-semibold text-gray-900 mb-4">{{ __('tool-ui.x_how_title') }}</h2>
                 <div class="space-y-4">
                     @foreach ($t('how') as $i => $step)
                         <div class="flex items-start gap-3">
@@ -117,7 +117,7 @@
                             <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path>
                             <path d="M12 17h.01"></path>
                         </svg>
-                        <h2 class="text-xl md:text-2xl font-bold text-black">Questions Fréquemment Posées</h2>
+                        <h2 class="text-xl md:text-2xl font-bold text-black">{{ __('tool-ui.x_faq_title') }}</h2>
                     </div>
                     <p class="text-sm md:text-base text-gray-600">{{ $t('faq_intro') }}</p>
                 </div>
@@ -147,8 +147,8 @@
                     @endforeach
                 </div>
                 <div class="mt-6 text-center">
-                    <p class="text-sm text-gray-600 mb-2">Vous avez encore des questions ?</p><a href="/contact"
-                        class="text-[#00AEEF] font-semibold hover:underline inline-flex items-center gap-2 text-sm md:text-base">Contactez notre équipe pour obtenir de l'aide<svg
+                    <p class="text-sm text-gray-600 mb-2">{{ __('tool-ui.x_faq_more') }}</p><a href="{{ lurl('/contact') }}"
+                        class="text-[#00AEEF] font-semibold hover:underline inline-flex items-center gap-2 text-sm md:text-base">{{ __('tool-ui.x_faq_contact') }}<svg
                             class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
                                 d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
@@ -162,8 +162,8 @@
         <div class="max-w-5xl mx-auto px-4">
             <div class="text-center mb-10">
                 <h2 class="text-2xl md:text-3xl font-bold text-black mb-3" style="font-family:var(--font-heading)">
-                    Outils Connexes Qui Pourraient Vous Intéresser</h2>
-                <p class="text-gray-600 text-lg">Continuez à optimiser votre site web avec ces outils complémentaires</p>
+                    {{ __('tool-ui.x_related_title') }}</h2>
+                <p class="text-gray-600 text-lg">{{ __('tool-ui.x_related_sub') }}</p>
             </div>
             <div class="grid md:grid-cols-3 gap-6 mb-8">
                 @foreach ($t('related') as $i => $rel)
@@ -181,11 +181,11 @@
                                 </svg>
                             </div>
                         </div>
-                        <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="/tools/{{ $rel['slug'] }}" class="stretched-link">{{ $rel['title'] }}</a></div>
+                        <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="{{ lurl('/tools/'.$rel['slug']) }}" class="stretched-link">{{ $rel['title'] }}</a></div>
                         <p class="text-sm text-gray-600 leading-relaxed mb-4">{{ $rel['desc'] }}</p>
                         <div
                             class="flex items-center gap-2 text-[#00AEEF] font-semibold text-sm group-hover:gap-3 transition-all">
-                            <span>Essayer gratuitement</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
+                            <span>{{ __('tool-ui.x_try_free') }}</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
                                 height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                                 stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right w-4 h-4"
                                 aria-hidden="true">
@@ -201,7 +201,7 @@
             </div>
             <div class="text-center"><a
                     class="inline-flex items-center gap-2 px-6 py-3 border-2 border-[#00AEEF] text-[#00AEEF] rounded-full font-semibold hover:bg-[#00AEEF] hover:text-white transition-colors"
-                    href="/tools">Parcourir les <!-- -->{{ \App\Support\ToolsCatalog::count() }}<!-- --> Outils Gratuits<svg
+                    href="{{ lurl('/tools') }}">{{ __('tool-ui.x_browse_all', ['count' => \App\Support\ToolsCatalog::count()]) }}<svg
                         xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
                         fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                         stroke-linejoin="round" class="lucide lucide-arrow-right w-4 h-4" aria-hidden="true">
@@ -246,9 +246,9 @@
                             data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}' href="#">
                             <div class="absolute inset-[3px] rounded-[114px] bg-white z-0"></div><span
                                 class="relative z-10 text-base md:text-lg font-medium tracking-tight text-black"
-                                style="font-family:Inter, sans-serif;font-weight:500;letter-spacing:-0.04em">Réserver un Appel Découverte</span>
+                                style="font-family:Inter, sans-serif;font-weight:500;letter-spacing:-0.04em">{{ __('tool-ui.x_cta_button') }}</span>
                         </a></div>
-                    <p class="cta-elite__note">50+ projets réussis • Livraison en 48h • Pas de contrats à long terme</p>
+                    <p class="cta-elite__note">{{ __('tool-ui.x_cta_note') }}</p>
                     <div class="cta-elite__mq">
                         @include('frontoffice.partials.cta-marquee')
                     </div>

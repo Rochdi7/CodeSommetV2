@@ -47,4 +47,9 @@ return [
     'text_36' => '50+ projets réussis • Livraison en 48h • Sans engagement',
     'label_136' => 'URL de la page',
     'text_137' => 'L\'outil extraira la balise URL canonical et l\'analysera',
+    'x_outils_seo' => 'Outils SEO',
+    'x_verificateur_contenu_duplique' => 'Vérificateur de Contenu Dupliqué',
+    'x_essayer_gratuitement' => 'Essayer gratuitement',
+    'x_verificateur_liens_casses' => 'Vérificateur de Liens Cassés',
+    'x_outils_gratuits' => 'Outils Gratuits',
 ];

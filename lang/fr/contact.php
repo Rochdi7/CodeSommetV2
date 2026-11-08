@@ -94,4 +94,20 @@ return [
     'text_680' => 'Automatisation',
     'text_681' => 'Automatisation',
     'attr_1181' => 'Arrière-plan du bureau au Maroc',
+    'x_local_expertise' => 'Expertise locale, standards
+internationaux',
+    'x_opening_hours' => 'Heures d\'Ouverture',
+    'x_hours_weekdays' => 'Lun-Ven : 9h - 18h (GMT+1)',
+    'x_hours_saturday' => 'Sam : 10h - 14h (GMT+1)',
+    'x_need_quote' => 'Vous avez
+besoin d\'un devis chiffré précis plutôt que d\'échanger d\'abord ?',
+    'x_request_quote' => 'demandez votre devis structuré',
+    'x_or' => 'Ou',
+    'x_see_examples' => 'voir des exemples de projets livrés',
+    'x_before_writing' => 'avant de nous écrire.',
+    'x_honeypot' => 'Ne pas remplir',
+    'x_name_placeholder' => 'Jean Dupont',
+    'x_toast_sent' => 'Message envoyé !',
+    'x_toast_error' => 'Erreur',
+    'x_img_alt' => 'Contactez CodeSommet',
 ];

@@ -13,21 +13,21 @@
         <div class="text-center" style="display:flex;flex-direction:column;align-items:center;gap:2rem">
             <h2 class="font-heading tracking-tight text-3xl md:text-4xl lg:text-5xl font-bold leading-tight"
                 style="font-family:var(--font-display);color:#ffffff">
-                Prêt à Construire Quelque Chose d'Extraordinaire ?
+                {{ __('shared.x_cta_banner_h2') }}
             </h2>
             <p class="max-w-2xl mx-auto text-lg" style="color:rgba(255,255,255,0.5)">
-                Rejoignez les entreprises qui nous font confiance pour bâtir leur succès digital
+                {{ __('shared.x_cta_banner_sub') }}
             </p>
             <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
                 <a href="{{ route('get-quote') }}"
                     class="h-12 px-8 text-base rounded-full inline-flex items-center justify-center font-medium transition-all duration-200"
                     style="background:linear-gradient(to right, var(--color-primary-orange), var(--color-orange-hover));color:#fff;box-shadow:0 4px 16px rgba(0,174,239,0.25)">
-                    Obtenez Votre Devis Gratuit
+                    {{ __('shared.x_cta_banner_quote') }}
                 </a>
                 <a href="{{ route('tool', 'website-analyzer') }}"
                     class="h-12 px-8 text-base rounded-full inline-flex items-center justify-center font-medium transition-all duration-200"
                     style="border:1px solid rgba(255,255,255,0.2);color:#ffffff">
-                    Analysez Votre Site Web
+                    {{ __('shared.x_cta_banner_analyze') }}
                 </a>
             </div>
         </div>
@@ -36,23 +36,23 @@
     {{-- Scrolling Service Tags Marquee --}}
     @php
         $ctaRow1 = [
-            'Développement Web',
+            __('shared.x_cta_tag_web_dev'),
             'E-commerce',
-            'Applications Mobile',
+            __('shared.x_cta_tag_mobile'),
             'UI/UX Design',
             'SEO',
             'Branding',
             'SaaS',
-            'Marketing Digital',
+            __('shared.x_cta_tag_marketing'),
         ];
         $ctaRow2 = [
             'Laravel',
             'React',
             'Next.js',
             'WordPress',
-            'API REST',
+            __('shared.x_cta_tag_api'),
             'Performance',
-            'Accessibilité',
+            __('shared.x_cta_tag_a11y'),
             'TypeScript',
         ];
     @endphp

@@ -266,4 +266,130 @@ return [
     'seo_fix_a14263c5' => 'Des résultats réels obtenus avec des entreprises de la fintech et de la finance',
     'seo_fix_074d7ab2' => 'Adopté par les entreprises de la fintech et de la finance',
     'seo_fix_d38a1f7b' => 'Fonctionnalités essentielles pour les entreprises de la fintech et de la finance',
+    'x_accueil' => 'Accueil',
+    'x_fintech_services_financiers' => 'FinTech et
+Services Financiers',
+    'x_accepte_actuellement' => 'Accepte Actuellement les',
+    'x_projets' => 'Projets',
+    'x_fintech_services_financiers_2' => '💰 FinTech et
+Services Financiers,',
+    'x_voir_portfolio_fintech' => 'Voir le Portfolio
+FinTech',
+    'x_fintech_services_financiers_3' => 'FinTech et Services
+Financiers',
+    'x_clients' => 'Clients',
+    'x_accompagnes' => 'accompagnés',
+    'x_pourquoi_nous_choisir' => 'Pourquoi Nous Choisir',
+    'x_pourquoi_choisir_codesommet_dans' => 'Pourquoi Choisir CodeSommet dans le secteur',
+    'x_expertise_locale_rencontre_standards' => 'L\'expertise locale rencontre les standards
+internationaux. Voici ce qui fait de nous le partenaire idéal en développement web dans le secteur',
+    'x_part_importante_clients_sont' => 'Une Part Importante de Nos Clients
+Sont dans la FinTech',
+    'x_vous_avez_plutot_besoin' => 'Vous avez plutôt besoin d\'une',
+    'x_plateforme_fintech_complete' => 'plateforme fintech complète',
+    'x_trading_kyc_conformite_plutot' => '(trading, KYC, conformité) plutôt que d\'un site vitrine ?',
+    'x_parcours_paiement_complet' => 'Parcours de Paiement
+Complet',
+    'x_optimisation_transactions' => 'Optimisation des
+Transactions',
+    'x_multi_devises_transfrontalier' => 'Multi-Devises et
+Transfrontalier',
+    'x_projets_livres_mesure' => 'Projets livrés sur mesure',
+    'x_prospects_generes_clients' => 'Prospects générés pour nos clients',
+    'x_clients_accompagnes' => 'Clients accompagnés',
+    'x_cela_vous_semble_familier' => 'Cela vous semble familier ? Nous avons résolu ces problèmes
+exacts pour de nombreuses entreprises',
+    'x_tout_ce_dont_entreprise' => 'Tout ce dont votre entreprise fintech et de
+services financiers a besoin sur un seul site web',
+    'x_pages_securite_confidentialite_redig' => 'Pages sécurité et confidentialité
+rédigées clairement',
+    'x_mentions_legales_licences_accessible' => 'Mentions légales et licences
+accessibles depuis chaque page',
+    'x_plus_populaire' => 'LE PLUS POPULAIRE',
+    'x_passerelle_paiement' => 'Passerelle de Paiement',
+    'x_pages_produit_comparatifs_offres' => 'Pages produit et comparatifs d\'offres lisibles',
+    'x_chiffres_cles_graphiques_mis' => 'Chiffres clés et graphiques mis en forme',
+    'x_simulateur_ou_calculateur_tarifs' => 'Simulateur ou calculateur de tarifs intégré',
+    'x_appels_action_vers_demande' => 'Appels à l\'action vers la demande de devis',
+    'x_presentation_produits_financiers' => 'Présentation de produits financiers',
+    'x_etapes_ouverture_compte_expliquees' => 'Étapes d\'ouverture de compte
+expliquées pas à pas',
+    'x_suivi_conversions_formulaires_demand' => 'Suivi des conversions (formulaires,
+demandes de devis)',
+    'x_projets_reels_resultats_reels' => 'Projets réels, résultats réels. Découvrez
+comment nous avons aidé les entreprises en',
+    'x_plateforme_saas_gestion_associations' => 'Plateforme SaaS de gestion d\'associations',
+    'x_maroc' => 'Maroc',
+    'x_saas_multi_tenant_facturation' => 'SaaS multi-tenant de facturation',
+    'x_calendrier_lancement_2_5' => 'Calendrier de Lancement en 2-5 Jours',
+    'x_etape_1' => 'Étape 1',
+    'x_conception_architecture_flux_paiemen' => 'Conception de l\'architecture de
+flux de paiement',
+    'x_etape_2' => 'Étape 2',
+    'x_design_ui_flux_paiement' => 'Design UI pour les flux de
+paiement',
+    'x_maquettes_tableaux_bord_rapports' => 'Maquettes de tableaux de bord et
+rapports',
+    'x_etape_3' => 'Étape 3',
+    'x_etape_4' => 'Étape 4',
+    'x_tests_charge_optimisation_performanc' => 'Tests de charge et optimisation
+des performances',
+    'x_fintech_services_financiers_4' => 'fintech et services
+financiers',
+    'x_design_responsive_mobile_first' => 'Design responsive mobile-first',
+    'x_connectez_vous_whatsapp' => 'Connectez-vous
+sur WhatsApp',
+    'x_obtenir_devis_gratuit' => 'Obtenir
+Votre Devis Gratuit',
+    'x_ecrivez_nous_whatsapp' => 'Écrivez-nous sur WhatsApp',
+    'x_audit_seo' => 'Audit SEO',
+    'x_analyser_site_web_100' => 'Analyser Votre Site Web - 100%
+Gratuit',
+    'x_codesommet_fintech_services_financie' => 'CodeSommet FinTech et Services
+Financiers',
+    'x_autres' => 'Autres',
+    'x_agences' => 'Agences',
+    'x_agences_internationales' => 'Agences Internationales',
+    'x_manuel_uniquement' => 'Manuel
+uniquement',
+    'x_2_5_jours' => '2-5 jours',
+    'x_plusieurs_semaines' => 'Plusieurs
+semaines',
+    'x_plusieurs_mois' => 'Plusieurs
+mois',
+    'x_mentions_conformite_mises_avant' => 'Mentions de conformité mises en avant',
+    'x_non_inclus' => 'Non
+inclus',
+    'x_comparaison_indicative_avec_offres' => '* Comparaison indicative avec les offres généralement constatées en',
+    'x_entreprises' => 'Entreprises',
+    'x_ce_que_clients_disent' => 'Ce que Nos Clients Disent de Nous',
+    'x_ne_nous_croyez_pas' => 'Ne nous croyez pas sur parole. Écoutez les
+entreprises en',
+    'x_suivant_testimonials' => 'Suivant testimonials',
+    'x_aller_groupe_temoignages_1' => 'Aller au groupe de témoignages 1',
+    'x_aller_groupe_temoignages_2' => 'Aller au groupe de témoignages 2',
+    'x_londres' => 'Londres',
+    'x_royaume_uni' => 'Royaume-Uni',
+    'x_vous_cherchez_fintech_services' => 'Vous cherchez fintech et
+services financiers',
+    'x_boutiques_ligne_mesure_avec' => 'Boutiques en ligne sur mesure avec paiement sécurisé, gestion de catalogue et parcours d\'achat optimisé pour la conversion.',
+    'x_conseil_immigration' => 'Conseil en Immigration',
+    'x_sites_web_professionnels_consultants' => 'Sites web
+professionnels pour les consultants en visa et immigration avec suivi de dossiers et
+gestion de documents.',
+    'x_plateformes_saas' => 'Plateformes SaaS',
+    'x_audit_gratuit_site_web' => 'Audit Gratuit de Site Web',
+    'x_contactez_nous' => 'Contactez-nous',
+    'x_contactez_nous_exigences_projet' => 'Contactez-nous pour les
+exigences de votre projet',
+    'x_explorez_tous_services_offres' => 'Explorez tous nos services et
+offres',
+    'x_rejoignez_entreprises_visionnaires_q' => 'Rejoignez les entreprises
+visionnaires qui ont choisi l\'excellence',
+    'x_analyser_mon_site_gratuitement' => 'Analyser Mon Site Gratuitement',
+    'x_analyser_site_web' => 'Analyser
+Votre Site Web',
+    'x_contactez' => 'Contactez
+notre',
+    'x_team' => 'team',
 ];

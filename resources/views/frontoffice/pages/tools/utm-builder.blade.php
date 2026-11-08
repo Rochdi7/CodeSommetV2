@@ -29,8 +29,8 @@
         </div>
         <div class="relative z-10 max-w-5xl mx-auto px-4 text-center">
             <nav class="flex items-center justify-center gap-2 text-sm text-gray-600 mb-8"><a
-                    class="hover:text-[#00AEEF] transition-colors" href="/">CodeSommet</a><span>/</span><a
-                    class="hover:text-[#00AEEF] transition-colors" href="/tools">Outils SEO</a><span>/</span><span
+                    class="hover:text-[#00AEEF] transition-colors" href="{{ lurl('/') }}">CodeSommet</a><span>/</span><a
+                    class="hover:text-[#00AEEF] transition-colors" href="{{ lurl('/tools') }}">{{ __('tools/utm-builder.x_breadcrumb_tools') }}</a><span>/</span><span
                     class="text-black font-medium">{{ __('tools/utm-builder.text_0') }}</span></nav>
             <div class="mb-8">
                 <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-black mb-4 leading-tight">
@@ -118,8 +118,7 @@
                         <p class="text-sm font-medium text-gray-900 mb-3">{{ __('tools/utm-builder.text_11') }}</p>
                         <div class="flex flex-wrap gap-2"><button type="button" data-utm-preset
                                 data-utm-source="google" data-utm-medium="cpc" data-utm-campaign="google_ads"
-                                class="px-4 py-2 text-sm font-medium text-gray-700 bg-gray-100 rounded-full hover:bg-gray-200 transition-colors">Campagne
-                                Google Ads</button><button type="button" data-utm-preset
+                                class="px-4 py-2 text-sm font-medium text-gray-700 bg-gray-100 rounded-full hover:bg-gray-200 transition-colors">{{ __('tools/utm-builder.x_preset_google_ads') }}</button><button type="button" data-utm-preset
                                 data-utm-source="newsletter" data-utm-medium="email" data-utm-campaign="newsletter"
                                 class="px-4 py-2 text-sm font-medium text-gray-700 bg-gray-100 rounded-full hover:bg-gray-200 transition-colors">{{ __('tools/utm-builder.text_12') }}</button><button type="button" data-utm-preset
                                 data-utm-source="facebook" data-utm-medium="social" data-utm-campaign="social_post"
@@ -145,35 +144,35 @@
                 <div class="space-y-4">
                     <div>
                         <p class="text-sm font-semibold text-gray-900 mb-2">{{ __('tools/utm-builder.text_16') }}</p>
-                        <p class="text-sm text-gray-700 leading-relaxed">Les paramètres UTM sont des balises ajoutées aux URL pour mesurer l'efficacité de vos campagnes marketing dans Google Analytics. Ils indiquent quelles campagnes, sources et contenus génèrent le plus de trafic et de conversions.</p>
+                        <p class="text-sm text-gray-700 leading-relaxed">{{ __('tools/utm-builder.x_what_utm_text') }}</p>
                     </div>
                     <div>
                         <p class="text-sm font-semibold text-gray-900 mb-2">{{ __('tools/utm-builder.text_17') }}</p>
                         <div class="space-y-2">
                             <div class="p-3 bg-white rounded-lg border border-gray-200">
-                                <p class="text-sm font-medium text-gray-900">utm_source (Required)</p>
+                                <p class="text-sm font-medium text-gray-900">{{ __('tools/utm-builder.x_ref_source') }}</p>
                                 <p class="text-xs text-gray-600">{{ __('tools/utm-builder.text_156') }}</p>
                             </div>
                             <div class="p-3 bg-white rounded-lg border border-gray-200">
-                                <p class="text-sm font-medium text-gray-900">utm_medium (Required)</p>
+                                <p class="text-sm font-medium text-gray-900">{{ __('tools/utm-builder.x_ref_medium') }}</p>
                                 <p class="text-xs text-gray-600">{{ __('tools/utm-builder.text_157') }}</p>
                             </div>
                             <div class="p-3 bg-white rounded-lg border border-gray-200">
-                                <p class="text-sm font-medium text-gray-900">utm_campaign (Required)</p>
+                                <p class="text-sm font-medium text-gray-900">{{ __('tools/utm-builder.x_ref_campaign') }}</p>
                                 <p class="text-xs text-gray-600">{{ __('tools/utm-builder.text_158') }}</p>
                             </div>
                             <div class="p-3 bg-white rounded-lg border border-gray-200">
-                                <p class="text-sm font-medium text-gray-900">utm_term (Optional)</p>
+                                <p class="text-sm font-medium text-gray-900">{{ __('tools/utm-builder.x_ref_term') }}</p>
                                 <p class="text-xs text-gray-600">{{ __('tools/utm-builder.text_18') }}</p>
                             </div>
                             <div class="p-3 bg-white rounded-lg border border-gray-200">
-                                <p class="text-sm font-medium text-gray-900">utm_content (Optional)</p>
+                                <p class="text-sm font-medium text-gray-900">{{ __('tools/utm-builder.x_ref_content') }}</p>
                                 <p class="text-xs text-gray-600">{{ __('tools/utm-builder.text_19') }}</p>
                             </div>
                         </div>
                     </div>
                     <div>
-                        <p class="text-sm font-semibold text-gray-900 mb-2">Meilleures Pratiques</p>
+                        <p class="text-sm font-semibold text-gray-900 mb-2">{{ __('tools/utm-builder.x_best_practices') }}</p>
                         <ul class="text-sm text-gray-700 space-y-2">
                             <li class="flex items-start gap-2"><span
                                     class="text-[#00AEEF] font-bold">•</span><span>{{ __('tools/utm-builder.text_20') }}</span>
@@ -193,20 +192,16 @@
                         </ul>
                     </div>
                     <div>
-                        <p class="text-sm font-semibold text-gray-900 mb-2">Cas d'Utilisation Courants</p>
+                        <p class="text-sm font-semibold text-gray-900 mb-2">{{ __('tools/utm-builder.x_use_cases') }}</p>
                         <ul class="text-sm text-gray-700 space-y-2">
                             <li class="flex items-start gap-2"><span
-                                    class="text-[#00AEEF] font-bold">•</span><span><strong>Email campaigns:</strong> Track
-                                    which emails drive traffic (source=newsletter, medium=email)</span></li>
+                                    class="text-[#00AEEF] font-bold">•</span><span><strong>{{ __('tools/utm-builder.x_uc_email_label') }}</strong> {{ __('tools/utm-builder.x_uc_email_text') }}</span></li>
                             <li class="flex items-start gap-2"><span
-                                    class="text-[#00AEEF] font-bold">•</span><span><strong>Paid ads:</strong> Measure ROI
-                                    for Google Ads, Facebook Ads (source=google, medium=cpc)</span></li>
+                                    class="text-[#00AEEF] font-bold">•</span><span><strong>{{ __('tools/utm-builder.x_uc_paid_label') }}</strong> {{ __('tools/utm-builder.x_uc_paid_text') }}</span></li>
                             <li class="flex items-start gap-2"><span
-                                    class="text-[#00AEEF] font-bold">•</span><span><strong>Social media:</strong> Compare
-                                    performance across platforms (source=linkedin, medium=social)</span></li>
+                                    class="text-[#00AEEF] font-bold">•</span><span><strong>{{ __('tools/utm-builder.x_uc_social_label') }}</strong> {{ __('tools/utm-builder.x_uc_social_text') }}</span></li>
                             <li class="flex items-start gap-2"><span
-                                    class="text-[#00AEEF] font-bold">•</span><span><strong>Banner ads:</strong> Track
-                                    display advertising effectiveness (medium=banner)</span></li>
+                                    class="text-[#00AEEF] font-bold">•</span><span><strong>{{ __('tools/utm-builder.x_uc_banner_label') }}</strong> {{ __('tools/utm-builder.x_uc_banner_text') }}</span></li>
                         </ul>
                     </div>
                 </div>
@@ -245,7 +240,7 @@
                         </button>
                         <div class="faq-answer hidden px-4 pb-6 text-sm text-gray-700 leading-relaxed"
                             style="padding-left:3.5rem">
-                            <p>Les paramètres UTM sont des balises ajoutées aux URL qui permettent de suivre les performances de vos campagnes marketing dans Google Analytics. Vous voyez précisément d'où vient votre trafic, quelles campagnes sont les plus efficaces et quels contenus génèrent le plus de conversions : des données essentielles pour optimiser votre budget et votre stratégie marketing.</p>
+                            <p>{{ __('tools/utm-builder.x_faq_a1') }}</p>
                         </div>
                     </div>
                     <div class="border-b border-gray-200 last:border-0"><button
@@ -267,7 +262,7 @@
                         </button>
                         <div class="faq-answer hidden px-4 pb-6 text-sm text-gray-700 leading-relaxed"
                             style="padding-left:3.5rem">
-                            <p>Trois paramètres sont obligatoires : utm_source (la source du trafic, par exemple « google »), utm_medium (le canal marketing, par exemple « cpc » ou « email ») et utm_campaign (la campagne, par exemple « soldes_ete »). Deux sont facultatifs : utm_term (mots-clés des annonces payantes) et utm_content (pour distinguer des annonces ou des liens similaires).</p>
+                            <p>{{ __('tools/utm-builder.x_faq_a2') }}</p>
                         </div>
                     </div>
                     <div class="border-b border-gray-200 last:border-0"><button
@@ -289,7 +284,7 @@
                         </button>
                         <div class="faq-answer hidden px-4 pb-6 text-sm text-gray-700 leading-relaxed"
                             style="padding-left:3.5rem">
-                            <p>Utilisez toujours des minuscules et remplacez les espaces par des tirets bas (par exemple « soldes_ete » et non « Soldes Été »). Soyez cohérent d'une campagne à l'autre : choisissez une convention de nommage et respectez-la. Évitez les caractères spéciaux, gardez des noms descriptifs mais courts, et documentez vos conventions pour que toute l'équipe applique les mêmes règles.</p>
+                            <p>{{ __('tools/utm-builder.x_faq_a3') }}</p>
                         </div>
                     </div>
                     <div class="border-b border-gray-200 last:border-0"><button
@@ -311,7 +306,7 @@
                         </button>
                         <div class="faq-answer hidden px-4 pb-6 text-sm text-gray-700 leading-relaxed"
                             style="padding-left:3.5rem">
-                            <p>Lorsqu'un internaute clique sur une URL contenant des paramètres UTM, Google Analytics les enregistre automatiquement et classe votre trafic par source, support et campagne. Vous retrouvez ces données dans les rapports d'acquisition pour analyser vos campagnes, comparer vos sources de trafic et mesurer le retour sur investissement de vos actions marketing.</p>
+                            <p>{{ __('tools/utm-builder.x_faq_a4') }}</p>
                         </div>
                     </div>
                     <div class="border-b border-gray-200 last:border-0"><button
@@ -333,7 +328,7 @@
                         </button>
                         <div class="faq-answer hidden px-4 pb-6 text-sm text-gray-700 leading-relaxed"
                             style="padding-left:3.5rem">
-                            <p>Oui, il est recommandé d'utiliser un raccourcisseur d'URL comme Bitly ou TinyURL pour les liens UTM, surtout sur les réseaux sociaux et les supports imprimés. Les URL longues avec plusieurs paramètres paraissent peu professionnelles et peuvent être tronquées. Un raccourcisseur conserve tous les paramètres de suivi tout en rendant le lien propre et facile à partager.</p>
+                            <p>{{ __('tools/utm-builder.x_faq_a5') }}</p>
                         </div>
                     </div>
                     <div class="border-b border-gray-200 last:border-0"><button
@@ -355,7 +350,7 @@
                         </button>
                         <div class="faq-answer hidden px-4 pb-6 text-sm text-gray-700 leading-relaxed"
                             style="padding-left:3.5rem">
-                            <p>Évitez les noms incohérents (« Facebook » et « facebook » en même temps), les espaces au lieu des tirets bas, les paramètres UTM sur vos liens internes (ils faussent vos statistiques), les caractères spéciaux non encodés et les URL de plus de 2 000 caractères. Testez toujours vos URL avant de lancer une campagne pour vérifier que le suivi fonctionne.</p>
+                            <p>{{ __('tools/utm-builder.x_faq_a6') }}</p>
                         </div>
                     </div>
                     <div class="border-b border-gray-200 last:border-0"><button
@@ -377,14 +372,14 @@
                         </button>
                         <div class="faq-answer hidden px-4 pb-6 text-sm text-gray-700 leading-relaxed"
                             style="padding-left:3.5rem">
-                            <p>Absolument ! Les paramètres UTM fonctionnent pour toutes les sources de trafic, pas seulement les annonces payantes. Utilisez-les pour vos newsletters (medium=email), vos publications sociales organiques (medium=social), vos articles invités (medium=referral) ou vos QR codes (medium=qr_code) créés avec notre <a
+                            <p>{{ __('tools/utm-builder.x_faq_a7_1') }} <a
                                     class="text-[#00AEEF] hover:underline"
-                                    href="{{ route('tool', 'qr-code-generator') }}">générateur de QR code</a>, ainsi que pour tout autre canal marketing. Vous obtenez ainsi une vision complète de toutes vos sources de trafic, et pas seulement de vos campagnes payantes.</p>
+                                    href="{{ route('tool', 'qr-code-generator') }}">{{ __('tools/utm-builder.x_faq_a7_link') }}</a>{{ __('tools/utm-builder.x_faq_a7_2') }}</p>
                         </div>
                     </div>
                 </div>
                 <div class="mt-6 text-center">
-                    <p class="text-sm text-gray-600 mb-2">{{ __('tools/utm-builder.text_34') }}</p><a href="/contact"
+                    <p class="text-sm text-gray-600 mb-2">{{ __('tools/utm-builder.text_34') }}</p><a href="{{ lurl('/contact') }}"
                         class="text-[#00AEEF] font-semibold hover:underline inline-flex items-center gap-2 text-sm md:text-base">{{ __('tools/utm-builder.text_35') }}<svg
                             class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
@@ -416,11 +411,11 @@
                             </svg>
                         </div>
                     </div>
-                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="/tools/og-preview-generator" class="stretched-link">{{ __('tools/utm-builder.text_38') }}</a></div>
+                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="{{ lurl('/tools/og-preview-generator') }}" class="stretched-link">{{ __('tools/utm-builder.text_38') }}</a></div>
                     <p class="text-sm text-gray-600 leading-relaxed mb-4">{{ __('tools/utm-builder.text_39') }}</p>
                     <div
                         class="flex items-center gap-2 text-[#00AEEF] font-semibold text-sm group-hover:gap-3 transition-all">
-                        <span>Essayez gratuitement</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
+                        <span>{{ __('tools/utm-builder.x_try_free') }}</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
                             height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                             stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right w-4 h-4"
                             aria-hidden="true">
@@ -429,7 +424,7 @@
                         </svg>
                     </div>
                     <div class="absolute top-4 right-4"><span
-                            class="inline-block px-2 py-1 text-xs font-medium bg-gray-100 text-gray-600 rounded-full capitalize">seo</span>
+                            class="inline-block px-2 py-1 text-xs font-medium bg-gray-100 text-gray-600 rounded-full capitalize">{{ __('tools/utm-builder.x_cat_seo') }}</span>
                     </div>
                 </div><div class="cs-plain group relative bg-white rounded-xl border border-gray-200 p-6 hover:border-[#00AEEF] hover:shadow-lg transition-all duration-300 hover:-translate-y-1 card-link">
                     <div class="mb-4">
@@ -448,11 +443,11 @@
                             </svg>
                         </div>
                     </div>
-                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="/tools/heading-analyzer" class="stretched-link">{{ __('tools/utm-builder.text_40') }}</a></div>
+                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="{{ lurl('/tools/heading-analyzer') }}" class="stretched-link">{{ __('tools/utm-builder.text_40') }}</a></div>
                     <p class="text-sm text-gray-600 leading-relaxed mb-4">{{ __('tools/utm-builder.text_41') }}</p>
                     <div
                         class="flex items-center gap-2 text-[#00AEEF] font-semibold text-sm group-hover:gap-3 transition-all">
-                        <span>Essayez gratuitement</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
+                        <span>{{ __('tools/utm-builder.x_try_free') }}</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
                             height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                             stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right w-4 h-4"
                             aria-hidden="true">
@@ -461,7 +456,7 @@
                         </svg>
                     </div>
                     <div class="absolute top-4 right-4"><span
-                            class="inline-block px-2 py-1 text-xs font-medium bg-gray-100 text-gray-600 rounded-full capitalize">seo</span>
+                            class="inline-block px-2 py-1 text-xs font-medium bg-gray-100 text-gray-600 rounded-full capitalize">{{ __('tools/utm-builder.x_cat_seo') }}</span>
                     </div>
                 </div><div class="cs-plain group relative bg-white rounded-xl border border-gray-200 p-6 hover:border-[#00AEEF] hover:shadow-lg transition-all duration-300 hover:-translate-y-1 card-link">
                     <div class="mb-4">
@@ -478,11 +473,11 @@
                             </svg>
                         </div>
                     </div>
-                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="/tools/keyword-density-analyzer" class="stretched-link">{{ __('tools/utm-builder.text_42') }}</a></div>
+                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="{{ lurl('/tools/keyword-density-analyzer') }}" class="stretched-link">{{ __('tools/utm-builder.text_42') }}</a></div>
                     <p class="text-sm text-gray-600 leading-relaxed mb-4">{{ __('tools/utm-builder.text_43') }}</p>
                     <div
                         class="flex items-center gap-2 text-[#00AEEF] font-semibold text-sm group-hover:gap-3 transition-all">
-                        <span>Essayez gratuitement</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
+                        <span>{{ __('tools/utm-builder.x_try_free') }}</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
                             height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                             stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right w-4 h-4"
                             aria-hidden="true">
@@ -491,12 +486,12 @@
                         </svg>
                     </div>
                     <div class="absolute top-4 right-4"><span
-                            class="inline-block px-2 py-1 text-xs font-medium bg-gray-100 text-gray-600 rounded-full capitalize">seo</span>
+                            class="inline-block px-2 py-1 text-xs font-medium bg-gray-100 text-gray-600 rounded-full capitalize">{{ __('tools/utm-builder.x_cat_seo') }}</span>
                     </div>
                 </div></div>
             <div class="text-center"><a
                     class="inline-flex items-center gap-2 px-6 py-3 border-2 border-[#00AEEF] text-[#00AEEF] rounded-full font-semibold hover:bg-[#00AEEF] hover:text-white transition-colors"
-                    href="/tools">{{ __('tools/utm-builder.text_44') }} <!-- -->{{ \App\Support\ToolsCatalog::count() }}<!-- --> Outils Gratuits<svg
+                    href="{{ lurl('/tools') }}">{{ __('tools/utm-builder.text_44') }} <!-- -->{{ \App\Support\ToolsCatalog::count() }}<!-- --> {{ __('tools/utm-builder.x_free_tools') }}<svg
                         xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
                         fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                         stroke-linejoin="round" class="lucide lucide-arrow-right w-4 h-4" aria-hidden="true">

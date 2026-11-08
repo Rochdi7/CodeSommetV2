@@ -29,8 +29,8 @@
         </div>
         <div class="relative z-10 max-w-5xl mx-auto px-4 text-center">
             <nav class="flex items-center justify-center gap-2 text-sm text-gray-600 mb-8"><a
-                    class="hover:text-[#00AEEF] transition-colors" href="/">CodeSommet</a><span>/</span><a
-                    class="hover:text-[#00AEEF] transition-colors" href="/tools">Outils SEO</a><span>/</span><span
+                    class="hover:text-[#00AEEF] transition-colors" href="{{ lurl('/') }}">CodeSommet</a><span>/</span><a
+                    class="hover:text-[#00AEEF] transition-colors" href="{{ lurl('/tools') }}">{{ __('tools/meta-tag-generator.x_breadcrumb_tools') }}</a><span>/</span><span
                     class="text-black font-medium">{{ __('tools/meta-tag-generator.text_0') }}</span></nav>
             <div class="mb-8">
                 <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-black mb-4 leading-tight">
@@ -92,14 +92,14 @@
                         <div
                             class="w-8 h-8 rounded-full bg-[#00AEEF] text-white flex items-center justify-center text-sm font-semibold">
                             1</div>
-                        <h4 class="font-medium text-black">Entrer l'URL</h4>
+                        <h4 class="font-medium text-black">{{ __('tools/meta-tag-generator.x_step_enter_url') }}</h4>
                         <p class="text-sm text-gray-600">{{ __('tools/meta-tag-generator.text_8') }}</p>
                     </div>
                     <div class="space-y-2">
                         <div
                             class="w-8 h-8 rounded-full bg-[#00AEEF] text-white flex items-center justify-center text-sm font-semibold">
                             2</div>
-                        <h4 class="font-medium text-black">Analyse IA</h4>
+                        <h4 class="font-medium text-black">{{ __('tools/meta-tag-generator.x_step_ai') }}</h4>
                         <p class="text-sm text-gray-600">{{ __('tools/meta-tag-generator.text_9') }}</p>
                     </div>
                     <div class="space-y-2">
@@ -112,12 +112,12 @@
                 </div>
             </div>
             <div class="bg-white border border-gray-200 rounded-lg p-6">
-                <h3 class="text-lg font-semibold text-black mb-4">Bonnes Pratiques SEO</h3>
+                <h3 class="text-lg font-semibold text-black mb-4">{{ __('tools/meta-tag-generator.x_best_practices') }}</h3>
                 <ul class="space-y-2 text-sm text-gray-600">
-                    <li class="flex items-start gap-2"><span class="text-[#00AEEF] mt-1">•</span><span>Les
+                    <li class="flex items-start gap-2"><span class="text-[#00AEEF] mt-1">•</span><span>{{ __('tools/meta-tag-generator.x_the') }}
                             <strong>{{ __('tools/meta-tag-generator.text_145') }}</strong>
                             {{ __('tools/meta-tag-generator.text_12') }}</span></li>
-                    <li class="flex items-start gap-2"><span class="text-[#00AEEF] mt-1">•</span><span>Les
+                    <li class="flex items-start gap-2"><span class="text-[#00AEEF] mt-1">•</span><span>{{ __('tools/meta-tag-generator.x_the') }}
                             <strong>{{ __('tools/meta-tag-generator.text_13') }}</strong>
                             {{ __('tools/meta-tag-generator.text_14') }}</span></li>
                     <li class="flex items-start gap-2"><span
@@ -126,7 +126,7 @@
                     <li class="flex items-start gap-2"><span
                             class="text-[#00AEEF] mt-1">•</span><span>{{ __('tools/meta-tag-generator.text_16') }}
                             <a href="{{ route('tool', 'og-preview-generator') }}"
-                                class="text-[#00AEEF] font-medium hover:underline">prévisualiser vos balises Open Graph</a> sur les réseaux sociaux.</span>
+                                class="text-[#00AEEF] font-medium hover:underline">{{ __('tools/meta-tag-generator.x_og_link') }}</a> {{ __('tools/meta-tag-generator.x_og_after') }}</span>
                     </li>
                     <li class="flex items-start gap-2"><span
                             class="text-[#00AEEF] mt-1">•</span><span>{{ __('tools/meta-tag-generator.text_17') }}</span>
@@ -304,7 +304,7 @@
                 </div>
                 <div class="mt-6 text-center">
                     <p class="text-sm text-gray-600 mb-2">{{ __('tools/meta-tag-generator.text_33') }}</p><a
-                        href="/contact"
+                        href="{{ lurl('/contact') }}"
                         class="text-[#00AEEF] font-semibold hover:underline inline-flex items-center gap-2 text-sm md:text-base">{{ __('tools/meta-tag-generator.text_34') }}<svg
                             class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
@@ -335,11 +335,11 @@
                             </svg>
                         </div>
                     </div>
-                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="/tools/blog-title-generator" class="stretched-link">Générateur de Titres de Blog IA</a></div>
+                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="{{ lurl('/tools/blog-title-generator') }}" class="stretched-link">{{ __('tools/meta-tag-generator.x_rel_blog_titles') }}</a></div>
                     <p class="text-sm text-gray-600 leading-relaxed mb-4">{{ __('tools/meta-tag-generator.text_37') }}</p>
                     <div
                         class="flex items-center gap-2 text-[#00AEEF] font-semibold text-sm group-hover:gap-3 transition-all">
-                        <span>Essayer gratuitement</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
+                        <span>{{ __('tools/meta-tag-generator.x_try_free') }}</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
                             height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                             stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right w-4 h-4"
                             aria-hidden="true">
@@ -348,7 +348,7 @@
                         </svg>
                     </div>
                     <div class="absolute top-4 right-4"><span
-                            class="inline-block px-2 py-1 text-xs font-medium bg-gray-100 text-gray-600 rounded-full capitalize">ai</span>
+                            class="inline-block px-2 py-1 text-xs font-medium bg-gray-100 text-gray-600 rounded-full capitalize">{{ __('tools/meta-tag-generator.x_cat_ai') }}</span>
                     </div>
                 </div><div class="cs-plain group relative bg-white rounded-xl border border-gray-200 p-6 hover:border-[#00AEEF] hover:shadow-lg transition-all duration-300 hover:-translate-y-1 card-link">
                     <div class="mb-4">
@@ -364,11 +364,11 @@
                             </svg>
                         </div>
                     </div>
-                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="/tools/chatbot-script-generator" class="stretched-link">Générateur de Scripts Chatbot IA</a></div>
+                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="{{ lurl('/tools/chatbot-script-generator') }}" class="stretched-link">{{ __('tools/meta-tag-generator.x_rel_chatbot') }}</a></div>
                     <p class="text-sm text-gray-600 leading-relaxed mb-4">{{ __('tools/meta-tag-generator.text_38') }}</p>
                     <div
                         class="flex items-center gap-2 text-[#00AEEF] font-semibold text-sm group-hover:gap-3 transition-all">
-                        <span>Essayer gratuitement</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
+                        <span>{{ __('tools/meta-tag-generator.x_try_free') }}</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
                             height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                             stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right w-4 h-4"
                             aria-hidden="true">
@@ -377,7 +377,7 @@
                         </svg>
                     </div>
                     <div class="absolute top-4 right-4"><span
-                            class="inline-block px-2 py-1 text-xs font-medium bg-gray-100 text-gray-600 rounded-full capitalize">ai</span>
+                            class="inline-block px-2 py-1 text-xs font-medium bg-gray-100 text-gray-600 rounded-full capitalize">{{ __('tools/meta-tag-generator.x_cat_ai') }}</span>
                     </div>
                 </div><div class="cs-plain group relative bg-white rounded-xl border border-gray-200 p-6 hover:border-[#00AEEF] hover:shadow-lg transition-all duration-300 hover:-translate-y-1 card-link">
                     <div class="mb-4">
@@ -400,11 +400,11 @@
                             </svg>
                         </div>
                     </div>
-                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="/tools/landing-page-generator" class="stretched-link">{{ __('tools/meta-tag-generator.text_146') }}</a></div>
+                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="{{ lurl('/tools/landing-page-generator') }}" class="stretched-link">{{ __('tools/meta-tag-generator.text_146') }}</a></div>
                     <p class="text-sm text-gray-600 leading-relaxed mb-4">{{ __('tools/meta-tag-generator.text_39') }}</p>
                     <div
                         class="flex items-center gap-2 text-[#00AEEF] font-semibold text-sm group-hover:gap-3 transition-all">
-                        <span>Essayer gratuitement</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
+                        <span>{{ __('tools/meta-tag-generator.x_try_free') }}</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
                             height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                             stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right w-4 h-4"
                             aria-hidden="true">
@@ -413,12 +413,12 @@
                         </svg>
                     </div>
                     <div class="absolute top-4 right-4"><span
-                            class="inline-block px-2 py-1 text-xs font-medium bg-gray-100 text-gray-600 rounded-full capitalize">ai</span>
+                            class="inline-block px-2 py-1 text-xs font-medium bg-gray-100 text-gray-600 rounded-full capitalize">{{ __('tools/meta-tag-generator.x_cat_ai') }}</span>
                     </div>
                 </div></div>
             <div class="text-center"><a
                     class="inline-flex items-center gap-2 px-6 py-3 border-2 border-[#00AEEF] text-[#00AEEF] rounded-full font-semibold hover:bg-[#00AEEF] hover:text-white transition-colors"
-                    href="/tools">{{ __('tools/meta-tag-generator.text_40') }} <!-- -->{{ \App\Support\ToolsCatalog::count() }}<!-- --> Outils Gratuits<svg
+                    href="{{ lurl('/tools') }}">{{ __('tools/meta-tag-generator.text_40') }} <!-- -->{{ \App\Support\ToolsCatalog::count() }}<!-- --> {{ __('tools/meta-tag-generator.x_free_tools') }}<svg
                         xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
                         fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                         stroke-linejoin="round" class="lucide lucide-arrow-right w-4 h-4" aria-hidden="true">

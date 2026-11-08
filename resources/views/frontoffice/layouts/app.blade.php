@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="fr" dir="ltr">
+<html lang="{{ app()->getLocale() }}" dir="ltr" data-cs-path="{{ \App\Support\Localizer::currentInternalPath() }}">
 
 <head>
     <meta charset="utf-8" />
@@ -9,28 +9,37 @@
     @php
         // Canonique par défaut : construite sur APP_URL pour rester stable
         // quel que soit l'hôte/schéma de la requête (www, http, proxy…).
-        $seoCanonical = rtrim(config('app.url'), '/').(request()->getPathInfo() === '/' ? '' : request()->getPathInfo());
+        // Version FR (racine, slugs français) / EN (/en, slugs anglais) : voir
+        // config/localization.php. Accueil sans « / » final, comme auparavant.
+        $seoCanonical = rtrim(\App\Support\Localizer::canonical(), '/') ?: rtrim(config('app.url'), '/');
+        $seoLocale = app()->getLocale();
+        $seoAlternates = \App\Support\Localizer::alternates();
     @endphp
 
     {{-- SEO par page --}}
-    <title>@yield('title', 'CodeSommet - Agence Digitale | Développement Web, Design & SEO')</title>
-    <meta name="description" content="@yield('meta_description', 'Agence digitale spécialisée en développement web sur mesure, design UI/UX, branding, SEO, solutions e-commerce et marketing digital. Obtenez votre devis gratuit dès aujourd\'hui.')" />
+    <title>@yield('title', __('layout.default_title'))</title>
+    <meta name="description" content="@yield('meta_description', __('layout.default_description'))" />
     <meta name="author" content="CodeSommet" />
-    <meta name="keywords" content="@yield('meta_keywords', 'développement web Maroc, agence web IA, agence de développement Next.js, développement de tableaux de bord, développement SaaS')" />
+    <meta name="keywords" content="@yield('meta_keywords', __('layout.default_keywords'))" />
     <meta name="robots" content="@yield('robots', 'index, follow')" />
     <meta name="googlebot" content="index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1" />
     @include('frontoffice.partials.tracking-head')
 
     {{-- Open Graph --}}
-    <meta property="og:title" content="@yield('og_title', 'CodeSommet - Agence Digitale | Développement Web, Design & SEO')" />
-    <meta property="og:description" content="@yield('og_description', 'Agence premium de développement web spécialisée dans les sites alimentés par l\'IA, les tableaux de bord intelligents et les plateformes SaaS.')" />
+    <meta property="og:title" content="@yield('og_title', __('layout.default_title'))" />
+    <meta property="og:description" content="@yield('og_description', __('layout.default_og_description'))" />
     <meta property="og:url" content="@yield('og_url', $seoCanonical)" />
     <meta property="og:site_name" content="CodeSommet" />
-    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:locale" content="{{ config("localization.locales.{$seoLocale}.og", 'fr_FR') }}" />
+    @foreach ($seoAlternates as $seoAltLocale => $seoAltUrl)
+        @if ($seoAltLocale !== $seoLocale)
+            <meta property="og:locale:alternate" content="{{ config("localization.locales.{$seoAltLocale}.og") }}" />
+        @endif
+    @endforeach
     <meta property="og:image" content="@yield('og_image', asset('heros/saas-hero.webp'))" />
     <meta property="og:image:width" content="@yield('og_image_width', '1536')" />
     <meta property="og:image:height" content="@yield('og_image_height', '1024')" />
-    <meta property="og:image:alt" content="@yield('og_image_alt', 'CodeSommet - Agence Digitale')" />
+    <meta property="og:image:alt" content="@yield('og_image_alt', __('layout.default_og_image_alt'))" />
     <meta property="og:type" content="@yield('og_type', 'website')" />
 
     {{-- Carte Twitter --}}
@@ -38,12 +47,34 @@
     <meta name="twitter:site" content="@@code_sommet" />
     <meta name="twitter:creator" content="@@code_sommet" />
     {{-- twitter:title : à défaut d'une valeur dédiée, reprend og:title de la page (sinon le titre générique). --}}
-    <meta name="twitter:title" content="{!! trim($__env->yieldContent('twitter_title')) !== '' ? $__env->yieldContent('twitter_title') : $__env->yieldContent('og_title', 'CodeSommet - Agence Digitale | Développement Web, Design & SEO') !!}" />
-    <meta name="twitter:description" content="@yield('twitter_description', 'Agence digitale spécialisée en développement web sur mesure, design UI/UX, branding, SEO, solutions e-commerce et marketing digital. Obtenez votre devis gratuit dès aujourd\'hui.')" />
+    <meta name="twitter:title" content="{!! trim($__env->yieldContent('twitter_title')) !== '' ? $__env->yieldContent('twitter_title') : $__env->yieldContent('og_title', __('layout.default_title')) !!}" />
+    <meta name="twitter:description" content="@yield('twitter_description', __('layout.default_description'))" />
     <meta name="twitter:image" content="@yield('twitter_image', asset('heros/saas-hero.webp'))" />
 
     {{-- Canonical --}}
     <link rel="canonical" href="@yield('canonical', $seoCanonical)" />
+
+    {{-- Versions linguistiques (hreflang réciproques ; x-default = FR, langue par défaut).
+         Pages FR uniquement (blog) ou noindex : aucune alternative déclarée. --}}
+    @if (count($seoAlternates) > 1 && ! str_contains($__env->yieldContent('robots', 'index'), 'noindex'))
+        @foreach ($seoAlternates as $seoAltLocale => $seoAltUrl)
+            <link rel="alternate" hreflang="{{ config("localization.locales.{$seoAltLocale}.hreflang") }}" href="{{ $seoAltUrl }}" />
+        @endforeach
+        <link rel="alternate" hreflang="x-default" href="{{ $seoAlternates[config('localization.default')] }}" />
+    @endif
+
+    {{-- Traductions des scripts : csT('texte FR') renvoie le texte de la langue
+         courante (dictionnaires js/i18n/*.js chargés en EN uniquement ; en FR
+         csT est l'identité, rien ne change). Défini avant tout script. --}}
+    <script>window.CS_LOCALE='{{ $seoLocale }}';window.CS_I18N=window.CS_I18N||{};window.csT=function(s,v){var r=(window.CS_I18N&&Object.prototype.hasOwnProperty.call(window.CS_I18N,s))?window.CS_I18N[s]:s;if(v){for(var k in v){if(Object.prototype.hasOwnProperty.call(v,k)){r=String(r).split('{'+k+'}').join(v[k]);}}}return r;};</script>
+    @if ($seoLocale === 'en')
+        @if (is_file(public_path('js/i18n/en-core.js')))<script src="{{ asset_v('js/i18n/en-core.js') }}" defer></script>@endif
+        @if (request()->is('tools') || request()->is('tools/*'))
+            @foreach (['en-tools-a', 'en-tools-b'] as $seoI18n)
+                @if (is_file(public_path("js/i18n/{$seoI18n}.js")))<script src="{{ asset_v("js/i18n/{$seoI18n}.js") }}" defer></script>@endif
+            @endforeach
+        @endif
+    @endif
 
     {{-- Favicons --}}
     <link rel="icon" type="image/png" href="{{ asset('favicon/favicon-96x96.png') }}" sizes="96x96" />

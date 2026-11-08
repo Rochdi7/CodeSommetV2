@@ -29,8 +29,8 @@
         </div>
         <div class="relative z-10 max-w-5xl mx-auto px-4 text-center">
             <nav class="flex items-center justify-center gap-2 text-sm text-gray-600 mb-8"><a
-                    class="hover:text-[#00AEEF] transition-colors" href="/">CodeSommet</a><span>/</span><a
-                    class="hover:text-[#00AEEF] transition-colors" href="/tools">Outils SEO</a><span>/</span><span
+                    class="hover:text-[#00AEEF] transition-colors" href="{{ lurl('/') }}">CodeSommet</a><span>/</span><a
+                    class="hover:text-[#00AEEF] transition-colors" href="{{ lurl('/tools') }}">{{ __('tools/website-analyzer.x_breadcrumb_tools') }}</a><span>/</span><span
                     class="text-black font-medium">{{ __('tools/website-analyzer.text_173') }}</span></nav>
             <div class="mb-8">
                 <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-black mb-4 leading-tight">
@@ -53,8 +53,8 @@
                 <div class="space-y-6">
                     <div>
                         <h2 class="text-2xl font-bold text-gray-900 mb-2">{{ __('tools/website-analyzer.text_2') }}</h2>
-                        <p class="text-gray-600">Obtenez un retour immédiat sur le SEO, la performance, le design, la sécurité et plus encore : saisissez votre URL et l'outil analyse plus de 40 points de contrôle répartis en 5 catégories.
-                            Vous avez besoin d'une <a class="text-[#00AEEF] hover:text-[#0071BC] font-medium transition-colors" href="{{ route('tool', 'website-readiness-checker') }}">checklist rapide avant lancement</a> plutôt qu'un audit complet de 40+ points ?
+                        <p class="text-gray-600">{{ __('tools/website-analyzer.x_intro_lead') }}
+                            {{ __('tools/website-analyzer.x_intro_need') }} <a class="text-[#00AEEF] hover:text-[#0071BC] font-medium transition-colors" href="{{ route('tool', 'website-readiness-checker') }}">{{ __('tools/website-analyzer.x_intro_link') }}</a> {{ __('tools/website-analyzer.x_intro_after') }}
                         </p>
                     </div>
                     <div class="space-y-2"><label
@@ -103,7 +103,7 @@
                             </div>
                             <div class="flex-1 min-w-0">
                                 <div class="flex items-start justify-between gap-4 mb-2">
-                                    <h3 class="text-lg sm:text-xl font-bold text-black">Saisie de l'URL &amp; vérifications instantanées</h3>
+                                    <h3 class="text-lg sm:text-xl font-bold text-black">{!! __('tools/website-analyzer.x_step_input') !!}</h3>
                                     <div class="flex items-center gap-1.5 text-xs sm:text-sm text-gray-500 flex-shrink-0">
                                         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
                                             viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
@@ -111,7 +111,7 @@
                                             class="lucide lucide-clock w-3.5 h-3.5" aria-hidden="true">
                                             <path d="M12 6v6l4 2"></path>
                                             <circle cx="12" cy="12" r="10"></circle>
-                                        </svg><span>2 seconds</span>
+                                        </svg><span>{{ __('tools/website-analyzer.x_time_2s') }}</span>
                                     </div>
                                 </div>
                                 <p class="text-sm sm:text-base text-gray-600 leading-relaxed">
@@ -134,7 +134,7 @@
                             </div>
                             <div class="flex-1 min-w-0">
                                 <div class="flex items-start justify-between gap-4 mb-2">
-                                    <h3 class="text-lg sm:text-xl font-bold text-black">Analyse SEO</h3>
+                                    <h3 class="text-lg sm:text-xl font-bold text-black">{{ __('tools/website-analyzer.x_seo_analysis') }}</h3>
                                     <div class="flex items-center gap-1.5 text-xs sm:text-sm text-gray-500 flex-shrink-0">
                                         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
                                             viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
@@ -142,12 +142,12 @@
                                             class="lucide lucide-clock w-3.5 h-3.5" aria-hidden="true">
                                             <path d="M12 6v6l4 2"></path>
                                             <circle cx="12" cy="12" r="10"></circle>
-                                        </svg><span>5 seconds</span>
+                                        </svg><span>{{ __('tools/website-analyzer.x_time_5s') }}</span>
                                     </div>
                                 </div>
                                 <p class="text-sm sm:text-base text-gray-600 leading-relaxed">
-                                    {{ __('tools/website-analyzer.text_7') }} Besoin d'enrichir vos données structurées ?
-                                    Utilisez notre <a class="text-[#00AEEF] hover:text-[#0071BC] font-medium transition-colors" href="{{ route('tool', 'schema-generator') }}">générateur de schema markup</a>.</p>
+                                    {{ __('tools/website-analyzer.text_7') }} {{ __('tools/website-analyzer.x_schema_need') }}
+                                    {{ __('tools/website-analyzer.x_use_our') }} <a class="text-[#00AEEF] hover:text-[#0071BC] font-medium transition-colors" href="{{ route('tool', 'schema-generator') }}">{{ __('tools/website-analyzer.x_schema_link') }}</a>.</p>
                             </div>
                         </div>
                         <div
@@ -176,12 +176,11 @@
                                             class="lucide lucide-clock w-3.5 h-3.5" aria-hidden="true">
                                             <path d="M12 6v6l4 2"></path>
                                             <circle cx="12" cy="12" r="10"></circle>
-                                        </svg><span>8 seconds</span>
+                                        </svg><span>{{ __('tools/website-analyzer.x_time_8s') }}</span>
                                     </div>
                                 </div>
                                 <p class="text-sm sm:text-base text-gray-600 leading-relaxed">
-                                    {{ __('tools/website-analyzer.text_9') }} Pour une analyse encore plus poussée de vos
-                                    Core Web Vitals, essayez notre <a class="text-[#00AEEF] hover:text-[#0071BC] font-medium transition-colors" href="{{ route('tool', 'page-speed-analyzer') }}">analyseur de vitesse de page dédié</a>.</p>
+                                    {{ __('tools/website-analyzer.text_9') }} {{ __('tools/website-analyzer.x_cwv_more') }} <a class="text-[#00AEEF] hover:text-[#0071BC] font-medium transition-colors" href="{{ route('tool', 'page-speed-analyzer') }}">{{ __('tools/website-analyzer.x_speed_link') }}</a>.</p>
                             </div>
                         </div>
                         <div
@@ -214,7 +213,7 @@
                                             class="lucide lucide-clock w-3.5 h-3.5" aria-hidden="true">
                                             <path d="M12 6v6l4 2"></path>
                                             <circle cx="12" cy="12" r="10"></circle>
-                                        </svg><span>10 seconds</span>
+                                        </svg><span>{{ __('tools/website-analyzer.x_time_10s') }}</span>
                                     </div>
                                 </div>
                                 <p class="text-sm sm:text-base text-gray-600 leading-relaxed">
@@ -241,7 +240,7 @@
                             </div>
                             <div class="flex-1 min-w-0">
                                 <div class="flex items-start justify-between gap-4 mb-2">
-                                    <h3 class="text-lg sm:text-xl font-bold text-black">Personalized Improvement Plan</h3>
+                                    <h3 class="text-lg sm:text-xl font-bold text-black">{{ __('tools/website-analyzer.x_step_plan') }}</h3>
                                     <div class="flex items-center gap-1.5 text-xs sm:text-sm text-gray-500 flex-shrink-0">
                                         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
                                             viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
@@ -249,7 +248,7 @@
                                             class="lucide lucide-clock w-3.5 h-3.5" aria-hidden="true">
                                             <path d="M12 6v6l4 2"></path>
                                             <circle cx="12" cy="12" r="10"></circle>
-                                        </svg><span>8 seconds</span>
+                                        </svg><span>{{ __('tools/website-analyzer.x_time_8s') }}</span>
                                     </div>
                                 </div>
                                 <p class="text-sm sm:text-base text-gray-600 leading-relaxed">
@@ -260,8 +259,7 @@
                     <div
                         class="mt-6 p-4 bg-gradient-to-r from-[#00AEEF]/10 to-orange-50 border border-[#00AEEF]/20 rounded-lg">
                         <div class="flex items-center justify-between flex-wrap gap-2">
-                            <p class="text-sm font-medium text-gray-800"><strong class="text-[#00AEEF]">Temps total
-                                    d'analyse :</strong> Approximately 30 seconds for complete results</p>
+                            <p class="text-sm font-medium text-gray-800"><strong class="text-[#00AEEF]">{{ __('tools/website-analyzer.x_total_time') }}</strong> {{ __('tools/website-analyzer.x_total_time_value') }}</p>
                             <div class="flex items-center gap-2 text-sm text-gray-600"><svg
                                     xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
                                     fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
@@ -294,7 +292,7 @@
                                     </svg>
                                 </div>
                                 <div class="flex-1 text-left min-w-0">
-                                    <h3 class="text-lg sm:text-xl font-bold text-black mb-1">Analyse SEO</h3>
+                                    <h3 class="text-lg sm:text-xl font-bold text-black mb-1">{{ __('tools/website-analyzer.x_seo_analysis') }}</h3>
                                     <p class="text-sm text-gray-600">10<!-- --> {{ __('tools/website-analyzer.text_16') }}
                                     </p>
                                 </div>
@@ -553,7 +551,7 @@
                     <div class="mb-8">
                         <h2 class="text-2xl md:text-3xl font-bold text-black mb-3">
                             {{ __('tools/website-analyzer.text_27') }}</h2>
-                        <p class="text-base text-gray-600">Cet analyseur ne se contente pas de vérifier quelques balises : il combine des contrôles SEO, de performance, de design et de sécurité pour fournir un premier diagnostic complet de votre page.</p>
+                        <p class="text-base text-gray-600">{{ __('tools/website-analyzer.x_why_intro') }}</p>
                     </div>
                     <div class="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6">
                         <div
@@ -576,8 +574,7 @@
                                 <div>
                                     <h3 class="text-lg font-bold text-black mb-1">
                                         {{ __('tools/website-analyzer.text_28') }}</h3><span
-                                        class="text-xs font-semibold text-pink-600 uppercase tracking-wide">Computer
-                                        Vision</span>
+                                        class="text-xs font-semibold text-pink-600 uppercase tracking-wide">{{ __('tools/website-analyzer.x_badge_cv') }}</span>
                                 </div>
                             </div>
                             <p class="text-sm text-gray-700 leading-relaxed">{{ __('tools/website-analyzer.text_29') }}
@@ -600,12 +597,11 @@
                                 <div>
                                     <h3 class="text-lg font-bold text-black mb-1">
                                         {{ __('tools/website-analyzer.text_30') }}</h3><span
-                                        class="text-xs font-semibold text-blue-600 uppercase tracking-wide">40+
-                                        checks</span>
+                                        class="text-xs font-semibold text-blue-600 uppercase tracking-wide">{{ __('tools/website-analyzer.x_badge_checks') }}</span>
                                 </div>
                             </div>
                             <p class="text-sm text-gray-700 leading-relaxed">{{ __('tools/website-analyzer.text_31') }}
-                                Pour un contrôle de sécurité encore plus approfondi, consultez notre <a class="text-[#00AEEF] hover:text-[#0071BC] font-medium transition-colors" href="{{ route('tool', 'ssl-certificate-checker') }}">vérificateur de certificat SSL détaillé</a>.
+                                {{ __('tools/website-analyzer.x_ssl_more') }} <a class="text-[#00AEEF] hover:text-[#0071BC] font-medium transition-colors" href="{{ route('tool', 'ssl-certificate-checker') }}">{{ __('tools/website-analyzer.x_ssl_link') }}</a>.
                             </p>
                         </div>
                         <div
@@ -624,8 +620,7 @@
                                 <div>
                                     <h3 class="text-lg font-bold text-black mb-1">
                                         {{ __('tools/website-analyzer.text_32') }}</h3><span
-                                        class="text-xs font-semibold text-[#00AEEF] uppercase tracking-wide">4-week
-                                        plan</span>
+                                        class="text-xs font-semibold text-[#00AEEF] uppercase tracking-wide">{{ __('tools/website-analyzer.x_badge_plan') }}</span>
                                 </div>
                             </div>
                             <p class="text-sm text-gray-700 leading-relaxed">{{ __('tools/website-analyzer.text_33') }}
@@ -648,8 +643,7 @@
                                 <div>
                                     <h3 class="text-lg font-bold text-black mb-1">
                                         {{ __('tools/website-analyzer.text_34') }}</h3><span
-                                        class="text-xs font-semibold text-green-600 uppercase tracking-wide">30 seconds
-                                        total</span>
+                                        class="text-xs font-semibold text-green-600 uppercase tracking-wide">{{ __('tools/website-analyzer.x_badge_time') }}</span>
                                 </div>
                             </div>
                             <p class="text-sm text-gray-700 leading-relaxed">{{ __('tools/website-analyzer.text_35') }}
@@ -672,8 +666,7 @@
                                 <div>
                                     <h3 class="text-lg font-bold text-black mb-1">
                                         {{ __('tools/website-analyzer.text_36') }}</h3><span
-                                        class="text-xs font-semibold text-indigo-600 uppercase tracking-wide">16+
-                                        industries</span>
+                                        class="text-xs font-semibold text-indigo-600 uppercase tracking-wide">{{ __('tools/website-analyzer.x_badge_industries') }}</span>
                                 </div>
                             </div>
                             <p class="text-sm text-gray-700 leading-relaxed">{{ __('tools/website-analyzer.text_37') }}
@@ -730,10 +723,10 @@
                                 <tr class="border-b-2 border-gray-200">
                                     <th
                                         class="text-left py-4 px-4 text-sm font-bold text-gray-700 uppercase tracking-wide">
-                                        Critère</th>
+                                        {{ __('tools/website-analyzer.x_th_criterion') }}</th>
                                     <th
                                         class="text-left py-4 px-4 text-sm font-bold text-gray-700 uppercase tracking-wide">
-                                        Audit manuel</th>
+                                        {{ __('tools/website-analyzer.x_th_manual') }}</th>
                                     <th
                                         class="text-left py-4 px-4 text-sm font-bold text-[#00AEEF] uppercase tracking-wide">
                                         {{ __('tools/website-analyzer.text_177') }}</th>
@@ -742,8 +735,8 @@
                             <tbody>
                                 <tr
                                     class="border-b border-gray-100 bg-white hover:bg-orange-50 transition-colors duration-200">
-                                    <td class="py-4 px-4 text-sm font-medium text-gray-900">Coût</td>
-                                    <td class="py-4 px-4 text-sm text-gray-600">Variable, sur devis</td>
+                                    <td class="py-4 px-4 text-sm font-medium text-gray-900">{{ __('tools/website-analyzer.x_row_cost') }}</td>
+                                    <td class="py-4 px-4 text-sm text-gray-600">{{ __('tools/website-analyzer.x_manual_cost') }}</td>
                                     <td class="py-4 px-4">
                                         <div class="flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg"
                                                 width="24" height="24" viewBox="0 0 24 24" fill="none"
@@ -753,13 +746,13 @@
                                                 aria-hidden="true">
                                                 <circle cx="12" cy="12" r="10"></circle>
                                                 <path d="m9 12 2 2 4-4"></path>
-                                            </svg><span class="text-sm font-semibold text-black">Gratuit</span></div>
+                                            </svg><span class="text-sm font-semibold text-black">{{ __('tools/website-analyzer.x_auto_cost') }}</span></div>
                                     </td>
                                 </tr>
                                 <tr
                                     class="border-b border-gray-100 bg-gray-50 hover:bg-orange-50 transition-colors duration-200">
-                                    <td class="py-4 px-4 text-sm font-medium text-gray-900">Délai</td>
-                                    <td class="py-4 px-4 text-sm text-gray-600">Plusieurs jours</td>
+                                    <td class="py-4 px-4 text-sm font-medium text-gray-900">{{ __('tools/website-analyzer.x_row_time') }}</td>
+                                    <td class="py-4 px-4 text-sm text-gray-600">{{ __('tools/website-analyzer.x_manual_time') }}</td>
                                     <td class="py-4 px-4">
                                         <div class="flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg"
                                                 width="24" height="24" viewBox="0 0 24 24" fill="none"
@@ -769,14 +762,14 @@
                                                 aria-hidden="true">
                                                 <circle cx="12" cy="12" r="10"></circle>
                                                 <path d="m9 12 2 2 4-4"></path>
-                                            </svg><span class="text-sm font-semibold text-black">Environ 30 secondes</span></div>
+                                            </svg><span class="text-sm font-semibold text-black">{{ __('tools/website-analyzer.x_auto_time') }}</span></div>
                                     </td>
                                 </tr>
                                 <tr
                                     class="border-b border-gray-100 bg-white hover:bg-orange-50 transition-colors duration-200">
                                     <td class="py-4 px-4 text-sm font-medium text-gray-900">
                                         {{ __('tools/website-analyzer.text_44') }}</td>
-                                    <td class="py-4 px-4 text-sm text-gray-600">15 à 20 points</td>
+                                    <td class="py-4 px-4 text-sm text-gray-600">{{ __('tools/website-analyzer.x_manual_checks') }}</td>
                                     <td class="py-4 px-4">
                                         <div class="flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg"
                                                 width="24" height="24" viewBox="0 0 24 24" fill="none"
@@ -795,7 +788,7 @@
                                     class="border-b border-gray-100 bg-gray-50 hover:bg-orange-50 transition-colors duration-200">
                                     <td class="py-4 px-4 text-sm font-medium text-gray-900">
                                         {{ __('tools/website-analyzer.text_178') }}</td>
-                                    <td class="py-4 px-4 text-sm text-gray-600">Selon l'appréciation de l'auditeur</td>
+                                    <td class="py-4 px-4 text-sm text-gray-600">{{ __('tools/website-analyzer.x_manual_design') }}</td>
                                     <td class="py-4 px-4">
                                         <div class="flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg"
                                                 width="24" height="24" viewBox="0 0 24 24" fill="none"
@@ -805,7 +798,7 @@
                                                 aria-hidden="true">
                                                 <circle cx="12" cy="12" r="10"></circle>
                                                 <path d="m9 12 2 2 4-4"></path>
-                                            </svg><span class="text-sm font-semibold text-black">Analyse par vision par ordinateur</span></div>
+                                            </svg><span class="text-sm font-semibold text-black">{{ __('tools/website-analyzer.x_auto_design') }}</span></div>
                                     </td>
                                 </tr>
                                 <tr
@@ -822,13 +815,13 @@
                                                 aria-hidden="true">
                                                 <circle cx="12" cy="12" r="10"></circle>
                                                 <path d="m9 12 2 2 4-4"></path>
-                                            </svg><span class="text-sm font-semibold text-black">Données automatisées en temps réel</span></div>
+                                            </svg><span class="text-sm font-semibold text-black">{{ __('tools/website-analyzer.x_auto_cwv') }}</span></div>
                                     </td>
                                 </tr>
                                 <tr
                                     class="border-b border-gray-100 bg-gray-50 hover:bg-orange-50 transition-colors duration-200">
-                                    <td class="py-4 px-4 text-sm font-medium text-gray-900">Plan d'amélioration</td>
-                                    <td class="py-4 px-4 text-sm text-gray-600">Recommandations selon l'auditeur</td>
+                                    <td class="py-4 px-4 text-sm font-medium text-gray-900">{{ __('tools/website-analyzer.x_row_plan') }}</td>
+                                    <td class="py-4 px-4 text-sm text-gray-600">{{ __('tools/website-analyzer.x_manual_plan') }}</td>
                                     <td class="py-4 px-4">
                                         <div class="flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg"
                                                 width="24" height="24" viewBox="0 0 24 24" fill="none"
@@ -845,8 +838,8 @@
                                 </tr>
                                 <tr
                                     class="border-b border-gray-100 bg-white hover:bg-orange-50 transition-colors duration-200">
-                                    <td class="py-4 px-4 text-sm font-medium text-gray-900">Benchmark Sectoriel</td>
-                                    <td class="py-4 px-4 text-sm text-gray-600">Non inclus</td>
+                                    <td class="py-4 px-4 text-sm font-medium text-gray-900">{{ __('tools/website-analyzer.x_row_benchmark') }}</td>
+                                    <td class="py-4 px-4 text-sm text-gray-600">{{ __('tools/website-analyzer.x_manual_benchmark') }}</td>
                                     <td class="py-4 px-4">
                                         <div class="flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg"
                                                 width="24" height="24" viewBox="0 0 24 24" fill="none"
@@ -856,13 +849,12 @@
                                                 aria-hidden="true">
                                                 <circle cx="12" cy="12" r="10"></circle>
                                                 <path d="m9 12 2 2 4-4"></path>
-                                            </svg><span class="text-sm font-semibold text-black">16+ standards
-                                                sectoriels</span></div>
+                                            </svg><span class="text-sm font-semibold text-black">{{ __('tools/website-analyzer.x_auto_benchmark') }}</span></div>
                                     </td>
                                 </tr>
                                 <tr
                                     class="border-b border-gray-100 bg-gray-50 hover:bg-orange-50 transition-colors duration-200">
-                                    <td class="py-4 px-4 text-sm font-medium text-gray-900">Audits de suivi</td>
+                                    <td class="py-4 px-4 text-sm font-medium text-gray-900">{{ __('tools/website-analyzer.x_row_followup') }}</td>
                                     <td class="py-4 px-4 text-sm text-gray-600">{{ __('tools/website-analyzer.text_48') }}
                                     </td>
                                     <td class="py-4 px-4">
@@ -892,32 +884,32 @@
                                 <path d="m9 12 2 2 4-4"></path>
                             </svg>
                             <div>
-                                <p class="text-sm text-gray-800 leading-relaxed"><strong class="text-black">Un premier diagnostic gratuit en quelques minutes</strong>, sans attendre un audit manuel. Pour une stratégie complète (mots-clés, concurrence, contenus), l'analyse d'un consultant SEO reste complémentaire.</p>
+                                <p class="text-sm text-gray-800 leading-relaxed"><strong class="text-black">{{ __('tools/website-analyzer.x_note_strong') }}</strong>{{ __('tools/website-analyzer.x_note_rest') }}</p>
                             </div>
                         </div>
                     </div>
                     <div class="mt-6 flex flex-wrap gap-3"><a
                             class="inline-flex items-center gap-2 text-sm text-[#00AEEF] hover:text-[#0071BC] font-medium transition-colors"
-                            href="/our-work/mon-asso"><svg xmlns="http://www.w3.org/2000/svg" width="24"
+                            href="{{ lurl('/our-work/mon-asso') }}"><svg xmlns="http://www.w3.org/2000/svg" width="24"
                                 height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                 stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
                                 class="lucide lucide-chevron-right w-4 h-4" aria-hidden="true">
                                 <path d="m9 18 6-6-6-6"></path>
-                            </svg>Voir l'étude de cas Mon Asso</a><a
+                            </svg>{{ __('tools/website-analyzer.x_case_monasso') }}</a><a
                             class="inline-flex items-center gap-2 text-sm text-[#00AEEF] hover:text-[#0071BC] font-medium transition-colors"
-                            href="/our-work/dental-pro"><svg xmlns="http://www.w3.org/2000/svg" width="24"
+                            href="{{ lurl('/our-work/dental-pro') }}"><svg xmlns="http://www.w3.org/2000/svg" width="24"
                                 height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                 stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
                                 class="lucide lucide-chevron-right w-4 h-4" aria-hidden="true">
                                 <path d="m9 18 6-6-6-6"></path>
-                            </svg>Voir l'étude de cas Dental Pro</a><a
+                            </svg>{{ __('tools/website-analyzer.x_case_dentalpro') }}</a><a
                             class="inline-flex items-center gap-2 text-sm text-[#00AEEF] hover:text-[#0071BC] font-medium transition-colors"
                             href="{{ route('get-quote') }}"><svg xmlns="http://www.w3.org/2000/svg" width="24"
                                 height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                 stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
                                 class="lucide lucide-chevron-right w-4 h-4" aria-hidden="true">
                                 <path d="m9 18 6-6-6-6"></path>
-                            </svg>Obtenir un devis pour la refonte de votre site</a></div>
+                            </svg>{{ __('tools/website-analyzer.x_quote_redesign') }}</a></div>
                 </div>
             </div>
             <div class="bg-gradient-to-br from-gray-50 to-white border border-gray-200 rounded-lg p-6 md:p-8">
@@ -1137,7 +1129,7 @@
                 </div>
                 <div class="mt-6 text-center">
                     <p class="text-sm text-gray-600 mb-2">{{ __('tools/website-analyzer.text_67') }}</p><a
-                        href="/contact"
+                        href="{{ lurl('/contact') }}"
                         class="text-[#00AEEF] font-semibold hover:underline inline-flex items-center gap-2 text-sm md:text-base">{{ __('tools/website-analyzer.text_68') }}<svg
                             class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"

@@ -263,4 +263,116 @@ return [
     'seo_fix_5f02362d' => 'Des résultats réels obtenus avec des entreprises du e-commerce',
     'seo_fix_5f594587' => 'Adopté par les entreprises du e-commerce',
     'seo_fix_21358819' => 'Fonctionnalités essentielles d\'un site de vente en ligne',
+    'x_accueil' => 'Accueil',
+    'x_accepte_actuellement_e_commerce' => 'Accepte Actuellement les
+E-commerce Projets',
+    'x_ventes_ligne' => 'VENTES
+EN LIGNE',
+    'x_voir_tarifs' => 'Voir les
+Tarifs',
+    'x_boutiques_e_commerce_mesure' => 'Boutiques E-commerce sur Mesure',
+    'x_pourquoi_nous_choisir' => 'Pourquoi Nous Choisir',
+    'x_pourquoi_choisir_codesommet_dans' => 'Pourquoi Choisir CodeSommet dans le secteur
+E-commerce?',
+    'x_recommandations_produits_par_ia' => 'Recommandations de
+Produits par IA',
+    'x_tableau_bord_analyse_ventes' => 'Tableau de Bord
+d\'Analyse des Ventes',
+    'x_projets_livres_mesure' => 'Projets livrés sur mesure',
+    'x_prospects_generes_clients' => 'Prospects générés pour nos clients',
+    'x_clients_accompagnes' => 'Clients accompagnés',
+    'x_tout_ce_dont_site' => 'Tout ce dont un site de vente en ligne au Maroc a besoin, sur une seule plateforme : catalogue, paiement, livraison et suivi des commandes.',
+    'x_passerelles_paiement_multiples_strip' => 'Passerelles de paiement multiples
+: Stripe, PayPal, Apple Pay, Google Pay. Nous concevons aussi des',
+    'x_paiements_securises' => 'paiements sécurisés',
+    'x_e_commerce_marketplaces_financieres' => 'pour le e-commerce et les marketplaces financières',
+    'x_recommandations_produits_par_ia_2' => 'Recommandations de Produits par IA',
+    'x_tableau_bord_analyse_ventes_2' => 'Tableau de Bord d\'Analyse des Ventes',
+    'x_classements_performance_produit_rota' => 'Classements de performance produit
+et rotation des stocks',
+    'x_projets_reels_resultats_reels' => 'Projets réels, résultats réels. Découvrez
+comment nous avons aidé les entreprises en
+E-commerce',
+    'x_beaute' => 'Beauté',
+    'x_boutique_e_commerce_beaute' => 'Boutique e-commerce de beauté et lunettes de luxe',
+    'x_maroc' => 'Maroc',
+    'x_calendrier_lancement_2_5' => 'Calendrier de Lancement en 2-5 Jours',
+    'x_etape_1' => 'Étape 1',
+    'x_planification_structure_taxonomie_ca' => 'Planification de la structure et
+de la taxonomie du catalogue produits',
+    'x_maquettes_pages_produits_flux' => 'Maquettes de pages produits et
+flux de paiement',
+    'x_etape_2' => 'Étape 2',
+    'x_etape_3' => 'Étape 3',
+    'x_etape_4' => 'Étape 4',
+    'x_tests_paiement_avec_cartes' => 'Tests de paiement avec cartes de
+test et comptes sandbox',
+    'x_configuration_suivi_google_analytics' => 'Configuration du suivi Google
+Analytics et Facebook Pixel',
+    'x_optimisation_seo_pages_produits' => 'Optimisation SEO pour les pages
+produits et les collections',
+    'x_e_commerce_projet_site' => 'e-commerce projet
+de
+site web ?',
+    'x_design_responsive_mobile_first' => 'Design responsive mobile-first',
+    'x_connectez_vous_whatsapp' => 'Connectez-vous
+sur WhatsApp',
+    'x_obtenir_devis_gratuit' => 'Obtenir
+Votre Devis Gratuit',
+    'x_ecrivez_nous_whatsapp' => 'Écrivez-nous sur WhatsApp',
+    'x_audit_seo' => 'Audit SEO',
+    'x_analyser_site_web_100' => 'Analyser Votre Site Web - 100%
+Gratuit',
+    'x_autres_e_commerce_agences' => 'Autres E-commerce Agences',
+    'x_agences_internationales' => 'Agences Internationales',
+    'x_optimisation_paiement' => 'Optimisation du
+Paiement',
+    'x_options_paiement' => 'Options de Paiement',
+    'x_stripe_paypal_apple_pay' => 'Stripe, PayPal, Apple Pay, Google Pay,
+cryptomonnaie',
+    'x_gestion_stocks' => 'Gestion des Stocks',
+    'x_comptage_stock_basique' => 'Comptage de
+stock basique',
+    'x_suivi_par_tableur_manuel' => 'Suivi par
+tableur manuel',
+    'x_recommandations_ia' => 'Recommandations IA',
+    'x_pas_moteur_recommandation' => 'Pas de
+moteur de recommandation',
+    'x_analytique' => 'Analytique',
+    'x_google_analytics_basique_uniquement' => 'Google
+Analytics basique uniquement',
+    'x_design_desktop_first_mobile' => 'Design
+desktop-first, mobile maladroit',
+    'x_calendrier_lancement' => 'Calendrier de
+Lancement',
+    'x_e_commerce_entreprises' => 'E-commerce Entreprises',
+    'x_ce_que_clients_disent' => 'Ce que Nos Clients Disent de Nous',
+    'x_ne_nous_croyez_pas' => 'Ne nous croyez pas sur parole. Écoutez les
+entreprises en
+E-commerce',
+    'x_suivant_testimonials' => 'Suivant testimonials',
+    'x_aller_groupe_temoignages_1' => 'Aller au groupe de témoignages 1',
+    'x_aller_groupe_temoignages_2' => 'Aller au groupe de témoignages 2',
+    'x_londres' => 'Londres',
+    'x_royaume_uni' => 'Royaume-Uni',
+    'x_vous_cherchez_e_commerce' => 'Vous cherchez
+e-commerce',
+    'x_plateformes_saas' => 'Plateformes SaaS',
+    'x_plateformes_fintech' => 'Plateformes FinTech',
+    'x_passerelles_paiement_portefeuilles_n' => 'Passerelles de paiement, portefeuilles numériques et plateformes financières sécurisées et conformes.',
+    'x_immobilier' => 'Immobilier',
+    'x_portails_immobiliers_sites_agences' => 'Portails immobiliers et sites d\'agences avec annonces, recherche avancée et prise de contact qualifiée.',
+    'x_audit_gratuit_site_web' => 'Audit Gratuit de Site Web',
+    'x_contactez_nous' => 'Contactez-nous',
+    'x_contactez_nous_exigences_projet' => 'Contactez-nous pour les
+exigences de votre projet',
+    'x_explorez_tous_services_offres' => 'Explorez tous nos services et
+offres',
+    'x_rejoignez_entreprises_visionnaires_q' => 'Rejoignez les entreprises
+visionnaires qui ont choisi l\'excellence',
+    'x_analyser_mon_site_gratuitement' => 'Analyser Mon Site Gratuitement',
+    'x_analyser_site_web' => 'Analyser
+Votre Site Web',
+    'x_contactez_e_commerce_team' => 'Contactez
+notre E-commerce team',
 ];

@@ -16,7 +16,7 @@
 
 @section('tool_results')
     <div class="grid grid-cols-2 md:grid-cols-4 gap-3 mb-6">
-        @foreach (['allowed' => ['Robots autorisés', 'text-black'], 'blocked' => ['Robots bloqués', 'text-red-600'], 'training' => ['Entraînement autorisé', 'text-orange-600'], 'explicit' => ['Règles dédiées', 'text-black']] as $key => [$label, $color])
+        @foreach (['allowed' => [$t('x_robots_autorises'), 'text-black'], 'blocked' => [$t('x_robots_bloques'), 'text-red-600'], 'training' => [$t('x_entrainement_autorise'), 'text-orange-600'], 'explicit' => [$t('x_regles_dediees'), 'text-black']] as $key => [$label, $color])
             <div class="bg-white rounded-xl border border-gray-200 p-4">
                 <div id="ai-stat-{{ $key }}" class="text-2xl md:text-3xl font-bold {{ $color }}">0</div>
                 <div class="text-xs md:text-sm text-gray-500 mt-1">{{ $label }}</div>
@@ -26,30 +26,30 @@
     <div class="grid lg:grid-cols-3 gap-6 mb-6">
         <div class="lg:col-span-2 bg-white rounded-xl border border-gray-200">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 p-4 border-b border-gray-200">
-                <h2 class="text-lg font-semibold text-gray-900">Robots d'IA</h2>
+                <h2 class="text-lg font-semibold text-gray-900">{{ $t('x_robots_ia') }}</h2>
                 <div role="tablist" aria-label="Usage" class="tv-tabs border-0">
-                    <button type="button" role="tab" data-ai-kind="all" aria-selected="true" class="tv-tab">Tous</button>
-                    <button type="button" role="tab" data-ai-kind="training" aria-selected="false" class="tv-tab">Entraînement</button>
-                    <button type="button" role="tab" data-ai-kind="search" aria-selected="false" class="tv-tab">Recherche</button>
-                    <button type="button" role="tab" data-ai-kind="assistant" aria-selected="false" class="tv-tab">Navigation</button>
+                    <button type="button" role="tab" data-ai-kind="all" aria-selected="true" class="tv-tab">{{ $t('x_tous') }}</button>
+                    <button type="button" role="tab" data-ai-kind="training" aria-selected="false" class="tv-tab">{{ $t('x_entrainement') }}</button>
+                    <button type="button" role="tab" data-ai-kind="search" aria-selected="false" class="tv-tab">{{ $t('x_recherche') }}</button>
+                    <button type="button" role="tab" data-ai-kind="assistant" aria-selected="false" class="tv-tab">{{ $t('x_navigation') }}</button>
                 </div>
             </div>
             <div id="ai-table"></div>
         </div>
         <div class="space-y-6">
             <div class="bg-white rounded-xl border border-gray-200 p-4 md:p-6">
-                <h2 class="text-lg font-semibold text-gray-900 mb-2">Signaux de la page</h2>
+                <h2 class="text-lg font-semibold text-gray-900 mb-2">{{ $t('x_signaux_page') }}</h2>
                 <div id="ai-signals"></div>
             </div>
             <div class="bg-white rounded-xl border border-gray-200 p-4 md:p-6">
-                <h2 class="text-lg font-semibold text-gray-900 mb-2">robots.txt prêt à copier</h2>
-                <div role="tablist" aria-label="Extrait" class="tv-tabs mb-3">
-                    <button type="button" role="tab" id="ai-tab-block" aria-selected="true" aria-controls="ai-panel-block" class="tv-tab">Bloquer l'entraînement</button>
-                    <button type="button" role="tab" id="ai-tab-allow" aria-selected="false" aria-controls="ai-panel-allow" class="tv-tab">Tout autoriser</button>
+                <h2 class="text-lg font-semibold text-gray-900 mb-2">{{ $t('x_robots_txt_pret_copier') }}</h2>
+                <div role="tablist" aria-label="{{ $t('x_extrait') }}" class="tv-tabs mb-3">
+                    <button type="button" role="tab" id="ai-tab-block" aria-selected="true" aria-controls="ai-panel-block" class="tv-tab">{{ $t('x_bloquer_entrainement') }}</button>
+                    <button type="button" role="tab" id="ai-tab-allow" aria-selected="false" aria-controls="ai-panel-allow" class="tv-tab">{{ $t('x_tout_autoriser') }}</button>
                 </div>
-                <div id="ai-panel-block" role="tabpanel"><pre id="ai-snippet-block" class="tv-code tv-mono tv-pre text-xs"></pre><button type="button" data-ai-copy="block" class="mt-2 h-9 px-3 rounded-lg border border-gray-200 text-xs font-semibold hover:border-[#00AEEF] hover:text-[#00AEEF]">Copier</button></div>
-                <div id="ai-panel-allow" role="tabpanel" class="hidden"><pre id="ai-snippet-allow" class="tv-code tv-mono tv-pre text-xs"></pre><button type="button" data-ai-copy="allow" class="mt-2 h-9 px-3 rounded-lg border border-gray-200 text-xs font-semibold hover:border-[#00AEEF] hover:text-[#00AEEF]">Copier</button></div>
-                <p class="text-xs text-gray-500 mt-3">Un groupe dédié remplace le groupe « * » pour ce robot : si vous bloquiez déjà des dossiers pour tous, répétez-les dans le nouveau groupe.</p>
+                <div id="ai-panel-block" role="tabpanel"><pre id="ai-snippet-block" class="tv-code tv-mono tv-pre text-xs"></pre><button type="button" data-ai-copy="block" class="mt-2 h-9 px-3 rounded-lg border border-gray-200 text-xs font-semibold hover:border-[#00AEEF] hover:text-[#00AEEF]">{{ $t('x_copier') }}</button></div>
+                <div id="ai-panel-allow" role="tabpanel" class="hidden"><pre id="ai-snippet-allow" class="tv-code tv-mono tv-pre text-xs"></pre><button type="button" data-ai-copy="allow" class="mt-2 h-9 px-3 rounded-lg border border-gray-200 text-xs font-semibold hover:border-[#00AEEF] hover:text-[#00AEEF]">{{ $t('x_copier') }}</button></div>
+                <p class="text-xs text-gray-500 mt-3">{{ $t('x_groupe_dedie_remplace_groupe_ce') }}</p>
             </div>
         </div>
     </div>

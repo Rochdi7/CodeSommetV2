@@ -39,7 +39,7 @@ class ContactController extends Controller
 
             return back()
                 ->withInput($request->except('message'))
-                ->with('contact_error', 'Une erreur est survenue. Veuillez réessayer.');
+                ->with('contact_error', __('Une erreur est survenue. Veuillez réessayer.'));
         }
 
         // The next page view reports the lead to GA4 / GTM / Pixel (partials/tracking-tags).
@@ -56,17 +56,17 @@ class ContactController extends Controller
         // source of truth, so a mail failure here must not lose the enquiry
         // or block the visitor's success response.
         try {
-            Mail::to(config('mail.from.address'))->send(new ContactMessageReceived($contactMessage));
+            Mail::to(config('mail.from.address'))->locale(config('localization.default', 'fr'))->send(new ContactMessageReceived($contactMessage));
         } catch (\Throwable $e) {
             Log::error('Contact message #'.$contactMessage->id.' stored but notification email failed: '.$e->getMessage());
         }
 
         try {
-            Mail::to($contactMessage->email)->send(new ContactMessageConfirmation($contactMessage));
+            Mail::to($contactMessage->email)->locale(app()->getLocale())->send(new ContactMessageConfirmation($contactMessage));
         } catch (\Throwable $e) {
             Log::error('Contact message #'.$contactMessage->id.' confirmation email to sender failed: '.$e->getMessage());
         }
 
-        return back()->with('contact_success', 'Merci ! Votre message a bien été envoyé. Nous vous répondrons rapidement.');
+        return back()->with('contact_success', __('Merci ! Votre message a bien été envoyé. Nous vous répondrons rapidement.'));
     }
 }

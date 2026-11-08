@@ -9,21 +9,21 @@
 @section('tool_form')
     <div class="space-y-2">
         <div class="flex items-center justify-between gap-2"><label for="ue-input" class="block text-sm font-medium text-black">{{ $t('label_input') }}<span class="text-[#00AEEF] ml-1">*</span></label>
-            <span id="ue-count" class="text-xs text-gray-500">0 ligne</span></div>
+            <span id="ue-count" class="text-xs text-gray-500">{{ __('tools/url-editor.x_count_zero') }}</span></div>
         <textarea id="ue-input" rows="9" required spellcheck="false" placeholder="https://example.com/page?utm_source=newsletter#avis&#10;http://www.example.com/page/&#10;https://example.com/contact"
             class="{{ $field }} py-3 resize-y tv-mono text-sm"></textarea>
     </div>
     <fieldset class="space-y-3">
-        <legend class="block text-sm font-medium text-black mb-1">Nettoyages</legend>
+        <legend class="block text-sm font-medium text-black mb-1">{{ __('tools/url-editor.x_cleanups') }}</legend>
         <div class="grid sm:grid-cols-2 gap-3">
-            <label class="{{ $check }}"><input id="ue-trim" type="checkbox" checked class="{{ $box }}" /><span>Retirer les espaces et les lignes vides</span></label>
-            <label class="{{ $check }}"><input id="ue-https" type="checkbox" class="{{ $box }}" /><span>Forcer HTTPS</span></label>
-            <label class="{{ $check }}"><input id="ue-www" type="checkbox" class="{{ $box }}" /><span>Retirer « www. »</span></label>
-            <label class="{{ $check }}"><input id="ue-fragment" type="checkbox" checked class="{{ $box }}" /><span>Retirer les ancres (#…)</span></label>
-            <label class="{{ $check }}"><input id="ue-slash" type="checkbox" class="{{ $box }}" /><span>Retirer la barre oblique finale</span></label>
-            <label class="{{ $check }}"><input id="ue-root" type="checkbox" class="{{ $box }}" /><span>Réduire à la racine (https://domaine/)</span></label>
-            <label class="{{ $check }}"><input id="ue-dedupe" type="checkbox" checked class="{{ $box }}" /><span>Supprimer les doublons</span></label>
-            <label class="{{ $check }}"><input id="ue-sort" type="checkbox" class="{{ $box }}" /><span>Trier par ordre alphabétique</span></label>
+            <label class="{{ $check }}"><input id="ue-trim" type="checkbox" checked class="{{ $box }}" /><span>{{ __('tools/url-editor.x_opt_trim') }}</span></label>
+            <label class="{{ $check }}"><input id="ue-https" type="checkbox" class="{{ $box }}" /><span>{{ __('tools/url-editor.x_opt_https') }}</span></label>
+            <label class="{{ $check }}"><input id="ue-www" type="checkbox" class="{{ $box }}" /><span>{{ __('tools/url-editor.x_opt_www') }}</span></label>
+            <label class="{{ $check }}"><input id="ue-fragment" type="checkbox" checked class="{{ $box }}" /><span>{{ __('tools/url-editor.x_opt_fragment') }}</span></label>
+            <label class="{{ $check }}"><input id="ue-slash" type="checkbox" class="{{ $box }}" /><span>{{ __('tools/url-editor.x_opt_slash') }}</span></label>
+            <label class="{{ $check }}"><input id="ue-root" type="checkbox" class="{{ $box }}" /><span>{{ __('tools/url-editor.x_opt_root') }}</span></label>
+            <label class="{{ $check }}"><input id="ue-dedupe" type="checkbox" checked class="{{ $box }}" /><span>{{ __('tools/url-editor.x_opt_dedupe') }}</span></label>
+            <label class="{{ $check }}"><input id="ue-sort" type="checkbox" class="{{ $box }}" /><span>{{ __('tools/url-editor.x_opt_sort') }}</span></label>
         </div>
     </fieldset>
     <div class="space-y-2"><label for="ue-params" class="block text-sm font-medium text-black">{{ $t('label_params') }}</label>
@@ -45,12 +45,12 @@
 
 @section('tool_results')
     <div class="grid grid-cols-2 md:grid-cols-4 gap-3 mb-6">
-        @foreach (['in' => 'Lignes en entrée', 'out' => 'URL en sortie', 'dupes' => 'Doublons retirés', 'invalid' => 'Lignes non valides'] as $key => $label)
+        @foreach (['in' => __('tools/url-editor.x_stat_in'), 'out' => __('tools/url-editor.x_stat_out'), 'dupes' => __('tools/url-editor.x_stat_dupes'), 'invalid' => __('tools/url-editor.x_stat_invalid')] as $key => $label)
             <div class="bg-white rounded-xl border border-gray-200 p-4"><div id="ue-stat-{{ $key }}" class="text-2xl md:text-3xl font-bold text-black">0</div><div class="text-xs md:text-sm text-gray-500 mt-1">{{ $label }}</div></div>
         @endforeach
     </div>
     <div class="bg-white rounded-xl border border-gray-200 p-4 md:p-6">
-        <label for="ue-output" class="block text-lg font-semibold text-gray-900 mb-3">Liste nettoyée</label>
+        <label for="ue-output" class="block text-lg font-semibold text-gray-900 mb-3">{{ __('tools/url-editor.x_output') }}</label>
         <textarea id="ue-output" readonly rows="12" class="tv-textarea tv-textarea--tall tv-mono w-full"></textarea>
         <div id="ue-invalid" class="hidden mt-4 p-3 rounded-lg bg-orange-50 border border-orange-200 text-sm text-orange-800"></div>
     </div>

@@ -5,6 +5,7 @@
  */
 (function (root) {
     'use strict';
+    var csT = (typeof window !== 'undefined' && window.csT) || function (s, v) { if (v) { for (var k in v) { s = String(s).split('{' + k + '}').join(v[k]); } } return s; };
 
     var MULTI_SUFFIXES = (
         // Maroc et Maghreb / Afrique
@@ -65,7 +66,7 @@
 
     function run() {
         var text = $('de-input').value;
-        if (!text.trim()) throw new Error('Collez au moins une URL ou un nom d\'hôte.');
+        if (!text.trim()) throw new Error(csT('Collez au moins une URL ou un nom d\'hôte.'));
         var mode = document.querySelector('input[name="de-mode"]:checked').value;
         last = process(text, mode);
         T.stat('de-stat-lines', last.lines);
@@ -74,12 +75,12 @@
         T.stat('de-stat-invalid', last.invalid.length);
         $('de-output').value = last.domains.map(function (d) { return d.domain; }).join('\n');
         $('de-table').innerHTML = T.table([
-            { key: 'domain', label: 'Domaine', render: function (r) { return '<span class="tv-mono">' + esc(r.domain) + '</span>'; } },
+            { key: 'domain', label: csT('Domaine'), render: function (r) { return '<span class="tv-mono">' + esc(r.domain) + '</span>'; } },
             { key: 'count', label: 'URL', render: function (r) { return T.fmt(r.count); } }
-        ], last.domains.slice(0, 500), 'Aucun domaine valide.');
+        ], last.domains.slice(0, 500), csT('Aucun domaine valide.'));
         var inv = $('de-invalid');
         if (last.invalid.length) {
-            inv.textContent = 'Lignes ignorées : ' + last.invalid.slice(0, 20).join(' · ') + (last.invalid.length > 20 ? ' …' : '');
+            inv.textContent = csT('Lignes ignorées : {list}', { list: last.invalid.slice(0, 20).join(' · ') }) + (last.invalid.length > 20 ? ' …' : '');
             inv.classList.remove('hidden');
         } else {
             inv.classList.add('hidden');
@@ -90,11 +91,11 @@
     T.onReady(function () {
         $('de-input').addEventListener('input', function () {
             var n = $('de-input').value.split(/\r?\n/).filter(function (l) { return l.trim(); }).length;
-            $('de-count').textContent = T.fmt(n) + (n > 1 ? ' lignes' : ' ligne');
+            $('de-count').textContent = T.fmt(n) + (n > 1 ? csT(' lignes') : csT(' ligne'));
         });
         T.register({
             slug: 'domain-extractor',
-            usageText: 'listes analysées',
+            usageText: csT('listes analysées'),
             run: run,
             fileHint: function () { return 'domaines'; },
             summary: function () { return last ? last.domains.map(function (d) { return d.domain; }).join('\n') : ''; },

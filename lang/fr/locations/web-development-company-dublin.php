@@ -192,4 +192,109 @@ return [
     'seo_fix_67bfdcaa' => 'Découvrez pourquoi les entreprises de Dublin choisissent CodeSommet plutôt que d\'autres agences locales et internationales.',
     'seo_fix_84701349' => 'Expertise approfondie dans les secteurs clés de Dublin. Nous comprenons les défis uniques de votre secteur et les exigences de conformité.',
     'seo_fix_64a580ee' => 'Nos secteurs de spécialisation à Dublin',
+    'x_emplacements' => 'Emplacements',
+    'x_nouveaux_projets_acceptes_a' => 'Nouveaux projets acceptés
+à Dublin',
+    'x_des_tableaux_de_bord' => 'des Tableaux de Bord SaaS',
+    'x_voir_nos_tarifs' => 'Voir Nos
+Tarifs',
+    'x_pourquoi_nous_choisir' => 'Pourquoi Nous Choisir',
+    'x_stack_technologique_moderne' => 'Stack Technologique
+Moderne',
+    'x_sites_orientes_conversion' => 'Sites orientés conversion',
+    'x_accompagnement_continu' => 'Accompagnement continu',
+    'x_une_approche_pensee_pour' => 'Une approche pensée pour les entreprises de',
+    'x_expertise_sectorielle' => 'Expertise Sectorielle',
+    'x_plateformes_de_trading' => 'Plateformes
+de trading',
+    'x_applications_wallet' => 'Applications
+wallet',
+    'x_cabinet_juridique' => 'Cabinet Juridique',
+    'x_sites_web_professionnels_pour' => 'Sites
+web professionnels pour cabinets d\'avocats avec gestion des dossiers et portails
+clients',
+    'x_gestion_des_dossiers' => 'Gestion des
+dossiers',
+    'x_portails_clients' => 'Portails
+clients',
+    'x_automatisation_documentaire' => 'Automatisation
+documentaire',
+    'x_cabinets_de_conseil' => 'Cabinets de Conseil',
+    'x_portfolio_de_services' => 'Portfolio de
+services',
+    'x_portails_patients' => 'Portails
+patients',
+    'x_visites_virtuelles' => 'Visites
+virtuelles',
+    'x_tableaux_de_bord_agents' => 'Tableaux de
+bord agents',
+    'x_plateformes_saas' => 'Plateformes SaaS',
+    'x_authentification_utilisateur' => 'Authentification
+utilisateur',
+    'x_facturation_par_abonnement' => 'Facturation
+par abonnement',
+    'x_des_projets_reels_livres' => 'Des projets réels, livrés à distance.
+Découvrez ce que nous pouvons construire pour votre entreprise à',
+    'x_maroc' => 'Maroc',
+    'x_allemagne' => 'Allemagne',
+    'x_inde' => 'Inde',
+    'x_plateforme_de_flux_de' => 'Plateforme de flux
+de travail hospitalier et de documentation clinique',
+    'x_notre_solution' => 'Notre
+Solution',
+    'x_nos_sites_web_sante' => 'Nos sites web santé conformes RGPD',
+    'x_impact_mesurable' => 'Impact Mesurable',
+    'x_multi_langue' => 'Multi-langue',
+    'x_design_responsive_mobile_first' => 'Design responsive mobile-first',
+    'x_authentification_amp_gestion_des' => 'Authentification &amp; gestion des
+utilisateurs',
+    'x_sur_mesure' => 'Sur
+Mesure',
+    'x_connectez_vous_sur_whatsapp' => 'Connectez-vous
+sur WhatsApp',
+    'x_forfait_mensuel' => 'Forfait Mensuel',
+    'x_ecrivez_nous_sur_whatsapp' => 'Écrivez-nous sur WhatsApp',
+    'x_audit_seo' => 'Audit SEO',
+    'x_analyser_votre_site_web' => 'Analyser Votre Site Web - 100%
+Gratuit',
+    'x_autres_agences_de' => 'Autres Agences de',
+    'x_agences_internationales' => 'Agences Internationales',
+    'x_expertise_tableaux_de_bord' => 'Expertise Tableaux
+de Bord',
+    'x_disent_de_nous' => 'Disent de
+Nous',
+    'x_ne_nous_croyez_pas' => 'Ne nous croyez pas sur parole. Écoutez les
+entreprises de',
+    'x_proprietaire_de_dental_pro' => 'Propriétaire de Dental Pro',
+    'x_londres' => 'Londres',
+    'x_royaume_uni' => 'Royaume-Uni',
+    'x_suisse' => 'Suisse',
+    'x_suede' => 'Suède',
+    'x_bruxelles' => 'Bruxelles',
+    'x_belgique' => 'Belgique',
+    'x_copenhague' => 'Copenhague',
+    'x_danemark' => 'Danemark',
+    'x_audit_gratuit_de_site' => 'Audit Gratuit de Site Web',
+    'x_voir_nos_projets' => 'Voir Nos Projets',
+    'x_nous_contacter' => 'Nous Contacter',
+    'x_contactez_nous_pour_vos' => 'Contactez-nous pour vos besoins
+de projet',
+    'x_explorez_tous_nos_services' => 'Explorez tous nos services et
+offres',
+    'x_rejoignez_les_entreprises_visionnaires' => 'Rejoignez les entreprises
+visionnaires qui ont choisi l\'excellence',
+    'x_analyser_mon_site_gratuitement' => 'Analyser Mon Site Gratuitement',
+    'x_analyser_votre_site_web_2' => 'Analyser
+Votre Site Web',
+    'x_accueil' => 'Accueil',
+    'x_illustration_fintech' => 'Illustration FinTech',
+    'x_illustration_cabinet_juridique' => 'Illustration Cabinet Juridique',
+    'x_illustration_cabinets_de_conseil' => 'Illustration Cabinets de Conseil',
+    'x_illustration_immobilier' => 'Illustration Immobilier',
+    'x_illustration_plateformes_saas' => 'Illustration Plateformes SaaS',
+    'x_how_we_built_a' => 'How We Built a Healthtech Platform Serving 200 Hospitals Across Europe',
+    'x_suivant_testimonials' => 'Suivant testimonials',
+    'x_aller_au_groupe_de' => 'Aller au groupe de témoignages 1',
+    'x_aller_au_groupe_de_2' => 'Aller au groupe de témoignages 2',
+    'x_city_question' => 'Dublin ?',
 ];

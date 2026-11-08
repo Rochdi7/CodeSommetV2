@@ -4,6 +4,7 @@
  */
 (function () {
     'use strict';
+    var csT = window.csT || function (s, v) { if (v) { for (var k in v) { s = String(s).split('{' + k + '}').join(v[k]); } } return s; };
     CodeSommetTools.onReady(function () {
         var toolSection = document.querySelector('section.max-w-5xl');
         if (!toolSection) return;
@@ -16,7 +17,7 @@
         actionBtn.addEventListener('click', function () {
             CodeSommetTools.hideError();
             var html = textarea.value.trim();
-            if (!html) { CodeSommetTools.showError('Veuillez saisir du HTML'); return; }
+            if (!html) { CodeSommetTools.showError(csT('Veuillez saisir du HTML')); return; }
 
             var result = convertHtmlToText(html);
             CodeSommetTools.incrementUsage('html-to-text');
@@ -76,8 +77,8 @@
                 statCard(lines, 'Lines') +
                 '</div>' +
                 '<div class="bg-white rounded-2xl border-2 border-gray-200 p-8"><div class="space-y-4">' +
-                '<div class="flex items-center justify-between"><h3 class="text-lg font-semibold text-[#0F0F0F]">Texte brut obtenu</h3>' +
-                '<button id="copy-result-btn" class="flex items-center gap-2 px-4 py-2 text-sm font-medium rounded-full bg-gray-100 hover:bg-[#00AEEF] hover:text-white transition-colors">Copier</button></div>' +
+                '<div class="flex items-center justify-between"><h3 class="text-lg font-semibold text-[#0F0F0F]">' + csT('Texte brut obtenu') + '</h3>' +
+                '<button id="copy-result-btn" class="flex items-center gap-2 px-4 py-2 text-sm font-medium rounded-full bg-gray-100 hover:bg-[#00AEEF] hover:text-white transition-colors">' + csT('Copier') + '</button></div>' +
                 '<div class="bg-[#F8F8F8] rounded-lg p-4 border border-gray-200">' +
                 '<pre class="text-sm text-[#0F0F0F] whitespace-pre-wrap">' + escapeHtml(result) + '</pre></div>' +
                 '<div class="text-xs text-gray-500">Reduced by ' + Math.round((1 - resultSize / origSize) * 100) + '%</div>' +
@@ -96,6 +97,6 @@
                 .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
         }
 
-        CodeSommetTools.initUsageCounter('html-to-text', 'conversions HTML effectuées');
+        CodeSommetTools.initUsageCounter('html-to-text', csT('conversions HTML effectuées'));
     });
 })();

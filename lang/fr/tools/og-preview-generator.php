@@ -45,4 +45,12 @@ return [
     'text_34' => 'Réserver un Appel Découverte',
     'text_35' => '50+ projets réussis • Livraison en 48h • Pas de contrats à long terme',
     'label_135' => 'URL du site web',
+    'x_breadcrumb_tools' => 'Outils SEO',
+    'x_faq_more_1' => 'Pour générer directement ces balises og:image et twitter:image, utilisez notre',
+    'x_faq_more_link' => 'générateur de balises méta IA',
+    'x_faq_more_2' => '(title, description, OG en un clic).',
+    'x_rel_meta_refresh_title' => 'Générateur de Redirection Meta Refresh',
+    'x_try_free' => 'Essayer gratuitement',
+    'x_cat_seo' => 'seo',
+    'x_free_tools' => 'Outils Gratuits',
 ];

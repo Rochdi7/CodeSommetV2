@@ -4,6 +4,7 @@
  */
 (function (root) {
     'use strict';
+    var csT = (root && root.csT) || function (s, v) { if (v) { for (var k in v) { s = String(s).split('{' + k + '}').join(v[k]); } } return s; };
 
     // Familles de caractères toujours supprimés (invisibles et sans rôle d'affichage).
     var FAMILIES = [
@@ -112,7 +113,7 @@
 
     function run() {
         var input = $('ic-input').value;
-        if (!input) throw new Error('Collez un texte à vérifier.');
+        if (!input) throw new Error(csT('Collez un texte à vérifier.'));
         last = clean(input, { spaces: $('ic-spaces').checked, collapse: $('ic-collapse').checked, quotes: $('ic-quotes').checked, ellipsis: $('ic-ellipsis').checked });
         T.stat('ic-stat-found', last.invisible);
         T.stat('ic-stat-spaces', last.spaces);
@@ -122,24 +123,24 @@
         $('ic-highlight').innerHTML = highlight(input.slice(0, 20000));
         $('ic-table').innerHTML = T.table([
             { key: 'code', label: 'Code', render: function (r) { return '<span class="tv-mono">' + esc(r.code) + '</span>'; } },
-            { key: 'family', label: 'Type', render: function (r) { return esc(r.family); } },
+            { key: 'family', label: 'Type', render: function (r) { return esc(csT(r.family)); } },
             { key: 'count', label: 'Occurrences', render: function (r) { return T.fmt(r.count); } }
-        ], last.findings, 'Aucun caractère invisible ni espace spécial : votre texte est propre.');
+        ], last.findings, csT('Aucun caractère invisible ni espace spécial : votre texte est propre.'));
         return last;
     }
 
     T.onReady(function () {
         $('ic-input').addEventListener('input', function () {
             var n = Array.from($('ic-input').value).length;
-            $('ic-count').textContent = T.fmt(n) + (n > 1 ? ' caractères' : ' caractère');
+            $('ic-count').textContent = T.fmt(n) + (n > 1 ? csT(' caractères') : csT(' caractère'));
         });
         T.register({
             slug: 'invisible-character-cleaner',
-            usageText: 'textes nettoyés',
+            usageText: csT('textes nettoyés'),
             run: run,
             fileHint: function () { return 'texte-nettoye'; },
             summary: function () { return last ? last.text : ''; },
-            rows: function () { return last ? last.findings.map(function (f) { return { code: f.code, type: f.family, occurrences: f.count }; }) : []; }
+            rows: function () { return last ? last.findings.map(function (f) { return { code: f.code, type: csT(f.family), occurrences: f.count }; }) : []; }
         });
     });
 })(typeof window !== 'undefined' ? window : globalThis);

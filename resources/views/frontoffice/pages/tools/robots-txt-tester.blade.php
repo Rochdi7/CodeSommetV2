@@ -20,13 +20,13 @@
         <div class="flex flex-wrap gap-2">
             @foreach (['Googlebot' => true, 'Googlebot-Image' => false, 'Bingbot' => true, 'GPTBot' => true, 'ClaudeBot' => false, 'Google-Extended' => false, 'PerplexityBot' => false, 'Applebot' => false, 'AhrefsBot' => false, '*' => false] as $agent => $on)
                 <label class="tv-toggle inline-flex items-center gap-2 h-9 px-3 rounded-lg text-xs font-semibold cursor-pointer tv-select-none">
-                    <input type="checkbox" name="agents" value="{{ $agent }}" @checked($on) class="accent-[#00AEEF]" />{{ $agent === '*' ? 'Tous (*)' : $agent }}
+                    <input type="checkbox" name="agents" value="{{ $agent }}" @checked($on) class="accent-[#00AEEF]" />{{ $agent === '*' ? __('tools/robots-txt-tester.x_all_agents') : $agent }}
                 </label>
             @endforeach
         </div>
         <div class="flex flex-col sm:flex-row sm:items-center gap-2 pt-1">
             <label for="rt-custom" class="text-sm text-gray-600 tv-nowrap">{{ $t('label_custom_agent') }}</label>
-            <input id="rt-custom" type="text" maxlength="60" placeholder="MonRobot" pattern="[A-Za-z0-9_\-./*]+"
+            <input id="rt-custom" type="text" maxlength="60" placeholder="{{ __('tools/robots-txt-tester.x_ph_custom_agent') }}" pattern="[A-Za-z0-9_\-./*]+"
                 class="h-11 tv-grow px-4 rounded-lg bg-white border border-gray-200 text-black placeholder:text-gray-400 focus:border-[#00AEEF] focus:ring-2 focus:ring-[#00AEEF]/20 focus:outline-none" />
         </div>
     </fieldset>
@@ -36,7 +36,7 @@
 
 @section('tool_results')
     <div class="grid grid-cols-2 md:grid-cols-4 gap-3 mb-6">
-        @foreach (['urls' => 'URL testées', 'blocked' => 'Blocages', 'groups' => 'Groupes', 'warnings' => 'Avertissements'] as $key => $label)
+        @foreach (['urls' => __('tools/robots-txt-tester.x_stat_urls'), 'blocked' => __('tools/robots-txt-tester.x_stat_blocked'), 'groups' => __('tools/robots-txt-tester.x_stat_groups'), 'warnings' => __('tools/robots-txt-tester.x_stat_warnings')] as $key => $label)
             <div class="bg-white rounded-xl border border-gray-200 p-4">
                 <div id="rt-stat-{{ $key }}" class="text-2xl md:text-3xl font-bold {{ $key === 'blocked' ? 'text-red-600' : ($key === 'warnings' ? 'text-orange-600' : 'text-black') }}">0</div>
                 <div class="text-xs md:text-sm text-gray-500 mt-1">{{ $label }}</div>
@@ -45,19 +45,19 @@
     </div>
     <div id="rt-source" class="hidden mb-4 text-sm text-gray-600"></div>
     <div class="bg-white rounded-xl border border-gray-200 mb-6">
-        <div class="p-4 border-b border-gray-200"><h2 class="text-lg font-semibold text-gray-900">Résultats par URL</h2></div>
+        <div class="p-4 border-b border-gray-200"><h2 class="text-lg font-semibold text-gray-900">{{ __('tools/robots-txt-tester.x_results_by_url') }}</h2></div>
         <div id="rt-table"></div>
     </div>
     <div class="grid lg:grid-cols-2 gap-6">
         <div class="bg-white rounded-xl border border-gray-200 p-4 md:p-6">
-            <h2 class="text-lg font-semibold text-gray-900 mb-3">Groupes et règles</h2>
+            <h2 class="text-lg font-semibold text-gray-900 mb-3">{{ __('tools/robots-txt-tester.x_groups_rules') }}</h2>
             <div id="rt-groups" class="space-y-4 text-sm"></div>
             <div id="rt-sitemaps" class="mt-4 text-sm"></div>
         </div>
         <div class="bg-white rounded-xl border border-gray-200 p-4 md:p-6">
-            <h2 class="text-lg font-semibold text-gray-900 mb-3">Avertissements de syntaxe</h2>
+            <h2 class="text-lg font-semibold text-gray-900 mb-3">{{ __('tools/robots-txt-tester.x_syntax_warnings') }}</h2>
             <div id="rt-warnings"></div>
-            <h3 class="text-sm font-semibold text-gray-700 mt-6 mb-2">Contenu analysé</h3>
+            <h3 class="text-sm font-semibold text-gray-700 mt-6 mb-2">{{ __('tools/robots-txt-tester.x_parsed_content') }}</h3>
             <pre id="rt-raw" class="tv-code tv-mono tv-pre tv-max-h-80 overflow-y-auto"></pre>
         </div>
     </div>

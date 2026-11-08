@@ -44,4 +44,9 @@ return [
     ],
     'card_title' => 'Extracteur de Métadonnées',
     'card_desc' => 'Titre, description, canonical, robots, H1 et mots de 20 URL en un clic, doublons signalés, export CSV',
+    'x_stat_total' => 'Pages analysées',
+    'x_stat_failed' => 'En erreur',
+    'x_stat_dup_titles' => 'Titres dupliqués',
+    'x_stat_no_desc' => 'Descriptions manquantes',
+    'x_table_title' => 'Métadonnées par page',
 ];

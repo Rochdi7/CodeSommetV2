@@ -45,4 +45,8 @@ return [
     ],
     'card_title' => 'Vérificateur d\'Optimisation du Crawl',
     'card_desc' => 'Liens internes vers des erreurs, redirections et pages noindex, profondeur et paramètres, sur un échantillon de 50 pages',
+    'x_pages_explorees' => 'Pages explorées',
+    'x_profondeur_max' => 'Profondeur max.',
+    'x_redirections_liees' => 'Redirections liées',
+    'x_erreurs_liees' => 'Erreurs liées',
 ];

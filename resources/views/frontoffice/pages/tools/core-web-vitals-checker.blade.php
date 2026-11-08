@@ -29,8 +29,8 @@
         </div>
         <div class="relative z-10 max-w-5xl mx-auto px-4 text-center">
             <nav class="flex items-center justify-center gap-2 text-sm text-gray-600 mb-8"><a
-                    class="hover:text-[#00AEEF] transition-colors" href="/">CodeSommet</a><span>/</span><a
-                    class="hover:text-[#00AEEF] transition-colors" href="/tools">Outils SEO</a><span>/</span><span
+                    class="hover:text-[#00AEEF] transition-colors" href="{{ lurl('/') }}">CodeSommet</a><span>/</span><a
+                    class="hover:text-[#00AEEF] transition-colors" href="{{ lurl('/tools') }}">{{ __('tools/core-web-vitals-checker.x_outils_seo') }}</a><span>/</span><span
                     class="text-black font-medium">{{ __('tools/core-web-vitals-checker.text_0') }}</span></nav>
             <div class="mb-8">
                 <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-black mb-4 leading-tight">
@@ -174,7 +174,7 @@
                         <div class="faq-answer hidden px-4 pb-6 text-sm text-gray-700 leading-relaxed"
                             style="padding-left:3.5rem">
                             <p>{{ __('tools/core-web-vitals-checker.text_15') }}</p>
-                            <p class="mt-3">Utilisez notre outil pour <a href="{{ route('tool', 'image-compression-analyzer') }}" class="text-[#00AEEF] font-semibold hover:underline">réduire le poids des images pour améliorer le LCP</a>, et notre <a href="{{ route('tool', 'html-minifier') }}" class="text-[#00AEEF] font-semibold hover:underline">minificateur HTML/CSS/JS</a> pour éliminer rapidement les ressources qui bloquent le rendu.</p>
+                            <p class="mt-3">{{ __('tools/core-web-vitals-checker.x_utilisez_notre_outil') }} <a href="{{ route('tool', 'image-compression-analyzer') }}" class="text-[#00AEEF] font-semibold hover:underline">{{ __('tools/core-web-vitals-checker.x_reduire_poids_images_ameliorer_lcp') }}</a>{{ __('tools/core-web-vitals-checker.x_notre') }} <a href="{{ route('tool', 'html-minifier') }}" class="text-[#00AEEF] font-semibold hover:underline">{{ __('tools/core-web-vitals-checker.x_minificateur_html_css_js') }}</a> {{ __('tools/core-web-vitals-checker.x_eliminer_rapidement_ressources_qui_bloqu') }}</p>
                         </div>
                     </div>
                     <div class="border-b border-gray-200 last:border-0"><button
@@ -244,10 +244,10 @@
                         </div>
                     </div>
                 </div>
-                <div class="mt-6 pt-6 border-t border-gray-200 text-sm text-gray-600 text-center">Pour aller plus loin, consultez notre <a href="{{ route('tool', 'page-speed-analyzer') }}" class="text-[#00AEEF] font-semibold hover:underline">analyseur de vitesse de page complet</a> (poids, requêtes, bonnes pratiques) afin d'obtenir une analyse détaillée au-delà des seules métriques Core Web Vitals.</div>
+                <div class="mt-6 pt-6 border-t border-gray-200 text-sm text-gray-600 text-center">{{ __('tools/core-web-vitals-checker.x_aller_plus_loin_consultez_notre') }} <a href="{{ route('tool', 'page-speed-analyzer') }}" class="text-[#00AEEF] font-semibold hover:underline">{{ __('tools/core-web-vitals-checker.x_analyseur_vitesse_page_complet') }}</a> {{ __('tools/core-web-vitals-checker.x_poids_requetes_bonnes_pratiques_afin') }}</div>
                 <div class="mt-6 text-center">
                     <p class="text-sm text-gray-600 mb-2">{{ __('tools/core-web-vitals-checker.text_22') }}</p><a
-                        href="/contact"
+                        href="{{ lurl('/contact') }}"
                         class="text-[#00AEEF] font-semibold hover:underline inline-flex items-center gap-2 text-sm md:text-base">{{ __('tools/core-web-vitals-checker.text_23') }}<svg
                             class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"

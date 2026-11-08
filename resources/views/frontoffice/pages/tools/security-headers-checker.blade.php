@@ -21,18 +21,18 @@
             <p id="sh-url-out" class="mt-4 text-sm text-gray-600 tv-break"></p>
             <p id="sh-meta" class="text-xs text-gray-400 mt-1"></p>
             <div class="grid grid-cols-3 gap-2 w-full mt-4">
-                @foreach (['pass' => ['Réussis', 'text-green-700'], 'warn' => ['À améliorer', 'text-orange-600'], 'fail' => ['Échecs', 'text-red-600']] as $key => [$label, $color])
+                @foreach (['pass' => [__('tools/security-headers-checker.x_count_pass'), 'text-green-700'], 'warn' => [__('tools/security-headers-checker.x_count_warn'), 'text-orange-600'], 'fail' => [__('tools/security-headers-checker.x_count_fail'), 'text-red-600']] as $key => [$label, $color])
                     <div class="rounded-lg bg-gray-50 p-2"><div id="sh-count-{{ $key }}" class="text-xl font-bold {{ $color }}">0</div><div class="text-xs text-gray-500">{{ $label }}</div></div>
                 @endforeach
             </div>
         </div>
         <div class="lg:col-span-2 bg-white rounded-xl border border-gray-200 p-4 md:p-6">
-            <h2 class="text-lg font-semibold text-gray-900 mb-2">Vérifications</h2>
+            <h2 class="text-lg font-semibold text-gray-900 mb-2">{{ __('tools/security-headers-checker.x_checks') }}</h2>
             <div id="sh-checks"></div>
         </div>
     </div>
     <div class="bg-white rounded-xl border border-gray-200 mt-6">
-        <div class="p-4 border-b border-gray-200"><h2 class="text-lg font-semibold text-gray-900">En-têtes de réponse reçus</h2></div>
+        <div class="p-4 border-b border-gray-200"><h2 class="text-lg font-semibold text-gray-900">{{ __('tools/security-headers-checker.x_received_headers') }}</h2></div>
         <div id="sh-headers"></div>
     </div>
 @endsection

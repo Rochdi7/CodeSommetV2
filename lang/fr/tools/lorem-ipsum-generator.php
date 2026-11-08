@@ -56,4 +56,17 @@ return [
     'text_144' => 'Maquettes et wireframes de sites web',
     'text_145' => 'Mises en page de design graphique',
     'text_146' => 'L\'utilisation de Lorem Ipsum peut-elle affecter le SEO de mon site web ?',
+    'x_breadcrumb_tools' => 'Outils SEO',
+    'x_classic_start' => 'Start with classic &quot;Lorem
+ipsum dolor sit amet...&quot;',
+    'x_use_cases_title' => 'Cas d\'Utilisation Courants :',
+    'x_more_1' => 'Une fois votre texte de remplissage généré, utilisez notre',
+    'x_more_link' => 'convertisseur de casse de texte',
+    'x_more_2' => 'pour tester différents styles de casse (majuscules, minuscules, titre) dans vos maquettes
+et wireframes.',
+    'x_rel_word_counter' => 'Compteur de Mots &amp; Caractères',
+    'x_rel_html_to_text' => 'Convertisseur HTML vers Texte Brut',
+    'x_try_free' => 'Essayer gratuitement',
+    'x_cat_content' => 'content',
+    'x_free_tools' => 'Outils Gratuits',
 ];

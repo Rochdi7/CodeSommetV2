@@ -44,4 +44,15 @@ return [
     'text_33' => 'Réserver un Appel Découverte',
     'text_34' => '50+ projets réussis • Livraison en 48h • Pas de contrats à long terme',
     'label_134' => 'URL du site web',
+    'x_outils_seo' => 'Outils SEO',
+    'x_eviter_sur_optimisation_pensez_aussi' => 'Pour éviter la sur-optimisation, pensez aussi à vérifier l\'unicité de
+                                votre contenu avec notre',
+    'x_verificateur_contenu_duplique' => 'vérificateur de contenu
+                                    dupliqué',
+    'x_generateur_slug_url' => 'Générateur de Slug URL',
+    'x_essayer_gratuitement' => 'Essayer gratuitement',
+    'x_analyseur_liens_internes' => 'Analyseur de Liens Internes',
+    'x_verificateur_liens_nofollow' => 'Vérificateur de Liens Nofollow',
+    'x_outils_gratuits' => 'Outils
+                    Gratuits',
 ];

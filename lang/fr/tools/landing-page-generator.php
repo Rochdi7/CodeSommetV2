@@ -51,4 +51,13 @@ return [
     'placeholder_139' => 'ex., Assistant Email IA, Studio de Yoga',
     'text_18_answer' => 'La longueur dépend de la complexité de votre produit et de son prix. Pour des produits simples et peu coûteux (moins de 50 $), des pages courtes (1 à 2 écrans) fonctionnent bien. Pour des offres complexes ou haut de gamme (500 $ et plus), des pages longues (5 à 10 sections) qui répondent en détail aux objections convertissent mieux. Notre outil recommande la structure optimale selon ce que vous vendez.',
     'text_21_answer' => 'Oui ! Utilisez le texte généré comme version de référence, puis testez un seul élément à la fois : variantes de titre, texte du bouton CTA, images principales ou emplacement de la preuve sociale. Attendez d\'atteindre la significativité statistique (généralement plus de 100 conversions par variante). Le texte que nous générons repose sur des principes éprouvés, ce qui en fait une excellente version de contrôle pour vos tests.',
+    'x_outils_seo' => 'Outils SEO',
+    'x_envie_aller_plus_loin' => 'Envie d\'aller plus loin&nbsp;?',
+    'x_obtenir_devis' => 'obtenir un devis',
+    'x_conception_page_atterrissage' => 'pour la conception de votre page d\'atterrissage.',
+    'x_generateur_titres_blog_ia' => 'Générateur de Titres de Blog IA',
+    'x_essayer_gratuitement' => 'Essayer gratuitement',
+    'x_generateur_balises_meta_ia' => 'Générateur de Balises Meta IA',
+    'x_generateur_scripts_chatbot_ia' => 'Générateur de Scripts Chatbot IA',
+    'x_outils_gratuits' => 'Outils Gratuits',
 ];

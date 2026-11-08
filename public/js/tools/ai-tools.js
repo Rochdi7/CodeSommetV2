@@ -4,6 +4,7 @@
  */
 (function () {
     'use strict';
+    var csT = window.csT || function (s, v) { if (v) { for (var k in v) { s = String(s).split('{' + k + '}').join(v[k]); } } return s; };
 
     var AI_TOOLS = {
         'blog-title-generator': { title: 'Blog Title Generator', action: 'Generate Titles', actionText: 'titres générés', inputLabel: 'Sujet ou mot-clé', inputPlaceholder: 'Saisissez le sujet ou le mot-clé de votre article…' },
@@ -36,7 +37,7 @@
 
             if (slug === 'color-palette-generator' && fileInput) {
                 if (!fileInput.files || !fileInput.files[0]) {
-                    CodeSommetTools.showError('Veuillez importer une image');
+                    CodeSommetTools.showError(csT('Veuillez importer une image'));
                     return;
                 }
                 handleFileUpload(fileInput.files[0], slug, config);
@@ -45,7 +46,7 @@
 
             inputValue = mainInput ? mainInput.value.trim() : '';
             if (!inputValue) {
-                CodeSommetTools.showError('Veuillez saisir : ' + config.inputLabel);
+                CodeSommetTools.showError(csT('Veuillez saisir : {label}', { label: csT(config.inputLabel) }));
                 return;
             }
 
@@ -74,7 +75,7 @@
             .then(function (res) {
                 return res.text().then(function (text) {
                     var json = parseJsonSafe(text);
-                    if (!res.ok) throw new Error(json.error || json.message || 'La génération a échoué');
+                    if (!res.ok) throw new Error(json.error || json.message || csT('La génération a échoué'));
                     return json;
                 });
             })
@@ -85,7 +86,7 @@
             })
             .catch(function (err) {
                 CodeSommetTools.setLoading(false);
-                CodeSommetTools.showError(err.message || 'La génération a échoué. Veuillez réessayer.');
+                CodeSommetTools.showError(err.message || csT('La génération a échoué. Veuillez réessayer.'));
             });
         });
 
@@ -95,7 +96,7 @@
             });
         }
 
-        CodeSommetTools.initUsageCounter(slug, config.actionText);
+        CodeSommetTools.initUsageCounter(slug, csT(config.actionText));
     });
 
     function handleFileUpload(file, slug, config) {
@@ -110,7 +111,7 @@
             .then(function (res) {
                 return res.text().then(function (text) {
                     var json = parseJsonSafe(text);
-                    if (!res.ok) throw new Error(json.error || 'Failed');
+                    if (!res.ok) throw new Error(json.error || csT('Failed'));
                     return json;
                 });
             })
@@ -136,7 +137,7 @@
         // Blog titles
         if (data.titles && data.titles.length > 0) {
             html += '<div class="bg-white rounded-xl border border-gray-100 p-6">' +
-                '<h3 class="text-lg font-bold text-black mb-4">Titres générés</h3><div class="space-y-3">';
+                '<h3 class="text-lg font-bold text-black mb-4">' + csT('Titres générés') + '</h3><div class="space-y-3">';
             data.titles.forEach(function (t, i) {
                 html += '<div class="flex items-start gap-3 p-4 bg-[#F8F8F8] rounded-lg hover:bg-[#00AEEF]/5 transition-colors">' +
                     '<span class="w-8 h-8 bg-[#00AEEF] text-white rounded-full flex items-center justify-center text-sm font-bold flex-shrink-0">' + (i + 1) + '</span>' +
@@ -144,27 +145,27 @@
                     (t.seoScore ? '<div class="flex gap-4 mt-2 text-xs text-gray-600"><span>SEO: ' + t.seoScore + '/100</span>' +
                     (t.emotionalHook ? '<span>' + t.emotionalHook + '</span>' : '') +
                     (t.ctrEstimate ? '<span>CTR: ' + t.ctrEstimate + '</span>' : '') + '</div>' : '') +
-                    '</div><button class="copy-title flex-shrink-0 px-3 py-1 text-xs rounded-full bg-gray-100 hover:bg-[#00AEEF] hover:text-white transition-colors" data-text="' + escapeAttr(t.title || t) + '">Copier</button></div>';
+                    '</div><button class="copy-title flex-shrink-0 px-3 py-1 text-xs rounded-full bg-gray-100 hover:bg-[#00AEEF] hover:text-white transition-colors" data-text="' + escapeAttr(t.title || t) + '">' + csT('Copier') + '</button></div>';
             });
             html += '</div></div>';
         }
 
         // Meta tags
         if (data.title && data.description && !data.titles) {
-            html += '<div class="bg-white rounded-xl border border-gray-100 p-6"><h3 class="text-lg font-bold text-black mb-4">Balises méta générées</h3><div class="space-y-4">' +
-                '<div class="p-4 bg-[#F8F8F8] rounded-lg"><label class="text-xs font-medium text-gray-500">Balise title (' + (data.title || '').length + ' caractères)</label>' +
+            html += '<div class="bg-white rounded-xl border border-gray-100 p-6"><h3 class="text-lg font-bold text-black mb-4">' + csT('Balises méta générées') + '</h3><div class="space-y-4">' +
+                '<div class="p-4 bg-[#F8F8F8] rounded-lg"><label class="text-xs font-medium text-gray-500">' + csT('Balise title ({n} caractères)', { n: (data.title || '').length }) + '</label>' +
                 '<p class="font-semibold text-black mt-1">' + escapeHtml(data.title) + '</p></div>' +
-                '<div class="p-4 bg-[#F8F8F8] rounded-lg"><label class="text-xs font-medium text-gray-500">Meta description (' + (data.description || '').length + ' caractères)</label>' +
+                '<div class="p-4 bg-[#F8F8F8] rounded-lg"><label class="text-xs font-medium text-gray-500">' + csT('Meta description ({n} caractères)', { n: (data.description || '').length }) + '</label>' +
                 '<p class="text-sm text-gray-700 mt-1">' + escapeHtml(data.description) + '</p></div>';
-            if (data.keywords) html += '<div class="p-4 bg-[#F8F8F8] rounded-lg"><label class="text-xs font-medium text-gray-500">Mots-clés</label><p class="text-sm text-gray-700 mt-1">' + escapeHtml(data.keywords) + '</p></div>';
+            if (data.keywords) html += '<div class="p-4 bg-[#F8F8F8] rounded-lg"><label class="text-xs font-medium text-gray-500">' + csT('Mots-clés') + '</label><p class="text-sm text-gray-700 mt-1">' + escapeHtml(data.keywords) + '</p></div>';
             if (data.htmlCode) html += '<div class="bg-[#F8F8F8] rounded-lg p-4 border border-gray-200 overflow-x-auto"><pre class="text-xs text-[#0F0F0F] font-mono whitespace-pre">' + escapeHtml(data.htmlCode) + '</pre></div>' +
-                '<button id="copy-meta-btn" class="px-4 py-2 text-sm font-medium rounded-full bg-gray-100 hover:bg-[#00AEEF] hover:text-white transition-colors">Copier le code HTML</button>';
+                '<button id="copy-meta-btn" class="px-4 py-2 text-sm font-medium rounded-full bg-gray-100 hover:bg-[#00AEEF] hover:text-white transition-colors">' + csT('Copier le code HTML') + '</button>';
             html += '</div></div>';
         }
 
         // Color palette
         if (data.colors && data.colors.length > 0) {
-            html += '<div class="bg-white rounded-xl border border-gray-100 p-6"><h3 class="text-lg font-bold text-black mb-4">Palette de couleurs</h3>' +
+            html += '<div class="bg-white rounded-xl border border-gray-100 p-6"><h3 class="text-lg font-bold text-black mb-4">' + csT('Palette de couleurs') + '</h3>' +
                 '<div class="grid grid-cols-2 md:grid-cols-3 gap-4">';
             data.colors.forEach(function (c) {
                 html += '<div class="rounded-xl overflow-hidden border border-gray-200">' +
@@ -181,8 +182,8 @@
         if (data.content || data.script || data.copy) {
             var content = data.content || data.script || data.copy;
             html += '<div class="bg-white rounded-2xl border-2 border-gray-200 p-8"><div class="space-y-4">' +
-                '<div class="flex items-center justify-between"><h3 class="text-lg font-semibold text-[#0F0F0F]">Contenu généré</h3>' +
-                '<button id="copy-content-btn" class="flex items-center gap-2 px-4 py-2 text-sm font-medium rounded-full bg-gray-100 hover:bg-[#00AEEF] hover:text-white transition-colors">Copier</button></div>' +
+                '<div class="flex items-center justify-between"><h3 class="text-lg font-semibold text-[#0F0F0F]">' + csT('Contenu généré') + '</h3>' +
+                '<button id="copy-content-btn" class="flex items-center gap-2 px-4 py-2 text-sm font-medium rounded-full bg-gray-100 hover:bg-[#00AEEF] hover:text-white transition-colors">' + csT('Copier') + '</button></div>' +
                 '<div class="bg-[#F8F8F8] rounded-lg p-4 border border-gray-200">' +
                 '<div class="prose prose-sm max-w-none text-[#0F0F0F]">' + (typeof content === 'string' ? escapeHtml(content).replace(/\n/g, '<br>') : '<pre>' + escapeHtml(JSON.stringify(content, null, 2)) + '</pre>') + '</div></div></div></div>';
         }
@@ -232,7 +233,7 @@
     }
 
     function detectToolSlug() {
-        var path = window.location.pathname;
+        var path = (document.documentElement.getAttribute('data-cs-path') || window.location.pathname);
         var match = path.match(/\/tools\/([a-z0-9-]+)/);
         if (match) return match[1];
         var title = document.title.toLowerCase();
@@ -252,7 +253,7 @@
         var idx = text.indexOf('{');
         if (idx > 0) text = text.substring(idx);
         try { return JSON.parse(text); }
-        catch (e) { throw new Error('Réponse invalide du serveur'); }
+        catch (e) { throw new Error(csT('Réponse invalide du serveur')); }
     }
 
     function toCamelCase(str) { return str.toLowerCase().replace(/[^a-zA-Z0-9]+(.)/g, function (m, c) { return c.toUpperCase(); }); }

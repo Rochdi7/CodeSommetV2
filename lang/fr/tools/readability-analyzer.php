@@ -45,4 +45,11 @@ return [
     'btn_analyze' => 'Analyser la Lisibilité',
     'faq_title' => 'Questions Fréquentes',
     'faq_subtitle' => 'Tout ce que vous devez savoir sur l\'analyseur de lisibilité',
+    'x_breadcrumb_tools' => 'Outils SEO',
+    'x_rel_word_counter_title' => 'Compteur de Mots &amp; Caractères',
+    'x_rel_html_text_title' => 'Convertisseur HTML vers Texte Brut',
+    'x_rel_case_title' => 'Convertisseur de Casse de Texte',
+    'x_try_free' => 'Essayez gratuitement',
+    'x_cat_content' => 'content',
+    'x_free_tools' => 'Outils Gratuits',
 ];

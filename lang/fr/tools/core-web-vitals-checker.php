@@ -38,4 +38,13 @@ return [
     'text_26' => 'Réserver un Appel Découverte',
     'text_27' => '50+ projets réussis • Livraison en 48h • Sans engagement',
     'label_127' => 'URL du site web',
+    'x_outils_seo' => 'Outils SEO',
+    'x_utilisez_notre_outil' => 'Utilisez notre outil pour',
+    'x_reduire_poids_images_ameliorer_lcp' => 'réduire le poids des images pour améliorer le LCP',
+    'x_notre' => ', et notre',
+    'x_minificateur_html_css_js' => 'minificateur HTML/CSS/JS',
+    'x_eliminer_rapidement_ressources_qui_bloqu' => 'pour éliminer rapidement les ressources qui bloquent le rendu.',
+    'x_aller_plus_loin_consultez_notre' => 'Pour aller plus loin, consultez notre',
+    'x_analyseur_vitesse_page_complet' => 'analyseur de vitesse de page complet',
+    'x_poids_requetes_bonnes_pratiques_afin' => '(poids, requêtes, bonnes pratiques) afin d\'obtenir une analyse détaillée au-delà des seules métriques Core Web Vitals.',
 ];

@@ -24,7 +24,7 @@ class ClientSideToolsTest extends TestCase
     public function test_each_page_renders_its_form_and_script(): void
     {
         foreach (self::TOOLS as $slug => $inputId) {
-            $this->get("/tools/{$slug}")
+            $this->get(lurl("/tools/{$slug}"))
                 ->assertOk()
                 ->assertSee('id="'.$inputId.'"', false)
                 ->assertSee("js/tools/{$slug}.js", false)
@@ -35,9 +35,10 @@ class ClientSideToolsTest extends TestCase
 
     public function test_each_tool_has_a_card_on_the_index(): void
     {
-        $index = $this->get('/tools')->assertOk();
+        $index = $this->get(lurl('/tools'))->assertOk();
         foreach (array_keys(self::TOOLS) as $slug) {
-            $index->assertSee('/tools/'.$slug, false);
+            // Cartes : URL publique localisée (/outils/<slug FR>).
+            $index->assertSee(lurl('/tools/'.$slug).'"', false);
             $index->assertSee(e(__("tools/{$slug}.card_title")), false);
         }
     }

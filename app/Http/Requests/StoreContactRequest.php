@@ -65,7 +65,7 @@ class StoreContactRequest extends FormRequest
                 ]);
 
                 // Deliberately vague: never tell a bot which filter caught it.
-                $validator->errors()->add('message', 'Votre message a été refusé. Merci de reformuler votre demande sans lien ni code.');
+                $validator->errors()->add('message', __('Votre message a été refusé. Merci de reformuler votre demande sans lien ni code.'));
             }
         });
     }
@@ -73,12 +73,12 @@ class StoreContactRequest extends FormRequest
     public function messages(): array
     {
         return [
-            'name.required' => 'Le nom est obligatoire.',
-            'email.required' => 'L\'adresse e-mail est obligatoire.',
-            'email.email' => 'Veuillez entrer une adresse e-mail valide.',
-            'message.required' => 'Le message est obligatoire.',
-            'message.min' => 'Merci de détailler votre demande (20 caractères minimum).',
-            'website.size' => 'Requête invalide.',
+            'name.required' => __('Le nom est obligatoire.'),
+            'email.required' => __('L\'adresse e-mail est obligatoire.'),
+            'email.email' => __('Veuillez entrer une adresse e-mail valide.'),
+            'message.required' => __('Le message est obligatoire.'),
+            'message.min' => __('Merci de détailler votre demande (20 caractères minimum).'),
+            'website.size' => __('Requête invalide.'),
         ];
     }
 }

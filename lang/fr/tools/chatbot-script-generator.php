@@ -60,4 +60,15 @@ return [
     'opt_447' => 'Professionnel',
     'opt_448' => 'Amical',
     'opt_449' => 'Formel',
+    'x_outils_seo' => 'Outils SEO',
+    'x_industrie' => 'Industrie',
+    'x_objectif_principal' => 'Objectif Principal',
+    'x_envie_aller_plus_loin_qu' => 'Envie d\'aller plus loin qu\'un script ? Notre équipe
+                        peut développer et intégrer le chatbot directement sur votre site.',
+    'x_demander_devis_chatbot_ia' => 'Demander un devis chatbot IA',
+    'x_generateur_balises_meta_ia' => 'Générateur de Balises Meta IA',
+    'x_essayer_gratuitement' => 'Essayer gratuitement',
+    'x_generateur_titres_blog_ia' => 'Générateur de Titres de Blog IA',
+    'x_outils_gratuits' => 'Outils
+                    Gratuits',
 ];

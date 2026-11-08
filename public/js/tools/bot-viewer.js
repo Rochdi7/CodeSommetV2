@@ -3,6 +3,7 @@
  */
 (function () {
     'use strict';
+    var csT = window.csT || function (s, v) { if (v) { for (var k in v) { s = String(s).split('{' + k + '}').join(v[k]); } } return s; };
 
     var T = window.ToolsV2;
     var $ = T.$;
@@ -19,8 +20,8 @@
         var parsed = T.normalizeUrl($('bv-url').value);
         if (parsed.error) throw new Error(parsed.error);
         var selected = bots();
-        if (!selected.length) throw new Error('Cochez au moins un robot.');
-        if (selected.length > 4) throw new Error('Au maximum 4 robots par analyse.');
+        if (!selected.length) throw new Error(csT('Cochez au moins un robot.'));
+        if (selected.length > 4) throw new Error(csT('Au maximum 4 robots par analyse.'));
         $('bv-url').value = parsed.url;
         return T.call('bot-viewer', { url: parsed.url, bots: selected }).then(render);
     }
@@ -36,26 +37,26 @@
         var base = data.views[0];
         var s = data.summary;
         $('bv-verdict').innerHTML = s.suspect
-            ? T.checks([{ status: 'fail', title: s.suspect + ' robot(s) reçoivent une réponse sensiblement différente : ' + s.suspectBots.join(', '), detail: 'Examinez les écarts ci-dessous : blocage par pare-feu, redirection conditionnelle ou contenu différent (cloaking).' }])
-            : T.checks([{ status: 'pass', title: 'Les ' + s.bots + ' robots reçoivent la même page que le navigateur', detail: 'Aucun écart majeur de statut, de titre, de canonique, de directives ou de volume de texte.' }]);
+            ? T.checks([{ status: 'fail', title: csT('{n} robot(s) reçoivent une réponse sensiblement différente : {list}', { n: s.suspect, list: s.suspectBots.join(', ') }), detail: csT('Examinez les écarts ci-dessous : blocage par pare-feu, redirection conditionnelle ou contenu différent (cloaking).') }])
+            : T.checks([{ status: 'pass', title: csT('Les {n} robots reçoivent la même page que le navigateur', { n: s.bots }), detail: csT('Aucun écart majeur de statut, de titre, de canonique, de directives ou de volume de texte.') }]);
 
-        var columns = [{ key: 'label', label: 'Critère', cls: 'font-semibold tv-nowrap' }];
+        var columns = [{ key: 'label', label: csT('Critère'), cls: 'font-semibold tv-nowrap' }];
         data.views.forEach(function (v) { columns.push({ key: v.key, label: v.label, render: function (r) { return r[v.key]; } }); });
         var fields = [
-            ['Statut HTTP', function (v) { return v.error ? T.badge('fail', v.error) : T.badge(v.status === 200 ? 'ok' : v.status >= 400 ? 'fail' : 'warn', 'HTTP ' + v.status) + (v.key !== 'browser' && v.status !== base.status ? ' <span class="text-xs text-red-700">≠</span>' : ''); }],
-            ['URL finale', function (v) { return '<span class="tv-break text-xs ' + (v.key !== 'browser' && v.finalUrl !== base.finalUrl ? 'text-red-700 font-semibold' : 'text-gray-700') + '">' + esc(v.finalUrl) + '</span>' + (v.chain.length > 1 ? '<div class="text-xs text-gray-400">' + (v.chain.length - 1) + ' redirection(s)</div>' : ''); }],
-            ['Titre', function (v) { return cell(v, 'title', base); }],
+            [csT('Statut HTTP'), function (v) { return v.error ? T.badge('fail', v.error) : T.badge(v.status === 200 ? 'ok' : v.status >= 400 ? 'fail' : 'warn', 'HTTP ' + v.status) + (v.key !== 'browser' && v.status !== base.status ? ' <span class="text-xs text-red-700">≠</span>' : ''); }],
+            [csT('URL finale'), function (v) { return '<span class="tv-break text-xs ' + (v.key !== 'browser' && v.finalUrl !== base.finalUrl ? 'text-red-700 font-semibold' : 'text-gray-700') + '">' + esc(v.finalUrl) + '</span>' + (v.chain.length > 1 ? '<div class="text-xs text-gray-400">' + csT('{n} redirection(s)', { n: (v.chain.length - 1) }) + '</div>' : ''); }],
+            [csT('Titre'), function (v) { return cell(v, 'title', base); }],
             ['H1', function (v) { return cell(v, 'h1', base); }],
             ['Meta description', function (v) { return '<span class="text-xs">' + cell(v, 'description', base) + '</span>'; }],
-            ['Canonique', function (v) { return '<span class="text-xs tv-break">' + cell(v, 'canonical', base) + '</span>'; }],
+            [csT('Canonique'), function (v) { return '<span class="text-xs tv-break">' + cell(v, 'canonical', base) + '</span>'; }],
             ['Meta robots / X-Robots-Tag', function (v) { return cell(v, 'metaRobots', base) + (v.xRobotsTag ? ' <span class="text-xs text-gray-500">· ' + esc(v.xRobotsTag) + '</span>' : ''); }],
-            ['Mots visibles', function (v) { return cell(v, 'words', base); }],
-            ['Liens internes / externes', function (v) { return cell(v, 'internalLinks', base) + ' / ' + T.fmt(v.externalLinks); }],
-            ['Images / scripts', function (v) { return T.fmt(v.images) + ' / ' + T.fmt(v.scripts); }],
-            ['Taille HTML', function (v) { return v.bytes ? Math.round(v.bytes / 1024) + ' Ko' : '—'; }],
-            ['Temps de réponse', function (v) { return v.timeMs + ' ms'; }],
-            ['Serveur', function (v) { return esc(v.server || '—'); }],
-            ['Écarts détectés', function (v) { return v.key === 'browser' ? '<span class="text-xs text-gray-400">référence</span>' : v.differences.length ? v.differences.map(function (d) { return T.badge(d.level === 'fail' ? 'fail' : d.level === 'warn' ? 'warn' : 'info', d.message); }).join(' ') : T.badge('ok', 'Aucun'); }]
+            [csT('Mots visibles'), function (v) { return cell(v, 'words', base); }],
+            [csT('Liens internes / externes'), function (v) { return cell(v, 'internalLinks', base) + ' / ' + T.fmt(v.externalLinks); }],
+            [csT('Images / scripts'), function (v) { return T.fmt(v.images) + ' / ' + T.fmt(v.scripts); }],
+            [csT('Taille HTML'), function (v) { return v.bytes ? Math.round(v.bytes / 1024) + csT(' Ko') : '—'; }],
+            [csT('Temps de réponse'), function (v) { return v.timeMs + ' ms'; }],
+            [csT('Serveur'), function (v) { return esc(v.server || '—'); }],
+            [csT('Écarts détectés'), function (v) { return v.key === 'browser' ? '<span class="text-xs text-gray-400">' + csT('référence') + '</span>' : v.differences.length ? v.differences.map(function (d) { return T.badge(d.level === 'fail' ? 'fail' : d.level === 'warn' ? 'warn' : 'info', d.message); }).join(' ') : T.badge('ok', csT('Aucun')); }]
         ];
         var rows = fields.map(function (f) {
             var row = { label: f[0] };
@@ -69,7 +70,7 @@
         }).join('');
         $('bv-panels').innerHTML = data.views.map(function (v, i) {
             return '<div id="bv-panel-' + v.key + '" role="tabpanel" class="' + (i ? 'hidden' : '') + '"><p class="text-xs text-gray-500 mb-2 tv-break">User-Agent : <span class="tv-mono">' + esc(v.userAgent) + '</span></p>' +
-                '<pre class="tv-code tv-mono tv-pre tv-max-h-80 overflow-y-auto text-xs">' + esc(v.preview || (v.error ? 'Erreur : ' + v.error : v.status !== 200 ? 'HTTP ' + v.status + ' — pas de contenu HTML exploitable' : '(aucun texte visible)')) + '</pre></div>';
+                '<pre class="tv-code tv-mono tv-pre tv-max-h-80 overflow-y-auto text-xs">' + esc(v.preview || (v.error ? csT('Erreur : {msg}', { msg: v.error }) : v.status !== 200 ? csT('HTTP {status} — pas de contenu HTML exploitable', { status: v.status }) : csT('(aucun texte visible)'))) + '</pre></div>';
         }).join('');
         T.initTabs($('bv-tabs').parentElement);
         return data;
@@ -78,14 +79,14 @@
     T.onReady(function () {
         T.register({
             slug: 'bot-viewer',
-            usageText: 'pages comparées',
+            usageText: csT('pages comparées'),
             run: run,
             target: function () { return $('bv-url').value.trim(); },
             fileHint: function () { return $('bv-url').value.trim(); },
             summary: function () {
-                var lines = ['Bot viewer — ' + last.url, last.summary.suspect ? 'Suspect : ' + last.summary.suspectBots.join(', ') : 'Aucun écart majeur', ''];
+                var lines = ['Bot viewer — ' + last.url, last.summary.suspect ? csT('Suspect : {list}', { list: last.summary.suspectBots.join(', ') }) : csT('Aucun écart majeur'), ''];
                 last.views.forEach(function (v) {
-                    lines.push(v.label + ' : ' + (v.error || 'HTTP ' + v.status) + ' · ' + v.finalUrl + ' · titre « ' + v.title + ' » · ' + v.words + ' mots');
+                    lines.push(v.label + ' : ' + (v.error || 'HTTP ' + v.status) + ' · ' + v.finalUrl + ' · ' + csT('titre « {title} » · {n} mots', { title: v.title, n: v.words }));
                     v.differences.forEach(function (d) { lines.push('  - [' + d.level + '] ' + d.message); });
                 });
                 return lines.join('\n');

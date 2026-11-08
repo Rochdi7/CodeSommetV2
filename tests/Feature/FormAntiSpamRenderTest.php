@@ -38,7 +38,7 @@ class FormAntiSpamRenderTest extends TestCase
      */
     public function test_form_page_renders_the_anti_spam_fields(string $uri, string $action): void
     {
-        $response = $this->get($uri);
+        $response = $this->get(lurl($uri));
         $response->assertOk();
         $html = $response->getContent();
 
@@ -56,7 +56,7 @@ class FormAntiSpamRenderTest extends TestCase
      */
     public function test_secret_key_is_never_rendered(string $uri): void
     {
-        $this->assertStringNotContainsString(self::SECRET_KEY, $this->get($uri)->getContent());
+        $this->assertStringNotContainsString(self::SECRET_KEY, $this->get(lurl($uri))->getContent());
     }
 
     /**
@@ -69,7 +69,7 @@ class FormAntiSpamRenderTest extends TestCase
     {
         config(['services.recaptcha.site_key' => null]);
 
-        $html = $this->get($uri)->getContent();
+        $html = $this->get(lurl($uri))->getContent();
 
         $this->assertStringNotContainsString('recaptcha/api.js', $html);
         $this->assertStringNotContainsString('name="g-recaptcha-response"', $html);
@@ -88,7 +88,7 @@ class FormAntiSpamRenderTest extends TestCase
     {
         config(['services.recaptcha.version' => 'v2']);
 
-        $html = $this->get($uri)->getContent();
+        $html = $this->get(lurl($uri))->getContent();
 
         $this->assertStringContainsString('recaptchaWidget-'.$action, $html, 'Checkbox mount point is missing.');
         $this->assertStringContainsString('cs-recaptcha__box', $html, 'Styled container is missing.');

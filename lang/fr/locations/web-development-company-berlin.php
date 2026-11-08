@@ -200,4 +200,106 @@ return [
     'seo_fix_0633c959' => 'Nos secteurs de spécialisation à Berlin',
     'seo_fix_26b98be9' => 'De vrais résultats obtenus avec des entreprises de Berlin',
     'seo_fix_da20f917' => 'Approuvé par les entreprises de Berlin',
+    'x_emplacements' => 'Emplacements',
+    'x_nouveaux_projets_acceptes_a' => 'Nouveaux projets acceptés
+à Berlin',
+    'x_allemagne' => 'Allemagne',
+    'x_des_tableaux_de_bord' => 'des Tableaux de Bord SaaS',
+    'x_voir_nos_tarifs' => 'Voir Nos
+Tarifs',
+    'x_pourquoi_nous_choisir' => 'Pourquoi Nous Choisir',
+    'x_stack_technologique_moderne' => 'Stack Technologique
+Moderne',
+    'x_sites_penses_pour_la' => 'Sites pensés pour la conversion',
+    'x_clients_dans_plusieurs_pays' => 'Clients dans plusieurs pays',
+    'x_expertise_sectorielle' => 'Expertise Sectorielle',
+    'x_plateformes_de_trading' => 'Plateformes
+de trading',
+    'x_applications_wallet' => 'Applications
+wallet',
+    'x_cabinet_juridique' => 'Cabinet Juridique',
+    'x_sites_web_professionnels_pour' => 'Sites
+web professionnels pour cabinets d\'avocats avec gestion des dossiers et portails
+clients',
+    'x_gestion_des_dossiers' => 'Gestion des
+dossiers',
+    'x_portails_clients' => 'Portails
+clients',
+    'x_automatisation_documentaire' => 'Automatisation
+documentaire',
+    'x_cabinets_de_conseil' => 'Cabinets de Conseil',
+    'x_portfolio_de_services' => 'Portfolio de
+services',
+    'x_portails_patients' => 'Portails
+patients',
+    'x_visites_virtuelles' => 'Visites
+virtuelles',
+    'x_tableaux_de_bord_agents' => 'Tableaux de
+bord agents',
+    'x_plateformes_saas' => 'Plateformes SaaS',
+    'x_authentification_utilisateur' => 'Authentification
+utilisateur',
+    'x_facturation_par_abonnement' => 'Facturation
+par abonnement',
+    'x_nos_tableaux_de_bord' => 'Nos tableaux de bord SaaS',
+    'x_maroc' => 'Maroc',
+    'x_fintech_banque' => 'Fintech / Banque',
+    'x_delai_adapte_a_la' => 'Délai adapté à la portée du projet',
+    'x_notre_solution' => 'Notre
+Solution',
+    'x_impact_mesurable' => 'Impact Mesurable',
+    'x_applications_mobiles' => 'Applications
+Mobiles',
+    'x_design_responsive_mobile_first' => 'Design responsive mobile-first',
+    'x_authentification_amp_gestion_des' => 'Authentification &amp; gestion des
+utilisateurs',
+    'x_connectez_vous_sur_whatsapp' => 'Connectez-vous
+sur WhatsApp',
+    'x_forfait_mensuel' => 'Forfait Mensuel',
+    'x_ecrivez_nous_sur_whatsapp' => 'Écrivez-nous sur WhatsApp',
+    'x_audit_seo' => 'Audit SEO',
+    'x_analyser_votre_site_web' => 'Analyser Votre Site Web - 100%
+Gratuit',
+    'x_autres_agences_a_berlin' => 'Autres agences à Berlin',
+    'x_agences_internationales' => 'Agences Internationales',
+    'x_expertise_tableau_de_bord' => 'Expertise Tableau de
+Bord',
+    'x_tarification_forfaitaire' => 'Tarification
+Forfaitaire',
+    'x_les_entreprises_de_berlin' => 'les entreprises de Berlin',
+    'x_ne_vous_fiez_pas' => 'Ne vous fiez pas seulement à notre parole.
+Écoutez les entreprises de',
+    'x_contactez_notre' => 'Contactez
+notre',
+    'x_copenhague' => 'Copenhague',
+    'x_danemark' => 'Danemark',
+    'x_pays_bas' => 'Pays-Bas',
+    'x_suede' => 'Suède',
+    'x_bruxelles' => 'Bruxelles',
+    'x_belgique' => 'Belgique',
+    'x_suisse' => 'Suisse',
+    'x_audit_gratuit_de_site' => 'Audit Gratuit de Site Web',
+    'x_voir_nos_projets' => 'Voir Nos Projets',
+    'x_nous_contacter' => 'Nous Contacter',
+    'x_contactez_nous_pour_les' => 'Contactez-nous pour les
+exigences de votre projet',
+    'x_explorez_tous_nos_services' => 'Explorez tous nos services et
+offres',
+    'x_rejoignez_les_entreprises_visionnaires' => 'Rejoignez les entreprises
+visionnaires qui ont choisi l\'excellence',
+    'x_analyser_mon_site_gratuitement' => 'Analyser Mon Site Gratuitement',
+    'x_analyser_votre_site_web_2' => 'Analyser
+Votre Site Web',
+    'x_discutons_de_comment_l' => 'Discutons de comment l\'IA et le design moderne
+peuvent propulser votre entreprise',
+    'x_accueil' => 'Accueil',
+    'x_fintech_illustration' => 'FinTech illustration',
+    'x_legal_practice_illustration' => 'Legal Practice illustration',
+    'x_consulting_firms_illustration' => 'Consulting Firms illustration',
+    'x_healthcare_illustration' => 'Healthcare illustration',
+    'x_real_estate_illustration' => 'Real Estate illustration',
+    'x_saas_platforms_illustration' => 'SaaS Platforms illustration',
+    'x_suivant_testimonials' => 'Suivant testimonials',
+    'x_aller_au_groupe_de' => 'Aller au groupe de témoignages 1',
+    'x_aller_au_groupe_de_2' => 'Aller au groupe de témoignages 2',
 ];

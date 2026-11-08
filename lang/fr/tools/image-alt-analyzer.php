@@ -45,4 +45,11 @@ return [
     'text_133' => 'Le texte alt manquant affecte-t-il mon classement Google ?',
     'text_134' => 'Vérifiez le poids et le format de vos images pour accélérer le chargement de vos pages',
     'link_analyseur_compression' => 'Analyseur de Compression d\'Images',
+    'x_outils_seo' => 'Outils SEO',
+    'x_quelle_longueur_doit_avoir_mon' => 'Quelle longueur doit avoir mon texte alt ?',
+    'x_essayer_gratuitement' => 'Essayer gratuitement',
+    'x_verificateur_liens_casses' => 'Vérificateur de Liens Cassés',
+    'x_compresseur_images' => 'Compresseur d&#039;Images',
+    'x_compressez_convertissez_images_webp_jpeg' => 'Compressez et convertissez vos images en WebP, JPEG ou PNG, directement dans le navigateur.',
+    'x_outils_gratuits' => 'Outils Gratuits',
 ];

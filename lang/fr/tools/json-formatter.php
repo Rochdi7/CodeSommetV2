@@ -51,4 +51,23 @@ return [
     'opt_338' => '4 espaces',
     'opt_638' => '2 espaces',
     'text_639' => 'Taille d\'Indentation :',
+    'x_outils_seo' => 'Outils SEO',
+    'x_formateur_validateur_json' => 'Formateur/Validateur JSON',
+    'x_formater' => 'Formater',
+    'x_minifier' => 'Minifier',
+    'x_valider' => 'Valider',
+    'x_formater_2' => 'Formater :',
+    'x_minifier_2' => 'Minifier :',
+    'x_valider_2' => 'Valider :',
+    'x_si_donnees_json_contiennent_champs' => 'Si vos données JSON contiennent des champs binaires ou nécessitent un transit sécurisé dans une
+                        requête API, utilisez notre',
+    'x_outil_encodage_base64' => 'outil d\'encodage Base64',
+    'x_encoder_ou_decoder_ces_valeurs' => 'pour
+                        encoder ou décoder ces valeurs avant de les intégrer à votre payload.',
+    'x_astuce' => 'Astuce :',
+    'x_utilisez_cmd_entree_mac_ou' => 'utilisez Cmd+Entrée (Mac) ou Ctrl+Entrée (Windows) pour traiter rapidement votre JSON',
+    'x_generateur_schema_faq' => 'Générateur de Schema FAQ',
+    'x_essayer_gratuitement' => 'Essayer gratuitement',
+    'x_compteur_mots_caracteres' => 'Compteur de Mots &amp; Caractères',
+    'x_outils_gratuits' => 'Outils Gratuits',
 ];

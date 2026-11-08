@@ -48,4 +48,27 @@ return [
     'sw_1334' => 'implémentation est simple : copiez le code HTML généré et collez-le dans la section
 
                             <head> de votre page web. Pour WordPress, utilisez des plugins comme ',
+    'x_breadcrumb_tools' => 'Outils SEO',
+    'x_free_tools' => 'Outils Gratuits',
+    'x_try_free' => 'Essayez gratuitement',
+    'x_cat_seo' => 'seo',
+    'x_cat_content' => 'content',
+    'x_label_title' => 'Titre',
+    'x_ph_title' => 'The Complete Guide to SEO in 2026',
+    'x_label_description' => 'Description',
+    'x_ph_description' => 'A comprehensive guide to search engine optimization...',
+    'x_ph_company' => 'Your Company Name',
+    'x_install_wp' => 'LInsert Headers and Footers\' ou ajoutez au header.php de votre thème. Pour Next.js/React,
+ajoutez à votre composant Head ou utilisez dangerouslySetInnerHTML. Pour les sites HTML,
+collez directement dans la balise',
+    'x_faq_before' => 'Si votre page inclut une section de questions fréquentes, utilisez notre',
+    'x_faq_link' => 'générateur de schéma FAQ dédié',
+    'x_faq_after' => 'pour créer ce bloc séparément avant de le combiner avec vos autres types de schema.',
+    'x_rel_local_business' => 'Générateur de Schema Entreprise Locale',
+    'x_rel_json_formatter' => 'Formateur/Validateur JSON',
+    'x_heading_tree_desc' => 'Arbre visuel H1-H6 avec validation
+SEO',
+    'x_json_formatter_desc' => 'Formatez, validez et minifiez du
+JSON
+avec coloration syntaxique',
 ];

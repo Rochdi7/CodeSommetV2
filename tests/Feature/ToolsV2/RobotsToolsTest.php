@@ -11,7 +11,7 @@ class RobotsToolsTest extends ToolsV2TestCase
     {
         $this->assertToolPage('robots-txt-tester', 'Testeur Robots.txt');
         $this->assertToolPage('ai-crawler-access-checker', 'Accès des Robots d&#039;IA');
-        $this->assertToolPage('security-headers-checker', 'Vérificateur d&#039;En-têtes de Sécurité');
+        $this->assertToolPage('security-headers-checker', 'Test des En-têtes de Sécurité HTTP');
     }
 
     public function test_robots_tester_rejects_bad_input(): void

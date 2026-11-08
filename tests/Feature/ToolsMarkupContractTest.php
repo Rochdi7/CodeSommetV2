@@ -19,7 +19,7 @@ class ToolsMarkupContractTest extends TestCase
 {
     private function html(string $slug): string
     {
-        return $this->get("/tools/{$slug}")->assertOk()->getContent();
+        return $this->get(lurl("/tools/{$slug}"))->assertOk()->getContent();
     }
 
     /**

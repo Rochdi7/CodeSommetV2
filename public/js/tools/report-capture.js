@@ -13,6 +13,7 @@
 (function () {
     'use strict';
 
+    var csT = window.csT || function (s, v) { if (v) { for (var k in v) { s = String(s).split('{' + k + '}').join(v[k]); } } return s; };
     var ENDPOINT = '/tools/report-email';
     var seq = 0;
 
@@ -49,15 +50,15 @@
     function html(id, host) {
         var mailIco = '<svg class="rcap-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>';
         return '<section class="rcap" data-rcap aria-labelledby="' + id + '-t">' +
-            '<p class="rcap-t" id="' + id + '-t">Vous voulez ce rapport par écrit ? Nous vous l\'envoyons par e-mail, avec la correction à faire pour chaque point. Gratuit.</p>' +
+            '<p class="rcap-t" id="' + id + '-t">' + csT('Vous voulez ce rapport par écrit ? Nous vous l\'envoyons par e-mail, avec la correction à faire pour chaque point. Gratuit.') + '</p>' +
             '<form class="rcap-form" novalidate>' +
-            '<label class="rcap-sr" for="' + id + '-e">Votre adresse e-mail</label>' +
+            '<label class="rcap-sr" for="' + id + '-e">' + csT('Votre adresse e-mail') + '</label>' +
             '<input class="rcap-input" id="' + id + '-e" type="email" name="email" required autocomplete="email" inputmode="email" ' +
-            'placeholder="vous@' + esc(host || 'votre-site.ma') + '" />' +
+            'placeholder="' + esc(csT('vous')) + '@' + esc(host || csT('votre-site.ma')) + '" />' +
             '<input class="rcap-hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" />' +
-            '<button class="rcap-btn" type="submit" data-track="Outils : rapport par e-mail">' + mailIco + '<span>Recevoir le rapport</span></button>' +
+            '<button class="rcap-btn" type="submit" data-track="Outils : rapport par e-mail">' + mailIco + '<span>' + csT('Recevoir le rapport') + '</span></button>' +
             '</form>' +
-            '<p class="rcap-note">Un seul e-mail avec votre rapport. Pas de newsletter, pas de relance automatique.</p>' +
+            '<p class="rcap-note">' + csT('Un seul e-mail avec votre rapport. Pas de newsletter, pas de relance automatique.') + '</p>' +
             '<p class="rcap-msg" role="status" aria-live="polite" hidden></p>' +
             '</section>';
     }
@@ -93,7 +94,7 @@
             var email = input.value.trim();
             if (!email || !input.checkValidity()) {
                 input.setAttribute('aria-invalid', 'true');
-                say('Saisissez une adresse e-mail valide.', false);
+                say(csT('Saisissez une adresse e-mail valide.'), false);
                 input.focus();
                 return;
             }
@@ -112,7 +113,7 @@
 
             busy = true;
             btn.disabled = true;
-            say('Envoi en cours…', true);
+            say(csT('Envoi en cours…'), true);
 
             fetch(ENDPOINT, {
                 method: 'POST',
@@ -125,20 +126,20 @@
                 })
                 .then(function (r) {
                     var j = r.json || {};
-                    if (r.status === 429 && !j.message) j.message = 'Trop de demandes. Réessayez dans quelques minutes.';
-                    if (r.status === 419) j.message = 'La page a expiré. Rechargez-la, puis réessayez.';
+                    if (r.status === 429 && !j.message) j.message = csT('Trop de demandes. Réessayez dans quelques minutes.');
+                    if (r.status === 419) j.message = csT('La page a expiré. Rechargez-la, puis réessayez.');
                     if (j.success) {
                         form.hidden = true;
                         box.querySelector('.rcap-note').hidden = true;
-                        say(j.message || 'C\'est envoyé !', true);
+                        say(j.message || csT('C\'est envoyé !'), true);
                         if (typeof window.csTrack === 'function') {
                             window.csTrack('form_submit', { label: 'rapport-outil:' + opts.slug, kind: 'tool_report' });
                         }
                     } else {
-                        say(j.message || 'L\'envoi a échoué. Réessayez.', false);
+                        say(j.message || csT('L\'envoi a échoué. Réessayez.'), false);
                     }
                 })
-                .catch(function () { say('Connexion interrompue. Vérifiez votre réseau et réessayez.', false); })
+                .catch(function () { say(csT('Connexion interrompue. Vérifiez votre réseau et réessayez.'), false); })
                 .then(function () { busy = false; btn.disabled = false; });
         });
     }

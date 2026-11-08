@@ -2,6 +2,7 @@
 
 namespace Tests\Feature;
 
+use App\Support\Localizer;
 use App\Support\ToolsCatalog;
 use Illuminate\Support\Facades\File;
 use Tests\TestCase;
@@ -16,12 +17,27 @@ use Tests\TestCase;
  */
 class ToolsCatalogTest extends TestCase
 {
-    /** Slugs référencés par une carte de la grille de /tools. */
+    /**
+     * Slugs (internes) référencés par une carte de la grille de /tools.
+     * Les cartes pointent vers l'URL publique localisée (/outils/<slug FR> en
+     * FR) : on la ramène au chemin interne /tools/<slug> via Localizer.
+     */
     private function linkedSlugs(string $html): array
     {
-        preg_match_all('#href="[^"]*/tools/([a-z0-9\-]+)"[^>]*data-category#i', $html, $m);
+        // Carte = <div data-category> (card-link) dont le lien étiré
+        // (<a class="stretched-link">) est le premier href qui suit.
+        preg_match_all('#data-category="[^"]*"[^>]*>.*?href="([^"]+)"#is', $html, $m);
 
-        return array_values(array_unique($m[1]));
+        $slugs = [];
+        foreach ($m[1] as $href) {
+            $path = Localizer::normalize((string) parse_url($href, PHP_URL_PATH));
+            $internal = Localizer::fromFr($path) ?? $path;
+            if (preg_match('#^/tools/([a-z0-9\-]+)$#i', $internal, $s)) {
+                $slugs[] = $s[1];
+            }
+        }
+
+        return array_values(array_unique($slugs));
     }
 
     public function test_catalog_reads_every_routed_tool_view(): void
@@ -40,7 +56,7 @@ class ToolsCatalogTest extends TestCase
 
     public function test_every_catalog_slug_has_a_card_on_the_index(): void
     {
-        $html = $this->get('/tools')->assertOk()->getContent();
+        $html = $this->get(lurl('/tools'))->assertOk()->getContent();
         $linked = $this->linkedSlugs($html);
 
         $missing = array_values(array_diff(ToolsCatalog::slugs(), $linked));
@@ -53,7 +69,7 @@ class ToolsCatalogTest extends TestCase
     public function test_visible_counters_match_the_real_tool_count(): void
     {
         $count = ToolsCatalog::count();
-        $html = $this->get('/tools')->assertOk()->getContent();
+        $html = $this->get(lurl('/tools'))->assertOk()->getContent();
 
         // Compteur de la barre de recherche.
         $this->assertMatchesRegularExpression(
@@ -73,7 +89,7 @@ class ToolsCatalogTest extends TestCase
     public function test_every_tool_page_returns_200(): void
     {
         foreach (ToolsCatalog::slugs() as $slug) {
-            $this->get("/tools/{$slug}")
+            $this->get(lurl("/tools/{$slug}"))
                 ->assertOk();
         }
     }
@@ -81,5 +97,7 @@ class ToolsCatalogTest extends TestCase
     public function test_unknown_tool_slug_returns_404(): void
     {
         $this->get('/tools/ceci-nexiste-pas')->assertNotFound();
+        $this->get('/outils/ceci-nexiste-pas')->assertNotFound();
+        $this->get('/en/tools/ceci-nexiste-pas')->assertNotFound();
     }
 }

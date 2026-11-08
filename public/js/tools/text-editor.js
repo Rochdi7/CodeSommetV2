@@ -4,6 +4,7 @@
  */
 (function (root) {
     'use strict';
+    var csT = (typeof window !== 'undefined' && window.csT) || function (s, v) { if (v) { for (var k in v) { s = String(s).split('{' + k + '}').join(v[k]); } } return s; };
 
     /**
      * @returns {{lines: string[], inputLines: number, duplicates: number, changed: number, error: string|null}}
@@ -14,7 +15,7 @@
         var re = null;
         if (o.find) {
             if (o.regex) {
-                try { re = new RegExp(o.find, 'gi'); } catch (e) { return { lines: src, inputLines: src.length, duplicates: 0, changed: 0, error: 'Expression régulière invalide : ' + e.message }; }
+                try { re = new RegExp(o.find, 'gi'); } catch (e) { return { lines: src, inputLines: src.length, duplicates: 0, changed: 0, error: csT('Expression régulière invalide : {msg}', { msg: e.message }) }; }
             }
         }
         var changed = 0;
@@ -70,7 +71,7 @@
 
     function run() {
         var text = $('te-input').value;
-        if (!text.trim()) throw new Error('Collez au moins une ligne de texte.');
+        if (!text.trim()) throw new Error(csT('Collez au moins une ligne de texte.'));
         last = process(text, {
             trim: $('te-trim').checked, empty: $('te-empty').checked, dedupe: $('te-dedupe').checked,
             caseInsensitive: $('te-case').checked, brackets: $('te-brackets').checked, number: $('te-number').checked,
@@ -90,11 +91,11 @@
     T.onReady(function () {
         $('te-input').addEventListener('input', function () {
             var n = $('te-input').value.split(/\r?\n/).filter(function (l) { return l.trim(); }).length;
-            $('te-count').textContent = T.fmt(n) + (n > 1 ? ' lignes' : ' ligne');
+            $('te-count').textContent = T.fmt(n) + (n > 1 ? csT(' lignes') : csT(' ligne'));
         });
         T.register({
             slug: 'text-editor',
-            usageText: 'textes traités',
+            usageText: csT('textes traités'),
             run: run,
             fileHint: function () { return 'texte'; },
             summary: function () { return last ? last.lines.join('\n') : ''; },

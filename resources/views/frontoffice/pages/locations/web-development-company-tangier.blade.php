@@ -33,7 +33,7 @@
                 <div class="grid lg:grid-cols-1 gap-6 lg:gap-8 items-center">
                     <div class="space-y-6 lg:space-y-8 text-center">
                         <nav class="flex items-center justify-center gap-2 text-xs text-gray-400" aria-label="Breadcrumb"><a
-                                class="hover:text-gray-600 transition-colors" aria-label="Accueil"
+                                class="hover:text-gray-600 transition-colors" aria-label="{{ __('locations/web-development-company-tangier.x_home') }}"
                                 href="{{ route('home') }}"><svg xmlns="http://www.w3.org/2000/svg" width="24"
                                     height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                                     stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-house w-3 h-3"
@@ -43,16 +43,15 @@
                                         d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z">
                                     </path>
                                 </svg><span class="sr-only">CodeSommet</span></a><span>/</span><a class="hover:text-gray-600 transition-colors"
-                                href="{{ route('locations') }}">Emplacements</a><span>/</span><span
-                                class="text-gray-600">Tanger</span></nav>
+                                href="{{ route('locations') }}">{{ __('locations/web-development-company-tangier.x_locations') }}</a><span>/</span><span
+                                class="text-gray-600">{{ __('locations/web-development-company-tangier.x_tangier') }}</span></nav>
                         <div class="flex justify-center">
                             <div class="inline-flex items-center gap-2 px-4 py-2 bg-[#22C55E]/10 rounded-full">
                                 <div class="relative">
                                     <div class="w-2 h-2 bg-[#22C55E] rounded-full"></div>
                                     <div class="absolute inset-0 w-2 h-2 bg-[#22C55E] rounded-full animate-ping opacity-75">
                                     </div>
-                                </div><span class="text-xs sm:text-sm font-medium text-[#22C55E]">Nouveaux projets acceptés
-                                    à Tanger</span><span
+                                </div><span class="text-xs sm:text-sm font-medium text-[#22C55E]">{{ __('locations/web-development-company-tangier.x_hero_badge') }}</span><span
                                     class="text-xs sm:text-sm text-[#0F0F0F]/40">•</span><svg
                                     xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
                                     fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
@@ -64,7 +63,7 @@
                                     <circle cx="12" cy="10" r="3"></circle>
                                 </svg><span
                                     class="text-xs sm:text-sm text-[#0F0F0F]/70">{{ __('locations/web-development-company-tangier.text_678') }}<!-- -->
-                                    <!-- -->Tanger<!-- -->, <!-- -->Maroc</span>
+                                    <!-- -->{{ __('locations/web-development-company-tangier.x_tangier') }}<!-- -->, <!-- -->{{ __('locations/web-development-company-tangier.x_morocco') }}</span>
                             </div>
                         </div>
                         <div class="space-y-6">
@@ -115,8 +114,7 @@
                                     <path d="m12 5 7 7-7 7"></path>
                                 </svg></a><a
                                 class="group relative inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full border-2 border-[#0F0F0F]/20 hover:border-[#00AEEF] hover:bg-[#00AEEF]/5 transition-all w-full sm:w-auto"
-                                href="#portfolio"><span class="text-[15px] font-semibold text-[#0F0F0F]">Voir le portfolio
-                                    de Tanger</span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                href="#portfolio"><span class="text-[15px] font-semibold text-[#0F0F0F]">{{ __('locations/web-development-company-tangier.x_view_portfolio') }}</span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
                                     viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                                     stroke-linecap="round" stroke-linejoin="round"
                                     class="lucide lucide-arrow-right w-5 h-5 text-[#0F0F0F] group-hover:translate-x-1 transition-transform"
@@ -138,7 +136,7 @@
                             <div class="flex items-center gap-2">
                                 <div class="w-2 h-2 rounded-full bg-[#00AEEF]"></div><span
                                     class="font-semibold text-[#0F0F0F]">{{ __('locations/web-development-company-tangier.text_3') }}
-                                    <!-- -->Tanger<!-- --></span>
+                                    <!-- -->{{ __('locations/web-development-company-tangier.x_tangier') }}<!-- --></span>
                             </div>
                         </div>
                     </div>
@@ -159,7 +157,7 @@
                             <path d="M20 2v4"></path>
                             <path d="M22 4h-4"></path>
                             <circle cx="4" cy="20" r="2"></circle>
-                        </svg>Pourquoi Nous Choisir
+                        </svg>{{ __('locations/web-development-company-tangier.x_why_choose_us') }}
                     </div>
                     <h2 class="font-heading font-semibold tracking-tight text-[var(--text-3xl)] md:text-[var(--text-4xl)] lg:text-[var(--text-5xl)] mb-4"
                         style="font-family:var(--font-heading)">{{ __('locations/web-development-company-tangier.seo_fix_46e5f879') }}</h2>
@@ -282,8 +280,7 @@
                                             </svg>
                                         </div>
                                     </div>
-                                    <h3 class="text-xl font-bold text-gray-900 mb-3 flex-shrink-0">Service Complet de Bout
-                                        en Bout</h3>
+                                    <h3 class="text-xl font-bold text-gray-900 mb-3 flex-shrink-0">{{ __('locations/web-development-company-tangier.x_end_to_end') }}</h3>
                                     <p class="text-gray-600 text-sm leading-relaxed flex-grow">
                                         {{ __('locations/web-development-company-tangier.ml_1091') }}</p>
                                     <div class="mt-6 pt-6 border-t border-gray-50 flex-shrink-0"></div>
@@ -344,8 +341,7 @@
                                             </svg>
                                         </div>
                                     </div>
-                                    <h3 class="text-xl font-bold text-gray-900 mb-3 flex-shrink-0">Stack Technologique
-                                        Moderne</h3>
+                                    <h3 class="text-xl font-bold text-gray-900 mb-3 flex-shrink-0">{{ __('locations/web-development-company-tangier.x_modern_stack') }}</h3>
                                     <p class="text-gray-600 text-sm leading-relaxed flex-grow">
                                         {{ __('locations/web-development-company-tangier.ml_1093') }}</p>
                                     <div class="mt-6 pt-6 border-t border-gray-50 flex-shrink-0"></div>
@@ -386,7 +382,7 @@
                             <path d="M10 10h4"></path>
                             <path d="M10 14h4"></path>
                             <path d="M10 18h4"></path>
-                        </svg>Expertise Sectorielle
+                        </svg>{{ __('locations/web-development-company-tangier.x_industry_expertise') }}
                     </div>
                     <h2 class="font-heading font-semibold tracking-tight text-[var(--text-3xl)] md:text-[var(--text-4xl)] lg:text-[var(--text-5xl)] mb-4"
                         style="font-family:var(--font-heading)">{{ __('locations/web-development-company-tangier.seo_fix_618ff99d') }}</h2>
@@ -415,13 +411,11 @@
                                                 style="color: rgb(255, 101, 0);">•</span><span>{{ __('locations/web-development-company-tangier.ml_1096') }}</span>
                                         </li>
                                         <li class="flex items-start text-xs text-[var(--text-secondary)]"><span
-                                                class="mr-2" style="color: rgb(255, 101, 0);">•</span><span>Plateformes
-                                                de trading</span></li>
+                                                class="mr-2" style="color: rgb(255, 101, 0);">•</span><span>{{ __('locations/web-development-company-tangier.x_trading_platforms') }}</span></li>
                                         <li class="flex items-start text-xs text-[var(--text-secondary)]"><span
-                                                class="mr-2" style="color: rgb(255, 101, 0);">•</span><span>Applications
-                                                wallet</span></li>
+                                                class="mr-2" style="color: rgb(255, 101, 0);">•</span><span>{{ __('locations/web-development-company-tangier.x_wallet_apps') }}</span></li>
                                     </ul><a class="inline-flex items-center text-sm font-medium hover:underline mt-auto"
-                                        href="/our-work/glamworlds"
+                                        href="{{ lurl('/our-work/glamworlds') }}"
                                         style="color: rgb(255, 101, 0);">{{ __('locations/web-development-company-tangier.text_9') }}<svg
                                             class="w-4 h-4 ml-1" fill="none" viewBox="0 0 24 24"
                                             stroke="currentColor">
@@ -447,22 +441,17 @@
                                     </div>
                                 </div>
                                 <div class="px-5 py-4 flex flex-col flex-grow">
-                                    <div class="text-xl font-semibold text-[var(--text-primary)] mb-1.5 hd-3">Cabinet Juridique
+                                    <div class="text-xl font-semibold text-[var(--text-primary)] mb-1.5 hd-3">{{ __('locations/web-development-company-tangier.x_legal_practice') }}
                                     </div>
-                                    <p class="text-sm text-[var(--text-secondary)] leading-relaxed mb-3 line-clamp-2">Sites
-                                        web professionnels pour cabinets d'avocats avec gestion des dossiers et portails
-                                        clients</p>
+                                    <p class="text-sm text-[var(--text-secondary)] leading-relaxed mb-3 line-clamp-2">{{ __('locations/web-development-company-tangier.x_legal_desc') }}</p>
                                     <ul class="space-y-1.5 mb-4 flex-grow">
                                         <li class="flex items-start text-xs text-[var(--text-secondary)]"><span
-                                                class="mr-2" style="color: rgb(255, 101, 0);">•</span><span>Gestion des
-                                                dossiers</span></li>
+                                                class="mr-2" style="color: rgb(255, 101, 0);">•</span><span>{{ __('locations/web-development-company-tangier.x_case_management') }}</span></li>
                                         <li class="flex items-start text-xs text-[var(--text-secondary)]"><span
-                                                class="mr-2" style="color: rgb(255, 101, 0);">•</span><span>Portails
-                                                clients</span></li>
+                                                class="mr-2" style="color: rgb(255, 101, 0);">•</span><span>{{ __('locations/web-development-company-tangier.x_client_portals') }}</span></li>
                                         <li class="flex items-start text-xs text-[var(--text-secondary)]"><span
                                                 class="mr-2"
-                                                style="color: rgb(255, 101, 0);">•</span><span>Automatisation
-                                                documentaire</span></li>
+                                                style="color: rgb(255, 101, 0);">•</span><span>{{ __('locations/web-development-company-tangier.x_document_automation') }}</span></li>
                                     </ul>
                                 </div>
                             </div>
@@ -482,14 +471,13 @@
                                     </div>
                                 </div>
                                 <div class="px-5 py-4 flex flex-col flex-grow">
-                                    <div class="text-xl font-semibold text-[var(--text-primary)] mb-1.5 hd-3">Cabinets de Conseil
+                                    <div class="text-xl font-semibold text-[var(--text-primary)] mb-1.5 hd-3">{{ __('locations/web-development-company-tangier.x_consulting_firms') }}
                                     </div>
                                     <p class="text-sm text-[var(--text-secondary)] leading-relaxed mb-3 line-clamp-2">
                                         {{ __('locations/web-development-company-tangier.ml_1097') }}</p>
                                     <ul class="space-y-1.5 mb-4 flex-grow">
                                         <li class="flex items-start text-xs text-[var(--text-secondary)]"><span
-                                                class="mr-2" style="color: rgb(255, 101, 0);">•</span><span>Portfolio de
-                                                services</span></li>
+                                                class="mr-2" style="color: rgb(255, 101, 0);">•</span><span>{{ __('locations/web-development-company-tangier.x_service_portfolio') }}</span></li>
                                         <li class="flex items-start text-xs text-[var(--text-secondary)]"><span
                                                 class="mr-2"
                                                 style="color: rgb(255, 101, 0);">•</span><span>{{ __('locations/web-development-company-tangier.ml_1098') }}</span>
@@ -522,8 +510,7 @@
                                         {{ __('locations/web-development-company-tangier.ml_1100') }}</p>
                                     <ul class="space-y-1.5 mb-4 flex-grow">
                                         <li class="flex items-start text-xs text-[var(--text-secondary)]"><span
-                                                class="mr-2" style="color: rgb(255, 101, 0);">•</span><span>Portails
-                                                patients</span></li>
+                                                class="mr-2" style="color: rgb(255, 101, 0);">•</span><span>{{ __('locations/web-development-company-tangier.x_patient_portals') }}</span></li>
                                         <li class="flex items-start text-xs text-[var(--text-secondary)]"><span
                                                 class="mr-2"
                                                 style="color: rgb(255, 101, 0);">•</span><span>{{ __('locations/web-development-company-tangier.ml_1101') }}</span>
@@ -533,7 +520,7 @@
                                                 style="color: rgb(255, 101, 0);">•</span><span>{{ __('locations/web-development-company-tangier.ml_1102') }}</span>
                                         </li>
                                     </ul><a class="inline-flex items-center text-sm font-medium hover:underline mt-auto"
-                                        href="/our-work/dental-pro"
+                                        href="{{ lurl('/our-work/dental-pro') }}"
                                         style="color: rgb(255, 101, 0);">{{ __('locations/web-development-company-tangier.sw_3066') }}</a>
                                 </div>
                             </div>
@@ -562,14 +549,12 @@
                                                 style="color: rgb(255, 101, 0);">•</span><span>{{ __('locations/web-development-company-tangier.ml_1104') }}</span>
                                         </li>
                                         <li class="flex items-start text-xs text-[var(--text-secondary)]"><span
-                                                class="mr-2" style="color: rgb(255, 101, 0);">•</span><span>Visites
-                                                virtuelles</span></li>
+                                                class="mr-2" style="color: rgb(255, 101, 0);">•</span><span>{{ __('locations/web-development-company-tangier.x_virtual_tours') }}</span></li>
                                         <li class="flex items-start text-xs text-[var(--text-secondary)]"><span
-                                                class="mr-2" style="color: rgb(255, 101, 0);">•</span><span>Tableaux de
-                                                bord agents</span></li>
+                                                class="mr-2" style="color: rgb(255, 101, 0);">•</span><span>{{ __('locations/web-development-company-tangier.x_agent_dashboards') }}</span></li>
                                     </ul><a class="inline-flex items-center text-sm font-medium hover:underline mt-auto"
                                         href="{{ route('service', 'real-estate-website-development') }}"
-                                        style="color: rgb(255, 101, 0);">Découvrez nos plateformes PropTech pour le marché immobilier</a>
+                                        style="color: rgb(255, 101, 0);">{{ __('locations/web-development-company-tangier.x_discover_proptech') }}</a>
                                 </div>
                             </div>
                         </div>
@@ -589,18 +574,16 @@
                                     </div>
                                 </div>
                                 <div class="px-5 py-4 flex flex-col flex-grow">
-                                    <div class="text-xl font-semibold text-[var(--text-primary)] mb-1.5 hd-3">Plateformes SaaS
+                                    <div class="text-xl font-semibold text-[var(--text-primary)] mb-1.5 hd-3">{{ __('locations/web-development-company-tangier.x_saas_platforms') }}
                                     </div>
                                     <p class="text-sm text-[var(--text-secondary)] leading-relaxed mb-3 line-clamp-2">
                                         {{ __('locations/web-development-company-tangier.ml_1105') }}</p>
                                     <ul class="space-y-1.5 mb-4 flex-grow">
                                         <li class="flex items-start text-xs text-[var(--text-secondary)]"><span
                                                 class="mr-2"
-                                                style="color: rgb(255, 101, 0);">•</span><span>Authentification
-                                                utilisateur</span></li>
+                                                style="color: rgb(255, 101, 0);">•</span><span>{{ __('locations/web-development-company-tangier.x_user_authentication') }}</span></li>
                                         <li class="flex items-start text-xs text-[var(--text-secondary)]"><span
-                                                class="mr-2" style="color: rgb(255, 101, 0);">•</span><span>Facturation
-                                                par abonnement</span></li>
+                                                class="mr-2" style="color: rgb(255, 101, 0);">•</span><span>{{ __('locations/web-development-company-tangier.x_subscription_billing') }}</span></li>
                                         <li class="flex items-start text-xs text-[var(--text-secondary)]"><span
                                                 class="mr-2"
                                                 style="color: rgb(255, 101, 0);">•</span><span>{{ __('locations/web-development-company-tangier.text_11') }}</span>
@@ -634,14 +617,13 @@
                             stroke-linejoin="round" class="lucide lucide-briefcase w-4 h-4 mr-2" aria-hidden="true">
                             <path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
                             <rect width="20" height="14" x="2" y="6" rx="2"></rect>
-                        </svg>{{ __('locations/web-development-company-tangier.text_13') }} <!-- -->Tanger
+                        </svg>{{ __('locations/web-development-company-tangier.text_13') }} <!-- -->{{ __('locations/web-development-company-tangier.x_tangier') }}
                     </div>
                     <h2 class="font-heading font-semibold tracking-tight text-[var(--text-3xl)] md:text-[var(--text-4xl)] lg:text-[var(--text-5xl)] mb-4"
                         style="font-family:var(--font-heading)">
-                        {{ __('locations/web-development-company-tangier.text_14') }} <!-- -->Tanger</h2>
-                    <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">Des projets réels, des résultats concrets.
-                        Découvrez comment nous avons aidé des entreprises basées à
-                        <!-- -->Tanger<!-- -->{{ __('locations/web-development-company-tangier.ml_1106') }}
+                        {{ __('locations/web-development-company-tangier.text_14') }} <!-- -->{{ __('locations/web-development-company-tangier.x_tangier') }}</h2>
+                    <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">{{ __('locations/web-development-company-tangier.x_real_projects_intro') }}
+                        <!-- -->{{ __('locations/web-development-company-tangier.x_tangier') }}<!-- -->{{ __('locations/web-development-company-tangier.ml_1106') }}
                     </p>
                 </div>
                 <div class="grid md:grid-cols-2 gap-8 lg:gap-10 mb-10">
@@ -655,7 +637,7 @@
                                     <div
                                         class="absolute top-5 right-5 px-3 py-1.5 bg-white/20 backdrop-blur-md rounded-full border border-white/30">
                                         <span
-                                            class="text-xs font-bold text-white tracking-wide uppercase">Beauté</span>
+                                            class="text-xs font-bold text-white tracking-wide uppercase">{{ __('locations/web-development-company-tangier.x_beauty') }}</span>
                                     </div>
                                     <div class="absolute top-5 left-5 px-3 py-1.5 bg-[#22C55E] rounded-full"><span
                                             class="text-xs font-bold text-white tracking-wide flex items-center gap-1.5"><svg
@@ -668,7 +650,7 @@
                                 </div>
                                 <div class="px-5 py-4">
                                     <div class="text-xl font-semibold text-[var(--text-primary)] mb-1.5 hd-3"><a href="{{ route('case-study', 'glamworlds') }}" class="stretched-link">GlamWorlds</a></div>
-                                    <p class="text-sm text-[var(--text-secondary)] leading-relaxed opacity-80">Maroc</p>
+                                    <p class="text-sm text-[var(--text-secondary)] leading-relaxed opacity-80">{{ __('locations/web-development-company-tangier.x_morocco') }}</p>
                                 </div>
                             </div>
                         </div></div>
@@ -695,7 +677,7 @@
                                 </div>
                                 <div class="px-5 py-4">
                                     <div class="text-xl font-semibold text-[var(--text-primary)] mb-1.5 hd-3"><a href="{{ route('case-study', 'mon-asso') }}" class="stretched-link">Mon Asso</a></div>
-                                    <p class="text-sm text-[var(--text-secondary)] leading-relaxed opacity-80">Maroc</p>
+                                    <p class="text-sm text-[var(--text-secondary)] leading-relaxed opacity-80">{{ __('locations/web-development-company-tangier.x_morocco') }}</p>
                                 </div>
                             </div>
                         </div></div>
@@ -722,7 +704,7 @@
                                 </div>
                                 <div class="px-5 py-4">
                                     <div class="text-xl font-semibold text-[var(--text-primary)] mb-1.5 hd-3"><a href="{{ route('case-study', 'morocco-quest') }}" class="stretched-link">Morocco Quest</a></div>
-                                    <p class="text-sm text-[var(--text-secondary)] leading-relaxed opacity-80">Maroc</p>
+                                    <p class="text-sm text-[var(--text-secondary)] leading-relaxed opacity-80">{{ __('locations/web-development-company-tangier.x_morocco') }}</p>
                                 </div>
                             </div>
                         </div></div>
@@ -791,12 +773,12 @@
                             </svg><span>{{ __('locations/web-development-company-tangier.text_162') }}</span></div>
                     </div>
                 </div>
-                <div class="relative w-full max-w-5xl mx-auto mb-12">
-                    <div class="relative aspect-[16/9]"><img
+                <div class="relative w-full max-w-xl mx-auto mb-12">
+                    <div class="relative" style="aspect-ratio:620/376"><img
                             alt="{{ __('locations/web-development-company-tangier.attr_1659') }}" decoding="async"
                             class="object-contain"
                             style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;color:transparent"
-                            sizes="100vw" src="{{ asset('images/new-flyers/proptech-real-estate-platform-development.webp') }}" /></div>
+                            loading="lazy" src="{{ asset('images/new-flyers/proptech-real-estate-platform-development.webp') }}" /></div>
                 </div>
                 <div class="grid lg:grid-cols-2 gap-8 mb-12">
                     <div
@@ -834,8 +816,7 @@
                                     <path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"></path>
                                     <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"></path>
                                 </svg></div>
-                            <div class="text-xl font-bold text-[#0F0F0F] hd-3" style="font-family:var(--font-heading)">Notre
-                                Solution</div>
+                            <div class="text-xl font-bold text-[#0F0F0F] hd-3" style="font-family:var(--font-heading)">{{ __('locations/web-development-company-tangier.x_our_solution') }}</div>
                         </div>
                         <p class="text-[#0F0F0F]/70 leading-relaxed">
                             {{ __('locations/web-development-company-tangier.text_368') }}</p>
@@ -843,7 +824,7 @@
                 </div>
                 <div class="bg-gradient-to-br from-[#00AEEF] to-[#0071BC] rounded-3xl p-8 md:p-10 text-white mb-12">
                     <div class="text-2xl md:text-3xl font-bold mb-6 text-center text-black hd-3"
-                        style="font-family:var(--font-heading)">Impact Mesurable</div>
+                        style="font-family:var(--font-heading)">{{ __('locations/web-development-company-tangier.x_measurable_impact') }}</div>
                     <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
                         <div class="flex items-start gap-3"><svg xmlns="http://www.w3.org/2000/svg" width="24"
                                 height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
@@ -894,14 +875,12 @@
                             class="px-4 py-2 bg-[#F8F8F8] border border-[#0F0F0F]/10 rounded-full text-sm font-medium text-[#0F0F0F] hover:border-[#00AEEF]/30 hover:bg-[#00AEEF]/5 transition-all">Next.js</span><span
                             class="px-4 py-2 bg-[#F8F8F8] border border-[#0F0F0F]/10 rounded-full text-sm font-medium text-[#0F0F0F] hover:border-[#00AEEF]/30 hover:bg-[#00AEEF]/5 transition-all">React</span><span
                             class="px-4 py-2 bg-[#F8F8F8] border border-[#0F0F0F]/10 rounded-full text-sm font-medium text-[#0F0F0F] hover:border-[#00AEEF]/30 hover:bg-[#00AEEF]/5 transition-all">Supabase</span><span
-                            class="px-4 py-2 bg-[#F8F8F8] border border-[#0F0F0F]/10 rounded-full text-sm font-medium text-[#0F0F0F] hover:border-[#00AEEF]/30 hover:bg-[#00AEEF]/5 transition-all">API
-                            WhatsApp Business</span><span
+                            class="px-4 py-2 bg-[#F8F8F8] border border-[#0F0F0F]/10 rounded-full text-sm font-medium text-[#0F0F0F] hover:border-[#00AEEF]/30 hover:bg-[#00AEEF]/5 transition-all">{{ __('locations/web-development-company-tangier.x_whatsapp_business_api') }}</span><span
                             class="px-4 py-2 bg-[#F8F8F8] border border-[#0F0F0F]/10 rounded-full text-sm font-medium text-[#0F0F0F] hover:border-[#00AEEF]/30 hover:bg-[#00AEEF]/5 transition-all">Network
                             International</span><span
                             class="px-4 py-2 bg-[#F8F8F8] border border-[#0F0F0F]/10 rounded-full text-sm font-medium text-[#0F0F0F] hover:border-[#00AEEF]/30 hover:bg-[#00AEEF]/5 transition-all">Google
                             Maps API</span><span
-                            class="px-4 py-2 bg-[#F8F8F8] border border-[#0F0F0F]/10 rounded-full text-sm font-medium text-[#0F0F0F] hover:border-[#00AEEF]/30 hover:bg-[#00AEEF]/5 transition-all">Recherche
-                            IA</span></div>
+                            class="px-4 py-2 bg-[#F8F8F8] border border-[#0F0F0F]/10 rounded-full text-sm font-medium text-[#0F0F0F] hover:border-[#00AEEF]/30 hover:bg-[#00AEEF]/5 transition-all">{{ __('locations/web-development-company-tangier.x_ai_search') }}</span></div>
                 </div>
             </div>
         </section>
@@ -975,7 +954,7 @@
                                         class="lucide lucide-check w-5 h-5 text-white/50 mt-0.5 flex-shrink-0"
                                         aria-hidden="true">
                                         <path d="M20 6 9 17l-5-5"></path>
-                                    </svg><span class="text-white/80">Design responsive mobile-first</span></div>
+                                    </svg><span class="text-white/80">{{ __('locations/web-development-company-tangier.x_mobile_first_design') }}</span></div>
                                 <div class="flex items-start gap-3 py-3"><svg xmlns="http://www.w3.org/2000/svg"
                                         width="24" height="24" viewBox="0 0 24 24" fill="none"
                                         stroke="currentColor" stroke-width="2" stroke-linecap="round"
@@ -1003,8 +982,7 @@
                                         class="lucide lucide-check w-5 h-5 text-white/50 mt-0.5 flex-shrink-0"
                                         aria-hidden="true">
                                         <path d="M20 6 9 17l-5-5"></path>
-                                    </svg><span class="text-white/80">Authentification &amp; gestion des
-                                        utilisateurs</span></div>
+                                    </svg><span class="text-white/80">{!! __('locations/web-development-company-tangier.x_auth_user_management') !!}</span></div>
                                 <div class="flex items-start gap-3 py-3"><svg xmlns="http://www.w3.org/2000/svg"
                                         width="24" height="24" viewBox="0 0 24 24" fill="none"
                                         stroke="currentColor" stroke-width="2" stroke-linecap="round"
@@ -1041,8 +1019,7 @@
                             <div class="mb-6">
                                 <div class="flex flex-col"><span
                                         class="text-lg md:text-xl font-medium text-white/70 mb-1">{{ __('locations/web-development-company-tangier.text_27') }}</span>
-                                    <div class="flex items-end gap-2"><span class="text-5xl md:text-6xl font-bold">Sur
-                                            Mesure</span><span
+                                    <div class="flex items-end gap-2"><span class="text-5xl md:text-6xl font-bold">{{ __('locations/web-development-company-tangier.x_custom_price') }}</span><span
                                             class="text-white/50 text-xl mb-2">{{ __('locations/web-development-company-tangier.text_28') }}</span>
                                     </div>
                                     <p class="text-white/60 text-sm mt-2">
@@ -1072,7 +1049,7 @@
                                             <path d="M6 16c5 0 7-8 12-8a4 4 0 0 1 0 8c-5 0-7-8-12-8a4 4 0 1 0 0 8"></path>
                                         </svg>
                                     </div>
-                                    <h3 class="text-3xl md:text-4xl font-bold text-black">Forfait</h3>
+                                    <h3 class="text-3xl md:text-4xl font-bold text-black">{{ __('locations/web-development-company-tangier.x_plan') }}</h3>
                                 </div><button
                                     class="flex items-center rounded-full transition-all duration-400 ease-out gap-2 px-4 py-2 bg-black/10 hover:bg-black/20"
                                     style="margin-top:0">
@@ -1200,10 +1177,8 @@
                                         class="text-lg md:text-xl font-medium text-black/60 mb-1">{{ __('locations/web-development-company-tangier.text_37') }}</span>
                                     <div class="flex items-end gap-2">
                                         <div class="relative overflow-hidden" style="height:fit-content"><span
-                                                class="text-5xl md:text-6xl font-bold block transition-all duration-500 ease-in-out translate-y-full opacity-0 absolute top-0 left-0">Sur
-                                                Mesure</span><span
-                                                class="text-5xl md:text-6xl font-bold block transition-all duration-500 ease-in-out translate-y-0 opacity-100">Sur
-                                                Mesure</span></div>
+                                                class="text-5xl md:text-6xl font-bold block transition-all duration-500 ease-in-out translate-y-full opacity-0 absolute top-0 left-0">{{ __('locations/web-development-company-tangier.x_custom_price_2') }}</span><span
+                                                class="text-5xl md:text-6xl font-bold block transition-all duration-500 ease-in-out translate-y-0 opacity-100">{{ __('locations/web-development-company-tangier.x_custom_price_2') }}</span></div>
                                     </div>
                                     <p class="text-black/60 text-sm mt-2">
                                         {{ __('locations/web-development-company-tangier.text_38') }}</p>
@@ -1245,7 +1220,7 @@
                             {{ __('locations/web-development-company-tangier.ml_1127') }}</p>
                         <div class="flex flex-wrap gap-3 justify-center mb-4">
                             <div class="flex items-center gap-2 text-sm text-[var(--text-secondary)]">
-                                <div class="w-1.5 h-1.5 rounded-full bg-[#22C55E]"></div><span>Audit SEO</span>
+                                <div class="w-1.5 h-1.5 rounded-full bg-[#22C55E]"></div><span>{{ __('locations/web-development-company-tangier.x_seo_audit') }}</span>
                             </div>
                             <div class="flex items-center gap-2 text-sm text-[var(--text-secondary)]">
                                 <div class="w-1.5 h-1.5 rounded-full bg-[#22C55E]"></div>
@@ -1261,8 +1236,7 @@
                             </div>
                         </div><a
                             class="inline-flex items-center gap-3 px-8 py-4 rounded-full bg-[#00AEEF] hover:bg-[#0071BC] text-white font-medium transition-all shadow-[0_4px_20px_rgba(0,174,239,0.25)] hover:shadow-[0_6px_24px_rgba(0,174,239,0.35)] hover:scale-105"
-                            href="{{ route('tool', 'website-analyzer') }}"><span>Analyser Votre Site Web - 100 %
-                                Gratuit</span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                            href="{{ route('tool', 'website-analyzer') }}"><span>{{ __('locations/web-development-company-tangier.x_analyze_website_free') }}</span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
                                 viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                                 stroke-linecap="round" stroke-linejoin="round"
                                 class="lucide lucide-arrow-right w-5 h-5" aria-hidden="true">
@@ -1285,7 +1259,7 @@
                             stroke-linejoin="round" class="lucide lucide-trending-up w-4 h-4 mr-2" aria-hidden="true">
                             <path d="M16 7h6v6"></path>
                             <path d="m22 7-8.5 8.5-5-5L2 17"></path>
-                        </svg>Pourquoi Nous Choisir
+                        </svg>{{ __('locations/web-development-company-tangier.x_why_choose_us') }}
                     </div>
                     <h2 class="font-heading font-semibold tracking-tight text-[var(--text-3xl)] md:text-[var(--text-4xl)] lg:text-[var(--text-5xl)] mb-4"
                         style="font-family:var(--font-heading)">{{ __('locations/web-development-company-tangier.seo_fix_76d3753b') }}</h2>
@@ -1303,13 +1277,13 @@
                                         class="inline-flex items-center justify-center gap-1 md:gap-2 px-2 md:px-3 py-1 md:py-1.5 bg-[#00AEEF]/10 rounded-full max-w-full">
                                         <div class="w-1.5 h-1.5 md:w-2 md:h-2 rounded-full bg-[#00AEEF] flex-shrink-0"></div><span
                                             class="font-bold text-xs md:text-sm text-[#00AEEF] text-center leading-tight break-words">CodeSommet
-                                            <!-- -->Tanger</span>
+                                            <!-- -->{{ __('locations/web-development-company-tangier.x_tangier') }}</span>
                                     </div>
                                 </div>
                                 <div class="p-3 md:p-4 text-center font-semibold text-[#0F0F0F]/60 text-xs md:text-sm break-words leading-tight">
-                                    Autres agences à Tanger</div>
+                                    {{ __('locations/web-development-company-tangier.x_other_agencies') }}</div>
                                 <div class="p-3 md:p-4 text-center font-semibold text-[#0F0F0F]/60 text-xs md:text-sm break-words leading-tight">
-                                    Agences Internationales</div>
+                                    {{ __('locations/web-development-company-tangier.x_international_agencies') }}</div>
                             </div>
                             <div
                                 class="grid grid-cols-4 border-b border-[#0F0F0F]/5 hover:bg-[#F8F8F8]/50 transition-colors bg-white">
@@ -1367,8 +1341,7 @@
                             </div>
                             <div
                                 class="grid grid-cols-4 border-b border-[#0F0F0F]/5 hover:bg-[#F8F8F8]/50 transition-colors bg-white">
-                                <div class="p-3 md:p-4 font-medium text-xs md:text-sm text-[#0F0F0F]">Expertise Tableau de
-                                    Bord</div>
+                                <div class="p-3 md:p-4 font-medium text-xs md:text-sm text-[#0F0F0F]">{{ __('locations/web-development-company-tangier.x_dashboard_expertise') }}</div>
                                 <div class="p-3 md:p-4 text-center bg-[#00AEEF]/5"><svg
                                         xmlns="http://www.w3.org/2000/svg" width="24" height="24"
                                         viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
@@ -1427,9 +1400,9 @@
                                         class="text-sm font-bold text-[#0F0F0F]">{{ __('locations/web-development-company-tangier.text_44') }}</span>
                                 </div>
                                 <div class="p-3 md:p-4 text-center"><span
-                                        class="text-sm text-[#0F0F0F]/60">Personnalisé</span></div>
+                                        class="text-sm text-[#0F0F0F]/60">{{ __('locations/web-development-company-tangier.x_custom') }}</span></div>
                                 <div class="p-3 md:p-4 text-center"><span
-                                        class="text-sm text-[#0F0F0F]/60">Personnalisé</span></div>
+                                        class="text-sm text-[#0F0F0F]/60">{{ __('locations/web-development-company-tangier.x_custom') }}</span></div>
                             </div>
                             <div
                                 class="grid grid-cols-4 border-b border-[#0F0F0F]/5 hover:bg-[#F8F8F8]/50 transition-colors bg-[#F8F8F8]/30">
@@ -1467,8 +1440,7 @@
                             </div>
                             <div
                                 class="grid grid-cols-4 border-b border-[#0F0F0F]/5 hover:bg-[#F8F8F8]/50 transition-colors bg-white">
-                                <div class="p-3 md:p-4 font-medium text-xs md:text-sm text-[#0F0F0F]">Stack Technologique
-                                    Moderne</div>
+                                <div class="p-3 md:p-4 font-medium text-xs md:text-sm text-[#0F0F0F]">{{ __('locations/web-development-company-tangier.x_modern_stack_2') }}</div>
                                 <div class="p-3 md:p-4 text-center bg-[#00AEEF]/5"><svg
                                         xmlns="http://www.w3.org/2000/svg" width="24" height="24"
                                         viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
@@ -1531,7 +1503,7 @@
                                 class="lucide lucide-circle-check w-4 h-4" aria-hidden="true">
                                 <circle cx="12" cy="12" r="10"></circle>
                                 <path d="m9 12 2 2 4-4"></path>
-                            </svg>{{ __('locations/web-development-company-tangier.text_45') }} les entreprises de Tanger
+                            </svg>{{ __('locations/web-development-company-tangier.text_45') }} {{ __('locations/web-development-company-tangier.x_businesses_in') }}
                         </div>
                     </div>
                 </div>
@@ -1553,11 +1525,9 @@
                     </div>
                     <h2 class="font-heading font-semibold tracking-tight text-[var(--text-3xl)] md:text-[var(--text-4xl)] lg:text-[var(--text-5xl)] mb-4"
                         style="font-family:var(--font-heading)">
-                        {{ __('locations/web-development-company-tangier.text_46') }} <!-- -->Tanger<!-- --> disent de
-                        nous</h2>
-                    <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">Ne nous croyez pas sur parole. Écoutez les
-                        entreprises de
-                        <!-- -->Tanger<!-- -->{{ __('locations/web-development-company-tangier.ml_1142') }}
+                        {{ __('locations/web-development-company-tangier.text_46') }} <!-- -->{{ __('locations/web-development-company-tangier.x_tangier') }}<!-- --> {{ __('locations/web-development-company-tangier.x_say_about_us') }}</h2>
+                    <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">{{ __('locations/web-development-company-tangier.x_dont_take_our_word') }}
+                        <!-- -->{{ __('locations/web-development-company-tangier.x_tangier') }}<!-- -->{{ __('locations/web-development-company-tangier.ml_1142') }}
                     </p>
                 </div>
                 <div class="relative max-w-5xl mx-auto"><button
@@ -1570,7 +1540,7 @@
                             <path d="m15 18-6-6 6-6"></path>
                         </svg></button><button
                         class="absolute right-0 top-1/2 -translate-y-1/2 translate-x-4 lg:translate-x-12 z-10 w-12 h-12 bg-white rounded-full shadow-lg hover:shadow-xl border border-[#0F0F0F]/10 hover:border-[#00AEEF]/30 flex items-center justify-center transition-all duration-300 hover:scale-110"
-                        aria-label="Suivant testimonials"><svg xmlns="http://www.w3.org/2000/svg" width="24"
+                        aria-label="{{ __('locations/web-development-company-tangier.x_next_testimonials') }}"><svg xmlns="http://www.w3.org/2000/svg" width="24"
                             height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                             stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"
                             class="lucide lucide-chevron-right w-6 h-6 text-[#00AEEF]" aria-hidden="true">
@@ -1892,10 +1862,10 @@
                     <div class="flex justify-center items-center gap-3 mt-8"><button
                             class="testimonial-dot transition-all duration-300 rounded-full"
                             style="width:12px;height:12px;background:#00AEEF;transform:scale(1.25)" data-dot="0"
-                            aria-label="Aller au groupe de témoignages 1"></button><button
+                            aria-label="{{ __('locations/web-development-company-tangier.x_go_testimonial_group_1') }}"></button><button
                             class="testimonial-dot transition-all duration-300 rounded-full"
                             style="width:10px;height:10px;background:rgba(15,15,15,0.25)" data-dot="1"
-                            aria-label="Aller au groupe de témoignages 2"></button></div>
+                            aria-label="{{ __('locations/web-development-company-tangier.x_go_testimonial_group_2') }}"></button></div>
                 </div>
                 <div class="mt-10 text-center">
                     <p class="text-sm text-[#0F0F0F]/60">
@@ -1915,7 +1885,7 @@
                 var dots = wrapper ? wrapper.querySelectorAll('.testimonial-dot') : [];
                 var prevBtn = wrapper ? wrapper.querySelector(
                     '[aria-label="{{ __('locations/web-development-company-tangier.aria_60') }}"]') : null;
-                var nextBtn = wrapper ? wrapper.querySelector('[aria-label="Suivant testimonials"]') : null;
+                var nextBtn = wrapper ? wrapper.querySelector('[aria-label="{{ __('locations/web-development-company-tangier.x_next_testimonials') }}"]') : null;
                 var current = 0;
                 var total = slides.length;
 
@@ -2130,7 +2100,7 @@
                                 <div class="min-w-0 flex-1">
                                     <div class="text-base md:text-lg font-semibold text-[var(--text-primary)] group-hover:text-[#00AEEF] transition-colors truncate hd-3"><a href="{{ route('location', 'rabat') }}" class="stretched-link">
                                         Rabat</a></div>
-                                    <p class="text-xs md:text-sm text-[var(--text-secondary)] mt-1 truncate">Maroc</p>
+                                    <p class="text-xs md:text-sm text-[var(--text-secondary)] mt-1 truncate">{{ __('locations/web-development-company-tangier.x_morocco') }}</p>
                                 </div>
                             </div><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
                                 viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
@@ -2160,7 +2130,7 @@
                                 <div class="min-w-0 flex-1">
                                     <div class="text-base md:text-lg font-semibold text-[var(--text-primary)] group-hover:text-[#00AEEF] transition-colors truncate hd-3"><a href="{{ route('location', 'marrakech') }}" class="stretched-link">
                                         Marrakech</a></div>
-                                    <p class="text-xs md:text-sm text-[var(--text-secondary)] mt-1 truncate">Maroc</p>
+                                    <p class="text-xs md:text-sm text-[var(--text-secondary)] mt-1 truncate">{{ __('locations/web-development-company-tangier.x_morocco') }}</p>
                                 </div>
                             </div><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
                                 viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
@@ -2189,8 +2159,8 @@
                                 </div>
                                 <div class="min-w-0 flex-1">
                                     <div class="text-base md:text-lg font-semibold text-[var(--text-primary)] group-hover:text-[#00AEEF] transition-colors truncate hd-3"><a href="{{ route('location', 'casablanca') }}" class="stretched-link">
-                                        CodeSommet à Casablanca</a></div>
-                                    <p class="text-xs md:text-sm text-[var(--text-secondary)] mt-1 truncate">Maroc</p>
+                                        {{ __('locations/web-development-company-tangier.x_codesommet_casablanca') }}</a></div>
+                                    <p class="text-xs md:text-sm text-[var(--text-secondary)] mt-1 truncate">{{ __('locations/web-development-company-tangier.x_morocco') }}</p>
                                 </div>
                             </div><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
                                 viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
@@ -2217,7 +2187,7 @@
             <div class="max-w-7xl mx-auto px-4 md:px-6">
                 <div class="text-center mb-10">
                     <h2 class="text-3xl md:text-4xl font-semibold text-[var(--text-primary)] mb-3"
-                        style="font-family:var(--font-heading)">Explorer davantage</h2>
+                        style="font-family:var(--font-heading)">{{ __('locations/web-development-company-tangier.x_explore_more') }}</h2>
                     <p class="text-lg text-[var(--text-secondary)]">
                         {{ __('locations/web-development-company-tangier.ml_1152') }}</p>
                 </div>
@@ -2234,7 +2204,7 @@
                                     <path d="M2 12h20"></path>
                                 </svg></div>
                             <div class="text-lg font-semibold text-[var(--text-primary)] mb-2 group-hover:text-[#00AEEF] transition-colors hd-3"><a href="{{ route('tool', 'website-analyzer') }}" class="stretched-link">
-                                Audit Gratuit de Site Web</a></div>
+                                {{ __('locations/web-development-company-tangier.x_free_website_audit') }}</a></div>
                             <p class="text-sm text-[var(--text-secondary)] mb-4 flex-grow">
                                 {{ __('locations/web-development-company-tangier.ml_1153') }}</p>
                             <div
@@ -2264,7 +2234,7 @@
                                     </path>
                                 </svg></div>
                             <div class="text-lg font-semibold text-[var(--text-primary)] mb-2 group-hover:text-[#00AEEF] transition-colors hd-3"><a href="{{ route('our-work') }}" class="stretched-link">
-                                Voir Nos Projets</a></div>
+                                {{ __('locations/web-development-company-tangier.x_view_projects') }}</a></div>
                             <p class="text-sm text-[var(--text-secondary)] mb-4 flex-grow">
                                 {{ __('locations/web-development-company-tangier.ml_1154') }}</p>
                             <div
@@ -2324,9 +2294,8 @@
                                     <rect x="2" y="4" width="20" height="16" rx="2"></rect>
                                 </svg></div>
                             <div class="text-lg font-semibold text-[var(--text-primary)] mb-2 group-hover:text-[#00AEEF] transition-colors hd-3"><a href="{{ route('contact') }}" class="stretched-link">
-                                Contactez-nous</a></div>
-                            <p class="text-sm text-[var(--text-secondary)] mb-4 flex-grow">Contactez-nous pour vos besoins
-                                de projet</p>
+                                {{ __('locations/web-development-company-tangier.x_contact_us') }}</a></div>
+                            <p class="text-sm text-[var(--text-secondary)] mb-4 flex-grow">{{ __('locations/web-development-company-tangier.x_contact_needs') }}</p>
                             <div
                                 class="flex items-center text-sm font-medium group-hover:text-[#00AEEF] transition-colors">
                                 <span
@@ -2354,8 +2323,7 @@
                                 </svg></div>
                             <div class="text-lg font-semibold text-[var(--text-primary)] mb-2 group-hover:text-[#00AEEF] transition-colors hd-3"><a href="{{ route('home') }}" class="stretched-link">
                                 {{ __('locations/web-development-company-tangier.ml_1157') }}</a></div>
-                            <p class="text-sm text-[var(--text-secondary)] mb-4 flex-grow">Explorez tous nos services et
-                                offres</p>
+                            <p class="text-sm text-[var(--text-secondary)] mb-4 flex-grow">{{ __('locations/web-development-company-tangier.x_explore_services') }}</p>
                             <div
                                 class="flex items-center text-sm font-medium group-hover:text-[#00AEEF] transition-colors">
                                 <span
@@ -2452,7 +2420,7 @@
                                             <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"></path>
                                         </svg></div><span
                                         class="relative z-10 text-base md:text-lg font-medium tracking-tight text-white"
-                                        style="font-family:Inter, sans-serif;font-weight:500;letter-spacing:-0.04em">Analyser Mon Site Gratuitement</span>
+                                        style="font-family:Inter, sans-serif;font-weight:500;letter-spacing:-0.04em">{{ __('locations/web-development-company-tangier.x_analyze_my_site_free') }}</span>
                                 </a></div>
                             <div class="hidden md:flex flex-row items-center gap-4"><button
                                     data-cal-link="code-sommet/new-client-meeting"
@@ -2505,8 +2473,7 @@
                                             <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"></path>
                                         </svg></div><span
                                         class="relative z-10 text-base md:text-lg font-medium tracking-tight text-white"
-                                        style="font-family:Inter, sans-serif;font-weight:500;letter-spacing:-0.04em">Analyser
-                                        Votre Site Web</span>
+                                        style="font-family:Inter, sans-serif;font-weight:500;letter-spacing:-0.04em">{{ __('locations/web-development-company-tangier.x_analyze_your_website') }}</span>
                                 </a></div>
                         </div>
                         <p class="cta-elite__note">

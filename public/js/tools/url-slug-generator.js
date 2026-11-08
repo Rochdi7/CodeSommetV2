@@ -4,6 +4,7 @@
  */
 (function () {
     'use strict';
+    var csT = window.csT || function (s, v) { if (v) { for (var k in v) { s = String(s).split('{' + k + '}').join(v[k]); } } return s; };
     CodeSommetTools.onReady(function () {
         var toolSection = document.querySelector('section.max-w-5xl');
         if (!toolSection) return;
@@ -19,7 +20,7 @@
             CodeSommetTools.hideError();
             var text = input.value.trim();
             if (!text) {
-                CodeSommetTools.showError('Veuillez saisir un titre ou un texte');
+                CodeSommetTools.showError(csT('Veuillez saisir un titre ou un texte'));
                 return;
             }
 
@@ -110,7 +111,7 @@
                     '<div><span class="text-sm font-semibold text-[#00AEEF]">' + s.label + '</span>' +
                     '<span class="text-xs text-gray-500 ml-2">' + s.desc + '</span></div>' +
                     '<button class="copy-slug-btn flex items-center gap-2 px-3 py-1 text-xs font-medium rounded-full bg-gray-100 hover:bg-[#00AEEF] hover:text-white transition-colors" data-slug="' + escapeAttr(s.slug) + '">' +
-                    '<svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg> Copier</button></div>' +
+                    '<svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg> ' + csT('Copier') + '</button></div>' +
                     '<div class="bg-[#F8F8F8] rounded-lg p-3 border border-gray-200">' +
                     '<span class="font-mono text-sm text-[#0F0F0F] break-all">/' + escapeHtml(s.slug) + '</span></div>' +
                     '<div class="flex gap-4 mt-2 text-xs text-gray-500">' +
@@ -145,6 +146,6 @@
         }
         function escapeAttr(str) { return str.replace(/"/g, '&quot;'); }
 
-        CodeSommetTools.initUsageCounter('url-slug-generator', 'slugs générés');
+        CodeSommetTools.initUsageCounter('url-slug-generator', csT('slugs générés'));
     });
 })();

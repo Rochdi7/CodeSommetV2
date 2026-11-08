@@ -6,14 +6,15 @@
  */
 (function () {
     'use strict';
+    var csT = window.csT || function (s, v) { if (v) { for (var k in v) { s = String(s).split('{' + k + '}').join(v[k]); } } return s; };
 
     var T = window.ToolsV2;
     var $ = T.$;
     var esc = T.escapeHtml;
     var GROUPS = [
-        { key: 'access', label: 'Accès des robots' },
-        { key: 'content', label: 'Contenu citable' },
-        { key: 'context', label: 'Contexte et métadonnées' }
+        { key: 'access', label: csT('Accès des robots') },
+        { key: 'content', label: csT('Contenu citable') },
+        { key: 'context', label: csT('Contexte et métadonnées') }
     ];
     var last = null;
 
@@ -24,11 +25,11 @@
             last = data;
             window.SignalChecks.render('ar', data, GROUPS);
             $('ar-bots').innerHTML = T.table([
-                { key: 'token', label: 'Robot', render: function (b) { return '<span class="tv-mono">' + esc(b.token) + '</span>'; } },
-                { key: 'vendor', label: 'Éditeur', render: function (b) { return esc(b.vendor); } },
-                { key: 'allowed', label: 'Cette page', render: function (b) { return b.allowed ? T.badge('pass', 'Autorisé') : T.badge('fail', 'Bloqué'); } },
-                { key: 'rule', label: 'Règle', render: function (b) { return b.rule ? '<span class="tv-mono text-xs">' + esc(b.rule) + '</span>' : '—'; } }
-            ], data.bots, 'Aucun robot analysé.');
+                { key: 'token', label: csT('Robot'), render: function (b) { return '<span class="tv-mono">' + esc(b.token) + '</span>'; } },
+                { key: 'vendor', label: csT('Éditeur'), render: function (b) { return esc(b.vendor); } },
+                { key: 'allowed', label: csT('Cette page'), render: function (b) { return b.allowed ? T.badge('pass', csT('Autorisé')) : T.badge('fail', csT('Bloqué')); } },
+                { key: 'rule', label: csT('Règle'), render: function (b) { return b.rule ? '<span class="tv-mono text-xs">' + esc(b.rule) + '</span>' : '—'; } }
+            ], data.bots, csT('Aucun robot analysé.'));
             return data;
         });
     }
@@ -36,10 +37,10 @@
     T.onReady(function () {
         T.register({
             slug: 'ai-readiness-checker',
-            usageText: 'pages analysées',
+            usageText: csT('pages analysées'),
             run: run,
             fileHint: function () { return 'preparation-ia'; },
-            summary: function () { return last ? window.SignalChecks.text(last, 'Préparation aux moteurs IA') : ''; },
+            summary: function () { return last ? window.SignalChecks.text(last, csT('Préparation aux moteurs IA')) : ''; },
             rows: function () { return last ? window.SignalChecks.rows(last, GROUPS) : []; }
         });
     });

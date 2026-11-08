@@ -31,12 +31,12 @@
                          ancres internes au libellé identique. --}}
                     <a class="inline-flex items-center gap-1" href="{{ route('home') }}">
                         <div class="w-10 h-10">
-                            <img src="{{ asset('logo-white.svg') }}" alt="Logo CodeSommet blanc" width="220" height="150"
+                            <img src="{{ asset('logo-white.svg') }}" alt="{{ __('shared.x_footer_logo_alt') }}" width="220" height="150"
                                 class="w-full h-full object-contain" />
                         </div>
                         <span style="font-family:var(--font-heading)"
                             class="text-2xl font-bold text-white">CodeSommet</span>
-                        <span class="sr-only">— retour à l'accueil</span>
+                        <span class="sr-only">{{ __('shared.x_footer_back_home') }}</span>
                     </a>
                     <p class="text-[#A0A0A0] leading-relaxed text-sm">
                         {{ __('footer.description') }}
@@ -51,11 +51,11 @@
                         <p class="text-base font-medium text-[#E0E0E0]">{{ __('footer.locations') }}</p>
                         <ul class="space-y-2.5">
                             <li><a class="text-sm text-[#A0A0A0] hover:text-white transition-colors duration-200 inline-block"
-                                    href="{{ route('location', 'casablanca') }}">Agence web Casablanca</a></li>
+                                    href="{{ route('location', 'casablanca') }}">{{ __('shared.x_footer_casablanca') }}</a></li>
                             <li><a class="text-sm text-[#A0A0A0] hover:text-white transition-colors duration-200 inline-block"
-                                    href="{{ route('location', 'marrakech') }}">Agence web Marrakech</a></li>
+                                    href="{{ route('location', 'marrakech') }}">{{ __('shared.x_footer_marrakech') }}</a></li>
                             <li><a class="text-sm text-[#A0A0A0] hover:text-white transition-colors duration-200 inline-block"
-                                    href="{{ route('location', 'rabat') }}">Agence web Rabat</a></li>
+                                    href="{{ route('location', 'rabat') }}">{{ __('shared.x_footer_rabat') }}</a></li>
                             <li><a class="text-sm text-[#A0A0A0] hover:text-white transition-colors duration-200 inline-block"
                                     href="{{ route('location', 'tangier') }}">{{ __('footer.tangier') }}</a></li>
 <li><a class="text-sm text-[#A0A0A0] hover:text-white transition-colors duration-200 inline-block"
@@ -129,7 +129,7 @@
                         <p class="text-base font-medium text-[#E0E0E0]">{{ __('footer.legal') }}</p>
                         <ul class="space-y-2.5">
                             <li><a class="text-sm text-[#A0A0A0] hover:text-white transition-colors duration-200 inline-block"
-                                    href="{{ route('blog') }}">Articles &amp; ressources</a></li>
+                                    href="{{ route('blog') }}">{!! __('shared.x_footer_articles') !!}</a></li>
                             <li><a class="text-sm text-[#A0A0A0] hover:text-white transition-colors duration-200 inline-block"
                                     href="{{ route('get-quote') }}">{{ __('footer.request_quote') }}</a></li>
                             <li><a class="text-sm text-[#A0A0A0] hover:text-white transition-colors duration-200 inline-block"
@@ -165,7 +165,7 @@
                             <rect width="4" height="12" x="2" y="9"></rect>
                             <circle cx="4" cy="4" r="2"></circle>
                         </svg>
-                    <span class="sr-only">CodeSommet sur LinkedIn</span>
+                    <span class="sr-only">{{ __('shared.x_footer_social', ['network' => 'LinkedIn']) }}</span>
                     </a>
 
                     {{-- Instagram --}}
@@ -180,7 +180,7 @@
                             <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
                             <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
                         </svg>
-                    <span class="sr-only">CodeSommet sur Instagram</span>
+                    <span class="sr-only">{{ __('shared.x_footer_social', ['network' => 'Instagram']) }}</span>
                     </a>
 
                     {{-- Facebook --}}
@@ -191,7 +191,7 @@
                             class="w-4 h-4 text-white">
                             <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
                         </svg>
-                    <span class="sr-only">CodeSommet sur Facebook</span>
+                    <span class="sr-only">{{ __('shared.x_footer_social', ['network' => 'Facebook']) }}</span>
                     </a>
 
                     {{-- YouTube --}}
@@ -204,7 +204,7 @@
                                 d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z">
                             </path>
                         </svg>
-                    <span class="sr-only">CodeSommet sur YouTube</span>
+                    <span class="sr-only">{{ __('shared.x_footer_social', ['network' => 'YouTube']) }}</span>
                     </a>
                 </div>
             </div>

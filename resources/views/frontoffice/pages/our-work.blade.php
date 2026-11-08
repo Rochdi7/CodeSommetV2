@@ -51,8 +51,8 @@
                         <p class="text-lg md:text-xl text-[var(--text-secondary)] max-w-xl mx-auto lg:mx-0">
                             {{ __('our-work.text_3') }}</p>
                         <p class="text-base text-[var(--text-secondary)] max-w-xl mx-auto lg:mx-0">
-                            Chaque projet ci-dessous appartient à un secteur précis — pour aller plus loin, n'hésitez pas à
-                            <a class="text-[#00AEEF] hover:underline" href="{{ route('industries') }}">explorer nos secteurs d'expertise</a>.
+                            {{ __('our-work.x_intro_sectors') }}
+                            <a class="text-[#00AEEF] hover:underline" href="{{ route('industries') }}">{{ __('our-work.x_explore_sectors') }}</a>.
                         </p>
                     </div>
                     <div class="flex flex-wrap justify-center lg:justify-start gap-6 md:gap-8">
@@ -64,14 +64,14 @@
                                 <path d="M16 3.128a4 4 0 0 1 0 7.744"></path>
                                 <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
                                 <circle cx="9" cy="7" r="4"></circle>
-                            </svg><span class="text-sm font-medium text-[var(--text-secondary)]">15+ Pays</span></div>
+                            </svg><span class="text-sm font-medium text-[var(--text-secondary)]">{{ __('our-work.x_stat_countries') }}</span></div>
                         <div class="flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" width="24"
                                 height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                                 stroke-linecap="round" stroke-linejoin="round"
                                 class="lucide lucide-trending-up w-5 h-5 text-[#00AEEF]" aria-hidden="true">
                                 <path d="M16 7h6v6"></path>
                                 <path d="m22 7-8.5 8.5-5-5L2 17"></path>
-                            </svg><span class="text-sm font-medium text-[var(--text-secondary)]">300% Croissance Moy.</span>
+                            </svg><span class="text-sm font-medium text-[var(--text-secondary)]">{{ __('our-work.x_stat_growth') }}</span>
                         </div>
                         <div class="flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" width="24"
                                 height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
@@ -86,9 +86,9 @@
                     </div>
                     <div id="work-filters" class="flex justify-center lg:justify-start gap-3 flex-wrap"><button
                             data-filter="all"
-                            class="px-6 py-2.5 rounded-full font-medium transition-all duration-300 bg-[#00AEEF] text-white shadow-[0_4px_16px_rgba(0,174,239,0.25)]">All</button><button
+                            class="px-6 py-2.5 rounded-full font-medium transition-all duration-300 bg-[#00AEEF] text-white shadow-[0_4px_16px_rgba(0,174,239,0.25)]">{{ __('our-work.x_filter_all') }}</button><button
                             data-filter="technology"
-                            class="px-6 py-2.5 rounded-full font-medium transition-all duration-300 bg-white border border-gray-200 text-[var(--text-secondary)] hover:border-[#00AEEF]/30 hover:text-[#00AEEF]">Technologie</button><button
+                            class="px-6 py-2.5 rounded-full font-medium transition-all duration-300 bg-white border border-gray-200 text-[var(--text-secondary)] hover:border-[#00AEEF]/30 hover:text-[#00AEEF]">{{ __('our-work.x_filter_technology') }}</button><button
                             data-filter="education"
                             class="px-6 py-2.5 rounded-full font-medium transition-all duration-300 bg-white border border-gray-200 text-[var(--text-secondary)] hover:border-[#00AEEF]/30 hover:text-[#00AEEF]">{{ __('our-work.text_5') }}</button><button
                             data-filter="healthcare"
@@ -97,7 +97,7 @@
                 </div>
                 <div class="hidden lg:flex relative h-[400px] items-center justify-center" style="transform:scale(0.95)">
                     <div class="absolute inset-0 bg-gradient-to-br from-[#00AEEF]/5 to-transparent rounded-3xl"></div><img
-                        src="{{ asset('images/new-flyers/web-development-case-studies-presentation.webp') }}" alt="Nos Projets Showcase"
+                        src="{{ asset('images/new-flyers/web-development-case-studies-presentation.webp') }}" alt="{{ __('our-work.x_showcase_alt') }}"
                         class="relative w-full max-w-md object-contain drop-shadow-2xl" loading="eager" />
                 </div>
             </div>
@@ -115,7 +115,7 @@
             ['slug' => 'hssabek', 'name' => 'Hssabek', 'category' => 'technology', 'label' => 'hssabek_tag', 'key' => 'hssabek', 'video' => 'hssabek-invoicing-saas-showcase.mp4'],
         ];
     @endphp
-    <section class="py-16 md:py-24 bg-white" aria-label="Études de cas">
+    <section class="py-16 md:py-24 bg-white" aria-label="{{ __('our-work.x_case_studies_label') }}">
         <div class="w-full mx-auto max-w-[1240px] px-4 md:px-6">
             <ul id="work-grid" class="ow-grid">
                 @foreach ($workProjects as $project)
@@ -130,9 +130,9 @@
                                         playsinline webkit-playsinline preload="none" aria-hidden="true"
                                         class="ow-card__video"></video>
                                     <button type="button" class="ow-card__play" data-video-toggle
-                                        aria-label="Lire la vidéo de {{ $project['name'] }}"
-                                        data-label-play="Lire la vidéo de {{ $project['name'] }}"
-                                        data-label-pause="Mettre en pause la vidéo de {{ $project['name'] }}">
+                                        aria-label="{{ __('our-work.x_play_video', ['name' => $project['name']]) }}"
+                                        data-label-play="{{ __('our-work.x_play_video', ['name' => $project['name']]) }}"
+                                        data-label-pause="{{ __('our-work.x_pause_video', ['name' => $project['name']]) }}">
                                         <svg class="ow-card__icon-play" xmlns="http://www.w3.org/2000/svg" width="24" height="24"
                                             viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                                             stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -165,16 +165,13 @@
                 @endforeach
             </ul>
             <p class="mt-10 text-center text-sm md:text-base text-[var(--text-secondary)] max-w-3xl mx-auto">
-                Des boutiques comme GlamWorlds ou Dental Pro s'appuient sur
-                <a class="text-[#00AEEF] hover:underline" href="{{ route('service', 'ecommerce-website-development') }}">notre offre de développement e-commerce</a>,
-                tandis que Hssabek et Mon Asso illustrent
-                <a class="text-[#00AEEF] hover:underline" href="{{ route('service', 'saas-platform-development') }}">notre expertise en plateformes SaaS sur mesure</a>,
-                et Akoubri montre
-                <a class="text-[#00AEEF] hover:underline" href="{{ route('service', 'real-estate-website-development') }}">notre savoir-faire en sites d'architecture et d'immobilier</a>.
-                Côté tourisme,
-                <a class="text-[#00AEEF] hover:underline" href="{{ route('case-study', 'authentic-morocco-adventures') }}">le site Authentic Morocco Adventures</a>
-                et <a class="text-[#00AEEF] hover:underline" href="{{ route('case-study', 'morocco-quest') }}">la plateforme Morocco Quest</a>
-                présentent nos sites de circuits et de voyages au Maroc.
+                {{ __('our-work.x_links_shops') }}
+                <a class="text-[#00AEEF] hover:underline" href="{{ route('service', 'ecommerce-website-development') }}">{{ __('our-work.x_links_ecommerce') }}</a>{{ __('our-work.x_links_while') }}
+                <a class="text-[#00AEEF] hover:underline" href="{{ route('service', 'saas-platform-development') }}">{{ __('our-work.x_links_saas') }}</a>{{ __('our-work.x_links_akoubri') }}
+                <a class="text-[#00AEEF] hover:underline" href="{{ route('service', 'real-estate-website-development') }}">{{ __('our-work.x_links_realestate') }}</a>{{ __('our-work.x_links_tourism') }}
+                <a class="text-[#00AEEF] hover:underline" href="{{ route('case-study', 'authentic-morocco-adventures') }}">{{ __('our-work.x_links_ama') }}</a>
+                {{ __('our-work.x_links_and') }} <a class="text-[#00AEEF] hover:underline" href="{{ route('case-study', 'morocco-quest') }}">{{ __('our-work.x_links_mq') }}</a>
+                {{ __('our-work.x_links_tours') }}
             </p>
         </div>
     </section>

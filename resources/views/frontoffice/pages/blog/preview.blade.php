@@ -185,7 +185,7 @@
                 <p>{{ __('blog/preview.text_35') }}</p>
 
                 <p>Chez <strong>CodeSommet</strong>{{ __('blog/preview.text_36') }} <a
-                        href="/contact">{{ __('blog/preview.text_141') }}</a> {{ __('blog/preview.text_37') }}</p>
+                        href="{{ lurl('/contact') }}">{{ __('blog/preview.text_141') }}</a> {{ __('blog/preview.text_37') }}</p>
             </div>
         </div>
     </section>

@@ -62,15 +62,18 @@ abstract class ToolsV2TestCase extends TestCase
         return $this->postJson("/api/tools-v2/{$slug}", $payload);
     }
 
-    /** La page existe, porte son <title> propre, son script et sa carte sur /tools. */
+    /**
+     * La page existe, porte son <title> propre, son script et sa carte sur /tools.
+     * Les URL publiques sont localisées (FR : /outils/<slug FR>) : lurl().
+     */
     protected function assertToolPage(string $slug, string $titleStart): void
     {
-        $html = $this->get("/tools/{$slug}")->assertOk()->getContent();
+        $html = $this->get(lurl("/tools/{$slug}"))->assertOk()->getContent();
         $this->assertStringContainsString('<title>' . $titleStart, $html);
         $this->assertStringContainsString("js/tools/{$slug}.js", $html);
         $this->assertStringContainsString('id="tv-form"', $html);
         $this->assertStringContainsString('id="tool-action-btn"', $html);
         $this->assertStringContainsString('data-tv-export="csv"', $html);
-        $this->get('/tools')->assertOk()->assertSee("/tools/{$slug}", false);
+        $this->get(lurl('/tools'))->assertOk()->assertSee(lurl("/tools/{$slug}").'"', false);
     }
 }

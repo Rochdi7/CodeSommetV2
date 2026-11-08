@@ -162,7 +162,7 @@
                         <path d="m12 19-7-7 7-7"></path>
                         <path d="M19 12H5"></path>
                     </svg>
-                    Retour au Blog
+                    {{ __('blog/show.x_back') }}
                 </button>
             </a>
         </div>
@@ -189,7 +189,7 @@
                     </div>
                     <div class="text-left">
                         <div class="text-sm font-semibold text-[var(--text-primary)]">{{ $post->author }}</div>
-                        <div class="text-xs text-[var(--text-tertiary)]">Auteur</div>
+                        <div class="text-xs text-[var(--text-tertiary)]">{{ __('blog/show.x_author') }}</div>
                     </div>
                 </div>
                 <div class="w-px h-8 bg-[var(--border-light)] hidden md:block"></div>
@@ -200,7 +200,7 @@
                 <div class="w-px h-8 bg-[var(--border-light)] hidden md:block"></div>
                 <div class="flex items-center gap-2 text-sm text-[var(--text-secondary)]">
                     <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-                    {{ $post->read_time }} de lecture
+                    {{ $post->read_time }} {{ __('blog/show.text_102') }}
                 </div>
             </div>
 
@@ -259,7 +259,7 @@
 <section class="py-12 md:py-16 bg-white">
     <div class="w-full mx-auto px-[var(--container-padding)] max-w-[860px]">
         <div class="blog-content">
-            {!! $post->content !!}
+            {!! localize_links($post->content) !!}
         </div>
 
         {{-- Share & Tags (inside the article column: no extra section padding) --}}
@@ -275,17 +275,17 @@
             @endif
 
             <div class="blog-share__actions">
-                <span class="blog-share__label">Partager</span>
-                <a href="https://x.com/intent/post?text={{ urlencode($post->title) }}&amp;url={{ urlencode(route('blog.show', $post->slug)) }}" target="_blank" rel="nofollow noopener" class="blog-share__btn" aria-label="Partager sur X">
+                <span class="blog-share__label">{{ __('blog/show.x_share') }}</span>
+                <a href="https://x.com/intent/post?text={{ urlencode($post->title) }}&amp;url={{ urlencode(route('blog.show', $post->slug)) }}" target="_blank" rel="nofollow noopener" class="blog-share__btn" aria-label="{{ __('blog/show.x_share_x') }}">
                     <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path></svg>
                 </a>
-                <a href="https://www.linkedin.com/shareArticle?mini=true&amp;url={{ urlencode(route('blog.show', $post->slug)) }}&amp;title={{ urlencode($post->title) }}" target="_blank" rel="nofollow noopener" class="blog-share__btn" aria-label="Partager sur LinkedIn">
+                <a href="https://www.linkedin.com/shareArticle?mini=true&amp;url={{ urlencode(route('blog.show', $post->slug)) }}&amp;title={{ urlencode($post->title) }}" target="_blank" rel="nofollow noopener" class="blog-share__btn" aria-label="{{ __('blog/show.x_share_linkedin') }}">
                     <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"></path></svg>
                 </a>
-                <button type="button" class="blog-share__btn blog-share__btn--copy" aria-label="Copier le lien" onclick="var b=this;navigator.clipboard.writeText(location.href).then(function(){b.classList.add('is-copied');clearTimeout(b._t);b._t=setTimeout(function(){b.classList.remove('is-copied')},2000)})">
+                <button type="button" class="blog-share__btn blog-share__btn--copy" aria-label="{{ __('blog/show.x_copy_link') }}" onclick="var b=this;navigator.clipboard.writeText(location.href).then(function(){b.classList.add('is-copied');clearTimeout(b._t);b._t=setTimeout(function(){b.classList.remove('is-copied')},2000)})">
                     <svg class="blog-share__ico-link" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg>
                     <svg class="blog-share__ico-check" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
-                    <span class="blog-share__toast" aria-hidden="true">Lien copié</span>
+                    <span class="blog-share__toast" aria-hidden="true">{{ __('blog/show.x_link_copied') }}</span>
                 </button>
             </div>
         </div>
@@ -316,7 +316,7 @@
         <div class="text-center mb-12">
             <span class="inline-flex items-center gap-2 px-3 py-1 bg-[#00AEEF]/10 text-[#00AEEF] text-xs font-semibold rounded-full mb-4">
                 <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg>{{ __('blog/show.ml_502') }}</span>
-            <h2 class="text-3xl md:text-4xl font-bold text-[var(--text-primary)]" style="font-family:var(--font-heading)">Articles Similaires</h2>
+            <h2 class="text-3xl md:text-4xl font-bold text-[var(--text-primary)]" style="font-family:var(--font-heading)">{{ __('blog/show.x_similar') }}</h2>
         </div>
 
         <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -377,7 +377,7 @@
                                 <div class="flex items-center gap-3 mb-3">
                                     <span class="text-xs text-[var(--text-tertiary)]">{{ $related['date'] }}</span>
                                     <span class="text-[var(--text-tertiary)]">&middot;</span>
-                                    <span class="text-xs text-[var(--text-tertiary)]">{{ $related['read_time'] }} de lecture</span>
+                                    <span class="text-xs text-[var(--text-tertiary)]">{{ $related['read_time'] }} {{ __('blog/show.text_102') }}</span>
                                 </div>
                                 <div class="text-lg font-semibold text-[var(--text-primary)] mb-2 group-hover:text-[#00AEEF] transition-colors line-clamp-2 hd-3"><a href="{{ route('blog') }}" class="stretched-link">{{ $related['title'] }}</a></div>
                                 <p class="text-sm text-[var(--text-secondary)] leading-relaxed line-clamp-2">{{ $related['excerpt'] }}</p>

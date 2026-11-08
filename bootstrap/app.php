@@ -20,6 +20,12 @@ return Application::configure(basePath: dirname(__DIR__))
         // autre couche (pas de session démarrée pour une simple redirection).
         $middleware->prepend(\App\Http\Middleware\RedirectIndexPhp::class);
 
+        // Langue FR / EN : slugs publics -> chemins internes, 301 des anciennes URL.
+        $middleware->append(\App\Http\Middleware\LocalizeRequest::class);
+
+        // Résultats d'outils (JSON) traduits pour les visiteurs EN, au moment de la réponse.
+        $middleware->api(append: [\App\Http\Middleware\TranslateApiResponse::class]);
+
         // Baseline security headers on every response.
         $middleware->append(\App\Http\Middleware\SecurityHeaders::class);
 

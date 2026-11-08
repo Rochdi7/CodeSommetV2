@@ -134,7 +134,7 @@
         ]
     ],
     "links": {
-        "internal": 78,
+        "internal": 82,
         "external": 7,
         "fragment": 3,
         "other": 0
@@ -145,6 +145,6 @@
     ],
     "parser_errors": {
         "Opening and ending tag mismatch: main and div": 1,
-        "htmlParseEntityRef: no name": 9
+        "htmlParseEntityRef: no name": 5
     }
 }

@@ -29,8 +29,8 @@
         </div>
         <div class="relative z-10 max-w-5xl mx-auto px-4 text-center">
             <nav class="flex items-center justify-center gap-2 text-sm text-gray-600 mb-8"><a
-                    class="hover:text-[#00AEEF] transition-colors" href="/">CodeSommet</a><span>/</span><a
-                    class="hover:text-[#00AEEF] transition-colors" href="/tools">Outils SEO</a><span>/</span><span
+                    class="hover:text-[#00AEEF] transition-colors" href="{{ lurl('/') }}">CodeSommet</a><span>/</span><a
+                    class="hover:text-[#00AEEF] transition-colors" href="{{ lurl('/tools') }}">{{ __('tools/meta-refresh-generator.x_breadcrumb_tools') }}</a><span>/</span><span
                     class="text-black font-medium">{{ __('tools/meta-refresh-generator.text_0') }}</span></nav>
             <div class="mb-8">
                 <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-black mb-4 leading-tight">
@@ -75,14 +75,13 @@
                     </div>
                     <div><label
                             class="block text-sm font-medium text-black mb-3">{{ __('tools/meta-refresh-generator.text_6') }}
-                            <span class="text-[#00AEEF] font-bold">5<!-- --> second<!-- -->s</span></label><input
+                            <span class="text-[#00AEEF] font-bold">5<!-- --> {{ __('tools/meta-refresh-generator.x_unit_second') }}<!-- -->s</span></label><input
                             type="range" min="0" max="10"
                             class="w-full h-2 bg-gray-200 rounded-lg appearance-none cursor-pointer accent-[#00AEEF]"
                             style="background:linear-gradient(to right, #00AEEF 0%, #00AEEF 50%, #e5e5e5 50%, #e5e5e5 100%)"
                             value="5" />
                         <div class="flex justify-between text-xs text-gray-500 mt-2">
-                            <span>{{ __('tools/meta-refresh-generator.text_7') }}</span><span>{{ __('tools/meta-refresh-generator.text_8') }}</span><span>10s
-                                (Max)</span>
+                            <span>{{ __('tools/meta-refresh-generator.text_7') }}</span><span>{{ __('tools/meta-refresh-generator.text_8') }}</span><span>{{ __('tools/meta-refresh-generator.x_delay_max') }}</span>
                         </div>
                     </div><button
                         class="inline-flex items-center justify-center font-medium transition-all duration-200 cursor-pointer disabled:pointer-events-none disabled:opacity-50 relative overflow-hidden transform-gpu focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--focus-ring)] focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--bg-primary)] bg-gradient-to-r from-[var(--color-primary-orange)] to-[var(--color-orange-hover)] text-white shadow-[0_8px_20px_rgba(0,174,239,0.3),0_4px_10px_rgba(0,174,239,0.2)] hover:-translate-y-0.5 hover:shadow-[0_12px_30px_rgba(0,174,239,0.4),0_6px_15px_rgba(0,174,239,0.3)] active:translate-y-0 active:shadow-[0_4px_15px_rgba(0,174,239,0.3)] h-10 px-6 text-base rounded-full w-full"
@@ -106,20 +105,20 @@
                         <path d="M12 17h.01"></path>
                     </svg>
                     <div>
-                        <h2 class="text-lg font-semibold text-yellow-900 mb-2">Avertissement Impact SEO</h2>
+                        <h2 class="text-lg font-semibold text-yellow-900 mb-2">{{ __('tools/meta-refresh-generator.x_warning_title') }}</h2>
                         <p class="text-sm text-yellow-800 leading-relaxed">{{ __('tools/meta-refresh-generator.text_10') }}
                             <strong>{{ __('tools/meta-refresh-generator.text_11') }}</strong>{{ __('tools/meta-refresh-generator.text_12') }}
-                            <strong>redirections 301</strong> {{ __('tools/meta-refresh-generator.text_150') }}
-                            <strong>redirections 302</strong> {{ __('tools/meta-refresh-generator.text_13') }}
-                            Vérifiez vos redirections existantes avec notre <a href="{{ route('tool', 'redirect-checker') }}" class="text-[#00AEEF] font-semibold hover:underline">vérificateur de redirections 301/302</a>.
+                            <strong>{{ __('tools/meta-refresh-generator.x_strong_301') }}</strong> {{ __('tools/meta-refresh-generator.text_150') }}
+                            <strong>{{ __('tools/meta-refresh-generator.x_strong_302') }}</strong> {{ __('tools/meta-refresh-generator.text_13') }}
+                            {{ __('tools/meta-refresh-generator.x_check_redirects') }} <a href="{{ route('tool', 'redirect-checker') }}" class="text-[#00AEEF] font-semibold hover:underline">{{ __('tools/meta-refresh-generator.x_check_redirects_link') }}</a>.
                         </p>
-                        <p class="text-sm text-yellow-800 mt-2"><strong>Cas d'utilisation valides :</strong>
+                        <p class="text-sm text-yellow-800 mt-2"><strong>{{ __('tools/meta-refresh-generator.x_valid_uses') }}</strong>
                             {{ __('tools/meta-refresh-generator.text_14') }}</p>
                     </div>
                 </div>
             </div>
             <div class="bg-gradient-to-br from-gray-50 to-white rounded-2xl border-2 border-gray-200 p-6">
-                <h2 class="text-lg font-semibold text-gray-900 mb-4">Quand Utiliser Meta Refresh</h2>
+                <h2 class="text-lg font-semibold text-gray-900 mb-4">{{ __('tools/meta-refresh-generator.x_when_title') }}</h2>
                 <div class="space-y-4">
                     <div class="flex items-start gap-3"><svg xmlns="http://www.w3.org/2000/svg" width="24"
                             height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
@@ -146,7 +145,7 @@
                         <div>
                             <p class="text-sm font-medium text-gray-900">{{ __('tools/meta-refresh-generator.text_17') }}
                             </p>
-                            <p class="text-sm text-gray-600">You want users to see a &quot;redirecting...&quot; message</p>
+                            <p class="text-sm text-gray-600">{!! __('tools/meta-refresh-generator.x_when_redirecting_msg') !!}</p>
                         </div>
                     </div>
                     <div class="flex items-start gap-3"><svg xmlns="http://www.w3.org/2000/svg" width="24"
@@ -215,7 +214,7 @@
                         </button>
                         <div class="faq-answer hidden px-4 pb-6 text-sm text-gray-700 leading-relaxed"
                             style="padding-left:3.5rem">
-                            <p>Une redirection meta refresh est une redirection HTML qui utilise une balise &lt;meta&gt; placée dans la section head de la page pour rediriger automatiquement les visiteurs vers une autre URL après un délai défini. Contrairement aux redirections côté serveur (301/302), elle s'exécute dans le navigateur une fois la page chargée : le navigateur lit la balise, attend le délai indiqué, puis ouvre l'URL de destination.
+                            <p>{!! __('tools/meta-refresh-generator.x_faq1_answer') !!}
                             </p>
                         </div>
                     </div>
@@ -354,7 +353,7 @@
                 </div>
                 <div class="mt-6 text-center">
                     <p class="text-sm text-gray-600 mb-2">{{ __('tools/meta-refresh-generator.text_36') }}</p><a
-                        href="/contact"
+                        href="{{ lurl('/contact') }}"
                         class="text-[#00AEEF] font-semibold hover:underline inline-flex items-center gap-2 text-sm md:text-base">{{ __('tools/meta-refresh-generator.text_37') }}<svg
                             class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
@@ -386,12 +385,12 @@
                             </svg>
                         </div>
                     </div>
-                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="/tools/og-preview-generator" class="stretched-link">{{ __('tools/meta-refresh-generator.text_40') }}</a></div>
+                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="{{ lurl('/tools/og-preview-generator') }}" class="stretched-link">{{ __('tools/meta-refresh-generator.text_40') }}</a></div>
                     <p class="text-sm text-gray-600 leading-relaxed mb-4">{{ __('tools/meta-refresh-generator.text_41') }}
                     </p>
                     <div
                         class="flex items-center gap-2 text-[#00AEEF] font-semibold text-sm group-hover:gap-3 transition-all">
-                        <span>Essayer gratuitement</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
+                        <span>{{ __('tools/meta-refresh-generator.x_try_free') }}</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
                             height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                             stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right w-4 h-4"
                             aria-hidden="true">
@@ -400,7 +399,7 @@
                         </svg>
                     </div>
                     <div class="absolute top-4 right-4"><span
-                            class="inline-block px-2 py-1 text-xs font-medium bg-gray-100 text-gray-600 rounded-full capitalize">seo</span>
+                            class="inline-block px-2 py-1 text-xs font-medium bg-gray-100 text-gray-600 rounded-full capitalize">{{ __('tools/meta-refresh-generator.x_cat_seo') }}</span>
                     </div>
                 </div><div class="cs-plain group relative bg-white rounded-xl border border-gray-200 p-6 hover:border-[#00AEEF] hover:shadow-lg transition-all duration-300 hover:-translate-y-1 card-link">
                     <div class="mb-4">
@@ -417,12 +416,12 @@
                             </svg>
                         </div>
                     </div>
-                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="/tools/xml-sitemap-generator" class="stretched-link">Générateur de Sitemap XML</a></div>
+                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="{{ lurl('/tools/xml-sitemap-generator') }}" class="stretched-link">{{ __('tools/meta-refresh-generator.x_rel_sitemap') }}</a></div>
                     <p class="text-sm text-gray-600 leading-relaxed mb-4">{{ __('tools/meta-refresh-generator.text_42') }}
                     </p>
                     <div
                         class="flex items-center gap-2 text-[#00AEEF] font-semibold text-sm group-hover:gap-3 transition-all">
-                        <span>Essayer gratuitement</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
+                        <span>{{ __('tools/meta-refresh-generator.x_try_free') }}</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
                             height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                             stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right w-4 h-4"
                             aria-hidden="true">
@@ -431,7 +430,7 @@
                         </svg>
                     </div>
                     <div class="absolute top-4 right-4"><span
-                            class="inline-block px-2 py-1 text-xs font-medium bg-gray-100 text-gray-600 rounded-full capitalize">seo</span>
+                            class="inline-block px-2 py-1 text-xs font-medium bg-gray-100 text-gray-600 rounded-full capitalize">{{ __('tools/meta-refresh-generator.x_cat_seo') }}</span>
                     </div>
                 </div><div class="cs-plain group relative bg-white rounded-xl border border-gray-200 p-6 hover:border-[#00AEEF] hover:shadow-lg transition-all duration-300 hover:-translate-y-1 card-link">
                     <div class="mb-4">
@@ -449,12 +448,12 @@
                             </svg>
                         </div>
                     </div>
-                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="/tools/robots-txt-generator" class="stretched-link">Générateur Robots.txt</a></div>
+                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="{{ lurl('/tools/robots-txt-generator') }}" class="stretched-link">{{ __('tools/meta-refresh-generator.x_rel_robots') }}</a></div>
                     <p class="text-sm text-gray-600 leading-relaxed mb-4">{{ __('tools/meta-refresh-generator.text_43') }}
                     </p>
                     <div
                         class="flex items-center gap-2 text-[#00AEEF] font-semibold text-sm group-hover:gap-3 transition-all">
-                        <span>Essayer gratuitement</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
+                        <span>{{ __('tools/meta-refresh-generator.x_try_free') }}</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
                             height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                             stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right w-4 h-4"
                             aria-hidden="true">
@@ -463,12 +462,12 @@
                         </svg>
                     </div>
                     <div class="absolute top-4 right-4"><span
-                            class="inline-block px-2 py-1 text-xs font-medium bg-gray-100 text-gray-600 rounded-full capitalize">seo</span>
+                            class="inline-block px-2 py-1 text-xs font-medium bg-gray-100 text-gray-600 rounded-full capitalize">{{ __('tools/meta-refresh-generator.x_cat_seo') }}</span>
                     </div>
                 </div></div>
             <div class="text-center"><a
                     class="inline-flex items-center gap-2 px-6 py-3 border-2 border-[#00AEEF] text-[#00AEEF] rounded-full font-semibold hover:bg-[#00AEEF] hover:text-white transition-colors"
-                    href="/tools">{{ __('tools/meta-refresh-generator.text_44') }} <!-- -->{{ \App\Support\ToolsCatalog::count() }}<!-- --> Outils Gratuits<svg
+                    href="{{ lurl('/tools') }}">{{ __('tools/meta-refresh-generator.text_44') }} <!-- -->{{ \App\Support\ToolsCatalog::count() }}<!-- --> {{ __('tools/meta-refresh-generator.x_free_tools') }}<svg
                         xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
                         fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                         stroke-linejoin="round" class="lucide lucide-arrow-right w-4 h-4" aria-hidden="true">

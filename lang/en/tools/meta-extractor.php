@@ -1,0 +1,52 @@
+<?php
+
+return [
+    'title' => 'Free Bulk Meta Tag Extractor – SEO Tags | CodeSommet',
+    'meta_description' => 'Free bulk meta tag extractor: get the title, description, canonical, robots tag, H1 and word count of 20 pages at once, with CSV export.',
+    'meta_keywords' => 'meta extractor,bulk meta description checker,title tag,canonical,bulk SEO audit,CSV export,meta tags',
+    'og_title' => 'Free Bulk Meta Tag Extractor',
+    'og_description' => 'Title, description, canonical, robots, H1 and word count for 20 URLs in one click, with CSV export.',
+    'twitter_description' => 'Extract the SEO tags of 20 URLs in one click, with duplicates flagged and CSV export.',
+    'breadcrumb' => 'Meta Extractor',
+    'h1' => 'Free Bulk Meta Tag Extractor',
+    'intro' => 'Compare the SEO tags of several pages at a glance: titles, descriptions, canonical, robots, H1 and amount of text.',
+    'btn_submit' => 'Extract metadata',
+    'fields' => [
+        ['name' => 'urls', 'label' => 'URLs to analyze', 'type' => 'textarea', 'rows' => 6, 'required' => true,
+            'placeholder' => "https://example.com/\nhttps://example.com/services\nhttps://example.com/contact",
+            'help' => 'One URL per line, 20 maximum.'],
+    ],
+    'how' => [
+        'Paste up to 20 addresses, one per line.',
+        'The tool downloads each page and reads its tags from the HTML.',
+        'Spot titles that are too long and missing or duplicate descriptions, then export the table to CSV.',
+    ],
+    'faq_intro' => 'How to read the extraction results',
+    'faq' => [
+        ['q' => 'How long should the title and description be?',
+            'a' => 'Aim for roughly 30 to 60 characters for the title tag and 120 to 160 for the meta description: beyond that, Google may truncate them in the results.'],
+        ['q' => 'Why flag duplicates?',
+            'a' => 'Two pages with the same title or the same description are hard to tell apart in search results and may compete with each other. Every page should have unique tags.'],
+        ['q' => 'Why is a page shown as an error?',
+            'a' => 'The page returned an error code (404, 500…), did not respond in time, or points to a non-public address. The other pages in the list are analyzed normally.'],
+        ['q' => 'Are pages built with JavaScript analyzed?',
+            'a' => 'The tool reads the HTML returned by the server. On a site rendered entirely in JavaScript, some tags may only appear after the script runs.'],
+    ],
+    'related' => [
+        ['slug' => 'meta-tag-generator', 'title' => 'Meta Tag Generator', 'desc' => 'Write optimized title and description tags.'],
+        ['slug' => 'canonical-checker', 'title' => 'Canonical Checker', 'desc' => 'Check a page\'s canonical tag and hreflang.'],
+        ['slug' => 'sitemap-url-extractor', 'title' => 'Sitemap URL Extractor', 'desc' => 'Get the list of URLs to audit from your sitemap.'],
+    ],
+    'usage' => 'pages analyzed',
+    'cta' => [
+        'title' => 'SEO Tags to Fix Across Your Whole Site?',
+        'text' => 'We audit and rewrite titles, descriptions and technical tags page by page',
+    ],
+    'card_title' => 'Meta Extractor',
+    'card_desc' => 'Title, description, canonical, robots, H1 and word count of 20 URLs in one click, duplicates flagged, CSV export',
+    'x_stat_total' => 'Pages analyzed',
+    'x_stat_failed' => 'Errors',
+    'x_stat_dup_titles' => 'Duplicate titles',
+    'x_stat_no_desc' => 'Missing descriptions',
+    'x_table_title' => 'Metadata by page',
+];

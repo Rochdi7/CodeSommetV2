@@ -280,4 +280,116 @@ return [
     'seo_fix_f5f51f5c' => 'Des résultats réels obtenus avec des établissements de santé',
     'seo_fix_b3ccd419' => 'Adopté par les établissements de santé',
     'seo_fix_adb9fa37' => 'Fonctionnalités essentielles pour les établissements de santé',
+    'x_accueil' => 'Accueil',
+    'x_accepte_actuellement' => 'Accepte Actuellement les',
+    'x_projets' => 'Projets',
+    'x_sante_medical' => '🏥 Santé et
+Médical,',
+    'x_portails_patients' => 'PORTAILS
+PATIENTS',
+    'x_clients' => 'Clients',
+    'x_accompagnes' => 'accompagnés',
+    'x_pourquoi_nous_choisir' => 'Pourquoi Nous Choisir',
+    'x_pourquoi_choisir_codesommet_dans' => 'Pourquoi Choisir CodeSommet dans le secteur',
+    'x_expertise_locale_rencontre_standards' => 'L\'expertise locale rencontre les standards
+internationaux. Voici ce qui fait de nous le partenaire idéal en développement web dans le secteur',
+    'x_experts_acquisition_patients' => 'Experts en Acquisition
+de Patients',
+    'x_lancement_rapide_nouveaux_cabinets' => 'Lancement Rapide pour
+les Nouveaux Cabinets',
+    'x_projets_livres_mesure' => 'Projets livrés sur mesure',
+    'x_prospects_generes_clients' => 'Prospects générés pour nos clients',
+    'x_clients_accompagnes' => 'Clients accompagnés',
+    'x_personnel_lutte_avec_backends' => 'Le Personnel Lutte avec les Backends CMS Complexes',
+    'x_faibles_taux_conversion_rendez' => 'Faibles Taux de Conversion des Rendez-vous en Ligne',
+    'x_perte_patients_profit_concurrents' => 'Perte de Patients au Profit des Concurrents sur
+Google',
+    'x_cela_vous_semble_familier' => 'Cela vous semble familier ? Nous avons résolu ces problèmes
+exacts pour des entreprises du secteur',
+    'x_reprogrammation_facile' => 'Reprogrammation facile',
+    'x_automatisation_liste_attente' => 'Automatisation de liste
+d\'attente',
+    'x_plus_populaire' => 'LE PLUS POPULAIRE',
+    'x_conforme_hipaa' => 'CONFORME HIPAA',
+    'x_portail_patient' => 'Portail Patient',
+    'x_demander_renouvellement_ordonnances' => 'Demander le renouvellement
+d\'ordonnances',
+    'x_insights_patients' => 'Insights patients',
+    'x_analytique_cabinet' => 'Analytique du Cabinet',
+    'x_projets_reels_resultats_reels' => 'Projets réels, résultats réels. Découvrez
+comment nous avons aidé les entreprises en',
+    'x_sante' => 'Santé',
+    'x_boutique_ligne_materiel_pieces' => 'Boutique en ligne de matériel et pièces dentaires',
+    'x_maroc' => 'Maroc',
+    'x_calendrier_lancement_2_5' => 'Calendrier de Lancement en 2-5 Jours',
+    'x_etape_1' => 'Étape 1',
+    'x_audit_flux_travail_cabinet' => 'Audit du flux de travail du
+cabinet et cartographie du parcours patient',
+    'x_etape_2' => 'Étape 2',
+    'x_portail_patient_conforme_hipaa' => 'Portail patient conforme HIPAA
+avec chiffrement',
+    'x_etape_3' => 'Étape 3',
+    'x_etape_4' => 'Étape 4',
+    'x_projet_site_web' => 'projet de site web ?',
+    'x_design_responsive_mobile_first' => 'Design responsive mobile-first',
+    'x_connectez_vous_whatsapp' => 'Connectez-vous
+sur WhatsApp',
+    'x_obtenir_devis_gratuit' => 'Obtenir
+Votre Devis Gratuit',
+    'x_ecrivez_nous_whatsapp' => 'Écrivez-nous sur WhatsApp',
+    'x_audit_seo' => 'Audit SEO',
+    'x_analyser_site_web_100' => 'Analyser Votre Site Web - 100%
+Gratuit',
+    'x_vs_autres' => 'vs
+Autres',
+    'x_agences' => 'Agences',
+    'x_agences_internationales' => 'Agences Internationales',
+    'x_non_garanti' => 'Non
+garanti',
+    'x_formulaire_contact_basique' => 'Formulaire
+de contact basique',
+    'x_tiers_uniquement' => 'Tiers
+uniquement',
+    'x_2_5_jours' => '2-5 jours',
+    'x_6_8_semaines' => '6-8
+semaines',
+    'x_12_16_semaines' => '12-16
+semaines',
+    'x_support_hipaa' => 'Support HIPAA',
+    'x_inclus' => 'Inclus',
+    'x_non_inclus' => 'Non
+inclus',
+    'x_comparaison_indicative_avec_offres' => '* Comparaison indicative avec les offres généralement constatées en',
+    'x_entreprises' => 'Entreprises',
+    'x_ce_que_clients_disent' => 'Ce que Nos Clients Disent de Nous',
+    'x_ne_nous_croyez_pas' => 'Ne nous croyez pas sur parole. Écoutez les
+entreprises en',
+    'x_suivant_testimonials' => 'Suivant testimonials',
+    'x_aller_groupe_temoignages_1' => 'Aller au groupe de témoignages 1',
+    'x_aller_groupe_temoignages_2' => 'Aller au groupe de témoignages 2',
+    'x_questions_frequemment_posees_develop' => 'Questions Fréquemment Posées sur le Développement Web en',
+    'x_londres' => 'Londres',
+    'x_royaume_uni' => 'Royaume-Uni',
+    'x_vous_cherchez_sante_medical' => 'Vous cherchez santé et
+médical',
+    'x_conseil_immigration' => 'Conseil en Immigration',
+    'x_sites_web_professionnels_consultants' => 'Sites web
+professionnels pour les consultants en visa et immigration avec suivi de dossiers et
+gestion de documents.',
+    'x_plateformes_saas' => 'Plateformes SaaS',
+    'x_audit_gratuit_site_web' => 'Audit Gratuit de Site Web',
+    'x_contactez_nous' => 'Contactez-nous',
+    'x_contactez_nous_exigences_projet' => 'Contactez-nous pour les
+exigences de votre projet',
+    'x_explorez_tous_services_offres' => 'Explorez tous nos services et
+offres',
+    'x_rejoignez_entreprises_visionnaires_q' => 'Rejoignez les entreprises
+visionnaires qui ont choisi l\'excellence',
+    'x_analyser_mon_site_gratuitement' => 'Analyser Mon Site Gratuitement',
+    'x_analyser_site_web' => 'Analyser
+Votre Site Web',
+    'x_sites_web_teleconsultation_cabinets' => 'Sites web de téléconsultation pour cabinets',
+    'x_contactez' => 'Contactez
+notre',
+    'x_team' => 'team',
 ];

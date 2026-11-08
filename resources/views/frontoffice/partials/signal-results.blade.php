@@ -12,7 +12,7 @@
     </div>
 </div>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-6">
-    @foreach (['passed' => 'Validées', 'warnings' => 'À améliorer', 'failed' => 'Problèmes', 'info' => 'Non notées'] as $key => $label)
+    @foreach (['passed' => __('tool-ui.x_stat_passed'), 'warnings' => __('tool-ui.x_stat_warnings'), 'failed' => __('tool-ui.x_stat_failed'), 'info' => __('tool-ui.x_stat_info')] as $key => $label)
         <div class="bg-white rounded-xl border border-gray-200 p-4 text-center"><div id="{{ $prefix }}-stat-{{ $key }}" class="text-2xl font-bold text-gray-900">0</div><div class="text-xs text-gray-500">{{ $label }}</div></div>
     @endforeach
 </div>

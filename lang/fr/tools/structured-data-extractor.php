@@ -42,4 +42,9 @@ return [
     ],
     'card_title' => 'Validateur de Données Structurées',
     'card_desc' => 'Extrayez et validez le JSON-LD d\'une page : propriétés requises et recommandées par type',
+    'x_jsonld_blocks' => 'Blocs JSON-LD',
+    'x_stat_entities' => 'Entités',
+    'x_stat_errors' => 'Erreurs',
+    'x_stat_warnings' => 'Avertissements',
+    'x_detected_entities' => 'Entités détectées',
 ];

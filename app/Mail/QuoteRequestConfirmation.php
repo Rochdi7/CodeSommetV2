@@ -20,7 +20,7 @@ class QuoteRequestConfirmation extends Mailable
     public function envelope(): Envelope
     {
         return new Envelope(
-            subject: 'Nous avons bien reçu votre demande de devis',
+            subject: __('Nous avons bien reçu votre demande de devis'),
             replyTo: [config('mail.from.address')],
         );
     }

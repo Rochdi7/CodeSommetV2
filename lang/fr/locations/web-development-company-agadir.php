@@ -198,4 +198,104 @@ return [
     'seo_fix_c26b0c83' => 'Ne vous fiez pas seulement à notre parole. Écoutez les entreprises d\'Agadir qui ont obtenu des résultats remarquables avec CodeSommet.',
     'seo_fix_49bedeaf' => 'Découvrez pourquoi les entreprises d\'Agadir choisissent CodeSommet plutôt que d\'autres agences locales et concurrents internationaux.',
     'seo_fix_53f85079' => 'Des résultats concrets obtenus avec des entreprises marocaines, du tourisme aux services : de bons repères pour la création de votre site web à Agadir.',
+    'x_home' => 'Accueil',
+    'x_locations' => 'Emplacements',
+    'x_hero_badge' => 'Nouveaux projets acceptés
+                                    à Agadir',
+    'x_morocco' => 'Maroc',
+    'x_view_portfolio' => 'Voir le Portfolio
+                                    Agadir',
+    'x_why_choose_us' => 'Pourquoi Nous Choisir',
+    'x_end_to_end' => 'Service Complet de Bout
+                                        en Bout',
+    'x_modern_stack' => 'Stack Technologique
+                                        Moderne',
+    'x_moroccan_businesses' => 'les Entreprises Marocaines',
+    'x_conversion_sites' => 'Sites pensés pour la conversion',
+    'x_clients_many_countries' => 'Clients dans plusieurs pays',
+    'x_industry_expertise' => 'Expertise Sectorielle',
+    'x_in_city' => 'à Agadir',
+    'x_deep_expertise_agadir' => 'Expertise approfondie des entreprises d\'Agadir et du Souss-Massa',
+    'x_alt_export' => 'Illustration site e-commerce pour l\'export',
+    'x_multilingual_store' => 'Boutique en ligne multilingue',
+    'x_secure_payment_export' => 'Paiement sécurisé & export',
+    'x_alt_professional' => 'Illustration site web cabinet professionnel',
+    'x_professional_services' => 'Cabinets & Services Professionnels',
+    'x_legal_desc' => 'Sites web professionnels pour cabinets d\'avocats, experts-comptables et architectes d\'Agadir, avec prise de rendez-vous et espace client',
+    'x_appointment_booking' => 'Prise de rendez-vous',
+    'x_client_portals' => 'Portails
+                                                clients',
+    'x_document_automation' => 'Automatisation
+                                                documentaire',
+    'x_alt_tourism' => 'Illustration site de réservation pour le tourisme',
+    'x_tourism_hospitality' => 'Tourisme & Hôtellerie',
+    'x_multilingual' => 'Multilingue FR / EN / AR',
+    'x_alt_clinic' => 'Illustration site web clinique et cabinet médical',
+    'x_patient_portals' => 'Portails
+                                                patients',
+    'x_alt_vacation_rentals' => 'Illustration site immobilier et résidences de vacances',
+    'x_virtual_tours' => 'Visites
+                                                virtuelles',
+    'x_agent_dashboards' => 'Tableaux de
+                                                bord agents',
+    'x_alt_startups' => 'Illustration application web pour startups et PME',
+    'x_startups_smes' => 'Startups & PME',
+    'x_user_authentication' => 'Authentification
+                                                utilisateur',
+    'x_subscription_billing' => 'Facturation
+                                                par abonnement',
+    'x_real_projects_intro' => 'De vrais projets, de vrais résultats. Découvrez
+                        comment nous avons aidé les entreprises marocaines à',
+    'x_beauty' => 'Beauté',
+    'x_timeline_scope' => 'Délai adapté à la portée du projet',
+    'x_our_solution' => 'Notre
+                                Solution',
+    'x_discover' => 'Découvrez',
+    'x_link_morocco_quest' => 'notre site de réservation de voyages Morocco Quest',
+    'x_mq_built_for' => ', conçu pour un acteur du tourisme marocain.',
+    'x_measurable_impact' => 'Impact Mesurable',
+    'x_whatsapp_business_api' => 'API
+                            WhatsApp Business',
+    'x_secure_payment_gateway' => 'Passerelle de paiement sécurisée',
+    'x_availability_calendar' => 'Calendrier de disponibilités',
+    'x_mobile_first_design' => 'Design responsive mobile-first',
+    'x_auth_user_management' => 'Authentification &amp; gestion des
+                                        utilisateurs',
+    'x_connect_whatsapp' => 'Connectez-vous
+                                    sur WhatsApp',
+    'x_monthly_plan' => 'Forfait Mensuel',
+    'x_write_whatsapp' => 'Écrivez-nous sur WhatsApp',
+    'x_seo_audit' => 'Audit SEO',
+    'x_analyze_website_free' => 'Analyser Votre Site Web - 100%
+                                Gratuit',
+    'x_other_agencies' => 'Autres agences à Agadir',
+    'x_international_agencies' => 'Agences Internationales',
+    'x_dashboard_expertise' => 'Expertise Tableau de
+                                    Bord',
+    'x_modern_stack_2' => 'Stack Technologique
+                                    Moderne',
+    'x_flat_pricing' => 'Tarification
+                                    Forfaitaire',
+    'x_businesses_in' => 'les entreprises d\'Agadir',
+    'x_moroccan_clients_say' => 'Ce que Nos Clients Marocains Disent de Nous',
+    'x_next_testimonials' => 'Suivant testimonials',
+    'x_go_testimonial_group_1' => 'Aller au groupe de témoignages 1',
+    'x_go_testimonial_group_2' => 'Aller au groupe de témoignages 2',
+    'x_contact_our' => 'Contactez
+                        notre',
+    'x_tangier' => 'Tanger',
+    'x_free_website_audit' => 'Audit Gratuit de Site Web',
+    'x_view_projects' => 'Voir Nos Projets',
+    'x_contact_us_cta' => 'Nous Contacter',
+    'x_contact_requirements' => 'Contactez-nous pour les
+                                exigences de votre projet',
+    'x_explore_services' => 'Explorez tous nos services et
+                                offres',
+    'x_join_visionary' => 'Rejoignez les entreprises
+                            visionnaires qui ont choisi l\'excellence',
+    'x_analyze_my_site_free' => 'Analyser Mon Site Gratuitement',
+    'x_analyze_your_website' => 'Analyser
+                                        Votre Site Web',
+    'x_lets_discuss_ai' => 'Discutons de comment l\'IA et le design moderne
+                            peuvent propulser votre entreprise',
 ];

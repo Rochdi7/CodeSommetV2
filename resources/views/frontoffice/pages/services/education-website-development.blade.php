@@ -33,7 +33,7 @@
                 <div class="grid lg:grid-cols-1 gap-6 lg:gap-8 items-center">
                     <div class="space-y-6 lg:space-y-8 text-center">
                         <nav class="flex items-center justify-center gap-2 text-xs text-gray-400" aria-label="Breadcrumb"><a
-                                class="hover:text-gray-600 transition-colors" aria-label="Accueil"
+                                class="hover:text-gray-600 transition-colors" aria-label="{{ __('services/education-website-development-agency.x_accueil') }}"
                                 href="{{ route('home') }}"><svg xmlns="http://www.w3.org/2000/svg" width="24"
                                     height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                                     stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-house w-3 h-3"
@@ -43,7 +43,7 @@
                                         d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z">
                                     </path>
                                 </svg><span class="sr-only">CodeSommet</span></a><span>/</span><a class="hover:text-gray-600 transition-colors"
-                                href="/#industries">Industries</a><span>/</span><span
+                                href="{{ lurl('/#industries') }}">Industries</a><span>/</span><span
                                 class="text-gray-600">{{ __('services/education-website-development-agency.ml_921') }}</span>
                         </nav>
                         <div class="flex justify-center">
@@ -52,9 +52,9 @@
                                     <div class="w-2 h-2 bg-[#22C55E] rounded-full"></div>
                                     <div class="absolute inset-0 w-2 h-2 bg-[#22C55E] rounded-full animate-ping opacity-75">
                                     </div>
-                                </div><span class="text-xs sm:text-sm font-medium text-[#22C55E]">Accepte Actuellement les
+                                </div><span class="text-xs sm:text-sm font-medium text-[#22C55E]">{{ __('services/education-website-development-agency.x_accepte_actuellement') }}
                                     <!-- -->{{ __('services/education-website-development-agency.text_0') }}<!-- -->
-                                    Projets</span><span class="text-xs sm:text-sm text-[#0F0F0F]/40">•</span><svg
+                                    {{ __('services/education-website-development-agency.x_projets') }}</span><span class="text-xs sm:text-sm text-[#0F0F0F]/40">•</span><svg
                                     xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
                                     fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                                     stroke-linejoin="round" class="lucide lucide-map-pin w-3.5 h-3.5 text-[#00AEEF]"
@@ -63,8 +63,7 @@
                                         d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0">
                                     </path>
                                     <circle cx="12" cy="10" r="3"></circle>
-                                </svg><span class="text-xs sm:text-sm text-[#0F0F0F]/70">🎓<!-- --> <!-- -->Éducation et
-                                    EdTech<!-- -->,
+                                </svg><span class="text-xs sm:text-sm text-[#0F0F0F]/70">{{ __('services/education-website-development-agency.x_education_edtech') }}
                                     <!-- -->{{ __('services/education-website-development-agency.text_1') }}</span>
                             </div>
                         </div>
@@ -138,7 +137,7 @@
                             <div class="w-px h-4 bg-[#0F0F0F]/20"></div>
                             <div class="flex items-center gap-2">
                                 <div class="w-2 h-2 rounded-full bg-[#00AEEF]"></div><span
-                                    class="font-semibold text-[#0F0F0F]">Partenaire des Clients
+                                    class="font-semibold text-[#0F0F0F]">{{ __('services/education-website-development-agency.x_partenaire_clients') }}
                                     <!-- -->{{ __('services/education-website-development-agency.text_4') }}<!-- -->
                                     </span>
                             </div>
@@ -161,14 +160,13 @@
                             <path d="M20 2v4"></path>
                             <path d="M22 4h-4"></path>
                             <circle cx="4" cy="20" r="2"></circle>
-                        </svg>Pourquoi Nous Choisir
+                        </svg>{{ __('services/education-website-development-agency.x_pourquoi_nous_choisir') }}
                     </div>
                     <h2 class="font-heading font-semibold tracking-tight text-[var(--text-3xl)] md:text-[var(--text-4xl)] lg:text-[var(--text-5xl)] mb-4"
-                        style="font-family:var(--font-heading)">Pourquoi Choisir CodeSommet dans le secteur
+                        style="font-family:var(--font-heading)">{{ __('services/education-website-development-agency.x_pourquoi_choisir_codesommet_dans') }}
                         <!-- -->{{ __('services/education-website-development-agency.text_5') }}<!-- -->?
                     </h2>
-                    <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">L'expertise locale rencontre les standards
-                        internationaux. Voici ce qui fait de nous le partenaire idéal en développement web dans le secteur
+                    <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">{{ __('services/education-website-development-agency.x_expertise_locale_rencontre_standards') }}
                         <!-- -->{{ __('services/education-website-development-agency.text_6') }}<!-- -->.
                     </p>
                 </div>
@@ -319,8 +317,7 @@
                                             </svg>
                                         </div>
                                     </div>
-                                    <h3 class="text-xl font-bold text-gray-900 mb-3 flex-shrink-0">Multilingue et
-                                        Multi-Devises</h3>
+                                    <h3 class="text-xl font-bold text-gray-900 mb-3 flex-shrink-0">{{ __('services/education-website-development-agency.x_multilingue_multi_devises') }}</h3>
                                     <p class="text-gray-600 text-sm leading-relaxed flex-grow">
                                         {{ __('services/education-website-development-agency.ml_936') }}</p>
                                     <div class="mt-6 pt-6 border-t border-gray-50 flex-shrink-0"></div>
@@ -368,17 +365,17 @@
                         class="flex flex-wrap items-center justify-center gap-3 md:gap-6 lg:gap-8 text-sm md:text-base lg:text-lg mb-6">
                         <div class="flex items-center gap-2">
                             <div class="w-1.5 h-1.5 md:w-2 md:h-2 rounded-full bg-[#00AEEF] flex-shrink-0"></div><span
-                                class="font-semibold text-[#0F0F0F] whitespace-nowrap">Projets livrés sur mesure</span>
+                                class="font-semibold text-[#0F0F0F] whitespace-nowrap">{{ __('services/education-website-development-agency.x_projets_livres_mesure') }}</span>
                         </div>
                         <div class="hidden sm:block w-px h-4 bg-[#0F0F0F]/20"></div>
                         <div class="flex items-center gap-2">
                             <div class="w-1.5 h-1.5 md:w-2 md:h-2 rounded-full bg-[#00AEEF] flex-shrink-0"></div><span
-                                class="font-semibold text-[#0F0F0F] whitespace-nowrap">Prospects générés pour nos clients</span>
+                                class="font-semibold text-[#0F0F0F] whitespace-nowrap">{{ __('services/education-website-development-agency.x_prospects_generes_clients') }}</span>
                         </div>
                         <div class="hidden sm:block w-px h-4 bg-[#0F0F0F]/20"></div>
                         <div class="flex items-center gap-2">
                             <div class="w-1.5 h-1.5 md:w-2 md:h-2 rounded-full bg-[#00AEEF] flex-shrink-0"></div><span
-                                class="font-semibold text-[#0F0F0F] whitespace-nowrap">Clients accompagnés</span>
+                                class="font-semibold text-[#0F0F0F] whitespace-nowrap">{{ __('services/education-website-development-agency.x_clients_accompagnes') }}</span>
                         </div>
                     </div>
                     <p class="text-xs md:text-sm text-[#0F0F0F]/60 max-w-xl mx-auto px-4">{{ __('services/education-website-development-agency.seo_fix_cbad64fa') }}</p>
@@ -510,7 +507,7 @@
                                 </svg>
                             </div>
                             <h3 class="text-lg md:text-xl font-semibold mb-2 md:mb-3 text-[#0F0F0F]"
-                                style="font-family:var(--font-heading)">Mauvais Classements SEO</h3>
+                                style="font-family:var(--font-heading)">{{ __('services/education-website-development-agency.x_mauvais_classements_seo') }}</h3>
                             <p class="text-[#0F0F0F]/70 leading-relaxed text-xs md:text-sm"
                                 style="font-family:var(--font-body)">
                                 {{ __('services/education-website-development-agency.ml_948') }}</p>
@@ -543,9 +540,8 @@
                 </div>
                 <div class="text-center mt-10 md:mt-12">
                     <p class="text-base md:text-lg font-semibold text-[#0F0F0F] mb-5 md:mb-6 max-w-2xl mx-auto px-4"
-                        style="font-family:var(--font-heading)">Cela vous semble familier ? Nous avons résolu ces problèmes
-                        exacts pour de nombreuses
-                        <!-- -->{{ __('services/education-website-development-agency.text_19') }}<!-- --> entreprises.
+                        style="font-family:var(--font-heading)">{{ __('services/education-website-development-agency.x_cela_vous_semble_familier') }}
+                        <!-- -->{{ __('services/education-website-development-agency.text_19') }}<!-- --> {{ __('services/education-website-development-agency.x_entreprises') }}
                     </p>
                     <a class="h-10 px-6 text-base rounded-full inline-flex items-center justify-center font-medium transition-all duration-200 bg-gradient-to-r from-[var(--color-primary-orange)] to-[var(--color-orange-hover)] text-white hover:text-white shadow-[0_4px_16px_rgba(0,174,239,0.25)] hover:shadow-[0_6px_24px_rgba(0,174,239,0.35)] hover:-translate-y-0.5 [&amp;&gt;*]:text-white [&amp;&gt;*]:hover:text-white h-11 md:h-12 px-6 md:px-8 text-sm md:text-base"
                         style="color:white"
@@ -630,8 +626,7 @@
                                                     <circle cx="12" cy="12" r="10"></circle>
                                                     <path d="m9 12 2 2 4-4"></path>
                                                 </svg><span class="text-sm md:text-base text-[#0F0F0F]/80 leading-relaxed"
-                                                    style="font-family:var(--font-body)">Notifications email/SMS
-                                                    automatiques</span></li>
+                                                    style="font-family:var(--font-body)">{{ __('services/education-website-development-agency.x_notifications_email_sms_automatiques') }}</span></li>
                                         </ul>
                                     </div>
                                     <div
@@ -648,9 +643,9 @@
                                                 <path d="M20 2v4"></path>
                                                 <path d="M22 4h-4"></path>
                                                 <circle cx="4" cy="20" r="2"></circle>
-                                            </svg>LE PLUS POPULAIRE
+                                            </svg>{{ __('services/education-website-development-agency.x_plus_populaire') }}
                                         </div><img src="{{ asset('images/education/education-application-portal.webp') }}"
-                                            alt="Portail de Candidature"
+                                            alt="{{ __('services/education-website-development-agency.x_portail_candidature') }}"
                                             class="absolute inset-0 w-full h-full object-contain" />
                                     </div>
                                 </div>
@@ -663,7 +658,7 @@
                                 <div class="svc-feat flex flex-col md:flex-row md:flex-row-reverse gap-0">
                                     <div class="flex-1 p-6 md:p-10 lg:p-12 relative overflow-hidden">
                                         <h3 class="text-2xl md:text-3xl lg:text-4xl font-bold mb-3 md:mb-4 text-[#0F0F0F] relative z-10"
-                                            style="font-family:var(--font-heading)">Chatbot IA</h3>
+                                            style="font-family:var(--font-heading)">{{ __('services/education-website-development-agency.x_chatbot_ia') }}</h3>
                                         <p class="text-base md:text-lg text-[#0F0F0F]/70 mb-6 md:mb-8 leading-relaxed relative z-10 max-w-lg"
                                             style="font-family:var(--font-body)">
                                             {{ __('services/education-website-development-agency.ml_956') }}</p>
@@ -710,8 +705,7 @@
                                                     <circle cx="12" cy="12" r="10"></circle>
                                                     <path d="m9 12 2 2 4-4"></path>
                                                 </svg><span class="text-sm md:text-base text-[#0F0F0F]/80 leading-relaxed"
-                                                    style="font-family:var(--font-body)">Synchronisation CRM
-                                                    automatique</span></li>
+                                                    style="font-family:var(--font-body)">{{ __('services/education-website-development-agency.x_synchronisation_crm_automatique') }}</span></li>
                                         </ul>
                                     </div>
                                     <div
@@ -730,7 +724,7 @@
                                                 <circle cx="4" cy="20" r="2"></circle>
                                             </svg>{{ __('services/education-website-development-agency.ml_958') }}
                                         </div><img src="{{ asset('images/education/education-ai-chatbot.webp') }}"
-                                            alt="Chatbot IA" class="absolute inset-0 w-full h-full object-contain" />
+                                            alt="{{ __('services/education-website-development-agency.x_chatbot_ia') }}" class="absolute inset-0 w-full h-full object-contain" />
                                     </div>
                                 </div>
                             </div>
@@ -757,8 +751,7 @@
                                                     <circle cx="12" cy="12" r="10"></circle>
                                                     <path d="m9 12 2 2 4-4"></path>
                                                 </svg><span class="text-sm md:text-base text-[#0F0F0F]/80 leading-relaxed"
-                                                    style="font-family:var(--font-body)">Chronologie visuelle de
-                                                    progression</span></li>
+                                                    style="font-family:var(--font-body)">{{ __('services/education-website-development-agency.x_chronologie_visuelle_progression') }}</span></li>
                                             <li class="flex items-start gap-2 md:gap-3"><svg
                                                     xmlns="http://www.w3.org/2000/svg" width="24" height="24"
                                                     viewBox="0 0 24 24" fill="none" stroke="currentColor"
@@ -790,7 +783,7 @@
                                                     <circle cx="12" cy="12" r="10"></circle>
                                                     <path d="m9 12 2 2 4-4"></path>
                                                 </svg><span class="text-sm md:text-base text-[#0F0F0F]/80 leading-relaxed"
-                                                    style="font-family:var(--font-body)">Messagerie directe</span></li>
+                                                    style="font-family:var(--font-body)">{{ __('services/education-website-development-agency.x_messagerie_directe') }}</span></li>
                                         </ul>
                                     </div>
                                     <div
@@ -824,8 +817,7 @@
                                                     <circle cx="12" cy="12" r="10"></circle>
                                                     <path d="m9 12 2 2 4-4"></path>
                                                 </svg><span class="text-sm md:text-base text-[#0F0F0F]/80 leading-relaxed"
-                                                    style="font-family:var(--font-body)">Notation automatique des
-                                                    leads</span></li>
+                                                    style="font-family:var(--font-body)">{{ __('services/education-website-development-agency.x_notation_automatique_leads') }}</span></li>
                                             <li class="flex items-start gap-2 md:gap-3"><svg
                                                     xmlns="http://www.w3.org/2000/svg" width="24" height="24"
                                                     viewBox="0 0 24 24" fill="none" stroke="currentColor"
@@ -864,7 +856,7 @@
                                     <div
                                         class="flex-1 relative min-h-[280px] md:min-h-[400px] lg:min-h-[500px] overflow-hidden">
                                         <img src="{{ asset('images/education/education-crm-pipeline.webp') }}"
-                                            alt="CRM et Pipeline" class="absolute inset-0 w-full h-full object-contain" />
+                                            alt="{{ __('services/education-website-development-agency.x_crm_pipeline') }}" class="absolute inset-0 w-full h-full object-contain" />
                                     </div>
                                 </div>
                             </div>
@@ -891,12 +883,10 @@
                         {{ __('services/education-website-development-agency.text_29') }}
                         <!-- -->{{ __('services/education-website-development-agency.text_30') }}
                     </h2>
-                    <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">Projets réels, résultats réels. Découvrez
-                        comment nous avons aidé les entreprises en
+                    <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">{{ __('services/education-website-development-agency.x_projets_reels_resultats_reels') }}
                         <!-- -->{{ __('services/education-website-development-agency.text_31') }}<!-- -->{{ __('services/education-website-development-agency.ml_963') }}
                     </p>
-                    <p class="text-[#0F0F0F]/70 text-base max-w-2xl mx-auto mt-3">Au-delà de l'Allemagne et du Maroc,
-                        découvrez <a class="text-[#00AEEF] font-semibold hover:underline" href="{{ route('case-study', 'morocco-quest') }}">notre travail avec Morocco Quest</a>, un exemple de plateforme éducative internationale.
+                    <p class="text-[#0F0F0F]/70 text-base max-w-2xl mx-auto mt-3">{{ __('services/education-website-development-agency.x_dela_allemagne_maroc_decouvrez') }} <a class="text-[#00AEEF] font-semibold hover:underline" href="{{ route('case-study', 'morocco-quest') }}">{{ __('services/education-website-development-agency.x_travail_avec_morocco_quest') }}</a>{{ __('services/education-website-development-agency.x_exemple_plateforme_educative_interna') }}
                     </p>
                 </div>
                 <div class="grid md:grid-cols-2 gap-8 lg:gap-10 mb-10">
@@ -909,13 +899,13 @@
                                         preload="none" class="w-full h-full object-cover"></video>
                                     <div
                                         class="absolute top-5 right-5 px-3 py-1.5 bg-black/30 backdrop-blur-md rounded-full border border-white/30">
-                                        <span class="text-xs font-bold text-white tracking-wide uppercase">Éducation</span>
+                                        <span class="text-xs font-bold text-white tracking-wide uppercase">{{ __('services/education-website-development-agency.x_education') }}</span>
                                     </div>
                                 </div>
                                 <div class="px-5 py-4">
                                     <div class="text-xl font-semibold text-[var(--text-primary)] mb-1.5 hd-3"><a href="{{ route('case-study', 'gls-sprachenzentrum') }}" class="stretched-link">GLS Sprachenzentrum</a></div>
-                                    <p class="text-sm text-[var(--text-secondary)] leading-relaxed mb-2">Centre de langues allemand avec inscription en ligne</p>
-                                    <p class="text-sm text-[var(--text-secondary)] leading-relaxed opacity-80">Maroc → Allemagne</p>
+                                    <p class="text-sm text-[var(--text-secondary)] leading-relaxed mb-2">{{ __('services/education-website-development-agency.x_centre_langues_allemand_avec') }}</p>
+                                    <p class="text-sm text-[var(--text-secondary)] leading-relaxed opacity-80">{{ __('services/education-website-development-agency.x_maroc_allemagne') }}</p>
                                 </div>
                             </div>
                         </div></div>
@@ -933,8 +923,8 @@
                                 </div>
                                 <div class="px-5 py-4">
                                     <div class="text-xl font-semibold text-[var(--text-primary)] mb-1.5 hd-3"><a href="{{ route('case-study', 'mon-asso') }}" class="stretched-link">Mon Asso</a></div>
-                                    <p class="text-sm text-[var(--text-secondary)] leading-relaxed mb-2">Plateforme SaaS de gestion d'associations</p>
-                                    <p class="text-sm text-[var(--text-secondary)] leading-relaxed opacity-80">Maroc</p>
+                                    <p class="text-sm text-[var(--text-secondary)] leading-relaxed mb-2">{{ __('services/education-website-development-agency.x_plateforme_saas_gestion_associations') }}</p>
+                                    <p class="text-sm text-[var(--text-secondary)] leading-relaxed opacity-80">{{ __('services/education-website-development-agency.x_maroc') }}</p>
                                 </div>
                             </div>
                         </div></div>                </div>
@@ -953,7 +943,7 @@
                             <path d="M16 2v4"></path>
                             <rect width="18" height="18" x="3" y="4" rx="2"></rect>
                             <path d="M3 10h18"></path>
-                        </svg>Calendrier de Lancement en 2-5 Jours
+                        </svg>{{ __('services/education-website-development-agency.x_calendrier_lancement_2_5') }}
                     </div>
                     <h2 class="font-heading font-semibold tracking-tight text-[var(--text-3xl)] md:text-[var(--text-4xl)] lg:text-[var(--text-5xl)] mb-4"
                         style="font-family:var(--font-heading)">{{ __('services/education-website-development-agency.seo_fix_1537bcce') }}</h2>
@@ -990,7 +980,7 @@
                                                 <path d="M16 2v4"></path>
                                                 <rect width="18" height="18" x="3" y="4" rx="2"></rect>
                                                 <path d="M3 10h18"></path>
-                                            </svg>Étape 1
+                                            </svg>{{ __('services/education-website-development-agency.x_etape_1') }}
                                         </div>
                                         <h3 class="text-lg md:text-xl lg:text-2xl font-semibold text-[#0F0F0F] mb-3 md:mb-4"
                                             style="font-family:var(--font-heading)">
@@ -1005,8 +995,7 @@
                                                     <circle cx="12" cy="12" r="10"></circle>
                                                     <path d="m9 12 2 2 4-4"></path>
                                                 </svg><span class="text-xs md:text-sm text-[#0F0F0F]/70"
-                                                    style="font-family:var(--font-body)">Rapport d'analyse
-                                                    concurrentielle</span></li>
+                                                    style="font-family:var(--font-body)">{{ __('services/education-website-development-agency.x_rapport_analyse_concurrentielle') }}</span></li>
                                             <li class="flex items-start gap-2"><svg xmlns="http://www.w3.org/2000/svg"
                                                     width="24" height="24" viewBox="0 0 24 24" fill="none"
                                                     stroke="currentColor" stroke-width="2" stroke-linecap="round"
@@ -1093,7 +1082,7 @@
                                                 <path d="M16 2v4"></path>
                                                 <rect width="18" height="18" x="3" y="4" rx="2"></rect>
                                                 <path d="M3 10h18"></path>
-                                            </svg>Étape 2
+                                            </svg>{{ __('services/education-website-development-agency.x_etape_2') }}
                                         </div>
                                         <h3 class="text-lg md:text-xl lg:text-2xl font-semibold text-[#0F0F0F] mb-3 md:mb-4"
                                             style="font-family:var(--font-heading)">
@@ -1130,7 +1119,7 @@
                                                     <circle cx="12" cy="12" r="10"></circle>
                                                     <path d="m9 12 2 2 4-4"></path>
                                                 </svg><span class="text-xs md:text-sm text-[#0F0F0F]/70"
-                                                    style="font-family:var(--font-body)">Design responsive mobile</span>
+                                                    style="font-family:var(--font-body)">{{ __('services/education-website-development-agency.x_design_responsive_mobile') }}</span>
                                             </li>
                                         </ul>
                                     </div>
@@ -1192,7 +1181,7 @@
                                                 <path d="M16 2v4"></path>
                                                 <rect width="18" height="18" x="3" y="4" rx="2"></rect>
                                                 <path d="M3 10h18"></path>
-                                            </svg>Étape 3
+                                            </svg>{{ __('services/education-website-development-agency.x_etape_3') }}
                                         </div>
                                         <h3 class="text-lg md:text-xl lg:text-2xl font-semibold text-[#0F0F0F] mb-3 md:mb-4"
                                             style="font-family:var(--font-heading)">
@@ -1292,7 +1281,7 @@
                                                 <path d="M16 2v4"></path>
                                                 <rect width="18" height="18" x="3" y="4" rx="2"></rect>
                                                 <path d="M3 10h18"></path>
-                                            </svg>Étape 4
+                                            </svg>{{ __('services/education-website-development-agency.x_etape_4') }}
                                         </div>
                                         <h3 class="text-lg md:text-xl lg:text-2xl font-semibold text-[#0F0F0F] mb-3 md:mb-4"
                                             style="font-family:var(--font-heading)">
@@ -1329,7 +1318,7 @@
                                                     <circle cx="12" cy="12" r="10"></circle>
                                                     <path d="m9 12 2 2 4-4"></path>
                                                 </svg><span class="text-xs md:text-sm text-[#0F0F0F]/70"
-                                                    style="font-family:var(--font-body)">Configuration analytique</span>
+                                                    style="font-family:var(--font-body)">{{ __('services/education-website-development-agency.x_configuration_analytique') }}</span>
                                             </li>
                                         </ul>
                                     </div>
@@ -1373,7 +1362,7 @@
                         style="font-family:var(--font-heading)">
                         {{ __('services/education-website-development-agency.text_36') }}
                         <!-- -->{{ __('services/education-website-development-agency.text_37') }}<!-- -->
-                        projet de site web ?
+                        {{ __('services/education-website-development-agency.x_projet_site_web') }}
                     </p><a
                         class="h-10 px-6 text-base rounded-full inline-flex items-center justify-center font-medium transition-all duration-200 bg-gradient-to-r from-[var(--color-primary-orange)] to-[var(--color-orange-hover)] text-white hover:text-white shadow-[0_4px_16px_rgba(0,174,239,0.25)] hover:shadow-[0_6px_24px_rgba(0,174,239,0.35)] hover:-translate-y-0.5 [&amp;&gt;*]:text-white [&amp;&gt;*]:hover:text-white h-11 md:h-12 px-6 md:px-8 text-sm md:text-base"
                         style="color:white"
@@ -1454,7 +1443,7 @@
                                         class="lucide lucide-check w-5 h-5 text-white/50 mt-0.5 flex-shrink-0"
                                         aria-hidden="true">
                                         <path d="M20 6 9 17l-5-5"></path>
-                                    </svg><span class="text-white/80">Design responsive mobile-first</span></div>
+                                    </svg><span class="text-white/80">{{ __('services/education-website-development-agency.x_design_responsive_mobile_first') }}</span></div>
                                 <div class="flex items-start gap-3 py-3"><svg xmlns="http://www.w3.org/2000/svg"
                                         width="24" height="24" viewBox="0 0 24 24" fill="none"
                                         stroke="currentColor" stroke-width="2" stroke-linecap="round"
@@ -1533,8 +1522,7 @@
                                     href="{{ route('get-quote') }}">{{ __('services/education-website-development-agency.text_46') }}</a><a
                                     href="https://api.whatsapp.com/send?phone=212632582096&amp;text=Hi%20CodeSommet!%20I'm%20interested%20in%20learning%20more%20about%20your%20web%20development%20services."
                                     target="_blank" rel="noopener noreferrer"
-                                    class="flex-1 h-11 px-5 rounded-full inline-flex items-center justify-center whitespace-nowrap border-2 border-white/20 text-white text-sm font-semibold hover:bg-white/10 transition-colors">Connectez-vous
-                                    sur WhatsApp</a></div>
+                                    class="flex-1 h-11 px-5 rounded-full inline-flex items-center justify-center whitespace-nowrap border-2 border-white/20 text-white text-sm font-semibold hover:bg-white/10 transition-colors">{{ __('services/education-website-development-agency.x_connectez_vous_whatsapp') }}</a></div>
                         </div>
                     </div>
                     <div class="relative bg-white rounded-[32px] p-3 text-black border border-black/10">
@@ -1680,10 +1668,8 @@
                                         class="text-lg md:text-xl font-medium text-black/60 mb-1">{{ __('services/education-website-development-agency.text_55') }}</span>
                                     <div class="flex items-end gap-2">
                                         <div class="relative overflow-hidden" style="height:fit-content"><span
-                                                class="text-5xl md:text-6xl font-bold block transition-all duration-500 ease-in-out translate-y-full opacity-0 absolute top-0 left-0">Obtenir
-                                                Votre Devis Gratuit</span><span
-                                                class="text-5xl md:text-6xl font-bold block transition-all duration-500 ease-in-out translate-y-0 opacity-100">Obtenir
-                                                Votre Devis Gratuit</span></div>
+                                                class="text-5xl md:text-6xl font-bold block transition-all duration-500 ease-in-out translate-y-full opacity-0 absolute top-0 left-0">{{ __('services/education-website-development-agency.x_obtenir_devis_gratuit') }}</span><span
+                                                class="text-5xl md:text-6xl font-bold block transition-all duration-500 ease-in-out translate-y-0 opacity-100">{{ __('services/education-website-development-agency.x_obtenir_devis_gratuit') }}</span></div>
                                     </div>
                                     <p class="text-black/60 text-sm mt-2">
                                         {{ __('services/education-website-development-agency.text_56') }}</p>
@@ -1694,7 +1680,7 @@
                                     class="flex-1 h-11 px-5 rounded-full inline-flex items-center justify-center whitespace-nowrap bg-black text-white text-sm font-semibold hover:bg-black/90 transition-colors">{{ __('services/education-website-development-agency.ml_988') }}</button><a
                                     href="https://api.whatsapp.com/send?phone=212632582096&amp;text=Hi%20CodeSommet!%20I'm%20interested%20in%20learning%20more%20about%20your%20web%20development%20services."
                                     target="_blank" rel="noopener noreferrer"
-                                    class="svc-wa-btn flex-1 h-11 px-5 rounded-full inline-flex items-center justify-center gap-2 whitespace-nowrap text-sm font-semibold transition-colors"><svg class="svc-wa-btn__icon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884a9.82 9.82 0 0 1 6.988 2.896 9.82 9.82 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.82 11.82 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.88 11.88 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.82 11.82 0 0 0 20.465 3.49"/></svg>Écrivez-nous sur WhatsApp</a></div>
+                                    class="svc-wa-btn flex-1 h-11 px-5 rounded-full inline-flex items-center justify-center gap-2 whitespace-nowrap text-sm font-semibold transition-colors"><svg class="svc-wa-btn__icon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884a9.82 9.82 0 0 1 6.988 2.896 9.82 9.82 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.82 11.82 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.88 11.88 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.82 11.82 0 0 0 20.465 3.49"/></svg>{{ __('services/education-website-development-agency.x_ecrivez_nous_whatsapp') }}</a></div>
                         </div>
                     </div>
                 </div>
@@ -1722,7 +1708,7 @@
                             {{ __('services/education-website-development-agency.ml_990') }}</p>
                         <div class="flex flex-wrap gap-3 justify-center mb-4">
                             <div class="flex items-center gap-2 text-sm text-[var(--text-secondary)]">
-                                <div class="w-1.5 h-1.5 rounded-full bg-[#22C55E]"></div><span>Audit SEO</span>
+                                <div class="w-1.5 h-1.5 rounded-full bg-[#22C55E]"></div><span>{{ __('services/education-website-development-agency.x_audit_seo') }}</span>
                             </div>
                             <div class="flex items-center gap-2 text-sm text-[var(--text-secondary)]">
                                 <div class="w-1.5 h-1.5 rounded-full bg-[#22C55E]"></div>
@@ -1738,8 +1724,7 @@
                             </div>
                         </div><a
                             class="inline-flex items-center gap-3 px-8 py-4 rounded-full bg-[#00AEEF] hover:bg-[#0071BC] text-white font-medium transition-all shadow-[0_4px_20px_rgba(0,174,239,0.25)] hover:shadow-[0_6px_24px_rgba(0,174,239,0.35)] hover:scale-105"
-                            href="{{ route('tool', 'website-analyzer') }}"><span>Analyser Votre Site Web - 100%
-                                Gratuit</span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                            href="{{ route('tool', 'website-analyzer') }}"><span>{{ __('services/education-website-development-agency.x_analyser_site_web_100') }}</span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
                                 viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                                 stroke-linecap="round" stroke-linejoin="round"
                                 class="lucide lucide-arrow-right w-5 h-5" aria-hidden="true">
@@ -1762,12 +1747,11 @@
                             stroke-linejoin="round" class="lucide lucide-trending-up w-4 h-4 mr-2" aria-hidden="true">
                             <path d="M16 7h6v6"></path>
                             <path d="m22 7-8.5 8.5-5-5L2 17"></path>
-                        </svg>Pourquoi Nous Choisir
+                        </svg>{{ __('services/education-website-development-agency.x_pourquoi_nous_choisir') }}
                     </div>
                     <h2 class="font-heading font-semibold tracking-tight text-[var(--text-3xl)] md:text-[var(--text-4xl)] lg:text-[var(--text-5xl)] mb-4"
                         style="font-family:var(--font-heading)">CodeSommet
-                        <!-- -->{{ __('services/education-website-development-agency.text_58') }}<!-- --> vs
-                        Autres
+                        <!-- -->{{ __('services/education-website-development-agency.text_58') }}<!-- --> {{ __('services/education-website-development-agency.x_vs_autres') }}
                     </h2>
                     <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">{{ __('services/education-website-development-agency.seo_fix_43e5b45d') }}</p>
                 </div>
@@ -1789,10 +1773,10 @@
                                 <div class="p-3 md:p-4 text-center font-semibold text-[#0F0F0F]/60 text-xs md:text-sm break-words leading-tight">
                                     Other
                                     <!-- -->{{ __('services/education-website-development-agency.text_61') }}<!-- -->
-                                    Agences
+                                    {{ __('services/education-website-development-agency.x_agences') }}
                                 </div>
                                 <div class="p-3 md:p-4 text-center font-semibold text-[#0F0F0F]/60 text-xs md:text-sm break-words leading-tight">
-                                    Agences Internationales</div>
+                                    {{ __('services/education-website-development-agency.x_agences_internationales') }}</div>
                             </div>
                             <div
                                 class="grid grid-cols-4 border-b border-[#0F0F0F]/5 hover:bg-[#F8F8F8]/50 transition-colors bg-white">
@@ -1821,21 +1805,19 @@
                                         <circle cx="12" cy="12" r="10"></circle>
                                         <path d="m9 12 2 2 4-4"></path>
                                     </svg></div>
-                                <div class="p-3 md:p-4 text-center"><span class="text-sm text-[#0F0F0F]/60">Formulaires
-                                        basiques uniquement</span></div>
+                                <div class="p-3 md:p-4 text-center"><span class="text-sm text-[#0F0F0F]/60">{{ __('services/education-website-development-agency.x_formulaires_basiques_uniquement') }}</span></div>
                                 <div class="p-3 md:p-4 text-center"><span
                                         class="text-sm text-[#0F0F0F]/60">{{ __('services/education-website-development-agency.ml_999') }}</span>
                                 </div>
                             </div>
                             <div
                                 class="grid grid-cols-4 border-b border-[#0F0F0F]/5 hover:bg-[#F8F8F8]/50 transition-colors bg-white">
-                                <div class="p-3 md:p-4 font-medium text-xs md:text-sm text-[#0F0F0F]">Support Multilingue
+                                <div class="p-3 md:p-4 font-medium text-xs md:text-sm text-[#0F0F0F]">{{ __('services/education-website-development-agency.x_support_multilingue') }}
                                 </div>
                                 <div class="p-3 md:p-4 text-center bg-[#00AEEF]/5"><span
                                         class="text-sm font-bold text-[#0F0F0F]">{{ __('services/education-website-development-agency.text_64') }}</span>
                                 </div>
-                                <div class="p-3 md:p-4 text-center"><span class="text-sm text-[#0F0F0F]/60">Anglais
-                                        uniquement</span></div>
+                                <div class="p-3 md:p-4 text-center"><span class="text-sm text-[#0F0F0F]/60">{{ __('services/education-website-development-agency.x_anglais_uniquement') }}</span></div>
                                 <div class="p-3 md:p-4 text-center"><span
                                         class="text-sm text-[#0F0F0F]/60">{{ __('services/education-website-development-agency.ml_1000') }}</span>
                                 </div>
@@ -1893,20 +1875,16 @@
                                 <div class="p-3 md:p-4 font-medium text-xs md:text-sm text-[#0F0F0F]">
                                     {{ __('services/education-website-development-agency.ml_1007') }}</div>
                                 <div class="p-3 md:p-4 text-center bg-[#00AEEF]/5"><span
-                                        class="text-sm font-bold text-[#0F0F0F]">2-5 jours</span></div>
-                                <div class="p-3 md:p-4 text-center"><span class="text-sm text-[#0F0F0F]/60">4-6
-                                        semaines</span></div>
-                                <div class="p-3 md:p-4 text-center"><span class="text-sm text-[#0F0F0F]/60">8-12
-                                        semaines</span></div>
+                                        class="text-sm font-bold text-[#0F0F0F]">{{ __('services/education-website-development-agency.x_2_5_jours') }}</span></div>
+                                <div class="p-3 md:p-4 text-center"><span class="text-sm text-[#0F0F0F]/60">{{ __('services/education-website-development-agency.x_4_6_semaines') }}</span></div>
+                                <div class="p-3 md:p-4 text-center"><span class="text-sm text-[#0F0F0F]/60">{{ __('services/education-website-development-agency.x_8_12_semaines') }}</span></div>
                             </div>
                             <div
                                 class="grid grid-cols-4 border-b border-[#0F0F0F]/5 hover:bg-[#F8F8F8]/50 transition-colors bg-[#F8F8F8]/30">
-                                <div class="p-3 md:p-4 font-medium text-xs md:text-sm text-[#0F0F0F]">Support en Saison
-                                    d'Admission</div>
+                                <div class="p-3 md:p-4 font-medium text-xs md:text-sm text-[#0F0F0F]">{{ __('services/education-website-development-agency.x_support_saison_admission') }}</div>
                                 <div class="p-3 md:p-4 text-center bg-[#00AEEF]/5"><span
-                                        class="text-sm font-bold text-[#0F0F0F]">Support prioritaire</span></div>
-                                <div class="p-3 md:p-4 text-center"><span class="text-sm text-[#0F0F0F]/60">File
-                                        d'attente standard</span></div>
+                                        class="text-sm font-bold text-[#0F0F0F]">{{ __('services/education-website-development-agency.x_support_prioritaire') }}</span></div>
+                                <div class="p-3 md:p-4 text-center"><span class="text-sm text-[#0F0F0F]/60">{{ __('services/education-website-development-agency.x_file_attente_standard') }}</span></div>
                                 <div class="p-3 md:p-4 text-center"><span
                                         class="text-sm text-[#0F0F0F]/60">{{ __('services/education-website-development-agency.ml_1008') }}</span>
                                 </div>
@@ -1914,7 +1892,7 @@
                         </div>
                     </div>
                     <div class="mt-8 text-center">
-                        <p class="text-sm text-[#0F0F0F]/60 mb-4">* Comparaison indicative avec les offres généralement constatées en
+                        <p class="text-sm text-[#0F0F0F]/60 mb-4">{{ __('services/education-website-development-agency.x_comparaison_indicative_avec_offres') }}
                             <!-- -->{{ __('services/education-website-development-agency.text_69') }}
                         </p>
                         <div
@@ -1926,7 +1904,7 @@
                                 <circle cx="12" cy="12" r="10"></circle>
                                 <path d="m9 12 2 2 4-4"></path>
                             </svg>{{ __('services/education-website-development-agency.text_70') }}
-                            <!-- -->{{ __('services/education-website-development-agency.text_71') }}<!-- --> Entreprises
+                            <!-- -->{{ __('services/education-website-development-agency.text_71') }}<!-- --> {{ __('services/education-website-development-agency.x_entreprises_2') }}
                         </div>
                     </div>
                 </div>
@@ -1944,13 +1922,12 @@
                             <path
                                 d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z">
                             </path>
-                        </svg>Ce que Nos Clients Disent de Nous
+                        </svg>{{ __('services/education-website-development-agency.x_ce_que_clients_disent') }}
                     </div>
                     <h2 class="font-heading font-semibold tracking-tight text-[var(--text-3xl)] md:text-[var(--text-4xl)] lg:text-[var(--text-5xl)] mb-4"
                         style="font-family:var(--font-heading)">
                         {{ __('services/education-website-development-agency.text_72') }}</h2>
-                    <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">Ne nous croyez pas sur parole. Écoutez les
-                        entreprises en
+                    <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">{{ __('services/education-website-development-agency.x_ne_nous_croyez_pas') }}
                         <!-- -->{{ __('services/education-website-development-agency.text_73') }}<!-- -->{{ __('services/education-website-development-agency.ml_1009') }}
                     </p>
                 </div>
@@ -1963,7 +1940,7 @@
                             <path d="m15 18-6-6 6-6"></path>
                         </svg></button><button
                         class="absolute right-0 top-1/2 -translate-y-1/2 translate-x-4 lg:translate-x-12 z-10 w-12 h-12 bg-white rounded-full shadow-lg hover:shadow-xl border border-[#0F0F0F]/10 hover:border-[#00AEEF]/30 flex items-center justify-center transition-all duration-300 hover:scale-110"
-                        aria-label="Suivant testimonials"><svg xmlns="http://www.w3.org/2000/svg" width="24"
+                        aria-label="{{ __('services/education-website-development-agency.x_suivant_testimonials') }}"><svg xmlns="http://www.w3.org/2000/svg" width="24"
                             height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                             stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"
                             class="lucide lucide-chevron-right w-6 h-6 text-[#00AEEF]" aria-hidden="true">
@@ -2285,10 +2262,10 @@
                     <div class="flex justify-center items-center gap-3 mt-8"><button
                             class="testimonial-dot transition-all duration-300 rounded-full"
                             style="width:12px;height:12px;background:#00AEEF;transform:scale(1.25)" data-dot="0"
-                            aria-label="Aller au groupe de témoignages 1"></button><button
+                            aria-label="{{ __('services/education-website-development-agency.x_aller_groupe_temoignages_1') }}"></button><button
                             class="testimonial-dot transition-all duration-300 rounded-full"
                             style="width:10px;height:10px;background:rgba(15,15,15,0.25)" data-dot="1"
-                            aria-label="Aller au groupe de témoignages 2"></button></div>
+                            aria-label="{{ __('services/education-website-development-agency.x_aller_groupe_temoignages_2') }}"></button></div>
                 </div>
                 <div class="mt-10 text-center">
                     <p class="text-sm text-[#0F0F0F]/60">
@@ -2307,7 +2284,7 @@
                 var wrapper = container.closest('.relative.max-w-5xl') || container.closest('[class*="max-w-5xl"]');
                 var dots = wrapper ? wrapper.querySelectorAll('.testimonial-dot') : [];
                 var prevBtn = wrapper ? wrapper.querySelector('[aria-label="Previous testimonials"]') : null;
-                var nextBtn = wrapper ? wrapper.querySelector('[aria-label*="Suivant testimonials"]') : null;
+                var nextBtn = wrapper ? wrapper.querySelector('[aria-label*="{{ __('services/education-website-development-agency.x_suivant_testimonials') }}"]') : null;
                 var current = 0;
                 var total = slides.length;
 
@@ -2361,7 +2338,7 @@
                         </svg>{{ __('services/education-website-development-agency.ml_1013') }}
                     </div>
                     <h2 class="font-heading font-semibold tracking-tight text-[var(--text-3xl)] md:text-[var(--text-4xl)] lg:text-[var(--text-5xl)] mb-4"
-                        style="font-family:var(--font-heading)">Questions Fréquemment Posées sur le Développement Web en
+                        style="font-family:var(--font-heading)">{{ __('services/education-website-development-agency.x_questions_frequemment_posees_develop') }}
                         <!-- -->{{ __('services/education-website-development-agency.ml_1014') }}
                     </h2>
                     <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">{{ __('services/education-website-development-agency.seo_fix_d2363ea2') }}</p>
@@ -2508,8 +2485,7 @@
                     <p class="text-sm text-[#0F0F0F]/60 mb-2">
                         {{ __('services/education-website-development-agency.text_79') }}</p><a
                         href="{{ route('contact') }}"
-                        class="text-[#00AEEF] font-semibold hover:underline inline-flex items-center gap-2">Contactez
-                        notre <!-- -->{{ __('services/education-website-development-agency.text_80') }}<!-- --> team<svg
+                        class="text-[#00AEEF] font-semibold hover:underline inline-flex items-center gap-2">{{ __('services/education-website-development-agency.x_contactez') }} <!-- -->{{ __('services/education-website-development-agency.text_80') }}<!-- --> {{ __('services/education-website-development-agency.x_team') }}<svg
                             class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
                                 d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
@@ -2592,7 +2568,7 @@
                                             Casablanca</a></div>
                                         <p class="text-xs md:text-sm text-[#0F0F0F]/60 flex items-center gap-1 truncate">
                                             <span>{{ __('services/education-website-development-agency.text_511') }}</span><span
-                                                class="truncate">Maroc</span>
+                                                class="truncate">{{ __('services/education-website-development-agency.x_maroc') }}</span>
                                         </p>
                                     </div>
                                 </div><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
@@ -2657,10 +2633,10 @@
                                     </div>
                                     <div class="min-w-0 flex-1">
                                         <div class="text-sm md:text-base font-semibold text-[#0F0F0F] group-hover:text-[#00AEEF] transition-colors truncate hd-3"><a href="{{ route('location', 'london') }}" class="stretched-link">
-                                            Londres</a></div>
+                                            {{ __('services/education-website-development-agency.x_londres') }}</a></div>
                                         <p class="text-xs md:text-sm text-[#0F0F0F]/60 flex items-center gap-1 truncate">
                                             <span>{{ __('services/education-website-development-agency.text_513') }}</span><span
-                                                class="truncate">Royaume-Uni</span>
+                                                class="truncate">{{ __('services/education-website-development-agency.x_royaume_uni') }}</span>
                                         </p>
                                     </div>
                                 </div><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
@@ -2728,7 +2704,7 @@
                                             Marrakech</a></div>
                                         <p class="text-xs md:text-sm text-[#0F0F0F]/60 flex items-center gap-1 truncate">
                                             <span>{{ __('services/education-website-development-agency.text_515') }}</span><span
-                                                class="truncate">Maroc</span>
+                                                class="truncate">{{ __('services/education-website-development-agency.x_maroc') }}</span>
                                         </p>
                                     </div>
                                 </div><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
@@ -2743,11 +2719,10 @@
                         </div></div>
                 </div>
                 <div class="text-center pt-5 md:pt-6 border-t border-[#0F0F0F]/8">
-                    <p class="text-sm md:text-base text-[#0F0F0F]/70 mb-3 md:mb-4 px-4">Vous cherchez <!-- -->éducation et
-                        edtech<!-- --> {{ __('services/education-website-development-agency.text_83') }}</p>
+                    <p class="text-sm md:text-base text-[#0F0F0F]/70 mb-3 md:mb-4 px-4">{{ __('services/education-website-development-agency.x_vous_cherchez_education_edtech') }}<!-- --> {{ __('services/education-website-development-agency.text_83') }}</p>
                     <div class="flex flex-wrap items-center justify-center gap-3 md:gap-4 px-4"><a
                             class="inline-flex items-center gap-2 text-[#00AEEF] font-semibold hover:underline"
-                            href="/#locations"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                            href="{{ lurl('/#locations') }}"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
                                 viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                                 stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-map-pin w-4 h-4"
                                 aria-hidden="true">
@@ -2892,7 +2867,7 @@
                                 </div>
                                 <div class="flex-1 min-w-0">
                                     <div class="text-base md:text-lg font-semibold text-[#0F0F0F] group-hover:text-[#00AEEF] transition-colors truncate hd-3"><a href="{{ route('service', 'online-course-platform-development') }}" class="stretched-link">
-                                        Plateformes de Cours en Ligne</a></div>
+                                        {{ __('services/education-website-development-agency.x_plateformes_cours_ligne') }}</a></div>
                                     <p class="text-xs md:text-sm text-[#0F0F0F]/60 mt-1 line-clamp-2">
                                         {{ __('services/education-website-development-agency.ml_1032') }}</p>
                                 </div>
@@ -2918,9 +2893,9 @@
                                 </div>
                                 <div class="flex-1 min-w-0">
                                     <div class="text-base md:text-lg font-semibold text-[#0F0F0F] group-hover:text-[#00AEEF] transition-colors truncate hd-3"><a href="{{ route('service', 'elearning-platform-development') }}" class="stretched-link">
-                                        Plateforme E-Learning</a></div>
+                                        {{ __('services/education-website-development-agency.x_plateforme_e_learning') }}</a></div>
                                     <p class="text-xs md:text-sm text-[#0F0F0F]/60 mt-1 line-clamp-2">
-                                        LMS sur mesure pour écoles, centres de formation et entreprises : cours, suivi des apprenants et certifications.</p>
+                                        {{ __('services/education-website-development-agency.x_lms_mesure_ecoles_centres') }}</p>
                                 </div>
                             </div><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
                                 viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
@@ -2963,15 +2938,12 @@
                         </div>
                     </div></div>
                 <div class="text-center mt-6 md:mt-8 px-4">
-                    <p class="text-sm md:text-base text-[#0F0F0F]/70 max-w-2xl mx-auto">Vous avez
-                        besoin d'un <a class="text-[#00AEEF] font-semibold hover:underline" href="{{ route('service', 'university-website-development') }}">site universitaire dédié aux admissions</a> et à la gestion de campus ?
-                        Ou plutôt vous avez
-                        besoin d'un <a class="text-[#00AEEF] font-semibold hover:underline" href="{{ route('service', 'edtech-platform-development') }}">produit LMS commercialisable</a> plutôt qu'un site institutionnel ?
+                    <p class="text-sm md:text-base text-[#0F0F0F]/70 max-w-2xl mx-auto">{{ __('services/education-website-development-agency.x_vous_avez_besoin') }} <a class="text-[#00AEEF] font-semibold hover:underline" href="{{ route('service', 'university-website-development') }}">{{ __('services/education-website-development-agency.x_site_universitaire_dedie_admissions') }}</a> {{ __('services/education-website-development-agency.x_gestion_campus_ou_plutot') }} <a class="text-[#00AEEF] font-semibold hover:underline" href="{{ route('service', 'edtech-platform-development') }}">{{ __('services/education-website-development-agency.x_produit_lms_commercialisable') }}</a> {{ __('services/education-website-development-agency.x_plutot_qu_site_institutionnel') }}
                     </p>
                 </div>
                 <div class="text-center mt-8 md:mt-10"><a
                         class="inline-flex items-center gap-2 text-[#00AEEF] font-semibold hover:underline"
-                        href="/#industries">{{ __('services/education-website-development-agency.text_87') }}<svg
+                        href="{{ lurl('/#industries') }}">{{ __('services/education-website-development-agency.text_87') }}<svg
                             xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
                             fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                             stroke-linejoin="round" class="lucide lucide-arrow-right w-4 h-4" aria-hidden="true">
@@ -3003,7 +2975,7 @@
                                     <path d="M2 12h20"></path>
                                 </svg></div>
                             <div class="text-lg font-semibold text-[var(--text-primary)] mb-2 group-hover:text-[#00AEEF] transition-colors hd-3"><a href="{{ route('tool', 'website-analyzer') }}" class="stretched-link">
-                                Audit Gratuit de Site Web</a></div>
+                                {{ __('services/education-website-development-agency.x_audit_gratuit_site_web') }}</a></div>
                             <p class="text-sm text-[var(--text-secondary)] mb-4 flex-grow">
                                 {{ __('services/education-website-development-agency.ml_1036') }}</p>
                             <div
@@ -3093,9 +3065,8 @@
                                     <rect x="2" y="4" width="20" height="16" rx="2"></rect>
                                 </svg></div>
                             <div class="text-lg font-semibold text-[var(--text-primary)] mb-2 group-hover:text-[#00AEEF] transition-colors hd-3"><a href="{{ route('contact') }}" class="stretched-link">
-                                Contactez-nous</a></div>
-                            <p class="text-sm text-[var(--text-secondary)] mb-4 flex-grow">Contactez-nous pour les
-                                exigences de votre projet</p>
+                                {{ __('services/education-website-development-agency.x_contactez_nous') }}</a></div>
+                            <p class="text-sm text-[var(--text-secondary)] mb-4 flex-grow">{{ __('services/education-website-development-agency.x_contactez_nous_exigences_projet') }}</p>
                             <div
                                 class="flex items-center text-sm font-medium group-hover:text-[#00AEEF] transition-colors">
                                 <span
@@ -3123,8 +3094,7 @@
                                 </svg></div>
                             <div class="text-lg font-semibold text-[var(--text-primary)] mb-2 group-hover:text-[#00AEEF] transition-colors hd-3"><a href="{{ route('home') }}" class="stretched-link">
                                 {{ __('services/education-website-development-agency.ml_1041') }}</a></div>
-                            <p class="text-sm text-[var(--text-secondary)] mb-4 flex-grow">Explorez tous nos services et
-                                offres</p>
+                            <p class="text-sm text-[var(--text-secondary)] mb-4 flex-grow">{{ __('services/education-website-development-agency.x_explorez_tous_services_offres') }}</p>
                             <div
                                 class="flex items-center text-sm font-medium group-hover:text-[#00AEEF] transition-colors">
                                 <span
@@ -3166,8 +3136,7 @@
                         <h2 class="mx-auto max-w-4xl px-2 text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold tracking-tight text-white"
                             style="font-family:var(--font-display)">
                             {{ __('services/education-website-development-agency.ml_1042') }}</h2>
-                        <p class="cta-elite__sub">Rejoignez les entreprises
-                            visionnaires qui ont choisi l'excellence</p>
+                        <p class="cta-elite__sub">{{ __('services/education-website-development-agency.x_rejoignez_entreprises_visionnaires_q') }}</p>
                         <div class="cta-elite__actions flex flex-col items-center gap-4">
                             <div class="flex flex-col sm:flex-row items-center gap-4 md:hidden"><a target="_blank"
                                     rel="noopener noreferrer"
@@ -3219,7 +3188,7 @@
                                             <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"></path>
                                         </svg></div><span
                                         class="relative z-10 text-base md:text-lg font-medium tracking-tight text-white"
-                                        style="font-family:Inter, sans-serif;font-weight:500;letter-spacing:-0.04em">Analyser Mon Site Gratuitement</span>
+                                        style="font-family:Inter, sans-serif;font-weight:500;letter-spacing:-0.04em">{{ __('services/education-website-development-agency.x_analyser_mon_site_gratuitement') }}</span>
                                 </a></div>
                             <div class="hidden md:flex flex-row items-center gap-4"><button
                                     data-cal-link="code-sommet/new-client-meeting" data-cal-namespace="new-client-meeting"
@@ -3271,8 +3240,7 @@
                                             <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"></path>
                                         </svg></div><span
                                         class="relative z-10 text-base md:text-lg font-medium tracking-tight text-white"
-                                        style="font-family:Inter, sans-serif;font-weight:500;letter-spacing:-0.04em">Analyser
-                                        Votre Site Web</span>
+                                        style="font-family:Inter, sans-serif;font-weight:500;letter-spacing:-0.04em">{{ __('services/education-website-development-agency.x_analyser_site_web') }}</span>
                                 </a></div>
                         </div>
                         <p class="cta-elite__note">

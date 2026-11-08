@@ -216,4 +216,89 @@ return [
     'seo_fix_e81865b5' => 'Une expertise approfondie dans les secteurs clés de Vancouver. Nous comprenons les défis propres à votre secteur et ses exigences de conformité.',
     'seo_fix_d74e5386' => 'Nos secteurs de spécialisation à Vancouver',
     'seo_fix_cdf32fa4' => 'Pourquoi Choisir CodeSommet à Vancouver ?',
+    'x_aria_home' => 'Accueil',
+    'x_breadcrumb_locations' => 'Emplacements',
+    'x_hero_badge' => 'Nouveaux projets acceptés
+                                    à Vancouver',
+    'x_h1_rotator' => 'des Tableaux de Bord SaaS',
+    'x_view_pricing' => 'Voir Nos
+                                    Tarifs',
+    'x_why_choose_us' => 'Pourquoi Nous Choisir',
+    'x_modern_tech_stack' => 'Stack Technologique
+                                        Moderne',
+    'x_industry_expertise' => 'Expertise Sectorielle',
+    'x_trading_platforms' => 'Plateformes
+                                                de trading',
+    'x_wallet_apps' => 'Applications
+                                                wallet',
+    'x_legal_practice' => 'Cabinet Juridique',
+    'x_legal_desc' => 'Sites
+                                        web professionnels pour cabinets d\'avocats avec gestion des dossiers et portails
+                                        clients',
+    'x_case_management' => 'Gestion des
+                                                dossiers',
+    'x_client_portals' => 'Portails
+                                                clients',
+    'x_document_automation' => 'Automatisation
+                                                documentaire',
+    'x_consulting_firms' => 'Cabinets de Conseil',
+    'x_service_portfolio' => 'Portfolio de
+                                                services',
+    'x_patient_portals' => 'Portails
+                                                patients',
+    'x_virtual_tours' => 'Visites
+                                                virtuelles',
+    'x_agent_dashboards' => 'Tableaux de
+                                                bord agents',
+    'x_saas_platforms' => 'Plateformes SaaS',
+    'x_user_auth' => 'Authentification
+                                                utilisateur',
+    'x_subscription_billing' => 'Facturation
+                                                par abonnement',
+    'x_portfolio_intro' => 'Des projets réels, des résultats concrets.
+                        Découvrez comment nous avons aidé des entreprises basées à',
+    'x_germany' => 'Allemagne',
+    'x_india' => 'Inde',
+    'x_morocco' => 'Maroc',
+    'x_climate_tech' => 'Tech Climatique',
+    'x_our_solution' => 'Notre
+                                Solution',
+    'x_measurable_impact' => 'Impact Mesurable',
+    'x_mobile_first_design' => 'Design responsive mobile-first',
+    'x_auth_user_management' => 'Authentification &amp; gestion des
+                                        utilisateurs',
+    'x_custom_pricing' => 'Sur
+                                            Mesure',
+    'x_flat_fee' => 'Forfait',
+    'x_custom_pricing_2' => 'Sur
+                                                Mesure',
+    'x_seo_audit' => 'Audit SEO',
+    'x_analyze_website_free' => 'Analyser Votre Site Web - 100 %
+                                Gratuit',
+    'x_other_agencies_city' => 'Autres agences à Vancouver',
+    'x_international_agencies' => 'Agences Internationales',
+    'x_dashboard_expertise' => 'Expertise Tableau de
+                                    Bord',
+    'x_modern_tech_stack_2' => 'Stack Technologique
+                                    Moderne',
+    'x_businesses_city' => 'les entreprises de Vancouver',
+    'x_say_about_us' => 'disent
+                        de nous',
+    'x_testimonials_intro' => 'Ne nous croyez pas sur parole. Écoutez les
+                        entreprises de',
+    'x_aria_next_testimonials' => 'Suivant testimonials',
+    'x_aria_testimonials_group_1' => 'Aller au groupe de témoignages 1',
+    'x_aria_testimonials_group_2' => 'Aller au groupe de témoignages 2',
+    'x_usa' => 'États-Unis',
+    'x_explore_more' => 'Explorer davantage',
+    'x_free_website_audit' => 'Audit Gratuit de Site Web',
+    'x_view_projects' => 'Voir Nos Projets',
+    'x_contact_us' => 'Contactez-nous',
+    'x_contact_project_needs' => 'Contactez-nous pour vos besoins
+                                de projet',
+    'x_explore_services' => 'Explorez tous nos services et
+                                offres',
+    'x_analyze_my_site_free' => 'Analyser Mon Site Gratuitement',
+    'x_analyze_your_website' => 'Analyser
+                                        Votre Site Web',
 ];

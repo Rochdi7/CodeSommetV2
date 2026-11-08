@@ -37,4 +37,12 @@ return [
     'text_26' => '50+ projets réussis • Livraison en 48h • Pas de contrats à long terme',
     'label_126' => 'URL du site web',
     'text_12_answer' => 'Google recommande une taille de police minimale de 12 px sur mobile, mais 16 px est idéal pour le texte courant. En dessous de 12 px, les utilisateurs doivent zoomer pour lire, ce qui dégrade l\'expérience. Utiliser des unités relatives (em, rem) plutôt que des pixels permet au texte de s\'adapter correctement aux différents appareils et aux préférences des utilisateurs.',
+    'x_breadcrumb_tools' => 'Outils SEO',
+    'x_more_1' => 'La compatibilité mobile n\'est qu\'une partie de l\'équation :
+pensez aussi à vérifier votre',
+    'x_more_link_1' => 'analyseur de vitesse de page',
+    'x_more_2' => 'pour la performance, ou lancez un',
+    'x_more_link_2' => 'audit complet de site web',
+    'x_more_3' => '(SEO, performance, design, sécurité)
+pour une vue d\'ensemble de votre site.',
 ];

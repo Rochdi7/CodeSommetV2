@@ -29,8 +29,8 @@
         </div>
         <div class="relative z-10 max-w-5xl mx-auto px-4 text-center">
             <nav class="flex items-center justify-center gap-2 text-sm text-gray-600 mb-8"><a
-                    class="hover:text-[#00AEEF] transition-colors" href="/">CodeSommet</a><span>/</span><a
-                    class="hover:text-[#00AEEF] transition-colors" href="/tools">Outils SEO</a><span>/</span><span
+                    class="hover:text-[#00AEEF] transition-colors" href="{{ lurl('/') }}">CodeSommet</a><span>/</span><a
+                    class="hover:text-[#00AEEF] transition-colors" href="{{ lurl('/tools') }}">{{ __('tools/duplicate-content-checker.x_outils_seo') }}</a><span>/</span><span
                     class="text-black font-medium">{{ __('tools/duplicate-content-checker.text_0') }}</span></nav>
             <div class="mb-8">
                 <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-black mb-4 leading-tight">
@@ -56,14 +56,14 @@
                                 class="text-[#00AEEF] ml-1">*</span></label>
                         <textarea placeholder="{{ __('tools/duplicate-content-checker.placeholder_141') }}" rows="12"
                             class="w-full px-4 py-3 bg-white border border-gray-200 rounded-xl text-black placeholder:text-gray-400 focus:border-[#00AEEF] focus:ring-2 focus:ring-[#00AEEF]/20 focus:outline-none transition-all duration-200 resize-none"></textarea>
-                        <p class="text-xs text-gray-500">0<!-- --> mots</p>
+                        <p class="text-xs text-gray-500">0<!-- --> {{ __('tools/duplicate-content-checker.x_mots') }}</p>
                     </div>
                     <div class="space-y-3"><label
                             class="block text-sm font-medium text-black">{{ __('tools/duplicate-content-checker.label_140') }}<span
                                 class="text-[#00AEEF] ml-1">*</span></label>
                         <textarea placeholder="{{ __('tools/duplicate-content-checker.placeholder_142') }}" rows="12"
                             class="w-full px-4 py-3 bg-white border border-gray-200 rounded-xl text-black placeholder:text-gray-400 focus:border-[#00AEEF] focus:ring-2 focus:ring-[#00AEEF]/20 focus:outline-none transition-all duration-200 resize-none"></textarea>
-                        <p class="text-xs text-gray-500">0<!-- --> mots</p>
+                        <p class="text-xs text-gray-500">0<!-- --> {{ __('tools/duplicate-content-checker.x_mots') }}</p>
                     </div>
                 </div>
                 <div class="mt-6"><button
@@ -88,19 +88,19 @@
                         <div
                             class="w-6 h-6 rounded-full bg-[#00AEEF] text-white flex items-center justify-center flex-shrink-0 text-sm font-bold mt-0.5">
                             2</div>
-                        <p><strong>Comparez :</strong> {{ __('tools/duplicate-content-checker.text_8') }}</p>
+                        <p><strong>{{ __('tools/duplicate-content-checker.x_comparez') }}</strong> {{ __('tools/duplicate-content-checker.text_8') }}</p>
                     </div>
                     <div class="flex items-start gap-3">
                         <div
                             class="w-6 h-6 rounded-full bg-[#00AEEF] text-white flex items-center justify-center flex-shrink-0 text-sm font-bold mt-0.5">
                             3</div>
-                        <p><strong>Examinez :</strong> {{ __('tools/duplicate-content-checker.text_9') }}</p>
+                        <p><strong>{{ __('tools/duplicate-content-checker.x_examinez') }}</strong> {{ __('tools/duplicate-content-checker.text_9') }}</p>
                     </div>
                     <div class="flex items-start gap-3">
                         <div
                             class="w-6 h-6 rounded-full bg-[#00AEEF] text-white flex items-center justify-center flex-shrink-0 text-sm font-bold mt-0.5">
                             4</div>
-                        <p><strong>Agissez :</strong> {{ __('tools/duplicate-content-checker.text_10') }}</p>
+                        <p><strong>{{ __('tools/duplicate-content-checker.x_agissez') }}</strong> {{ __('tools/duplicate-content-checker.text_10') }}</p>
                     </div>
                 </div>
             </div>
@@ -277,7 +277,7 @@
                 </div>
                 <div class="mt-6 text-center">
                     <p class="text-sm text-gray-600 mb-2">{{ __('tools/duplicate-content-checker.text_26') }}</p><a
-                        href="/contact"
+                        href="{{ lurl('/contact') }}"
                         class="text-[#00AEEF] font-semibold hover:underline inline-flex items-center gap-2 text-sm md:text-base">{{ __('tools/duplicate-content-checker.text_27') }}<svg
                             class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
@@ -308,12 +308,12 @@
                             </svg>
                         </div>
                     </div>
-                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="/tools/canonical-checker" class="stretched-link">Vérificateur d'URL Canonique</a></div>
+                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="{{ lurl('/tools/canonical-checker') }}" class="stretched-link">{{ __('tools/duplicate-content-checker.x_verificateur_url_canonique') }}</a></div>
                     <p class="text-sm text-gray-600 leading-relaxed mb-4">
                         {{ __('tools/duplicate-content-checker.text_30') }}</p>
                     <div
                         class="flex items-center gap-2 text-[#00AEEF] font-semibold text-sm group-hover:gap-3 transition-all">
-                        <span>Essayer gratuitement</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
+                        <span>{{ __('tools/duplicate-content-checker.x_essayer_gratuitement') }}</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
                             height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                             stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right w-4 h-4"
                             aria-hidden="true">
@@ -341,12 +341,12 @@
                             </svg>
                         </div>
                     </div>
-                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="/tools/heading-analyzer" class="stretched-link">{{ __('tools/duplicate-content-checker.text_31') }}</a></div>
+                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="{{ lurl('/tools/heading-analyzer') }}" class="stretched-link">{{ __('tools/duplicate-content-checker.text_31') }}</a></div>
                     <p class="text-sm text-gray-600 leading-relaxed mb-4">
                         {{ __('tools/duplicate-content-checker.text_32') }}</p>
                     <div
                         class="flex items-center gap-2 text-[#00AEEF] font-semibold text-sm group-hover:gap-3 transition-all">
-                        <span>Essayer gratuitement</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
+                        <span>{{ __('tools/duplicate-content-checker.x_essayer_gratuitement') }}</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
                             height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                             stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right w-4 h-4"
                             aria-hidden="true">
@@ -372,12 +372,12 @@
                             </svg>
                         </div>
                     </div>
-                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="/tools/keyword-density-analyzer" class="stretched-link">{{ __('tools/duplicate-content-checker.text_33') }}</a></div>
+                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="{{ lurl('/tools/keyword-density-analyzer') }}" class="stretched-link">{{ __('tools/duplicate-content-checker.text_33') }}</a></div>
                     <p class="text-sm text-gray-600 leading-relaxed mb-4">
                         {{ __('tools/duplicate-content-checker.text_34') }}</p>
                     <div
                         class="flex items-center gap-2 text-[#00AEEF] font-semibold text-sm group-hover:gap-3 transition-all">
-                        <span>Essayer gratuitement</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
+                        <span>{{ __('tools/duplicate-content-checker.x_essayer_gratuitement') }}</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
                             height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                             stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right w-4 h-4"
                             aria-hidden="true">
@@ -402,11 +402,11 @@
                                     </svg>
                         </div>
                     </div>
-                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="/tools/hreflang-generator" class="stretched-link">{{ __('tools.text_18') }}</a></div>
+                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="{{ lurl('/tools/hreflang-generator') }}" class="stretched-link">{{ __('tools.text_18') }}</a></div>
                     <p class="text-sm text-gray-600 leading-relaxed mb-4">{{ __('tools.ml_564') }}</p>
                     <div
                         class="flex items-center gap-2 text-[#00AEEF] font-semibold text-sm group-hover:gap-3 transition-all">
-                        <span>Essayer gratuitement</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
+                        <span>{{ __('tools/duplicate-content-checker.x_essayer_gratuitement') }}</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
                             height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                             stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right w-4 h-4"
                             aria-hidden="true">
@@ -420,8 +420,7 @@
                 </div></div>
             <div class="text-center"><a
                     class="inline-flex items-center gap-2 px-6 py-3 border-2 border-[#00AEEF] text-[#00AEEF] rounded-full font-semibold hover:bg-[#00AEEF] hover:text-white transition-colors"
-                    href="/tools">{{ __('tools/duplicate-content-checker.text_35') }} <!-- -->{{ \App\Support\ToolsCatalog::count() }}<!-- --> Outils
-                    Gratuits<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                    href="{{ lurl('/tools') }}">{{ __('tools/duplicate-content-checker.text_35') }} <!-- -->{{ \App\Support\ToolsCatalog::count() }}<!-- --> {{ __('tools/duplicate-content-checker.x_outils_gratuits') }}<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
                         fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                         stroke-linejoin="round" class="lucide lucide-arrow-right w-4 h-4" aria-hidden="true">
                         <path d="M5 12h14"></path>

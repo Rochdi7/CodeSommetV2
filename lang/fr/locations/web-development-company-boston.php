@@ -208,4 +208,99 @@ return [
     'seo_fix_ae009798' => 'De vrais projets, de vrais résultats. Découvrez comment nous avons aidé des entreprises de Boston à atteindre leurs objectifs numériques.',
     'seo_fix_b19d6834' => 'Expertise approfondie des secteurs clés de Boston. Nous comprenons les défis uniques de votre secteur et les exigences de conformité.',
     'seo_fix_504f4aab' => 'Nos secteurs de spécialisation à Boston',
+    'x_aria_home' => 'Accueil',
+    'x_breadcrumb_locations' => 'Emplacements',
+    'x_hero_badge' => 'Nouveaux projets acceptés
+                                    à Boston',
+    'x_h1_rotator' => 'des Plateformes EdTech',
+    'x_view_pricing' => 'Voir Nos
+                                    Tarifs',
+    'x_why_choose_us' => 'Pourquoi Nous Choisir',
+    'x_modern_tech_stack' => 'Stack Technologique
+                                        Moderne',
+    'x_leads_generated' => 'Prospects générés',
+    'x_clients_served' => 'Clients accompagnés',
+    'x_real_results_from' => 'De vrais résultats de',
+    'x_industry_expertise' => 'Expertise Sectorielle',
+    'x_edtech_link_before' => 'L\'un des secteurs les plus dynamiques
+                        de Boston reste l\'EdTech&nbsp;: nous proposons également du',
+    'x_edtech_link' => 'développement de sites web pour organisations EdTech',
+    'x_edtech_link_after' => ',
+                        pensé pour les établissements d\'enseignement et les plateformes d\'apprentissage en ligne.',
+    'x_trading_platforms' => 'Plateformes
+                                                de trading',
+    'x_wallet_apps' => 'Applications
+                                                wallet',
+    'x_legal_practice' => 'Cabinet Juridique',
+    'x_legal_desc' => 'Sites
+                                        web professionnels pour cabinets d\'avocats avec gestion des dossiers et portails
+                                        clients',
+    'x_case_management' => 'Gestion des
+                                                dossiers',
+    'x_client_portals' => 'Portails
+                                                clients',
+    'x_document_automation' => 'Automatisation
+                                                documentaire',
+    'x_consulting_firms' => 'Cabinets de Conseil',
+    'x_service_portfolio' => 'Portfolio de
+                                                services',
+    'x_patient_portals' => 'Portails
+                                                patients',
+    'x_virtual_tours' => 'Visites
+                                                virtuelles',
+    'x_agent_dashboards' => 'Tableaux de
+                                                bord agents',
+    'x_saas_platforms' => 'Plateformes SaaS',
+    'x_user_auth' => 'Authentification
+                                                utilisateur',
+    'x_subscription_billing' => 'Facturation
+                                                par abonnement',
+    'x_morocco' => 'Maroc',
+    'x_germany' => 'Allemagne',
+    'x_india' => 'Inde',
+    'x_case_title' => 'Comment Nous Avons Construit un Portail Patient Conforme HIPAA avec Prise de Rendez-vous en Ligne',
+    'x_our_solution' => 'Notre
+                                Solution',
+    'x_measurable_impact' => 'Impact Mesurable',
+    'x_mobile_first_design' => 'Design responsive mobile-first',
+    'x_auth_user_management' => 'Authentification &amp; gestion des
+                                        utilisateurs',
+    'x_connect_whatsapp' => 'Connectez-vous
+                                    sur WhatsApp',
+    'x_monthly_plan' => 'Forfait Mensuel',
+    'x_write_whatsapp' => 'Écrivez-nous sur WhatsApp',
+    'x_seo_audit' => 'Audit SEO',
+    'x_analyze_website_free' => 'Analyser Votre Site Web - 100%
+                                Gratuit',
+    'x_other_agencies_city' => 'Autres agences à Boston',
+    'x_international_agencies' => 'Agences Internationales',
+    'x_dashboard_expertise' => 'Expertise Tableau de
+                                    Bord',
+    'x_modern_tech_stack_2' => 'Stack Technologique
+                                    Moderne',
+    'x_flat_rate_pricing' => 'Tarification
+                                    Forfaitaire',
+    'x_businesses_city' => 'les entreprises de Boston',
+    'x_testimonials_intro' => 'Ne vous fiez pas seulement à notre parole.
+                        Écoutez les entreprises de',
+    'x_aria_next_testimonials' => 'Suivant testimonials',
+    'x_aria_testimonials_group_1' => 'Aller au groupe de témoignages 1',
+    'x_aria_testimonials_group_2' => 'Aller au groupe de témoignages 2',
+    'x_contact_our' => 'Contactez
+                        notre',
+    'x_usa' => 'États-Unis',
+    'x_free_website_audit' => 'Audit Gratuit de Site Web',
+    'x_view_projects' => 'Voir Nos Projets',
+    'x_contact_us_cta' => 'Nous Contacter',
+    'x_contact_project_requirements' => 'Contactez-nous pour les
+                                exigences de votre projet',
+    'x_explore_services' => 'Explorez tous nos services et
+                                offres',
+    'x_cta_join' => 'Rejoignez les entreprises
+                            visionnaires qui ont choisi l\'excellence',
+    'x_analyze_my_site_free' => 'Analyser Mon Site Gratuitement',
+    'x_analyze_your_website' => 'Analyser
+                                        Votre Site Web',
+    'x_cta_lets_discuss' => 'Discutons de comment l\'IA et le design moderne
+                            peuvent propulser votre entreprise',
 ];

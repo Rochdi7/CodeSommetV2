@@ -94,22 +94,21 @@
                                                     </path>
                                                     <path d="M9 18h6"></path>
                                                     <path d="M10 22h4"></path>
-                                                </svg><span class="text-sm font-medium">Cliquez pour un Autre
-                                                    Fait</span></button></div>
+                                                </svg><span class="text-sm font-medium">{{ __('about.x_another_fact') }}</span></button></div>
                                     </div>
                                 </div>
                             </div>
                         </div>
                         <div class="flex flex-wrap items-center justify-center lg:justify-start gap-4"><a
                             class="h-10 px-6 text-base rounded-full inline-flex items-center justify-center font-medium transition-all duration-200 bg-gradient-to-r from-[var(--color-primary-orange)] to-[var(--color-orange-hover)] text-white hover:text-white shadow-[0_4px_16px_rgba(0,174,239,0.25)] hover:shadow-[0_6px_24px_rgba(0,174,239,0.35)] hover:-translate-y-0.5 [&amp;&gt;*]:text-white [&amp;&gt;*]:hover:text-white gap-2 px-8 h-12"
-                            style="color:white" href="{{ route('contact') }}">Commencer<svg
+                            style="color:white" href="{{ route('contact') }}">{{ __('about.x_get_started') }}<svg
                                 xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
                                 fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                                 stroke-linejoin="round" class="lucide lucide-arrow-right w-5 h-5" aria-hidden="true">
                                 <path d="M5 12h14"></path>
                                 <path d="m12 5 7 7-7 7"></path>
                             </svg></a><a href="{{ route('get-quote') }}"
-                                class="text-[#00AEEF] hover:underline font-medium">obtenir un devis personnalisé</a>
+                                class="text-[#00AEEF] hover:underline font-medium">{{ __('about.x_custom_quote') }}</a>
                         </div>
                     </div>
                     <div class="hidden lg:flex relative h-[400px] items-center justify-center"
@@ -142,7 +141,7 @@
                                 </path>
                                 <path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"></path>
                                 <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"></path>
-                            </svg>Notre Mission
+                            </svg>{{ __('about.x_our_mission') }}
                         </div>
                         <h2 class="font-heading font-semibold tracking-tight text-[var(--text-3xl)] md:text-[var(--text-4xl)] lg:text-[var(--text-5xl)] mb-6"
                             style="font-family:var(--font-heading)">{{ __('about.text_5') }}</h2>
@@ -167,8 +166,7 @@
                                     aria-hidden="true">
                                     <circle cx="12" cy="12" r="10"></circle>
                                     <path d="m9 12 2 2 4-4"></path>
-                                </svg><span class="text-[var(--text-primary)] font-medium">Service complet de bout
-                                    en bout</span></div>
+                                </svg><span class="text-[var(--text-primary)] font-medium">{{ __('about.x_end_to_end') }}</span></div>
                             <div class="flex items-center gap-3"><svg xmlns="http://www.w3.org/2000/svg" width="24"
                                     height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                     stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
@@ -197,15 +195,12 @@
                             <path d="M20 2v4"></path>
                             <path d="M22 4h-4"></path>
                             <circle cx="4" cy="20" r="2"></circle>
-                        </svg>Pourquoi CodeSommet ?
+                        </svg>{{ __('about.x_why_badge') }}
                     </div>
                     <h2 class="font-heading font-semibold tracking-tight text-[var(--text-3xl)] md:text-[var(--text-4xl)] lg:text-[var(--text-5xl)] mb-6"
                         style="font-family:var(--font-heading)">{{ __('about.text_6') }}</h2>
                     <p class="font-body leading-relaxed font-normal max-w-4xl mx-auto text-[var(--text-secondary)]"><span
-                            class="text-[#00AEEF] font-semibold">{{ __('about.text_7') }}</span> Du développement web
-                        au branding en passant par le SEO - nous faisons tout.<br />Contactez-nous pour une consultation
-                        gratuite et
-                        discutons de votre projet.</p>
+                            class="text-[#00AEEF] font-semibold">{{ __('about.text_7') }}</span> {{ __('about.x_why_p1') }}<br />{{ __('about.x_why_p2') }}</p>
                 </div>
                 <div class="grid lg:grid-cols-2 gap-8 lg:gap-12 max-w-6xl mx-auto">
                     <div class="bg-gradient-to-br from-gray-50 to-gray-100 rounded-3xl p-8 lg:p-10 border-2 border-gray-200"
@@ -220,7 +215,7 @@
                                     <circle cx="12" cy="12" r="10"></circle>
                                 </svg></div>
                             <h3 class="text-2xl font-bold text-gray-700" style="font-family:var(--font-heading)">
-                                Agences Traditionnelles</h3>
+                                {{ __('about.x_traditional_agencies') }}</h3>
                         </div>
                         <ul class="space-y-4">
                             <li class="flex items-start gap-3">
@@ -320,7 +315,7 @@
                                     aria-hidden="true">
                                     <circle cx="12" cy="12" r="10"></circle>
                                     <path d="m9 12 2 2 4-4"></path>
-                                </svg><span class="text-[#0F0F0F] font-medium">Solutions digitales full-stack</span></li>
+                                </svg><span class="text-[#0F0F0F] font-medium">{{ __('about.x_fullstack') }}</span></li>
                             <li class="flex items-start gap-3"><svg xmlns="http://www.w3.org/2000/svg" width="24"
                                     height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                     stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
@@ -328,13 +323,10 @@
                                     aria-hidden="true">
                                     <circle cx="12" cy="12" r="10"></circle>
                                     <path d="m9 12 2 2 4-4"></path>
-                                </svg><span class="text-[#0F0F0F] font-medium">Expertise web, mobile, branding &amp;
-                                    SEO</span></li>
+                                </svg><span class="text-[#0F0F0F] font-medium">{!! __('about.x_expertise_list') !!}</span></li>
                         </ul>
                         <div class="mt-8 pt-6 border-t-2 border-[#00AEEF]/20">
-                            <p class="text-sm text-[#0F0F0F]/70 italic">&quot;Votre partenaire digital de confiance au
-                                Maroc depuis
-                                2018. Contactez-nous pour discuter de votre projet.&quot;</p>
+                            <p class="text-sm text-[#0F0F0F]/70 italic">{!! __('about.x_partner_quote') !!}</p>
                         </div>
                     </div>
                 </div>
@@ -412,7 +404,7 @@
                                         {{ __('about.ml_1064') }}</h4>
                                     <div class="flex items-center gap-2">
                                         <div class="h-0.5 w-8 bg-[#00AEEF]"></div>
-                                        <p class="text-white/80 text-sm font-medium">Experts Web, Mobile &amp; SaaS</p>
+                                        <p class="text-white/80 text-sm font-medium">{!! __('about.x_team_experts') !!}</p>
                                     </div>
                                 </div>
                             </div>
@@ -465,10 +457,8 @@
                         </div>
                     </div>
                     <div class="text-center">
-                        <p class="text-[#0F0F0F]/50 text-sm italic">Ensemble, nous avons livré de nombreux projets
-                            exceptionnels
-                            depuis 2018 — <a href="{{ route('our-work') }}"
-                                class="text-[#00AEEF] hover:underline">découvrez nos projets livrés</a>. <a href="{{ route('contact') }}"
+                        <p class="text-[#0F0F0F]/50 text-sm italic">{{ __('about.x_together') }} <a href="{{ route('our-work') }}"
+                                class="text-[#00AEEF] hover:underline">{{ __('about.x_see_projects') }}</a>. <a href="{{ route('contact') }}"
                                 class="text-[#00AEEF] hover:underline">{{ __('about.text_140') }}</a>
                             {{ __('about.text_21') }}</p>
                     </div>
@@ -487,7 +477,7 @@
                         </div>
                         <div class="bg-white rounded-2xl p-6 shadow-md text-center">
                             <div class="text-3xl md:text-4xl font-bold text-[#00AEEF] mb-2"
-                                style="font-family:var(--font-heading)">Nombreux</div>
+                                style="font-family:var(--font-heading)">{{ __('about.x_stat_many') }}</div>
                             <p class="text-sm md:text-base text-[#0F0F0F]/70 font-medium">{{ __('about.text_29') }}</p>
                         </div>
                         <div class="bg-white rounded-2xl p-6 shadow-md text-center">
@@ -497,8 +487,8 @@
                         </div>
                         <div class="bg-white rounded-2xl p-6 shadow-md text-center">
                             <div class="text-3xl md:text-4xl font-bold text-[#00AEEF] mb-2"
-                                style="font-family:var(--font-heading)">Priorité</div>
-                            <p class="text-sm md:text-base text-[#0F0F0F]/70 font-medium">Satisfaction Client</p>
+                                style="font-family:var(--font-heading)">{{ __('about.x_stat_priority') }}</div>
+                            <p class="text-sm md:text-base text-[#0F0F0F]/70 font-medium">{{ __('about.x_stat_satisfaction') }}</p>
                         </div>
                     </div>
                 </div>
@@ -515,7 +505,7 @@
                             <circle cx="12" cy="12" r="10"></circle>
                             <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path>
                             <path d="M2 12h20"></path>
-                        </svg>Notre Localisation
+                        </svg>{{ __('about.x_our_location') }}
                     </div>
                     <h2 class="font-heading font-semibold tracking-tight text-[var(--text-3xl)] md:text-[var(--text-4xl)] lg:text-[var(--text-5xl)] mb-4"
                         style="font-family:var(--font-heading)">{{ __('about.text_31') }}</h2>
@@ -537,12 +527,12 @@
                         <div class="relative z-20 p-5 md:p-6 flex flex-col h-full justify-end text-white">
                             <div>
                                 <div class="flex items-start gap-3 mb-4"><span class="text-3xl pt-0.5" role="img"
-                                        aria-label="Drapeau du Maroc">&#x1F1F2;&#x1F1E6;</span>
+                                        aria-label="{{ __('about.x_flag_morocco') }}">&#x1F1F2;&#x1F1E6;</span>
                                     <div>
                                         <h3 class="text-lg md:text-xl font-semibold mb-1.5 text-white drop-shadow-lg">
-                                            Marrakech (Bureau Principal)</h3>
+                                            {{ __('about.x_hq') }}</h3>
                                         <address class="not-italic text-gray-200 text-xs md:text-sm leading-snug"><span
-                                                class="block">Marrakech, Maroc</span><span
+                                                class="block">{{ __('about.x_city_country') }}</span><span
                                                 class="block">{{ __('about.text_33') }}</span>
                                         </address>
                                     </div>
@@ -636,7 +626,7 @@
                                             <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"></path>
                                         </svg></div><span
                                         class="relative z-10 text-base md:text-lg font-medium tracking-tight text-white"
-                                        style="font-family:Inter, sans-serif;font-weight:500;letter-spacing:-0.04em">Analyser Mon Site Gratuitement</span>
+                                        style="font-family:Inter, sans-serif;font-weight:500;letter-spacing:-0.04em">{{ __('about.x_analyze_free') }}</span>
                                 </a></div>
                             <div class="hidden md:flex flex-row items-center gap-4"><button
                                     data-cal-link="code-sommet/new-client-meeting" data-cal-namespace="new-client-meeting"
@@ -688,8 +678,7 @@
                                             <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"></path>
                                         </svg></div><span
                                         class="relative z-10 text-base md:text-lg font-medium tracking-tight text-white"
-                                        style="font-family:Inter, sans-serif;font-weight:500;letter-spacing:-0.04em">Analyser
-                                        Votre Site Web</span>
+                                        style="font-family:Inter, sans-serif;font-weight:500;letter-spacing:-0.04em">{{ __('about.x_analyze_site') }}</span>
                                 </a></div>
                         </div>
                         <p class="cta-elite__note">{{ __('about.text_355') }}</p>

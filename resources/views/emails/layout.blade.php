@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="{{ app()->getLocale() }}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -55,13 +55,13 @@
                             </tr>
                             <tr>
                                 <td style="font-size:12px; color:#94a3b8; padding-top:4px; line-height:1.6;">
-                                    Agence de développement web ·
+                                    {{ __('Agence de développement web') }} ·
                                     <a href="mailto:codesommet@gmail.com" style="color:#00AEEF; text-decoration:none;">codesommet@gmail.com</a>
                                 </td>
                             </tr>
                             <tr>
                                 <td style="font-size:11px; color:#cbd5e1; padding-top:12px;">
-                                    Vous recevez cet e-mail suite à une action réalisée sur codesommet.com.
+                                    {{ __('Vous recevez cet e-mail suite à une action réalisée sur codesommet.com.') }}
                                 </td>
                             </tr>
                         </table>

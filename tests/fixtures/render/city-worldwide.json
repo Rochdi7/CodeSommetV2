@@ -106,7 +106,7 @@
         ]
     ],
     "links": {
-        "internal": 75,
+        "internal": 79,
         "external": 5,
         "fragment": 0,
         "other": 0
@@ -115,6 +115,6 @@
         "portfolio"
     ],
     "parser_errors": {
-        "htmlParseEntityRef: no name": 2
+        "htmlParseEntityRef: no name": 1
     }
 }

@@ -2,6 +2,7 @@
 
 namespace Tests\Feature;
 
+use App\Support\Localizer;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Facades\Artisan;
 use PHPUnit\Framework\Attributes\DataProvider;
@@ -133,7 +134,9 @@ class RenderSnapshotTest extends TestCase
     #[DataProvider('routeProvider')]
     public function test_route_renders_and_matches_snapshot(string $path, string $key, string $kind): void
     {
-        // Stage 1 — render.
+        // Stage 1 — render. The inventory lists internal paths; the public FR
+        // URL is requested (the internal path itself 301s to it since FR/EN).
+        $path = Localizer::localizePath($path, 'fr');
         $obLevel = ob_get_level();
         $response = $this->get($path);
         while (ob_get_level() > $obLevel) {

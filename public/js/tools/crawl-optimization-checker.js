@@ -7,23 +7,24 @@
  */
 (function () {
     'use strict';
+    var csT = window.csT || function (s, v) { if (v) { for (var k in v) { s = String(s).split('{' + k + '}').join(v[k]); } } return s; };
 
     var T = window.ToolsV2;
     var $ = T.$;
     var esc = T.escapeHtml;
     var GROUPS = [
-        { key: 'access', label: 'Accès des robots' },
-        { key: 'links', label: 'Liens internes' },
-        { key: 'structure', label: 'Structure' }
+        { key: 'access', label: csT('Accès des robots') },
+        { key: 'links', label: csT('Liens internes') },
+        { key: 'structure', label: csT('Structure') }
     ];
     var ISSUES = [
-        { key: 'broken', label: 'URL en erreur liées en interne', extra: function (r) { return T.badge('fail', r.reason); } },
-        { key: 'redirects', label: 'Liens internes vers une redirection', extra: function (r) { return r.to ? '→ <span class="tv-break">' + esc(r.to) + '</span>' : T.badge('warn', 'Sans Location'); } },
-        { key: 'noindex', label: 'Pages noindex liées en interne' },
-        { key: 'deep', label: 'Pages à plus de 3 clics', extra: function (r) { return r.depth + ' clics'; } },
-        { key: 'parameters', label: 'URL à paramètres explorées' },
-        { key: 'blocked', label: 'URL liées mais interdites par robots.txt' },
-        { key: 'untitled', label: 'Pages sans balise title' }
+        { key: 'broken', label: csT('URL en erreur liées en interne'), extra: function (r) { return T.badge('fail', r.reason); } },
+        { key: 'redirects', label: csT('Liens internes vers une redirection'), extra: function (r) { return r.to ? '→ <span class="tv-break">' + esc(r.to) + '</span>' : T.badge('warn', csT('Sans Location')); } },
+        { key: 'noindex', label: csT('Pages noindex liées en interne') },
+        { key: 'deep', label: csT('Pages à plus de 3 clics'), extra: function (r) { return csT('{n} clics', { n: r.depth }); } },
+        { key: 'parameters', label: csT('URL à paramètres explorées') },
+        { key: 'blocked', label: csT('URL liées mais interdites par robots.txt') },
+        { key: 'untitled', label: csT('Pages sans balise title') }
     ];
     var last = null;
 
@@ -37,8 +38,8 @@
             esc(def.label) + ' <span class="text-sm text-gray-500">(' + rows.length + ')</span></h2></div>' +
             T.table([
                 { key: 'url', label: 'URL', render: function (r) { return urlCell(r.url) + (r.status ? '<div class="text-xs text-gray-500">HTTP ' + r.status + '</div>' : ''); } },
-                { key: 'detail', label: 'Détail', render: function (r) { return def.extra ? def.extra(r) : ''; } },
-                { key: 'linkedFrom', label: 'Lié depuis', render: function (r) { return (r.linkedFrom || []).map(urlCell).join('<br>') || '—'; } }
+                { key: 'detail', label: csT('Détail'), render: function (r) { return def.extra ? def.extra(r) : ''; } },
+                { key: 'linkedFrom', label: csT('Lié depuis'), render: function (r) { return (r.linkedFrom || []).map(urlCell).join('<br>') || '—'; } }
             ], rows) + '</div>';
     }
 
@@ -54,11 +55,11 @@
             window.SignalChecks.render('co', data, GROUPS);
             var html = ISSUES.map(function (def) { return issueBlock(def, data.issues[def.key]); }).join('');
             if (data.issues.duplicateTitles.length) {
-                html += '<div class="bg-white rounded-xl border border-gray-200"><div class="p-4 border-b border-gray-200"><h2 class="text-lg font-semibold text-gray-900">Titres dupliqués <span class="text-sm text-gray-500">(' +
+                html += '<div class="bg-white rounded-xl border border-gray-200"><div class="p-4 border-b border-gray-200"><h2 class="text-lg font-semibold text-gray-900">' + csT('Titres dupliqués') + ' <span class="text-sm text-gray-500">(' +
                     data.issues.duplicateTitles.length + ')</span></h2></div>' +
                     T.table([
-                        { key: 'title', label: 'Titre', render: function (r) { return esc(r.title); } },
-                        { key: 'urls', label: 'Pages', render: function (r) { return r.urls.map(urlCell).join('<br>'); } }
+                        { key: 'title', label: csT('Titre'), render: function (r) { return esc(r.title); } },
+                        { key: 'urls', label: csT('Pages'), render: function (r) { return r.urls.map(urlCell).join('<br>'); } }
                     ], data.issues.duplicateTitles) + '</div>';
             }
             $('co-issues').innerHTML = html;
@@ -69,10 +70,10 @@
     T.onReady(function () {
         T.register({
             slug: 'crawl-optimization-checker',
-            usageText: 'sites explorés',
+            usageText: csT('sites explorés'),
             run: run,
             fileHint: function () { return 'crawl-' + (last ? last.host : 'site'); },
-            summary: function () { return last ? window.SignalChecks.text(last, 'Optimisation du crawl') : ''; },
+            summary: function () { return last ? window.SignalChecks.text(last, csT('Optimisation du crawl')) : ''; },
             rows: function () {
                 if (!last) return [];
                 var rows = [];

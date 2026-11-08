@@ -7,6 +7,11 @@ use Tests\TestCase;
 /**
  * Legacy / duplicate URL variants are 301-redirected in ONE hop to their clean
  * equivalent, query strings preserved; clean URLs and non-GET requests are untouched.
+ *
+ * "Clean" = the public localized URL (FR slug at the root, e.g. /about → /a-propos,
+ * see config/localization.php). Expectations are written with internal paths and
+ * localized through lurl(), so a redirect landing on an old internal path (which
+ * would 301 a second time) fails the single-hop assertions.
  */
 class UrlNormalizationTest extends TestCase
 {
@@ -28,14 +33,15 @@ class UrlNormalizationTest extends TestCase
     {
         [$status, $location] = $this->location('/privacy-policy');
         $this->assertSame(301, $status);
-        $this->assertSame('/legal/privacy-policy', $this->pathOf($location));
+        $this->assertSame(lurl('/legal/privacy-policy'), $this->pathOf($location));
+        $this->assertSame(200, $this->get($this->pathOf($location))->getStatusCode(), 'single hop');
     }
 
     public function test_privacy_policy_redirect_preserves_query_string(): void
     {
         [$status, $location] = $this->location('/privacy-policy?utm_source=news&utm_medium=email');
         $this->assertSame(301, $status);
-        $this->assertSame('/legal/privacy-policy?utm_source=news&utm_medium=email', $this->pathOf($location));
+        $this->assertSame(lurl('/legal/privacy-policy').'?utm_source=news&utm_medium=email', $this->pathOf($location));
     }
 
     public static function indexPhpVariants(): array
@@ -54,6 +60,7 @@ class UrlNormalizationTest extends TestCase
     /** @dataProvider indexPhpVariants */
     public function test_index_php_variants_redirect_once_to_clean_url(string $from, string $to): void
     {
+        $to = lurl($to);
         [$status, $location] = $this->location($from);
         $this->assertSame(301, $status, "{$from} should 301");
         $this->assertSame($to, $this->pathOf($location));
@@ -78,14 +85,16 @@ class UrlNormalizationTest extends TestCase
 
     public function test_clean_urls_are_not_redirected(): void
     {
-        foreach (['/', '/about', '/legal/privacy-policy', '/tools/word-counter', '/index.phpx'] as $uri) {
+        $clean = array_map(fn ($p) => lurl($p), ['/', '/about', '/legal/privacy-policy', '/tools/word-counter']);
+        foreach ([...$clean, '/en', '/en/about', '/en/tools/word-counter', '/index.phpx'] as $uri) {
             $this->assertNotSame(301, $this->get($uri)->getStatusCode(), "{$uri} must not redirect");
         }
     }
 
     public function test_destination_canonical_is_unchanged(): void
     {
-        $html = $this->get('/legal/privacy-policy')->assertOk()->getContent();
-        $this->assertMatchesRegularExpression('#<link rel="canonical" href="[^"]*/legal/privacy-policy"#', $html);
+        $public = lurl('/legal/privacy-policy');
+        $html = $this->get($public)->assertOk()->getContent();
+        $this->assertMatchesRegularExpression('#<link rel="canonical" href="[^"]*'.preg_quote($public, '#').'"#', $html);
     }
 }

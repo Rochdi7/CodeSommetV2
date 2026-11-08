@@ -64,10 +64,18 @@ class ToolsRendererEscapingTest extends TestCase
             $js,
             'badge() doit échapper son libellé — la note vient de la réponse serveur (BUG-15).'
         );
-        $this->assertStringContainsString(
-            "badge('Note ' + grade",
+        // Le libellé est traduit (csT) avant d'atteindre badge() : la note est
+        // interpolée par csT puis la chaîne complète est échappée par badge().
+        $this->assertMatchesRegularExpression(
+            "/badge\\(\\s*(?:'Note '\\s*\\+\\s*grade|csT\\(\\s*'Note \\{grade\\}'\\s*,\\s*\\{\\s*grade\\s*:\\s*grade\\s*\\}\\s*\\))/",
             $js,
             'La note doit être rendue via badge(), donc échappée.'
+        );
+        // La note ne doit jamais être concaténée au HTML hors de badge().
+        $this->assertDoesNotMatchRegularExpression(
+            "/\\bh\\s*\\+=\\s*+(?!badge\\()[^;]*\\bgrade\\b/",
+            $js,
+            'La note ne doit pas être injectée sans passer par badge().'
         );
     }
 

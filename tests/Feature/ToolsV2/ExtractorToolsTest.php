@@ -9,7 +9,7 @@ class ExtractorToolsTest extends ToolsV2TestCase
 {
     public function test_pages_render(): void
     {
-        $this->assertToolPage('structured-data-extractor', 'Extracteur et Validateur de Données Structurées');
+        $this->assertToolPage('structured-data-extractor', 'Extracteur de Données Structurées JSON-LD');
         $this->assertToolPage('sitemap-url-extractor', 'Extracteur d&#039;URL de Sitemap XML');
         $this->assertToolPage('bot-viewer', 'Bot Viewer');
         $this->assertToolPage('ngram-extractor', 'Extracteur de N-grammes');

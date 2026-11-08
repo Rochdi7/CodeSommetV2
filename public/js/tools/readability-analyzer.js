@@ -4,6 +4,7 @@
  */
 (function () {
     'use strict';
+    var csT = window.csT || function (s, v) { if (v) { for (var k in v) { s = String(s).split('{' + k + '}').join(v[k]); } } return s; };
     CodeSommetTools.onReady(function () {
         var toolSection = document.querySelector('section.max-w-5xl');
         if (!toolSection) return;
@@ -33,12 +34,12 @@
         actionBtn.addEventListener('click', function () {
             CodeSommetTools.hideError();
             if (inputMode === 'url') {
-                CodeSommetTools.showError('L\'analyse par URL nécessite un traitement côté serveur. Veuillez coller votre texte directement.');
+                CodeSommetTools.showError(csT('L\'analyse par URL nécessite un traitement côté serveur. Veuillez coller votre texte directement.'));
                 return;
             }
             var text = textarea.value.trim();
-            if (!text) { CodeSommetTools.showError('Veuillez coller un texte'); return; }
-            if (text.split(/\s+/).length < 30) { CodeSommetTools.showError('Veuillez saisir au moins 30 mots pour une analyse précise'); return; }
+            if (!text) { CodeSommetTools.showError(csT('Veuillez coller un texte')); return; }
+            if (text.split(/\s+/).length < 30) { CodeSommetTools.showError(csT('Veuillez saisir au moins 30 mots pour une analyse précise')); return; }
 
             var scores = analyzeReadability(text);
             CodeSommetTools.incrementUsage('readability-analyzer');
@@ -230,8 +231,8 @@
             // Main score
             html += '<div class="rounded-2xl border-2 p-8 bg-' + color + '-50 border-' + color + '-200 text-center">' +
                 '<div class="text-6xl font-bold text-' + color + '-600 mb-2">' + s.flesch + '</div>' +
-                '<div class="text-lg font-semibold text-' + color + '-900">Indice de lisibilité Flesch</div>' +
-                '<div class="text-sm text-' + color + '-700 mt-1">' + s.gradeLevel + '</div></div>';
+                '<div class="text-lg font-semibold text-' + color + '-900">' + csT('Indice de lisibilité Flesch') + '</div>' +
+                '<div class="text-sm text-' + color + '-700 mt-1">' + csT(s.gradeLevel) + '</div></div>';
 
             // Score cards
             html += '<div class="grid grid-cols-2 md:grid-cols-4 gap-4">' +
@@ -243,7 +244,7 @@
 
             // Stats
             html += '<div class="grid md:grid-cols-2 gap-6">' +
-                '<div class="bg-[#F8F8F8] rounded-xl p-6"><h3 class="text-lg font-bold text-black mb-4">Statistiques du texte</h3><div class="space-y-3">' +
+                '<div class="bg-[#F8F8F8] rounded-xl p-6"><h3 class="text-lg font-bold text-black mb-4">' + csT('Statistiques du texte') + '</h3><div class="space-y-3">' +
                 statRow('Words', s.wordCount) +
                 statRow('Sentences', s.sentenceCount) +
                 statRow('Avg Words/Sentence', s.avgWordsPerSentence) +
@@ -268,6 +269,6 @@
             return '<div class="flex justify-between items-center"><span class="text-gray-600">' + l + '</span><span class="font-semibold text-black">' + v + '</span></div>';
         }
 
-        CodeSommetTools.initUsageCounter('readability-analyzer', 'textes analysés');
+        CodeSommetTools.initUsageCounter('readability-analyzer', csT('textes analysés'));
     });
 })();

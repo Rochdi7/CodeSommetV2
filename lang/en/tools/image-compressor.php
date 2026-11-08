@@ -1,0 +1,61 @@
+<?php
+
+return [
+    'title' => 'Free Image Compressor – Compress Images to WebP | CodeSommet',
+    'meta_description' => 'Free image compressor: compress and convert up to 30 images to WebP, JPEG or PNG, with resizing. Processed in your browser, nothing is uploaded.',
+    'meta_keywords' => 'compress image,convert to webp,reduce image size,jpeg compression,resize image,optimize images for seo,lightweight images',
+    'og_title' => 'Free Image Compressor - Compress Images to WebP | CodeSommet',
+    'og_description' => 'Shrink your image file sizes and convert them to WebP, without uploading them to a server.',
+    'twitter_description' => 'Compress and convert your images to WebP, JPEG or PNG, right in your browser.',
+
+    'breadcrumb' => 'Image Compressor',
+    'h1' => 'Free Image Compressor: WebP, JPEG',
+    'intro' => 'Heavy images slow down your pages and drag down your Core Web Vitals. Compress them, convert them to WebP and resize them in seconds — without uploading them anywhere.',
+    'usage' => 'batches compressed',
+
+    'label_files' => 'Images (JPEG, PNG, WebP — 30 max, 25 MB each)',
+    'label_format' => 'Output format',
+    'label_quality' => 'Quality',
+    'label_width' => 'Max width (px)',
+    'btn_submit' => 'Compress images',
+
+    'how' => [
+        'Select up to 30 images.',
+        'Choose the format (WebP recommended), the quality and, if needed, a maximum width.',
+        'Compare file sizes before and after, then download each optimized image.',
+    ],
+    'faq_intro' => 'Optimizing images for speed and SEO',
+    'faq' => [
+        ['q' => 'Are my images uploaded to a server?', 'a' => 'No. Compression uses your browser\'s graphics engine: your files never leave your device and nothing is kept after you close the page. That makes it handy for unpublished product photos, client visuals or internal documents.'],
+        ['q' => 'Which format should I choose?', 'a' => 'WebP usually offers the best size-to-quality ratio and is supported by all modern browsers. JPEG remains universal for photos; PNG is lossless and keeps transparency, but it is often heavier.'],
+        ['q' => 'What quality should I use?', 'a' => '80% is a good balance for photos; go down to 60% for thumbnails. Quality does not apply to PNG, which is lossless.'],
+        ['q' => 'Is metadata preserved?', 'a' => 'No: re-encoding strips EXIF metadata (camera, GPS coordinates), which also makes the file lighter. Keep your originals if you need it.'],
+        ['q' => 'What if the compressed image is larger?', 'a' => 'This happens with files that are already highly optimized or when converting to PNG. The tool shows it clearly: keep the original in that case.'],
+        ['q' => 'How do I compress an image without visible quality loss?', 'a' => 'Choose the WebP format and a quality around 80%: the difference is rarely visible to the naked eye, while the file size drops sharply. Also resize the image to its actual display size: there is no point sending a 4,000-pixel-wide image for a visual displayed at 1,200. For strictly lossless compression, keep PNG at the cost of a heavier file, then compare the resulting size with the original before downloading.'],
+    ],
+    'related' => [
+        ['slug' => 'image-compression-analyzer', 'title' => 'Image Compression Analyzer', 'desc' => 'Find the heaviest images on a page'],
+        ['slug' => 'image-alt-analyzer', 'title' => 'Alt Text Analyzer', 'desc' => 'Check your images\' alternative text'],
+        ['slug' => 'page-speed-analyzer', 'title' => 'Page Speed Analyzer', 'desc' => 'Measure your pages\' real performance'],
+    ],
+    'cta' => [
+        'title' => 'Is Your Site Too Slow?',
+        'text' => 'We optimize images, code and hosting for pages that load in under two seconds',
+    ],
+    'card_title' => 'Image Compressor',
+    'card_desc' => 'Compress and convert your images to WebP, JPEG or PNG, without uploading them to a server',
+    'x_aucun_fichier_selectionne_images_restent' => 'No file selected. Images stay on your device.',
+    'x_webp_recommande' => 'WebP (recommended)',
+    'x_png_sans_perte' => 'PNG (lossless)',
+    'x_format_origine' => 'Original format',
+    'x_60_plus_leger' => '60% — smallest',
+    'x_80_equilibre' => '80% — balanced',
+    'x_90_haute_qualite' => '90% — high quality',
+    'x_taille_origine' => 'Original size',
+    'x_images_traitees' => 'Images processed',
+    'x_poids_origine' => 'Original size',
+    'x_poids_optimise' => 'Optimized size',
+    'x_gain_total' => 'Total savings',
+    'x_images_optimisees' => 'Optimized images',
+    'x_metadonnees_exif_dont_localisation_gps' => 'EXIF metadata (including GPS location) is removed during re-encoding.',
+];

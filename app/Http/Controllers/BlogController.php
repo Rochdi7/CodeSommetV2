@@ -30,7 +30,8 @@ class BlogController extends Controller
             }
         }
 
-        $posts = $query->paginate(9)->withQueryString();
+        // url() : liens de pagination dans la langue courante (/blog ou /en/blog).
+        $posts = $query->paginate(9)->withQueryString()->withPath(url('/blog'));
 
         // Only categories that actually have a published post.
         $categories = Category::whereHas('posts', fn ($q) => $q->published())

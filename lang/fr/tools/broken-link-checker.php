@@ -51,4 +51,15 @@ return [
         'button' => 'Explorer le site',
         'note' => 'robots.txt est respecté. 60 liens vérifiés au maximum par analyse : au-delà, ils sont signalés comme non testés, jamais estimés.',
     ],
+    'x_outils_seo' => 'Outils SEO',
+    'x_verificateur_liens_nofollow' => 'Vérificateur de Liens Nofollow',
+    'x_essayer_gratuitement' => 'Essayer gratuitement',
+    'x_analyseur_texte_alt_images' => 'Analyseur de Texte Alt d\'Images',
+    'x_verificateur_url_canonical' => 'Vérificateur d\'URL Canonical',
+    'x_validez_balises_canonical_avec_notre' => 'Validez vos balises canonical avec notre
+                        vérificateur d\'URL canonical pour éviter les problèmes de contenu dupliqué.',
+    'x_analyseur_liens_internes' => 'Analyseur de Liens Internes',
+    'x_utilisez_notre_analyseur_liens_internes' => 'Utilisez notre analyseur de liens internes
+                        pour cartographier votre structure de liens et repérer les liens internes brisés.',
+    'x_outils_gratuits' => 'Outils Gratuits',
 ];

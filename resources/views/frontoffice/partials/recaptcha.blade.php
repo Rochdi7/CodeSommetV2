@@ -31,7 +31,7 @@
                 <div id="recaptchaWidget-{{ $action }}" class="cs-recaptcha__widget"></div>
             </div>
             <p class="cs-recaptcha__error" id="recaptchaError-{{ $action }}" role="alert" hidden>
-                Merci de confirmer que vous n'êtes pas un robot.
+                {{ __('shared.x_rc_not_robot') }}
             </p>
         </div>
 
@@ -213,7 +213,7 @@
                 })();
             </script>
             @once
-                <script src="https://www.google.com/recaptcha/api.js?onload=csRenderRecaptcha&render=explicit&hl=fr"
+                <script src="https://www.google.com/recaptcha/api.js?onload=csRenderRecaptcha&render=explicit&hl={{ app()->getLocale() }}"
                     async defer></script>
             @endonce
         @endpush

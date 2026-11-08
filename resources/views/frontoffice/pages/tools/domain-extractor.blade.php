@@ -7,7 +7,7 @@
 @section('tool_form')
     <div class="space-y-2">
         <div class="flex items-center justify-between gap-2"><label for="de-input" class="block text-sm font-medium text-black">{{ $t('label_input') }}<span class="text-[#00AEEF] ml-1">*</span></label>
-            <span id="de-count" class="text-xs text-gray-500">0 ligne</span></div>
+            <span id="de-count" class="text-xs text-gray-500">{{ $t('x_0_ligne') }}</span></div>
         <textarea id="de-input" rows="9" required spellcheck="false" placeholder="https://blog.exemple.co.ma/article&#10;www.exemple.com/contact&#10;https://shop.exemple.com/produit?id=4"
             class="{{ $field }} py-3 resize-y tv-mono text-sm"></textarea>
     </div>
@@ -22,17 +22,17 @@
 
 @section('tool_results')
     <div class="grid grid-cols-2 md:grid-cols-4 gap-3 mb-6">
-        @foreach (['lines' => 'Lignes analysées', 'domains' => 'Domaines uniques', 'urls' => 'URL valides', 'invalid' => 'Lignes non valides'] as $key => $label)
+        @foreach (['lines' => $t('x_lignes_analysees'), 'domains' => $t('x_domaines_uniques'), 'urls' => $t('x_url_valides'), 'invalid' => $t('x_lignes_non_valides')] as $key => $label)
             <div class="bg-white rounded-xl border border-gray-200 p-4"><div id="de-stat-{{ $key }}" class="text-2xl md:text-3xl font-bold text-black">0</div><div class="text-xs md:text-sm text-gray-500 mt-1">{{ $label }}</div></div>
         @endforeach
     </div>
     <div class="grid lg:grid-cols-2 gap-6">
         <div class="bg-white rounded-xl border border-gray-200 p-4 md:p-6">
-            <label for="de-output" class="block text-lg font-semibold text-gray-900 mb-3">Domaines uniques</label>
+            <label for="de-output" class="block text-lg font-semibold text-gray-900 mb-3">{{ $t('x_domaines_uniques') }}</label>
             <textarea id="de-output" readonly rows="14" class="tv-textarea tv-textarea--tall tv-mono w-full"></textarea>
         </div>
         <div class="bg-white rounded-xl border border-gray-200">
-            <div class="p-4 border-b border-gray-200"><h2 class="text-lg font-semibold text-gray-900">URL par domaine</h2></div>
+            <div class="p-4 border-b border-gray-200"><h2 class="text-lg font-semibold text-gray-900">{{ $t('x_url_par_domaine') }}</h2></div>
             <div id="de-table"></div>
         </div>
     </div>

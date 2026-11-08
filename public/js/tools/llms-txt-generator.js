@@ -7,6 +7,7 @@
  */
 (function () {
     'use strict';
+    var csT = window.csT || function (s, v) { if (v) { for (var k in v) { s = String(s).split('{' + k + '}').join(v[k]); } } return s; };
 
     var T = window.ToolsV2;
     var $ = T.$;
@@ -27,8 +28,8 @@
             T.stat('lt-stat-sections', Object.keys(data.sections || {}).length);
             $('lt-output').value = data.llmsTxt;
             $('lt-note').textContent = data.truncated
-                ? 'Exploration limitée : seules les premières pages du site sont listées. Complétez le fichier si besoin.'
-                : 'Pages indexables et accessibles uniquement (les pages en erreur, noindex ou bloquées sont exclues).';
+                ? csT('Exploration limitée : seules les premières pages du site sont listées. Complétez le fichier si besoin.')
+                : csT('Pages indexables et accessibles uniquement (les pages en erreur, noindex ou bloquées sont exclues).');
             return data;
         });
     }
@@ -40,7 +41,7 @@
 
         T.register({
             slug: 'llms-txt-generator',
-            usageText: 'fichiers générés',
+            usageText: csT('fichiers générés'),
             run: run,
             target: function () { return $('rt-url').value.trim(); },
             fileHint: function () { return $('rt-url').value.trim(); },

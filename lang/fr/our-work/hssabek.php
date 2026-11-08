@@ -82,4 +82,18 @@ return [
     'text_462' => 'Rapports TVA',
     'text_463' => 'Export PDF & Excel',
     'ml_863' => 'modules & outils',
+    'x_tech_stack' => 'Stack
+                        Technologique',
+    'x_impact' => 'Impact Mesurable',
+    'x_next_project' => 'Projet suivant',
+    'x_duration' => '5 jours',
+    'x_docs_label' => 'Documents Commerciaux Émis',
+    'x_solution_pre' => 'Cette architecture multi-tenant s\'appuie sur',
+    'x_solution_link' => 'notre service de développement de plateformes SaaS',
+    'x_metric_stock' => 'Lignes de Stock Suivies',
+    'x_metric_centralized' => '100% centralisé',
+    'x_testimonial_name' => 'Gérant d\'une PME cliente',
+    'x_testimonial_role' => 'Utilisateur Hssabek',
+    'x_related_text' => 'Une architecture multi-modules avec permissions par rôle comme celle-ci vous intéresse ?',
+    'x_related_link' => 'découvrir un projet SaaS Laravel similaire',
 ];

@@ -56,4 +56,19 @@ return [
     'text_144' => 'Minifier le CSS',
     'text_145' => 'Optimiser la Syntaxe',
     'text_146' => 'La minification CSS va-t-elle casser le style de mon site ?',
+    'x_outils_seo' => 'Outils SEO',
+    'x_minificateur_css' => 'Minificateur CSS',
+    'x_code_css' => 'Code CSS',
+    'x_bonnes_pratiques' => 'Bonnes Pratiques',
+    'x_utilisez_gzip' => 'Utilisez Gzip :',
+    'x_mesurez_impact_ces_optimisations_avec' => 'Mesurez l\'impact
+                            de ces optimisations avec notre',
+    'x_verificateur_core_web_vitals' => 'vérificateur Core Web
+                                Vitals',
+    'x_testez_soigneusement' => 'Testez Soigneusement :',
+    'x_generateur_palette_couleurs' => 'Générateur de Palette de Couleurs',
+    'x_essayer_gratuitement' => 'Essayer gratuitement',
+    'x_generateur_code_qr' => 'Générateur de Code QR',
+    'x_minificateur_html_css_js' => 'Minificateur HTML/CSS/JS',
+    'x_outils_gratuits' => 'Outils Gratuits',
 ];

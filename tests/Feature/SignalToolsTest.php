@@ -205,7 +205,7 @@ class SignalToolsTest extends TestCase
     {
         $slugs = ['eeat-signals-checker', 'ai-readiness-checker', 'crawl-optimization-checker'];
         foreach ($slugs as $slug) {
-            $this->get("/tools/{$slug}")->assertOk()
+            $this->get(lurl("/tools/{$slug}"))->assertOk()
                 ->assertSee('id="rt-url"', false)
                 ->assertSee('js/tools/run-api.js', false)
                 ->assertSee('js/tools/signal-checks.js', false)
@@ -214,11 +214,11 @@ class SignalToolsTest extends TestCase
                 ->assertSee(__("tools/{$slug}.score_note"));
         }
 
-        $index = $this->get('/tools')->assertOk();
+        $index = $this->get(lurl('/tools'))->assertOk();
         foreach ($slugs as $slug) {
             $index->assertSee(route('tool', $slug), false)->assertSee(__("tools/{$slug}.card_title"));
         }
-        $this->get('/tools/ai-readiness-checker')->assertSee(route('tool', 'ai-crawler-access-checker'), false);
+        $this->get(lurl('/tools/ai-readiness-checker'))->assertSee(route('tool', 'ai-crawler-access-checker'), false);
     }
 
     public function test_crawl_tool_uses_the_strict_heavy_rate_limit(): void
@@ -234,6 +234,9 @@ class SignalToolsTest extends TestCase
         $response = $this->postJson('/api/v2/tools/eeat-signals-checker/runs', ['url' => 'https://8.8.8.8/']);
 
         $response->assertStatus(502)->assertJsonPath('run.status', 'failed')->assertJsonPath('error.code', 'analysis_failed');
-        $this->assertStringNotContainsString('503', (string) $response->getContent());
+        // Aléatoires (UUID, jeton, horodatages) retirés : « 503 » peut y apparaître par hasard.
+        $payload = $response->json();
+        unset($payload['accessToken'], $payload['run']);
+        $this->assertStringNotContainsString('503', json_encode($payload));
     }
 }

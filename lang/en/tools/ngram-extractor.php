@@ -1,0 +1,60 @@
+<?php
+
+return [
+    'title' => 'Free N-gram Extractor – Top Phrases Finder | CodeSommet',
+    'meta_description' => 'Free n-gram extractor: find the most frequent 1- to 4-word phrases in any text or URL, with density and presence in headings. Try it now.',
+    'meta_keywords' => 'n-grams,ngram extractor,frequent phrases,semantic analysis,keyword density,bigrams trigrams,page vocabulary,competitor seo analysis',
+    'og_title' => 'Free N-gram Extractor – Most Frequent Phrases',
+    'og_description' => 'The most frequent 1- to 4-word words and phrases in a text or page, with density and presence in headings.',
+    'twitter_description' => 'Extract the most frequent 1- to 4-word phrases from any text or URL.',
+
+    'breadcrumb' => 'N-gram Extractor',
+    'h1' => 'Free N-gram Extractor: Most Frequent Phrases',
+    'intro' => 'Which phrases come up most on a page that ranks? Extract the words, bigrams, trigrams and four-grams of a text or URL, with their frequency and presence in headings.',
+    'usage' => 'texts analyzed',
+
+    'label_url' => 'Page URL (the visible text will be extracted)',
+    'btn_fetch' => 'Load text',
+    'label_text' => 'Text to analyze',
+    'label_min' => 'Minimum frequency',
+    'label_stopwords' => 'Ignore stop words (the, of, and, to…)',
+    'btn_submit' => 'Extract n-grams',
+
+    'how' => [
+        'Paste a text, or enter the URL of a page (yours or a competitor\'s) to load its visible text.',
+        'Choose the minimum frequency and whether stop words should be ignored, then run the extraction.',
+        'Browse the 1- to 4-word tabs: frequency, density and presence in H1–H6 headings. Export to CSV to compare several pages.',
+    ],
+    'faq_intro' => 'Reading and using an n-gram analysis',
+    'faq' => [
+        ['q' => 'What is an n-gram?', 'a' => 'A sequence of n consecutive words. “web agency” is a bigram, “web agency casablanca” a trigram. A page\'s frequent n-grams reveal its topic, entities and key phrases far better than a single word.'],
+        ['q' => 'How does it help with SEO?', 'a' => 'It shows you the vocabulary Google associates with an intent: analyze the pages ranking for your query, spot the phrases they share that your page does not use, and enrich your content without stuffing.'],
+        ['q' => 'What density should I aim for?', 'a' => 'There is no magic number. A main phrase between 0.5% and 2% is common on well-ranked pages; above 3%, the text becomes repetitive. Covering the topic\'s vocabulary (a variety of related n-grams) matters more than repetition.'],
+        ['q' => 'Why ignore stop words?', 'a' => 'Articles, prepositions and conjunctions dominate any frequency list without carrying meaning. Ignoring them surfaces the useful phrases; keeping them helps you find exact wordings (“how to build a website”).'],
+        ['q' => 'Is the text sent to a server?', 'a' => 'The n-grams are calculated in your browser. Only loading from a URL goes through our servers, which do not store the text.'],
+        ['q' => 'Why does the loaded text differ from the page?', 'a' => 'We read the HTML sent by the server, without running JavaScript, and strip scripts and styles. Menus and footers are still included: paste the article body for a more precise analysis.'],
+    ],
+    'related' => [
+        ['slug' => 'keyword-density-analyzer', 'title' => 'Keyword Density', 'desc' => 'Density of a specific keyword on a page'],
+        ['slug' => 'readability-analyzer', 'title' => 'Readability Analyzer', 'desc' => 'Readability score for your texts'],
+        ['slug' => 'word-counter', 'title' => 'Word Counter', 'desc' => 'Words, characters, sentences, reading time'],
+    ],
+    'cta' => [
+        'title' => 'Need Content That Ranks?',
+        'text' => 'We write and optimize your pages based on a semantic analysis of the winning results',
+    ],
+    'card_title' => 'N-gram Extractor',
+    'card_desc' => 'The most frequent 1- to 4-word phrases in a text or page, with density',
+    'x_count_zero' => '0 words',
+    'x_text_placeholder' => 'Paste your text here…',
+    'x_stat_words' => 'Words',
+    'x_stat_unique' => 'Unique words',
+    'x_stat_sentences' => 'Sentences',
+    'x_stat_headings' => 'Headings (H1–H6)',
+    'x_tabs_label' => 'Size',
+    'x_tab_1' => '1 word',
+    'x_tab_2' => '2 words',
+    'x_tab_3' => '3 words',
+    'x_tab_4' => '4 words',
+    'x_filter_placeholder' => 'Filter…',
+];

@@ -13,8 +13,8 @@
     </div>
     <div class="space-y-2">
         <div class="flex items-center justify-between gap-2"><label for="ng-text" class="block text-sm font-medium text-black">{{ $t('label_text') }}<span class="text-[#00AEEF] ml-1">*</span></label>
-            <span id="ng-count" class="text-xs text-gray-500">0 mot</span></div>
-        <textarea id="ng-text" rows="10" placeholder="Collez votre texte ici…"
+            <span id="ng-count" class="text-xs text-gray-500">{{ __('tools/ngram-extractor.x_count_zero') }}</span></div>
+        <textarea id="ng-text" rows="10" placeholder="{{ __('tools/ngram-extractor.x_text_placeholder') }}"
             class="w-full px-4 py-3 rounded-lg bg-white border border-gray-200 text-black placeholder:text-gray-400 focus:border-[#00AEEF] focus:ring-2 focus:ring-[#00AEEF]/20 focus:outline-none resize-y"></textarea>
     </div>
     <div class="grid sm:grid-cols-2 gap-4">
@@ -32,7 +32,7 @@
 
 @section('tool_results')
     <div class="grid grid-cols-2 md:grid-cols-4 gap-3 mb-6">
-        @foreach (['words' => 'Mots', 'unique' => 'Mots uniques', 'sentences' => 'Phrases', 'headings' => 'Titres (H1–H6)'] as $key => $label)
+        @foreach (['words' => __('tools/ngram-extractor.x_stat_words'), 'unique' => __('tools/ngram-extractor.x_stat_unique'), 'sentences' => __('tools/ngram-extractor.x_stat_sentences'), 'headings' => __('tools/ngram-extractor.x_stat_headings')] as $key => $label)
             <div class="bg-white rounded-xl border border-gray-200 p-4">
                 <div id="ng-stat-{{ $key }}" class="text-2xl md:text-3xl font-bold text-black">0</div>
                 <div class="text-xs md:text-sm text-gray-500 mt-1">{{ $label }}</div>
@@ -41,12 +41,12 @@
     </div>
     <div class="bg-white rounded-xl border border-gray-200 p-4 md:p-6">
         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-3">
-            <div role="tablist" aria-label="Taille" class="tv-tabs border-0">
-                @foreach ([1 => '1 mot', 2 => '2 mots', 3 => '3 mots', 4 => '4 mots'] as $n => $label)
+            <div role="tablist" aria-label="{{ __('tools/ngram-extractor.x_tabs_label') }}" class="tv-tabs border-0">
+                @foreach ([1 => __('tools/ngram-extractor.x_tab_1'), 2 => __('tools/ngram-extractor.x_tab_2'), 3 => __('tools/ngram-extractor.x_tab_3'), 4 => __('tools/ngram-extractor.x_tab_4')] as $n => $label)
                     <button type="button" role="tab" id="ng-tab-{{ $n }}" aria-selected="{{ $n === 2 ? 'true' : 'false' }}" aria-controls="ng-panel-{{ $n }}" class="tv-tab">{{ $label }}</button>
                 @endforeach
             </div>
-            <input id="ng-filter" type="search" placeholder="Filtrer…"
+            <input id="ng-filter" type="search" placeholder="{{ __('tools/ngram-extractor.x_filter_placeholder') }}"
                 class="h-10 w-full tv-filter-input px-3 rounded-lg bg-white border border-gray-200 text-sm text-black placeholder:text-gray-400 focus:border-[#00AEEF] focus:outline-none" />
         </div>
         @foreach ([1, 2, 3, 4] as $n)

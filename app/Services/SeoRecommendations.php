@@ -237,7 +237,7 @@ class SeoRecommendations
                     'issue' => $check['message'] ?? '',
                     'priority' => ($check['status'] ?? '') === 'fail' ? self::PRIORITY_HIGH : self::PRIORITY_MEDIUM,
                     'severity' => $check['status'] ?? 'warning',
-                ];
+                ] + (isset($check['fix']) ? ['fix' => $check['fix']] : []);
 
                 continue;
             }

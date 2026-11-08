@@ -69,20 +69,20 @@
                 }
 
                 if (!RFC.test(value)) {
-                    show('Adresse e-mail incomplète — format attendu : nom@domaine.com', 'error');
+                    show(@json(__('shared.x_ev_incomplete')), 'error');
                     return 'error';
                 }
 
                 var domain = value.split('@').pop().toLowerCase();
 
                 if (DISPOSABLE.indexOf(domain) !== -1) {
-                    show('Les adresses jetables ne sont pas acceptées. Merci d’utiliser une adresse permanente.',
+                    show(@json(__('shared.x_ev_disposable')),
                         'error');
                     return 'error';
                 }
 
                 if (TYPOS[domain]) {
-                    show('Vouliez-vous dire ' + value.split('@')[0] + '@' + TYPOS[domain] + ' ?', 'warn');
+                    show(@json(__('shared.x_ev_did_you_mean')) + value.split('@')[0] + '@' + TYPOS[domain] + @json(__('shared.x_ev_did_you_mean_end')), 'warn');
                     return 'warn';
                 }
 

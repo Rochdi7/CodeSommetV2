@@ -89,7 +89,7 @@
                             <ul class="list-disc pl-6 space-y-2">
                                 <li><span class="tx-strong">{{ __('legal/privacy-policy.text_13') }}</span>
                                     {{ __('legal/privacy-policy.text_14') }}</li>
-                                <li><span class="tx-strong">Informations commerciales :</span> {{ __('legal/privacy-policy.text_15') }}
+                                <li><span class="tx-strong">{{ __('legal/privacy-policy.x_label_business_info') }}</span> {{ __('legal/privacy-policy.text_15') }}
                                 </li>
                                 <li><span class="tx-strong">{{ __('legal/privacy-policy.text_235') }}</span>
                                     {{ __('legal/privacy-policy.text_16') }}</li>
@@ -118,12 +118,12 @@
                             <h3 class="text-xl font-semibold text-[#0F0F0F] mb-3">{{ __('legal/privacy-policy.text_237') }}
                             </h3>
                             <ul class="list-disc pl-6 space-y-2">
-                                <li><span class="tx-strong">Fournisseurs d'analyse :</span> {{ __('legal/privacy-policy.text_30') }}</li>
+                                <li><span class="tx-strong">{{ __('legal/privacy-policy.x_label_analytics_providers') }}</span> {{ __('legal/privacy-policy.text_30') }}</li>
                                 <li><span class="tx-strong">{{ __('legal/privacy-policy.text_31') }}</span>
                                     {{ __('legal/privacy-policy.text_32') }}</li>
                                 <li><span class="tx-strong">{{ __('legal/privacy-policy.text_238') }}</span>
                                     {{ __('legal/privacy-policy.text_33') }}</li>
-                                <li><span class="tx-strong">Outils marketing :</span> {{ __('legal/privacy-policy.text_34') }}</li>
+                                <li><span class="tx-strong">{{ __('legal/privacy-policy.x_label_marketing_tools') }}</span> {{ __('legal/privacy-policy.text_34') }}</li>
                             </ul>
                         </div>
                     </div>
@@ -286,7 +286,7 @@
                     <div class="space-y-4 text-[#0F0F0F]/70">
                         <p>{{ __('legal/privacy-policy.text_59') }}</p>
                         <ul class="list-disc pl-6 space-y-2">
-                            <li><span class="tx-strong">Chiffrement :</span> {{ __('legal/privacy-policy.text_60') }}</li>
+                            <li><span class="tx-strong">{{ __('legal/privacy-policy.x_label_encryption') }}</span> {{ __('legal/privacy-policy.text_60') }}</li>
                             <li><span class="tx-strong">{{ __('legal/privacy-policy.text_61') }}</span>
                                 {{ __('legal/privacy-policy.text_62') }}</li>
                             <li><span class="tx-strong">{{ __('legal/privacy-policy.text_63') }}</span>
@@ -313,7 +313,7 @@
                                     <line x1="12" x2="12.01" y1="16" y2="16"></line>
                                 </svg></div>
                             <div class="flex-1 text-sm text-[#0F0F0F]/80">
-                                <p><span class="tx-strong">Important :</span> {{ __('legal/privacy-policy.text_69') }}</p>
+                                <p><span class="tx-strong">{{ __('legal/privacy-policy.x_label_important') }}</span> {{ __('legal/privacy-policy.text_69') }}</p>
                             </div>
                         </div>
                     </div>
@@ -347,7 +347,7 @@
                                     {{ __('legal/privacy-policy.text_78') }}</li>
                                 <li><span class="tx-strong">{{ __('legal/privacy-policy.text_79') }}</span>
                                     {{ __('legal/privacy-policy.text_80') }}</li>
-                                <li><span class="tx-strong">Droit d'opposition :</span> {{ __('legal/privacy-policy.text_81') }}</li>
+                                <li><span class="tx-strong">{{ __('legal/privacy-policy.x_label_right_to_object') }}</span> {{ __('legal/privacy-policy.text_81') }}</li>
                                 <li><span class="tx-strong">{{ __('legal/privacy-policy.text_243') }}</span>
                                     {{ __('legal/privacy-policy.text_82') }}</li>
                             </ul>
@@ -370,7 +370,7 @@
                             <h4 class="font-semibold text-[#0F0F0F] mb-3">{{ __('legal/privacy-policy.text_89') }}</h4>
                             <p class="mb-3">{{ __('legal/privacy-policy.text_90') }}</p>
                             <ul class="space-y-2">
-                                <li><span class="tx-strong">Email :</span> <a href="mailto:codesommet@gmail.com"
+                                <li><span class="tx-strong">{{ __('legal/privacy-policy.x_label_email') }}</span> <a href="mailto:codesommet@gmail.com"
                                         class="text-[#00AEEF] hover:underline">{{ __('legal/privacy-policy.text_454') }}</a>
                                 </li>
                                 <li><span class="tx-strong">{{ __('legal/privacy-policy.text_91') }}</span> +212 6 32 58 20 96</li>
@@ -394,11 +394,11 @@
                             <h3 class="text-lg font-semibold text-[#0F0F0F] mb-2">
                                 {{ __('legal/privacy-policy.text_95') }}</h3>
                             <ul class="list-disc pl-6 space-y-2">
-                                <li><span class="tx-strong">Cookies essentiels :</span> {{ __('legal/privacy-policy.text_96') }}</li>
-                                <li><span class="tx-strong">Cookies d'analyse :</span> {{ __('legal/privacy-policy.text_97') }}</li>
+                                <li><span class="tx-strong">{{ __('legal/privacy-policy.x_label_essential_cookies') }}</span> {{ __('legal/privacy-policy.text_96') }}</li>
+                                <li><span class="tx-strong">{{ __('legal/privacy-policy.x_label_analytics_cookies') }}</span> {{ __('legal/privacy-policy.text_97') }}</li>
                                 <li><span class="tx-strong">{{ __('legal/privacy-policy.text_98') }}</span>
                                     {{ __('legal/privacy-policy.text_99') }}</li>
-                                <li><span class="tx-strong">Cookies marketing :</span> {{ __('legal/privacy-policy.text_100') }}</li>
+                                <li><span class="tx-strong">{{ __('legal/privacy-policy.x_label_marketing_cookies') }}</span> {{ __('legal/privacy-policy.text_100') }}</li>
                             </ul>
                         </div>
                         <p>{{ __('legal/privacy-policy.text_101') }}</p>
@@ -483,7 +483,7 @@
                                 <p>{{ __('legal/privacy-policy.text_130') }}</p>
                             </div>
                             <div class="space-y-2">
-                                <p><span class="tx-strong">Email :</span> <a href="mailto:codesommet@gmail.com"
+                                <p><span class="tx-strong">{{ __('legal/privacy-policy.x_label_email') }}</span> <a href="mailto:codesommet@gmail.com"
                                         class="text-[#00AEEF] hover:underline">{{ __('legal/privacy-policy.text_456') }}</a>
                                 </p>
                                 <p><span class="tx-strong">{{ __('legal/privacy-policy.text_131') }}</span> <a href="tel:+212632582096"
@@ -493,8 +493,8 @@
                                         class="text-[#00AEEF] hover:underline">+212 6 32 58 20 96</a></p>
                             </div>
                             <div>
-                                <p><span class="tx-strong">{{ __('legal/privacy-policy.text_133') }}</span> Maroc</p>
-                                <p><span class="tx-strong">{{ __('legal/privacy-policy.text_134') }}</span> Monde entier</p>
+                                <p><span class="tx-strong">{{ __('legal/privacy-policy.text_133') }}</span> {{ __('legal/privacy-policy.x_location_morocco') }}</p>
+                                <p><span class="tx-strong">{{ __('legal/privacy-policy.text_134') }}</span> {{ __('legal/privacy-policy.x_location_worldwide') }}</p>
                             </div>
                             <div class="pt-3 border-t border-[#0F0F0F]/10">
                                 <p class="text-sm">{{ __('legal/privacy-policy.text_135') }}</p>
@@ -503,16 +503,16 @@
                     </div>
                 </div>
                 <div class="mt-12 text-center">
-                    <p class="text-[#0F0F0F]/70 mb-4">Documents juridiques connexes :</p>
+                    <p class="text-[#0F0F0F]/70 mb-4">{{ __('legal/privacy-policy.x_related_docs') }}</p>
                     <div class="flex flex-wrap justify-center gap-3"><a
                             class="px-6 py-3 text-sm font-medium text-[#00AEEF] border-2 border-[#00AEEF] hover:bg-[#00AEEF] hover:text-white rounded-full transition-colors"
-                            href="{{ route('terms-of-service') }}">Conditions d'Utilisation</a><a
+                            href="{{ route('terms-of-service') }}">{{ __('legal/privacy-policy.x_link_terms') }}</a><a
                             class="px-6 py-3 text-sm font-medium text-[#00AEEF] border-2 border-[#00AEEF] hover:bg-[#00AEEF] hover:text-white rounded-full transition-colors"
                             href="{{ route('cookie-policy') }}">{{ __('legal/privacy-policy.text_253') }}</a><a
                             class="px-6 py-3 text-sm font-medium text-[#00AEEF] border-2 border-[#00AEEF] hover:bg-[#00AEEF] hover:text-white rounded-full transition-colors"
                             href="{{ route('refund-policy') }}">{{ __('legal/privacy-policy.text_254') }}</a><a
                             class="px-6 py-3 text-sm font-medium text-[#00AEEF] border-2 border-[#00AEEF] hover:bg-[#00AEEF] hover:text-white rounded-full transition-colors"
-                            href="{{ route('acceptable-use') }}">Politique d'Utilisation Acceptable</a></div>
+                            href="{{ route('acceptable-use') }}">{{ __('legal/privacy-policy.x_link_aup') }}</a></div>
                 </div>
             </div>
         </div>

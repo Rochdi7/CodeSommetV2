@@ -7,6 +7,8 @@ use App\Mail\ToolReportReceived;
 use App\Models\AnalyticsSession;
 use App\Models\ToolReportRequest;
 use App\Services\ToolReports\ToolReportStore;
+use App\Services\ToolReports\ToolReportSummary;
+use App\Support\ApiTranslator;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Log;
@@ -51,16 +53,27 @@ class ToolReportController extends Controller
         if ($summary === null || ! $this->sameSite($summary['url'] ?? null, $v['url'] ?? null)) {
             return response()->json([
                 'success' => false,
-                'message' => 'Ce rapport a expiré. Relancez l\'analyse, puis demandez-le à nouveau.',
+                'message' => __('Ce rapport a expiré. Relancez l\'analyse, puis demandez-le à nouveau.'),
             ], 422);
         }
 
         if ($summary['score'] === null && ($summary['items'] ?? []) === [] && ($summary['fixes'] ?? []) === []) {
-            return response()->json(['success' => false, 'message' => 'Cet outil ne produit pas de rapport à envoyer.'], 422);
+            return response()->json(['success' => false, 'message' => __('Cet outil ne produit pas de rapport à envoyer.')], 422);
         }
 
         if ($v['slug'] === 'website-analyzer') {
             $summary = $this->withGoogleSpeed($summary, ToolReportStore::get($ip, 'core-web-vitals-checker'));
+        }
+
+        // Visiteur EN : le résumé (textes produits en français) est traduit avant l'e-mail.
+        // Sans effet en français.
+        if (app()->getLocale() !== config('localization.default', 'fr')) {
+            $summary['tool'] = ToolReportSummary::toolName($v['slug']);
+            foreach (['headline', 'items', 'fixes'] as $key) {
+                if (isset($summary[$key])) {
+                    $summary[$key] = ApiTranslator::translateDeep($summary[$key]);
+                }
+            }
         }
 
         $email = mb_strtolower(trim($v['email']));
@@ -71,12 +84,12 @@ class ToolReportController extends Controller
             ->where('created_at', '>=', now()->subMinutes(self::DEDUPE_MINUTES))
             ->exists();
         if ($recent) {
-            return response()->json(['success' => true, 'message' => 'Rapport déjà envoyé : vérifiez votre boîte de réception (et les indésirables).']);
+            return response()->json(['success' => true, 'message' => __('Rapport déjà envoyé : vérifiez votre boîte de réception (et les indésirables).')]);
         }
 
         $rateKey = 'tool-report-recipient:' . sha1($email);
         if (RateLimiter::tooManyAttempts($rateKey, self::MAX_PER_EMAIL_PER_DAY)) {
-            return response()->json(['success' => false, 'message' => 'Trop de rapports envoyés à cette adresse aujourd\'hui. Réessayez demain.'], 429);
+            return response()->json(['success' => false, 'message' => __('Trop de rapports envoyés à cette adresse aujourd\'hui. Réessayez demain.')], 429);
         }
         RateLimiter::hit($rateKey, 86400);
 
@@ -99,21 +112,21 @@ class ToolReportController extends Controller
         }
 
         try {
-            Mail::to($lead->email)->send(new ToolReportMail($lead));
+            Mail::to($lead->email)->locale(app()->getLocale())->send(new ToolReportMail($lead));
             $lead->forceFill(['emailed_at' => now()])->save();
         } catch (\Throwable $e) {
             Log::error('Tool report lead #' . $lead->id . ' email failed: ' . $e->getMessage());
 
-            return response()->json(['success' => false, 'message' => 'L\'envoi a échoué. Réessayez dans un instant.'], 502);
+            return response()->json(['success' => false, 'message' => __('L\'envoi a échoué. Réessayez dans un instant.')], 502);
         }
 
         try {
-            Mail::to(config('mail.from.address'))->send(new ToolReportReceived($lead));
+            Mail::to(config('mail.from.address'))->locale(config('localization.default', 'fr'))->send(new ToolReportReceived($lead));
         } catch (\Throwable $e) {
             Log::error('Tool report lead #' . $lead->id . ' admin notification failed: ' . $e->getMessage());
         }
 
-        return response()->json(['success' => true, 'message' => 'C\'est envoyé ! Le rapport arrive dans votre boîte de réception.']);
+        return response()->json(['success' => true, 'message' => __('C\'est envoyé ! Le rapport arrive dans votre boîte de réception.')]);
     }
 
     private function sameSite(?string $stored, ?string $given): bool

@@ -204,4 +204,110 @@ return [
     'seo_fix_c79cbeee' => 'Création de site internet à Marrakech pour les secteurs clés de la ville : riads et hôtels, agences de voyage, artisans, restaurants et cabinets. Nous connaissons les attentes d\'une clientèle à la fois locale et internationale.',
     'seo_fix_3a11b44d' => 'Nos secteurs de spécialisation à Marrakech',
     'seo_fix_25079f4b' => 'De vrais résultats obtenus avec des entreprises de Marrakech',
+    'x_home' => 'Accueil',
+    'x_locations' => 'Emplacements',
+    'x_hero_badge' => 'Nouveaux projets acceptés
+                                    à Marrakech',
+    'x_morocco' => 'Maroc',
+    'x_hero_growth' => 'LA CROISSANCE COMMERCIALE À MARRAKECH',
+    'x_hero_growth_2' => 'LA CROISSANCE
+                                            COMMERCIALE À MARRAKECH',
+    'x_view_portfolio' => 'Voir le Portfolio
+                                    Marrakech',
+    'x_why_choose_us' => 'Pourquoi Nous Choisir',
+    'x_end_to_end' => 'Service Complet de Bout
+                                        en Bout',
+    'x_modern_stack' => 'Stack Technologique
+                                        Moderne',
+    'x_conversion_sites' => 'Sites pensés pour la conversion',
+    'x_clients_many_countries' => 'Clients dans plusieurs pays',
+    'x_industry_expertise' => 'Expertise Sectorielle',
+    'x_alt_fintech' => 'Illustration FinTech',
+    'x_trading_platforms' => 'Plateformes
+                                                de trading',
+    'x_wallet_apps' => 'Applications
+                                                wallet',
+    'x_alt_legal' => 'Illustration Cabinet Juridique',
+    'x_legal_practice' => 'Cabinet Juridique',
+    'x_legal_desc' => 'Sites
+                                        web professionnels pour cabinets d\'avocats avec gestion des dossiers et portails
+                                        clients',
+    'x_case_management' => 'Gestion des
+                                                dossiers',
+    'x_client_portals' => 'Portails
+                                                clients',
+    'x_document_automation' => 'Automatisation
+                                                documentaire',
+    'x_alt_consulting' => 'Illustration Cabinets de Conseil',
+    'x_consulting_firms' => 'Cabinets de Conseil',
+    'x_service_portfolio' => 'Portfolio de
+                                                services',
+    'x_patient_portals' => 'Portails
+                                                patients',
+    'x_alt_real_estate' => 'Illustration Immobilier',
+    'x_virtual_tours' => 'Visites
+                                                virtuelles',
+    'x_agent_dashboards' => 'Tableaux de
+                                                bord agents',
+    'x_alt_saas' => 'Illustration Plateformes SaaS',
+    'x_saas_platforms' => 'Plateformes SaaS',
+    'x_user_authentication' => 'Authentification
+                                                utilisateur',
+    'x_subscription_billing' => 'Facturation
+                                                par abonnement',
+    'x_real_projects_intro' => 'Des projets réels, des résultats concrets.
+                        Découvrez comment nous avons aidé des entreprises de',
+    'x_beauty' => 'Beauté',
+    'x_our_solution' => 'Notre
+                                Solution',
+    'x_discover_portals' => 'Découvrez nos portails immobiliers',
+    'x_measurable_impact' => 'Impact Mesurable',
+    'x_whatsapp_business_api' => 'API
+                            WhatsApp Business',
+    'x_mobile_first_design' => 'Design responsive mobile-first',
+    'x_auth_user_management' => 'Authentification &amp; gestion des
+                                        utilisateurs',
+    'x_custom_price' => 'Sur
+                                            Mesure',
+    'x_connect_whatsapp' => 'Connectez-vous
+                                    sur WhatsApp',
+    'x_monthly_plan' => 'Forfait Mensuel',
+    'x_custom_price_2' => 'Sur
+                                                Mesure',
+    'x_write_whatsapp' => 'Écrivez-nous sur WhatsApp',
+    'x_seo_audit' => 'Audit SEO',
+    'x_analyze_website_free' => 'Analyser Votre Site Web - 100%
+                                Gratuit',
+    'x_other_agencies_in' => 'Autres Agences de',
+    'x_international_agencies' => 'Agences Internationales',
+    'x_dashboard_expertise' => 'Expertise Tableaux
+                                    de Bord',
+    'x_custom_price_3' => 'Sur
+                                        Mesure',
+    'x_modern_stack_2' => 'Stack Technologique
+                                    Moderne',
+    'x_say_about_us' => 'Disent
+                        de
+                        Nous',
+    'x_dont_take_our_word' => 'Ne nous croyez pas sur parole. Écoutez les
+                        entreprises de',
+    'x_next_testimonials' => 'Suivant testimonials',
+    'x_dental_pro_owner' => 'Propriétaire de Dental Pro',
+    'x_go_testimonial_group_1' => 'Aller au groupe de témoignages 1',
+    'x_go_testimonial_group_2' => 'Aller au groupe de témoignages 2',
+    'x_our_agency_rabat' => 'notre agence web à Rabat',
+    'x_our_agency_tangier' => 'notre agence web à Tanger',
+    'x_our_agency_casablanca' => 'notre agence web à Casablanca',
+    'x_free_website_audit' => 'Audit Gratuit de Site Web',
+    'x_view_projects' => 'Voir Nos Projets',
+    'x_contact_us_cta' => 'Nous Contacter',
+    'x_contact_needs' => 'Contactez-nous pour vos besoins
+                                de projet',
+    'x_explore_services' => 'Explorez tous nos services et
+                                offres',
+    'x_join_visionary' => 'Rejoignez les entreprises
+                            visionnaires qui ont choisi l\'excellence',
+    'x_analyze_my_site_free' => 'Analyser Mon Site Gratuitement',
+    'x_analyze_your_website' => 'Analyser
+                                        Votre Site Web',
 ];

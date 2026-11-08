@@ -214,4 +214,97 @@ return [
     'seo_fix_b2b97e36' => 'Nos secteurs de spécialisation à Riyad',
     'seo_fix_4d2549c1' => 'Approuvé par les entreprises de Riyad',
     'seo_fix_5fe2cb2a' => 'Pourquoi Choisir CodeSommet à Riyad ?',
+    'x_home' => 'Accueil',
+    'x_locations' => 'Emplacements',
+    'x_riyadh' => 'Riyad',
+    'x_hero_badge' => 'Nouveaux projets acceptés
+                                    à Riyad',
+    'x_view_portfolio' => 'Voir le portfolio
+                                    de Riyad',
+    'x_why_choose_us' => 'Pourquoi Nous Choisir',
+    'x_end_to_end' => 'Service Complet de Bout
+                                        en Bout',
+    'x_modern_stack' => 'Stack Technologique
+                                        Moderne',
+    'x_industry_expertise' => 'Expertise Sectorielle',
+    'x_trading_platforms' => 'Plateformes
+                                                de trading',
+    'x_wallet_apps' => 'Applications
+                                                wallet',
+    'x_legal_practice' => 'Cabinet Juridique',
+    'x_legal_desc' => 'Sites
+                                        web professionnels pour cabinets d\'avocats avec gestion des dossiers et portails
+                                        clients',
+    'x_case_management' => 'Gestion des
+                                                dossiers',
+    'x_client_portals' => 'Portails
+                                                clients',
+    'x_document_automation' => 'Automatisation
+                                                documentaire',
+    'x_consulting_firms' => 'Cabinets de Conseil',
+    'x_service_portfolio' => 'Portfolio de
+                                                services',
+    'x_patient_portals' => 'Portails
+                                                patients',
+    'x_virtual_tours' => 'Visites
+                                                virtuelles',
+    'x_agent_dashboards' => 'Tableaux de
+                                                bord agents',
+    'x_saas_platforms' => 'Plateformes SaaS',
+    'x_user_authentication' => 'Authentification
+                                                utilisateur',
+    'x_subscription_billing' => 'Facturation
+                                                par abonnement',
+    'x_real_projects_intro' => 'Des projets réels, des résultats concrets.
+                        Découvrez comment nous avons aidé des entreprises basées à',
+    'x_beauty' => 'Beauté',
+    'x_morocco' => 'Maroc',
+    'x_our_solution' => 'Notre
+                                Solution',
+    'x_discover_offer' => 'Découvrez notre offre de',
+    'x_link_real_estate' => 'développement de sites immobiliers sur mesure',
+    'x_measurable_impact' => 'Impact Mesurable',
+    'x_whatsapp_business_api' => 'API
+                            WhatsApp Business',
+    'x_ai_search' => 'Recherche
+                            IA',
+    'x_mobile_first_design' => 'Design responsive mobile-first',
+    'x_auth_user_management' => 'Authentification &amp; gestion des
+                                        utilisateurs',
+    'x_custom_price' => 'Sur
+                                            Mesure',
+    'x_plan' => 'Forfait',
+    'x_custom_price_2' => 'Sur
+                                                Mesure',
+    'x_seo_audit' => 'Audit SEO',
+    'x_analyze_website_free' => 'Analyser Votre Site Web - 100 %
+                                Gratuit',
+    'x_other_agencies' => 'Autres agences à Riyad',
+    'x_international_agencies' => 'Agences Internationales',
+    'x_dashboard_expertise' => 'Expertise Tableau de
+                                    Bord',
+    'x_custom' => 'Personnalisé',
+    'x_modern_stack_2' => 'Stack Technologique
+                                    Moderne',
+    'x_businesses_in' => 'les entreprises de Riyad',
+    'x_say_about_us' => 'disent de
+                        nous',
+    'x_dont_take_our_word' => 'Ne nous croyez pas sur parole. Écoutez les
+                        entreprises de',
+    'x_next_testimonials' => 'Suivant testimonials',
+    'x_go_testimonial_group_1' => 'Aller au groupe de témoignages 1',
+    'x_go_testimonial_group_2' => 'Aller au groupe de témoignages 2',
+    'x_uae' => 'Émirats arabes unis',
+    'x_our_agency_dubai' => 'notre agence web à Dubaï',
+    'x_explore_more' => 'Explorer davantage',
+    'x_free_website_audit' => 'Audit Gratuit de Site Web',
+    'x_view_projects' => 'Voir Nos Projets',
+    'x_contact_us' => 'Contactez-nous',
+    'x_contact_needs' => 'Contactez-nous pour vos besoins
+                                de projet',
+    'x_explore_services' => 'Explorez tous nos services et
+                                offres',
+    'x_analyze_my_site_free' => 'Analyser Mon Site Gratuitement',
+    'x_analyze_your_website' => 'Analyser
+                                        Votre Site Web',
 ];

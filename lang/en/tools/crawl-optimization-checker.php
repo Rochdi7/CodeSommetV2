@@ -1,0 +1,52 @@
+<?php
+
+return [
+    'title' => 'Free Crawl Budget Optimization Checker | CodeSommet',
+    'meta_description' => 'Free crawl budget checker: crawl up to 50 pages like a bot and find links to errors, redirects or noindex, deep pages, parameter URLs, duplicate titles.',
+    'meta_keywords' => 'crawl budget,crawl optimization,crawl budget checker,broken links,internal redirects,noindex,click depth,robots.txt,technical seo audit',
+    'og_title' => 'Free Crawl Optimization Checker',
+    'og_description' => 'Internal links to errors, redirects and noindex pages, depth, parameters: what wastes the crawling of your site.',
+    'twitter_description' => 'What wastes the crawling of your site, page by page, with the links to fix.',
+    'breadcrumb' => 'Crawl Optimization',
+    'h1' => 'Free Crawl Budget Optimization Checker',
+    'intro' => 'Every internal link to an error, a redirect or a page excluded from the index wastes bots\' time. Crawl your site the way they do and get the list of links to fix, along with the pages that contain them.',
+    'btn_submit' => 'Crawl site',
+    'fields' => [
+        ['name' => 'url', 'label' => 'Start page', 'type' => 'url', 'required' => true,
+            'placeholder' => 'https://example.com/',
+            'help' => 'Usually the homepage. The crawl is limited to 50 pages on the same domain.'],
+    ],
+    'score_note' => 'Results cover the crawled sample (50 pages and 20 seconds max), never extrapolated to the whole site. robots.txt and nofollow are respected; redirects are recorded, not followed blindly.',
+    'how' => [
+        'Enter the start page, usually the homepage.',
+        'The tool follows internal links like a bot, respecting robots.txt, up to 50 pages.',
+        'Replace links to redirects with the final URL, fix or remove links to errors, and do not link to pages you exclude from the index.',
+    ],
+    'faq_intro' => 'Optimizing how your site is crawled',
+    'faq' => [
+        ['q' => 'Does crawl budget matter for small sites?',
+            'a' => 'Google notes that crawl budget is mostly a concern for large sites. But links to errors or redirects also slow down the discovery of new pages and dilute internal links on a small site: these are quick fixes that are always worthwhile.'],
+        ['q' => 'Why fix links that point to a redirect?',
+            'a' => 'Each redirect adds a request before the page is reached. Putting the final URL directly in your links speeds up crawling and page loads for visitors.'],
+        ['q' => 'How is this different from the crawl visualizer?',
+            'a' => 'The visualizer draws your link structure as a graph. This tool turns the crawl into a list of issues to fix, with the pages that contain each faulty link.'],
+        ['q' => 'My site has more than 50 pages: is the analysis complete?',
+            'a' => 'No: the tool stops at 50 pages or 20 seconds and says so under “Sample coverage”. Start from another page (a section or category) to crawl another part of the site.'],
+    ],
+    'related' => [
+        ['slug' => 'crawl-visualizer', 'title' => 'Crawl Visualizer', 'desc' => 'See your site\'s link structure as a graph.'],
+        ['slug' => 'broken-link-checker', 'title' => 'Broken Link Checker', 'desc' => 'Test every internal and external link on a page.'],
+        ['slug' => 'robots-txt-tester', 'title' => 'robots.txt Tester', 'desc' => 'Check whether a specific URL is allowed for a bot.'],
+    ],
+    'usage' => 'sites crawled',
+    'cta' => [
+        'title' => 'Site Structure Needs a Reset?',
+        'text' => 'We fix internal linking, redirects and indexing rules so bots quickly find your most important pages',
+    ],
+    'card_title' => 'Crawl Optimization Checker',
+    'card_desc' => 'Internal links to errors, redirects and noindex pages, depth and parameters, on a 50-page sample',
+    'x_pages_explorees' => 'Pages crawled',
+    'x_profondeur_max' => 'Max depth',
+    'x_redirections_liees' => 'Linked redirects',
+    'x_erreurs_liees' => 'Linked errors',
+];

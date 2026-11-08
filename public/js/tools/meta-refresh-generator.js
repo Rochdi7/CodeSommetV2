@@ -4,6 +4,7 @@
  */
 (function () {
     'use strict';
+    var csT = window.csT || function (s, v) { if (v) { for (var k in v) { s = String(s).split('{' + k + '}').join(v[k]); } } return s; };
     CodeSommetTools.onReady(function () {
         var toolSection = document.querySelector('section.max-w-5xl');
         if (!toolSection) return;
@@ -28,7 +29,7 @@
             var delay = delayInput ? parseInt(delayInput.value) || 0 : 0;
 
             if (!url) {
-                CodeSommetTools.showError('Veuillez saisir l’URL de destination');
+                CodeSommetTools.showError(csT('Veuillez saisir l’URL de destination'));
                 return;
             }
 
@@ -37,12 +38,12 @@
             }
 
             try { new URL(url); } catch (e) {
-                CodeSommetTools.showError('Veuillez saisir une URL valide');
+                CodeSommetTools.showError(csT('Veuillez saisir une URL valide'));
                 return;
             }
 
             if (delay < 0 || delay > 10) {
-                CodeSommetTools.showError('Le délai doit être compris entre 0 et 10 secondes');
+                CodeSommetTools.showError(csT('Le délai doit être compris entre 0 et 10 secondes'));
                 return;
             }
 
@@ -62,17 +63,17 @@
             var resultHtml = '<div id="tool-results" class="space-y-6 mt-8">' +
                 '<div class="bg-white rounded-2xl border-2 border-gray-200 p-8"><div class="space-y-4">' +
                 '<div class="flex items-center justify-between">' +
-                '<h3 class="text-lg font-semibold text-[#0F0F0F]">Page de redirection générée</h3>' +
+                '<h3 class="text-lg font-semibold text-[#0F0F0F]">' + csT('Page de redirection générée') + '</h3>' +
                 '<div class="flex gap-2">' +
                 '<button id="copy-result-btn" class="flex items-center gap-2 px-4 py-2 text-sm font-medium rounded-full bg-gray-100 hover:bg-[#00AEEF] hover:text-white transition-colors">' +
-                '<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg> Copier</button>' +
+                '<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg> ' + csT('Copier') + '</button>' +
                 '<button id="download-result-btn" class="flex items-center gap-2 px-4 py-2 text-sm font-medium rounded-full bg-gray-100 hover:bg-[#00AEEF] hover:text-white transition-colors">' +
                 '<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg> Download</button>' +
                 '</div></div>' +
                 '<div class="bg-[#F8F8F8] rounded-lg p-4 border border-gray-200 overflow-x-auto">' +
                 '<pre class="text-sm text-[#0F0F0F] font-mono whitespace-pre">' + escapeHtml(html) + '</pre></div>' +
                 '<div class="grid grid-cols-2 gap-4">' +
-                '<div class="bg-[#F8F8F8] p-3 rounded-lg"><div class="text-sm font-semibold text-[#00AEEF]">URL de redirection</div><div class="text-xs text-gray-600 break-all mt-1">' + escapeHtml(url) + '</div></div>' +
+                '<div class="bg-[#F8F8F8] p-3 rounded-lg"><div class="text-sm font-semibold text-[#00AEEF]">' + csT('URL de redirection') + '</div><div class="text-xs text-gray-600 break-all mt-1">' + escapeHtml(url) + '</div></div>' +
                 '<div class="bg-[#F8F8F8] p-3 rounded-lg"><div class="text-sm font-semibold text-[#00AEEF]">Delay</div><div class="text-xs text-gray-600 mt-1">' + delay + ' second' + (delay !== 1 ? 's' : '') + '</div></div>' +
                 '</div></div></div></div>';
 
@@ -91,6 +92,6 @@
                 .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
         }
 
-        CodeSommetTools.initUsageCounter('meta-refresh-generator', 'pages de redirection générées');
+        CodeSommetTools.initUsageCounter('meta-refresh-generator', csT('pages de redirection générées'));
     });
 })();

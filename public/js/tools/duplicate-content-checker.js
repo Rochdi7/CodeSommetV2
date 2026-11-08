@@ -4,6 +4,7 @@
  */
 (function () {
     'use strict';
+    var csT = window.csT || function (s, v) { if (v) { for (var k in v) { s = String(s).split('{' + k + '}').join(v[k]); } } return s; };
     CodeSommetTools.onReady(function () {
         var toolSection = document.querySelector('section.max-w-5xl');
         if (!toolSection) return;
@@ -22,7 +23,7 @@
             var text2 = textarea2.value.trim();
 
             if (!text1 || !text2) {
-                CodeSommetTools.showError('Veuillez remplir les deux champs de texte');
+                CodeSommetTools.showError(csT('Veuillez remplir les deux champs de texte'));
                 return;
             }
 
@@ -93,7 +94,7 @@
             // Matching phrases
             if (r.matchingPhrases.length > 0) {
                 html += '<div class="bg-white rounded-xl border border-gray-100 p-6">' +
-                    '<h3 class="text-lg font-bold text-black mb-4">Expressions communes</h3>' +
+                    '<h3 class="text-lg font-bold text-black mb-4">' + csT('Expressions communes') + '</h3>' +
                     '<div class="flex flex-wrap gap-2">';
                 r.matchingPhrases.forEach(function (p) {
                     html += '<span class="px-3 py-1 bg-' + color + '-50 text-' + color + '-700 rounded-full text-sm font-medium">' + escapeHtml(p) + '</span>';
@@ -118,6 +119,6 @@
                 .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
         }
 
-        CodeSommetTools.initUsageCounter('duplicate-content-checker', 'comparaisons de contenu effectuées');
+        CodeSommetTools.initUsageCounter('duplicate-content-checker', csT('comparaisons de contenu effectuées'));
     });
 })();

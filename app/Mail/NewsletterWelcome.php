@@ -20,7 +20,7 @@ class NewsletterWelcome extends Mailable
     public function envelope(): Envelope
     {
         return new Envelope(
-            subject: 'Bienvenue dans la newsletter CodeSommet',
+            subject: __('Bienvenue dans la newsletter CodeSommet'),
             replyTo: [config('mail.from.address')],
         );
     }

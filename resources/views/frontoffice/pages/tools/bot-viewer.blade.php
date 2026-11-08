@@ -10,7 +10,7 @@
     <fieldset class="space-y-2">
         <legend class="block text-sm font-medium text-black">{{ $t('label_bots') }}</legend>
         <div class="flex flex-wrap gap-2">
-            @foreach (['googlebot-mobile' => ['Googlebot smartphone', true], 'googlebot-desktop' => ['Googlebot ordinateur', false], 'bingbot' => ['Bingbot', true], 'gptbot' => ['GPTBot', false], 'claudebot' => ['ClaudeBot', false], 'perplexitybot' => ['PerplexityBot', false], 'facebook' => ['Facebook', false], 'curl' => ['curl', false]] as $key => [$label, $on])
+            @foreach (['googlebot-mobile' => ['Googlebot smartphone', true], 'googlebot-desktop' => [$t('x_googlebot_ordinateur'), false], 'bingbot' => ['Bingbot', true], 'gptbot' => ['GPTBot', false], 'claudebot' => ['ClaudeBot', false], 'perplexitybot' => ['PerplexityBot', false], 'facebook' => ['Facebook', false], 'curl' => ['curl', false]] as $key => [$label, $on])
                 <label class="tv-toggle inline-flex items-center gap-2 h-9 px-3 rounded-lg text-xs font-semibold cursor-pointer tv-select-none">
                     <input type="checkbox" name="bots" value="{{ $key }}" @checked($on) class="accent-[#00AEEF]" />{{ $label }}
                 </label>
@@ -24,12 +24,12 @@
 @section('tool_results')
     <div id="bv-verdict" class="mb-6"></div>
     <div class="bg-white rounded-xl border border-gray-200 mb-6">
-        <div class="p-4 border-b border-gray-200"><h2 class="text-lg font-semibold text-gray-900">Comparaison</h2></div>
+        <div class="p-4 border-b border-gray-200"><h2 class="text-lg font-semibold text-gray-900">{{ $t('x_comparaison') }}</h2></div>
         <div id="bv-table"></div>
     </div>
     <div class="bg-white rounded-xl border border-gray-200 p-4 md:p-6">
-        <h2 class="text-lg font-semibold text-gray-900 mb-3">Texte reçu par chaque robot</h2>
-        <div role="tablist" aria-label="Robot" id="bv-tabs" class="tv-tabs mb-3"></div>
+        <h2 class="text-lg font-semibold text-gray-900 mb-3">{{ $t('x_texte_recu_par_chaque_robot') }}</h2>
+        <div role="tablist" aria-label="{{ $t('x_robot') }}" id="bv-tabs" class="tv-tabs mb-3"></div>
         <div id="bv-panels"></div>
     </div>
 @endsection

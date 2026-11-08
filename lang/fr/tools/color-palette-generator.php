@@ -44,4 +44,10 @@ return [
     'text_33' => 'Nous créons des outils alimentés par l\'IA, des tableaux de bord et des automatisations qui génèrent de vrais résultats',
     'text_34' => 'Réserver un Appel Découverte',
     'text_35' => '50+ projets réussis • Livraison en 48h • Sans engagement',
+    'x_outils_seo' => 'Outils SEO',
+    'x_generateur_code_qr' => 'Générateur de Code QR',
+    'x_essayer_gratuitement' => 'Essayer gratuitement',
+    'x_minificateur_css' => 'Minificateur CSS',
+    'x_outils_gratuits' => 'Outils
+                    Gratuits',
 ];

@@ -89,4 +89,15 @@ return [
     'text_469' => 'Automatisation',
     'ml_869' => 'intégrations',
     'attr_1369' => 'Catalogue de Circuits',
+    'x_tech_stack' => 'Stack
+                        Technologique',
+    'x_impact' => 'Impact Mesurable',
+    'x_next_project' => 'Projet suivant',
+    'x_intro_pre' => 'Découvrez également',
+    'x_intro_link' => 'nos projets pour des entreprises marocaines à Casablanca',
+    'x_duration' => '5 jours',
+    'x_monthly_traffic' => 'Trafic Mensuel',
+    'x_stack_routes' => '277 Routes API',
+    'x_monthly_visitors' => 'Visiteurs Mensuels',
+    'x_testimonial_role' => 'Fondateur, Morocco Quest',
 ];

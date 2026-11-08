@@ -55,4 +55,12 @@ return [
     'link_ssl_anchor' => 'vérificateur de certificat SSL/TLS',
     'link_get_quote_intro' => 'Prêt à lancer votre site en toute confiance ?',
     'link_get_quote_anchor' => 'demander un devis avant votre lancement',
+    'x_breadcrumb_tools' => 'Outils SEO',
+    'x_rel_domain_health' => 'Vérificateur de Santé du Domaine',
+    'x_rel_heading_desc' => 'Arbre visuel H1-H6 avec validation
+SEO',
+    'x_try_free' => 'Essayez gratuitement',
+    'x_cat_seo' => 'seo',
+    'x_free_tools' => 'Outils
+Gratuits',
 ];

@@ -7,6 +7,7 @@
  */
 (function () {
     'use strict';
+    var csT = window.csT || function (s, v) { if (v) { for (var k in v) { s = String(s).split('{' + k + '}').join(v[k]); } } return s; };
 
     var T = window.ToolsV2;
     var $ = T.$;
@@ -70,7 +71,7 @@
         if (!value) return '';
         var d = new Date(value + 'T00:00:00');
         if (isNaN(d)) return '';
-        return d.toLocaleDateString('fr-FR', { day: 'numeric', month: 'short', year: 'numeric' });
+        return d.toLocaleDateString(csT('fr-FR'), { day: 'numeric', month: 'short', year: 'numeric' });
     }
 
     function read() {
@@ -88,9 +89,9 @@
     function render(device, data, dark) {
         var limits = LIMITS[device];
         var u = displayUrl(data.url);
-        var title = truncate(data.title || 'Titre de la page', TITLE_FONT, limits.title);
+        var title = truncate(data.title || csT('Titre de la page'), TITLE_FONT, limits.title);
         var dateText = formatDate(data.date);
-        var descSource = (dateText ? dateText + ' — ' : '') + (data.description || 'Google affichera ici votre meta description, ou un extrait de la page s\'il la juge plus pertinente.');
+        var descSource = (dateText ? dateText + ' — ' : '') + (data.description || csT('Google affichera ici votre meta description, ou un extrait de la page s\'il la juge plus pertinente.'));
         var desc = truncate(descSource, DESC_FONT, limits.description);
         var el = $('sp-preview-' + device);
         el.classList.toggle('tv-serp--dark', dark);
@@ -116,8 +117,8 @@
         var dark = $('sp-dark').getAttribute('aria-pressed') === 'true';
         var tPx = width(data.title, TITLE_FONT);
         var dPx = width(data.description, DESC_FONT);
-        $('sp-title-count').textContent = data.title.length + ' car. · ' + tPx + ' px / ' + LIMITS.desktop.title + ' px';
-        $('sp-description-count').textContent = data.description.length + ' car. · ' + dPx + ' px / ' + LIMITS.desktop.description + ' px';
+        $('sp-title-count').textContent = csT('{n} car. · {px} px / {max} px', { n: data.title.length, px: tPx, max: LIMITS.desktop.title });
+        $('sp-description-count').textContent = csT('{n} car. · {px} px / {max} px', { n: data.description.length, px: dPx, max: LIMITS.desktop.description });
         meter('sp-title-meter', tPx, LIMITS.desktop.title);
         meter('sp-description-meter', dPx, LIMITS.desktop.description);
         if (!$('tv-results').classList.contains('hidden')) {
@@ -130,7 +131,7 @@
     function analyze() {
         var live = updateLive();
         var data = live.data;
-        if (!data.title) throw new Error('Saisissez au moins une balise title.');
+        if (!data.title) throw new Error(csT('Saisissez au moins une balise title.'));
         var dark = $('sp-dark').getAttribute('aria-pressed') === 'true';
         var d = render('desktop', data, dark);
         var m = render('mobile', data, dark);
@@ -140,37 +141,37 @@
         var kw = data.keyword.toLowerCase();
 
         checks.push(tPx > LIMITS.desktop.title
-            ? { status: 'fail', title: 'Titre tronqué sur ordinateur (' + tPx + ' px > ' + LIMITS.desktop.title + ' px)', detail: 'Raccourcissez-le ou placez l\'essentiel au début : la fin sera remplacée par « ... ».' }
+            ? { status: 'fail', title: csT('Titre tronqué sur ordinateur ({px} px > {max} px)', { px: tPx, max: LIMITS.desktop.title }), detail: csT('Raccourcissez-le ou placez l\'essentiel au début : la fin sera remplacée par « ... ».') }
             : tPx > LIMITS.desktop.title * 0.9
-                ? { status: 'warn', title: 'Titre proche de la limite (' + tPx + ' px)', detail: 'Google ajuste régulièrement la largeur disponible ; gardez une marge.' }
-                : { status: 'pass', title: 'Titre dans la largeur disponible (' + tPx + ' px / ' + LIMITS.desktop.title + ' px)' });
-        if (tPx > LIMITS.mobile.title) checks.push({ status: 'fail', title: 'Titre tronqué sur mobile (' + tPx + ' px > ' + LIMITS.mobile.title + ' px)' });
-        if (data.title.length < 30) checks.push({ status: 'warn', title: 'Titre court (' + data.title.length + ' caractères)', detail: 'Vous disposez de place pour préciser le sujet ou ajouter un bénéfice.' });
-        if (data.title.length > TITLE_CHARS) checks.push({ status: 'info', title: 'Titre de ' + data.title.length + ' caractères', detail: 'Au-delà de ' + TITLE_CHARS + ' caractères, Google réécrit plus souvent le titre, même s\'il tient en largeur.' });
-        if (/[A-Z]{6,}/.test(data.title)) checks.push({ status: 'warn', title: 'Mots entièrement en majuscules', detail: 'Les majuscules prennent plus de place et sont souvent réécrites par Google.' });
-        if ((data.title.match(/[|\-–—:]/g) || []).length > 2) checks.push({ status: 'warn', title: 'Beaucoup de séparateurs dans le titre', detail: 'Un titre haché en segments ressemble à du bourrage de mots-clés.' });
+                ? { status: 'warn', title: csT('Titre proche de la limite ({px} px)', { px: tPx }), detail: csT('Google ajuste régulièrement la largeur disponible ; gardez une marge.') }
+                : { status: 'pass', title: csT('Titre dans la largeur disponible ({px} px / {max} px)', { px: tPx, max: LIMITS.desktop.title }) });
+        if (tPx > LIMITS.mobile.title) checks.push({ status: 'fail', title: csT('Titre tronqué sur mobile ({px} px > {max} px)', { px: tPx, max: LIMITS.mobile.title }) });
+        if (data.title.length < 30) checks.push({ status: 'warn', title: csT('Titre court ({n} caractères)', { n: data.title.length }), detail: csT('Vous disposez de place pour préciser le sujet ou ajouter un bénéfice.') });
+        if (data.title.length > TITLE_CHARS) checks.push({ status: 'info', title: csT('Titre de {n} caractères', { n: data.title.length }), detail: csT('Au-delà de {max} caractères, Google réécrit plus souvent le titre, même s\'il tient en largeur.', { max: TITLE_CHARS }) });
+        if (/[A-Z]{6,}/.test(data.title)) checks.push({ status: 'warn', title: csT('Mots entièrement en majuscules'), detail: csT('Les majuscules prennent plus de place et sont souvent réécrites par Google.') });
+        if ((data.title.match(/[|\-–—:]/g) || []).length > 2) checks.push({ status: 'warn', title: csT('Beaucoup de séparateurs dans le titre'), detail: csT('Un titre haché en segments ressemble à du bourrage de mots-clés.') });
 
         if (!data.description) {
-            checks.push({ status: 'warn', title: 'Aucune meta description', detail: 'Google choisira lui-même un extrait de la page.' });
+            checks.push({ status: 'warn', title: csT('Aucune meta description'), detail: csT('Google choisira lui-même un extrait de la page.') });
         } else {
             checks.push(dPx > LIMITS.desktop.description
-                ? { status: 'fail', title: 'Description tronquée sur ordinateur (' + dPx + ' px > ' + LIMITS.desktop.description + ' px)', detail: 'Placez le message principal et l\'appel à l\'action dans les 120 premiers caractères.' }
+                ? { status: 'fail', title: csT('Description tronquée sur ordinateur ({px} px > {max} px)', { px: dPx, max: LIMITS.desktop.description }), detail: csT('Placez le message principal et l\'appel à l\'action dans les 120 premiers caractères.') }
                 : dPx > LIMITS.desktop.description * 0.9
-                    ? { status: 'warn', title: 'Description proche de la limite (' + dPx + ' px)' }
-                    : { status: 'pass', title: 'Description dans la largeur disponible (' + dPx + ' px / ' + LIMITS.desktop.description + ' px)' });
-            if (dPx > LIMITS.mobile.description) checks.push({ status: 'fail', title: 'Description tronquée sur mobile (' + dPx + ' px > ' + LIMITS.mobile.description + ' px)' });
-            if (data.description.length < 70) checks.push({ status: 'warn', title: 'Description courte (' + data.description.length + ' caractères)', detail: 'Visez 120 à ' + DESC_CHARS + ' caractères pour occuper l\'espace et convaincre.' });
-            if (!/[!?.…]$/.test(data.description)) checks.push({ status: 'info', title: 'La description ne se termine pas par une ponctuation', detail: 'Une phrase complète est plus lisible et moins souvent remplacée.' });
+                    ? { status: 'warn', title: csT('Description proche de la limite ({px} px)', { px: dPx }) }
+                    : { status: 'pass', title: csT('Description dans la largeur disponible ({px} px / {max} px)', { px: dPx, max: LIMITS.desktop.description }) });
+            if (dPx > LIMITS.mobile.description) checks.push({ status: 'fail', title: csT('Description tronquée sur mobile ({px} px > {max} px)', { px: dPx, max: LIMITS.mobile.description }) });
+            if (data.description.length < 70) checks.push({ status: 'warn', title: csT('Description courte ({n} caractères)', { n: data.description.length }), detail: csT('Visez 120 à {max} caractères pour occuper l\'espace et convaincre.', { max: DESC_CHARS }) });
+            if (!/[!?.…]$/.test(data.description)) checks.push({ status: 'info', title: csT('La description ne se termine pas par une ponctuation'), detail: csT('Une phrase complète est plus lisible et moins souvent remplacée.') });
         }
 
         if (kw) {
             var inTitle = data.title.toLowerCase().indexOf(kw) !== -1;
             var inDesc = data.description.toLowerCase().indexOf(kw) !== -1;
-            checks.push(inTitle ? { status: 'pass', title: 'Mot-clé présent dans le titre' + (data.title.toLowerCase().indexOf(kw) > 30 ? ' (plutôt loin du début)' : '') } : { status: 'warn', title: 'Mot-clé absent du titre', detail: 'Le titre est le premier signal de pertinence lu par Google et par l\'internaute.' });
-            checks.push(inDesc ? { status: 'pass', title: 'Mot-clé présent dans la description (affiché en gras)' } : { status: 'info', title: 'Mot-clé absent de la description', detail: 'Google met en gras les termes de la requête : les inclure attire l\'œil.' });
+            checks.push(inTitle ? { status: 'pass', title: csT('Mot-clé présent dans le titre') + (data.title.toLowerCase().indexOf(kw) > 30 ? csT(' (plutôt loin du début)') : '') } : { status: 'warn', title: csT('Mot-clé absent du titre'), detail: csT('Le titre est le premier signal de pertinence lu par Google et par l\'internaute.') });
+            checks.push(inDesc ? { status: 'pass', title: csT('Mot-clé présent dans la description (affiché en gras)') } : { status: 'info', title: csT('Mot-clé absent de la description'), detail: csT('Google met en gras les termes de la requête : les inclure attire l\'œil.') });
         }
-        if (data.url && /[A-Z]/.test(new URL(data.url).pathname)) checks.push({ status: 'info', title: 'L\'URL contient des majuscules', detail: 'Préférez des URL en minuscules pour éviter les doublons.' });
-        if (data.url && new URL(data.url).pathname.split('/').filter(Boolean).length > 4) checks.push({ status: 'info', title: 'URL profonde (' + new URL(data.url).pathname.split('/').filter(Boolean).length + ' niveaux)', detail: 'Google remplace souvent les longs chemins par un fil d\'Ariane.' });
+        if (data.url && /[A-Z]/.test(new URL(data.url).pathname)) checks.push({ status: 'info', title: csT('L\'URL contient des majuscules'), detail: csT('Préférez des URL en minuscules pour éviter les doublons.') });
+        if (data.url && new URL(data.url).pathname.split('/').filter(Boolean).length > 4) checks.push({ status: 'info', title: csT('URL profonde ({n} niveaux)', { n: new URL(data.url).pathname.split('/').filter(Boolean).length }), detail: csT('Google remplace souvent les longs chemins par un fil d\'Ariane.') });
 
         $('sp-checks').innerHTML = T.checks(checks);
         lastAnalysis = {
@@ -200,7 +201,7 @@
                     $('sp-url').value = data.canonical || data.url;
                     $('sp-title').value = data.title || data.ogTitle || '';
                     $('sp-description').value = data.description || data.ogDescription || '';
-                    if (!data.title && !data.description) T.showError('Aucun titre ni description trouvés sur cette page.');
+                    if (!data.title && !data.description) T.showError(csT('Aucun titre ni description trouvés sur cette page.'));
                     updateLive();
                 })
                 .catch(function (err) { T.showError(err.message); })
@@ -210,14 +211,14 @@
 
         T.register({
             slug: 'serp-snippet-preview',
-            usageText: 'extraits simulés',
+            usageText: csT('extraits simulés'),
             run: analyze,
             target: function () { return $('sp-url').value.trim(); },
             fileHint: function () { return $('sp-url').value.trim(); },
             summary: function () {
                 var a = lastAnalysis;
-                return ['Aperçu SERP — ' + a.url, 'Titre (' + a.titleChars + ' car., ' + a.titlePx + ' px) : ' + a.title,
-                    'Description (' + a.descriptionChars + ' car., ' + a.descriptionPx + ' px) : ' + a.description, '']
+                return [csT('Aperçu SERP — {url}', { url: a.url }), csT('Titre ({n} car., {px} px) : {text}', { n: a.titleChars, px: a.titlePx, text: a.title }),
+                    csT('Description ({n} car., {px} px) : {text}', { n: a.descriptionChars, px: a.descriptionPx, text: a.description }), '']
                     .concat(a.checks.map(function (c) { return '- [' + c.status + '] ' + c.title; })).join('\n');
             },
             rows: function () { return lastAnalysis.checks.map(function (c) { return { status: c.status, check: c.title, detail: c.detail || '' }; }); }

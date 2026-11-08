@@ -262,4 +262,120 @@ return [
     'faq_q10' => 'Développez-vous aussi des applications web sur mesure qui ne sont pas des SaaS ?',
     'faq_a10' => 'Oui. Une partie de nos projets sont des applications web sur mesure à usage interne ou réservé à vos clients : portail client, back-office de gestion, outil de devis, CRM adapté à votre processus ou tableau de bord de pilotage. Le développement suit la même méthode que pour un SaaS (cadrage, maquettes, livraisons par étapes), sans la couche d\'abonnement et de multi-tenant si elle n\'est pas nécessaire.',
     'seo_fix_bdc6dd02' => 'Vous avez des questions ? Nous avons les réponses. Voici les questions les plus courantes des éditeurs SaaS et B2B.',
+    'x_accueil' => 'Accueil',
+    'x_saas_amp_logiciels_b2b' => 'SaaS &amp;
+Logiciels B2B',
+    'x_saas_amp_logiciels_b2b_l2' => 'SaaS &amp; Logiciels B2B',
+    'x_saas_amp_logiciels_b2b_l3' => 'SaaS &amp; Logiciels
+B2B',
+    'x_saas_amp_logiciels_b2b_l4' => 'SaaS
+&amp; Logiciels B2B',
+    'x_accepte_actuellement_les' => 'Accepte Actuellement les',
+    'x_projets' => 'Projets',
+    'x_tableaux_de_bord_utilisateurs' => 'TABLEAUX
+DE BORD UTILISATEURS',
+    'x_voir_le_portfolio_saas' => 'Voir le Portfolio
+SaaS',
+    'x_pourquoi_nous_choisir' => 'Pourquoi Nous Choisir',
+    'x_pourquoi_choisir_codesommet_dans_le' => 'Pourquoi Choisir CodeSommet dans le secteur',
+    'x_une_part_importante_de_nos' => 'Une Part Importante de Nos Clients est
+dans le SaaS',
+    'x_parcours_utilisateur_complet' => 'Parcours Utilisateur
+Complet',
+    'x_architecture_multi_tenant' => 'Architecture
+Multi-Tenant',
+    'x_entreprises' => 'Entreprises',
+    'x_projets_livres_sur_mesure' => 'Projets livrés sur mesure',
+    'x_prospects_generes_pour_nos_clients' => 'Prospects générés pour nos clients',
+    'x_clients_accompagnes' => 'Clients accompagnés',
+    'x_aucune_analytique_sur_le_comportement' => 'Aucune Analytique sur le Comportement Utilisateur',
+    'x_sites_web' => 'Sites Web',
+    'x_tout_ce_dont_votre_entreprise' => 'Tout ce dont votre entreprise SaaS &amp;
+logiciels B2B a besoin en une seule plateforme',
+    'x_widgets_amp_mises_en_page' => 'Widgets &amp; mises en page
+personnalisables',
+    'x_export_de_rapports_csv_pdf' => 'Export de rapports (CSV,
+PDF)',
+    'x_le_plus_populaire' => 'LE PLUS POPULAIRE',
+    'x_panneau_d_administration' => 'Panneau d\'Administration',
+    'x_terrain_de_jeu_api_interactif' => 'Terrain de jeu API
+interactif',
+    'x_plusieurs_niveaux_de_tarification' => 'Plusieurs niveaux de
+tarification',
+    'x_projets_reels_resultats_reels_decouvrez' => 'Projets réels, résultats réels. Découvrez
+comment nous avons aidé les entreprises en',
+    'x_plateforme_saas_de_gestion_d' => 'Plateforme SaaS de gestion d\'associations',
+    'x_maroc' => 'Maroc',
+    'x_saas_multi_tenant_de_facturation' => 'SaaS multi-tenant de facturation',
+    'x_calendrier_de_lancement_en_2' => 'Calendrier de Lancement en 2-5 Jours',
+    'x_etape_1' => 'Étape 1',
+    'x_rapport_d_analyse_concurrentielle' => 'Rapport d\'analyse
+concurrentielle',
+    'x_cartographie_des_personas_utilisateurs_a' => 'Cartographie des personas
+utilisateurs &amp; parcours',
+    'x_etape_2' => 'Étape 2',
+    'x_maquettes_fil_de_fer_pour' => 'Maquettes fil de fer pour les
+flux utilisateur &amp; admin',
+    'x_design_responsive_mobile' => 'Design responsive mobile',
+    'x_etape_3' => 'Étape 3',
+    'x_etape_4' => 'Étape 4',
+    'x_tests_amp_lancement' => 'Tests &amp; Lancement',
+    'x_tests_de_charge_amp_optimisation' => 'Tests de charge &amp;
+optimisation des performances',
+    'x_saas_amp_logiciels_b2b_2' => 'SaaS &amp; logiciels
+B2B',
+    'x_saas_amp_logiciels_b2b_2_l2' => 'SaaS &amp;
+logiciels B2B',
+    'x_design_responsive_mobile_first' => 'Design responsive mobile-first',
+    'x_connectez_vous_sur_whatsapp' => 'Connectez-vous
+sur WhatsApp',
+    'x_obtenir_votre_devis_gratuit' => 'Obtenir
+Votre Devis Gratuit',
+    'x_ecrivez_nous_sur_whatsapp' => 'Écrivez-nous sur WhatsApp',
+    'x_audit_seo' => 'Audit SEO',
+    'x_analyser_votre_site_web_entierement' => 'Analyser Votre Site Web - Entièrement
+Gratuit',
+    'x_vs_autres' => 'vs Autres',
+    'x_autres' => 'Autres',
+    'x_agences' => 'Agences',
+    'x_agences_internationales' => 'Agences Internationales',
+    'x_tableau_de_bord_amp_panneau' => 'Tableau de Bord
+&amp; Panneau d\'Administration',
+    'x_rest_uniquement' => 'REST
+uniquement',
+    'x_analytiques_ia' => 'Analytiques IA',
+    'x_stripe_uniquement' => 'Stripe
+uniquement',
+    'x_2_5_jours_mvp' => '2-5 jours (MVP)',
+    'x_plusieurs_semaines' => 'Plusieurs
+semaines',
+    'x_plusieurs_mois' => 'Plusieurs
+mois',
+    'x_non_inclus' => 'Non
+inclus',
+    'x_ce_que_nos_clients_disent' => 'Ce que Nos Clients Disent de Nous',
+    'x_ne_nous_croyez_pas_sur' => 'Ne nous croyez pas sur parole. Écoutez les
+entreprises en',
+    'x_suivant_testimonials' => 'Suivant testimonials',
+    'x_aller_au_groupe_de_temoignages' => 'Aller au groupe de témoignages 1',
+    'x_aller_au_groupe_de_temoignages_2' => 'Aller au groupe de témoignages 2',
+    'x_contactez_notre' => 'Contactez
+notre',
+    'x_londres' => 'Londres',
+    'x_royaume_uni' => 'Royaume-Uni',
+    'x_vous_cherchez' => 'Vous cherchez',
+    'x_immobilier' => 'Immobilier',
+    'x_portails_immobiliers_et_sites_d' => 'Portails immobiliers et sites d\'agences avec annonces, recherche avancée et prise de contact qualifiée.',
+    'x_boutiques_en_ligne_sur_mesure' => 'Boutiques en ligne sur mesure avec paiement sécurisé, gestion de catalogue et parcours d\'achat optimisé pour la conversion.',
+    'x_audit_gratuit_de_site_web' => 'Audit Gratuit de Site Web',
+    'x_contactez_nous' => 'Contactez-nous',
+    'x_contactez_nous_pour_les_exigences' => 'Contactez-nous pour les
+exigences de votre projet',
+    'x_explorez_tous_nos_services_et' => 'Explorez tous nos services et
+offres',
+    'x_rejoignez_les_entreprises_visionnaires_q' => 'Rejoignez les entreprises
+visionnaires qui ont choisi l\'excellence',
+    'x_analyser_mon_site_gratuitement' => 'Analyser Mon Site Gratuitement',
+    'x_analyser_votre_site_web' => 'Analyser
+Votre Site Web',
 ];

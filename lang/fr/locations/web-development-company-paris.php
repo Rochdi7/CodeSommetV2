@@ -194,4 +194,110 @@ return [
     'seo_fix_2df18b12' => 'Expertise approfondie dans les secteurs clés de Paris. Nous comprenons les défis uniques de votre secteur et les exigences de conformité.',
     'seo_fix_f0eb568d' => 'Nos secteurs de spécialisation à Paris',
     'seo_fix_69165b0f' => 'De vrais résultats obtenus avec des entreprises de Paris',
+    'x_emplacements' => 'Emplacements',
+    'x_nouveaux_projets_acceptes_a' => 'Nouveaux projets acceptés
+à Paris',
+    'x_des_tableaux_de_bord' => 'des Tableaux de Bord SaaS',
+    'x_voir_nos_tarifs' => 'Voir Nos
+Tarifs',
+    'x_pourquoi_nous_choisir' => 'Pourquoi Nous Choisir',
+    'x_stack_technologique_moderne' => 'Stack Technologique
+Moderne',
+    'x_sites_penses_pour_la' => 'Sites pensés pour la conversion',
+    'x_clients_dans_plusieurs_pays' => 'Clients dans plusieurs pays',
+    'x_expertise_sectorielle' => 'Expertise Sectorielle',
+    'x_plateformes_de_trading' => 'Plateformes
+de trading',
+    'x_applications_wallet' => 'Applications
+wallet',
+    'x_cabinet_juridique' => 'Cabinet Juridique',
+    'x_sites_web_professionnels_pour' => 'Sites
+web professionnels pour cabinets d\'avocats avec gestion des dossiers et portails
+clients',
+    'x_gestion_des_dossiers' => 'Gestion des
+dossiers',
+    'x_portails_clients' => 'Portails
+clients',
+    'x_automatisation_documentaire' => 'Automatisation
+documentaire',
+    'x_cabinets_de_conseil' => 'Cabinets de Conseil',
+    'x_portfolio_de_services' => 'Portfolio de
+services',
+    'x_portails_patients' => 'Portails
+patients',
+    'x_visites_virtuelles' => 'Visites
+virtuelles',
+    'x_tableaux_de_bord_agents' => 'Tableaux de
+bord agents',
+    'x_plateformes_saas' => 'Plateformes SaaS',
+    'x_authentification_utilisateur' => 'Authentification
+utilisateur',
+    'x_facturation_par_abonnement' => 'Facturation
+par abonnement',
+    'x_des_projets_reels_des' => 'Des projets réels, des résultats concrets.
+Découvrez comment nous avons aidé des entreprises de',
+    'x_maroc' => 'Maroc',
+    'x_inde' => 'Inde',
+    'x_e_commerce_et_marketplace' => 'E-commerce et
+marketplace de mode de luxe',
+    'x_delai_adapte_a_la' => 'Délai adapté à la portée du projet',
+    'x_decouvrez' => 'Découvrez',
+    'x_nos_plateformes_e_commerce' => 'nos plateformes e-commerce pour marques de luxe',
+    'x_concues_pour_repondre_a' => 'conçues pour répondre à ces exigences.',
+    'x_notre_solution' => 'Notre
+Solution',
+    'x_impact_mesurable' => 'Impact Mesurable',
+    'x_visualisation_3d' => 'Visualisation
+3D',
+    'x_multi_devises' => 'Multi-devises',
+    'x_design_responsive_mobile_first' => 'Design responsive mobile-first',
+    'x_authentification_amp_gestion_des' => 'Authentification &amp; gestion des
+utilisateurs',
+    'x_sur_mesure' => 'Sur
+Mesure',
+    'x_connectez_vous_sur_whatsapp' => 'Connectez-vous
+sur WhatsApp',
+    'x_forfait_mensuel' => 'Forfait Mensuel',
+    'x_ecrivez_nous_sur_whatsapp' => 'Écrivez-nous sur WhatsApp',
+    'x_audit_seo' => 'Audit SEO',
+    'x_analyser_votre_site_web' => 'Analyser Votre Site Web - 100%
+Gratuit',
+    'x_autres_agences_de' => 'Autres Agences de',
+    'x_agences_internationales' => 'Agences Internationales',
+    'x_expertise_tableaux_de_bord' => 'Expertise Tableaux
+de Bord',
+    'x_disent_de_nous' => 'Disent de Nous',
+    'x_ne_nous_croyez_pas' => 'Ne nous croyez pas sur parole. Écoutez les
+entreprises de',
+    'x_proprietaire_de_dental_pro' => 'Propriétaire de Dental Pro',
+    'x_bruxelles' => 'Bruxelles',
+    'x_belgique' => 'Belgique',
+    'x_londres' => 'Londres',
+    'x_royaume_uni' => 'Royaume-Uni',
+    'x_pays_bas' => 'Pays-Bas',
+    'x_irlande' => 'Irlande',
+    'x_allemagne' => 'Allemagne',
+    'x_suisse' => 'Suisse',
+    'x_audit_gratuit_de_site' => 'Audit Gratuit de Site Web',
+    'x_voir_nos_projets' => 'Voir Nos Projets',
+    'x_nous_contacter' => 'Nous Contacter',
+    'x_contactez_nous_pour_vos' => 'Contactez-nous pour vos besoins
+de projet',
+    'x_explorez_tous_nos_services' => 'Explorez tous nos services et
+offres',
+    'x_rejoignez_les_entreprises_visionnaires' => 'Rejoignez les entreprises
+visionnaires qui ont choisi l\'excellence',
+    'x_analyser_mon_site_gratuitement' => 'Analyser Mon Site Gratuitement',
+    'x_analyser_votre_site_web_2' => 'Analyser
+Votre Site Web',
+    'x_accueil' => 'Accueil',
+    'x_illustration_fintech' => 'Illustration FinTech',
+    'x_illustration_cabinet_juridique' => 'Illustration Cabinet Juridique',
+    'x_illustration_cabinets_de_conseil' => 'Illustration Cabinets de Conseil',
+    'x_illustration_immobilier' => 'Illustration Immobilier',
+    'x_illustration_plateformes_saas' => 'Illustration Plateformes SaaS',
+    'x_suivant_testimonials' => 'Suivant testimonials',
+    'x_aller_au_groupe_de' => 'Aller au groupe de témoignages 1',
+    'x_aller_au_groupe_de_2' => 'Aller au groupe de témoignages 2',
+    'x_city_question' => 'Paris ?',
 ];

@@ -90,9 +90,9 @@
                             <h3 class="text-xl font-semibold text-[#0F0F0F] mb-3">{{ __('legal/cookie-policy.text_215') }}
                             </h3>
                             <ul class="list-disc pl-6 space-y-2">
-                                <li><span class="tx-strong">Cookies :</span> {{ __('legal/cookie-policy.text_9') }}</li>
-                                <li><span class="tx-strong">Balises web :</span> {{ __('legal/cookie-policy.text_10') }}</li>
-                                <li><span class="tx-strong">Stockage local :</span> {{ __('legal/cookie-policy.text_11') }}</li>
+                                <li><span class="tx-strong">{{ __('legal/cookie-policy.x_label_cookies') }}</span> {{ __('legal/cookie-policy.text_9') }}</li>
+                                <li><span class="tx-strong">{{ __('legal/cookie-policy.x_label_web_beacons') }}</span> {{ __('legal/cookie-policy.text_10') }}</li>
+                                <li><span class="tx-strong">{{ __('legal/cookie-policy.x_label_local_storage') }}</span> {{ __('legal/cookie-policy.text_11') }}</li>
                                 <li><span class="tx-strong">{{ __('legal/cookie-policy.text_216') }}</span>
                                     {{ __('legal/cookie-policy.text_12') }}</li>
                             </ul>
@@ -103,7 +103,7 @@
                             <ul class="list-disc pl-6 space-y-2">
                                 <li><span class="tx-strong">{{ __('legal/cookie-policy.text_217') }}</span>
                                     {{ __('legal/cookie-policy.text_14') }}</li>
-                                <li><span class="tx-strong">Cookies persistants :</span> {{ __('legal/cookie-policy.text_15') }}</li>
+                                <li><span class="tx-strong">{{ __('legal/cookie-policy.x_label_persistent_cookies') }}</span> {{ __('legal/cookie-policy.text_15') }}</li>
                             </ul>
                         </div>
                     </div>
@@ -150,9 +150,9 @@
                                         {{ __('legal/cookie-policy.text_17') }}</h3>
                                 </div>
                                 <div class="text-[#0F0F0F]/80">
-                                    <p class="mb-2"><span class="tx-strong">Objectif :</span> {{ __('legal/cookie-policy.text_18') }}
+                                    <p class="mb-2"><span class="tx-strong">{{ __('legal/cookie-policy.x_label_purpose') }}</span> {{ __('legal/cookie-policy.text_18') }}
                                     </p>
-                                    <p class="mb-2"><span class="tx-strong">Exemples :</span></p>
+                                    <p class="mb-2"><span class="tx-strong">{{ __('legal/cookie-policy.x_label_examples') }}</span></p>
                                     <ul class="list-disc pl-6 space-y-1">
                                         <li>{{ __('legal/cookie-policy.text_19') }}</li>
                                         <li>{{ __('legal/cookie-policy.text_20') }}</li>
@@ -191,7 +191,7 @@
                                         {{ __('legal/cookie-policy.text_218') }}</h3>
                                 </div>
                                 <div class="text-[#0F0F0F]/80">
-                                    <p class="mb-2"><span class="tx-strong">Objectif :</span> {{ __('legal/cookie-policy.text_26') }}
+                                    <p class="mb-2"><span class="tx-strong">{{ __('legal/cookie-policy.x_label_purpose') }}</span> {{ __('legal/cookie-policy.text_26') }}
                                     </p>
                                     <p class="mb-2"><span class="tx-strong">{{ __('legal/cookie-policy.text_27') }}</span></p>
                                     <ul class="list-disc pl-6 space-y-1">
@@ -201,7 +201,7 @@
                                         <li>{{ __('legal/cookie-policy.text_31') }}</li>
                                         <li>{{ __('legal/cookie-policy.text_32') }}</li>
                                     </ul>
-                                    <p class="mt-3"><span class="tx-strong">Service tiers :</span> Google Analytics 4</p>
+                                    <p class="mt-3"><span class="tx-strong">{{ __('legal/cookie-policy.x_label_third_party_service') }}</span> Google Analytics 4</p>
                                     <p class="mt-2"><span class="tx-strong">{{ __('legal/cookie-policy.text_33') }}</span>
                                         {{ __('legal/cookie-policy.text_34') }}</p>
                                     <p class="mt-2 text-sm">{{ __('legal/cookie-policy.text_35') }} <a
@@ -238,7 +238,7 @@
                                         {{ __('legal/cookie-policy.text_37') }}</h3>
                                 </div>
                                 <div class="text-[#0F0F0F]/80">
-                                    <p class="mb-2"><span class="tx-strong">Objectif :</span> {{ __('legal/cookie-policy.text_38') }}
+                                    <p class="mb-2"><span class="tx-strong">{{ __('legal/cookie-policy.x_label_purpose') }}</span> {{ __('legal/cookie-policy.text_38') }}
                                     </p>
                                     <p class="mb-2"><span class="tx-strong">{{ __('legal/cookie-policy.text_39') }}</span></p>
                                     <ul class="list-disc pl-6 space-y-1">
@@ -278,7 +278,7 @@
                                         {{ __('legal/cookie-policy.text_46') }}</h3>
                                 </div>
                                 <div class="text-[#0F0F0F]/80">
-                                    <p class="mb-2"><span class="tx-strong">Objectif :</span> {{ __('legal/cookie-policy.text_47') }}
+                                    <p class="mb-2"><span class="tx-strong">{{ __('legal/cookie-policy.x_label_purpose') }}</span> {{ __('legal/cookie-policy.text_47') }}
                                     </p>
                                     <p class="mb-2"><span class="tx-strong">{{ __('legal/cookie-policy.text_48') }}</span></p>
                                     <ul class="list-disc pl-6 space-y-1">
@@ -307,14 +307,14 @@
                                 <path d="M2 12h20"></path>
                             </svg></div>
                         <h2 class="text-2xl md:text-3xl font-semibold text-[#0F0F0F]"
-                            style="font-family:var(--font-heading)">Cookies tiers</h2>
+                            style="font-family:var(--font-heading)">{{ __('legal/cookie-policy.x_third_party_cookies') }}</h2>
                     </div>
                     <div class="space-y-4 text-[#0F0F0F]/70">
                         <p>{{ __('legal/cookie-policy.text_55') }}</p>
                         <div class="space-y-4">
                             <div class="bg-[#F8F8F8] rounded-lg p-6">
                                 <h3 class="text-lg font-semibold text-[#0F0F0F] mb-2">Google Analytics 4</h3>
-                                <p class="mb-2"><span class="tx-strong">Objectif :</span> {{ __('legal/cookie-policy.text_220') }}</p>
+                                <p class="mb-2"><span class="tx-strong">{{ __('legal/cookie-policy.x_label_purpose') }}</span> {{ __('legal/cookie-policy.text_220') }}</p>
                                 <p class="mb-2"><span class="tx-strong">{{ __('legal/cookie-policy.text_56') }}</span>
                                     {{ __('legal/cookie-policy.text_57') }}</p>
                                 <p class="mb-2"><span class="tx-strong">{{ __('legal/cookie-policy.text_58') }}</span> <a
@@ -331,14 +331,14 @@
                             <div class="bg-[#F8F8F8] rounded-lg p-6">
                                 <h3 class="text-lg font-semibold text-[#0F0F0F] mb-2">
                                     {{ __('legal/cookie-policy.text_62') }}</h3>
-                                <p class="mb-2"><span class="tx-strong">Objectif :</span> {{ __('legal/cookie-policy.text_63') }}</p>
+                                <p class="mb-2"><span class="tx-strong">{{ __('legal/cookie-policy.x_label_purpose') }}</span> {{ __('legal/cookie-policy.text_63') }}</p>
                                 <p class="mb-2"><span class="tx-strong">{{ __('legal/cookie-policy.text_64') }}</span>
                                     {{ __('legal/cookie-policy.text_65') }}</p>
                                 <p class="mb-2"><span class="tx-strong">{{ __('legal/cookie-policy.text_66') }}</span> <a
                                         href="https://stripe.com/privacy" target="_blank" rel="noopener noreferrer"
                                         class="text-[#00AEEF] hover:underline">{{ __('legal/cookie-policy.text_67') }}</a>
                                 </p>
-                                <p><span class="tx-strong">Remarque :</span> {{ __('legal/cookie-policy.text_68') }}</p>
+                                <p><span class="tx-strong">{{ __('legal/cookie-policy.x_label_note') }}</span> {{ __('legal/cookie-policy.text_68') }}</p>
                             </div>
                         </div>
                         <div
@@ -441,7 +441,7 @@
                                     <path d="m9 9 6 6"></path>
                                 </svg></div>
                             <div class="flex-1 text-sm text-[#0F0F0F]/80">
-                                <p class="font-medium text-[#0F0F0F] mb-2">Avis important :</p>
+                                <p class="font-medium text-[#0F0F0F] mb-2">{{ __('legal/cookie-policy.x_label_important_notice') }}</p>
                                 <p>{{ __('legal/cookie-policy.text_86') }}</p>
                             </div>
                         </div>
@@ -507,7 +507,7 @@
                                 <p>{{ __('legal/cookie-policy.text_107') }}</p>
                             </div>
                             <div class="space-y-2">
-                                <p><span class="tx-strong">Email :</span> <a href="mailto:codesommet@gmail.com"
+                                <p><span class="tx-strong">{{ __('legal/cookie-policy.x_label_email') }}</span> <a href="mailto:codesommet@gmail.com"
                                         class="text-[#00AEEF] hover:underline">{{ __('legal/cookie-policy.text_421') }}</a>
                                 </p>
                                 <p><span class="tx-strong">{{ __('legal/cookie-policy.text_108') }}</span> <a href="tel:+212632582096"
@@ -517,8 +517,8 @@
                                         class="text-[#00AEEF] hover:underline">+212 6 32 58 20 96</a></p>
                             </div>
                             <div>
-                                <p><span class="tx-strong">{{ __('legal/cookie-policy.text_110') }}</span> Maroc</p>
-                                <p><span class="tx-strong">{{ __('legal/cookie-policy.text_111') }}</span> Monde entier</p>
+                                <p><span class="tx-strong">{{ __('legal/cookie-policy.text_110') }}</span> {{ __('legal/cookie-policy.x_location_morocco') }}</p>
+                                <p><span class="tx-strong">{{ __('legal/cookie-policy.text_111') }}</span> {{ __('legal/cookie-policy.x_location_worldwide') }}</p>
                             </div>
                             <div class="pt-3 border-t border-[#0F0F0F]/10">
                                 <p class="text-sm">{{ __('legal/cookie-policy.text_112') }}</p>
@@ -527,16 +527,16 @@
                     </div>
                 </div>
                 <div class="mt-12 text-center">
-                    <p class="text-[#0F0F0F]/70 mb-4">Documents juridiques connexes :</p>
+                    <p class="text-[#0F0F0F]/70 mb-4">{{ __('legal/cookie-policy.x_related_docs') }}</p>
                     <div class="flex flex-wrap justify-center gap-3"><a
                             class="px-6 py-3 text-sm font-medium text-[#00AEEF] border-2 border-[#00AEEF] hover:bg-[#00AEEF] hover:text-white rounded-full transition-colors"
                             href="{{ route('privacy-policy') }}">{{ __('legal/cookie-policy.text_113') }}</a><a
                             class="px-6 py-3 text-sm font-medium text-[#00AEEF] border-2 border-[#00AEEF] hover:bg-[#00AEEF] hover:text-white rounded-full transition-colors"
-                            href="{{ route('terms-of-service') }}">Conditions d'Utilisation</a><a
+                            href="{{ route('terms-of-service') }}">{{ __('legal/cookie-policy.x_link_terms') }}</a><a
                             class="px-6 py-3 text-sm font-medium text-[#00AEEF] border-2 border-[#00AEEF] hover:bg-[#00AEEF] hover:text-white rounded-full transition-colors"
                             href="{{ route('refund-policy') }}">{{ __('legal/cookie-policy.text_221') }}</a><a
                             class="px-6 py-3 text-sm font-medium text-[#00AEEF] border-2 border-[#00AEEF] hover:bg-[#00AEEF] hover:text-white rounded-full transition-colors"
-                            href="{{ route('acceptable-use') }}">Politique d'Utilisation Acceptable</a></div>
+                            href="{{ route('acceptable-use') }}">{{ __('legal/cookie-policy.x_link_aup') }}</a></div>
                 </div>
             </div>
         </div>

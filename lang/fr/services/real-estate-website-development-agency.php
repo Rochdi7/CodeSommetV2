@@ -287,4 +287,121 @@ return [
     'seo_fix_fcfe6a15' => 'Le Défi : les professionnels de l\'immobilier font face à des défis web uniques',
     'seo_fix_5a103e2b' => 'Des résultats réels obtenus avec des professionnels de l\'immobilier',
     'seo_fix_c3bdd095' => 'Adopté par les professionnels de l\'immobilier',
+    'x_accueil' => 'Accueil',
+    'x_accepte_actuellement_les' => 'Accepte Actuellement les',
+    'x_projets' => 'Projets',
+    'x_voir_les_tarifs' => 'Voir les
+Tarifs',
+    'x_pourquoi_choisir_codesommet_dans_le' => 'Pourquoi Choisir CodeSommet dans le secteur',
+    'x_une_expertise_locale_alliee_a' => 'Une expertise locale alliée à des standards
+internationaux. Voici ce qui fait de nous le partenaire idéal en développement web dans le secteur',
+    'x_visites_virtuelles_360' => 'Visites Virtuelles 360°',
+    'x_tableaux_de_bord_agents' => 'Tableaux de Bord Agents',
+    'x_crm_de_gestion_de_prospects' => 'CRM de Gestion de
+Prospects',
+    'x_projets_livres_sur_mesure' => 'Projets livrés sur mesure',
+    'x_prospects_generes_pour_nos_clients' => 'Prospects générés pour nos clients',
+    'x_clients_accompagnes' => 'Clients accompagnés',
+    'x_cela_vous_semble_familier_nous' => 'Cela vous semble familier ? Nous avons résolu ces problèmes
+exacts pour de nombreuses',
+    'x_entreprises' => 'entreprises.',
+    'x_pour' => 'pour',
+    'x_sites_web' => 'Sites Web',
+    'x_recherche_multi_filtres_par_localisation' => 'Recherche multi-filtres par
+localisation, prix, chambres, salles de bain et type de bien',
+    'x_vue_carte_interactive_avec_regroupement' => 'Vue carte interactive avec
+regroupement de biens et limites de quartier',
+    'x_plateforme_de_visite_virtuelle_360' => 'Plateforme de Visite Virtuelle 360°',
+    'x_visite_immersive_des_biens_avec' => 'Visite immersive des biens avec panoramas 360°, vidéos de visite, plans interactifs et prises de vue par drone. Optimisée pour le mobile, pour visiter en déplacement, et compatible avec les casques de réalité virtuelle pour une immersion totale.',
+    'x_analytiques_de_performance_vues_demandes' => 'Analytiques de performance : vues,
+demandes, taux de conversion',
+    'x_outil_d_analyse_comparative_de' => 'Outil d\'analyse comparative de
+biens (ACM)',
+    'x_calculateurs_de_roi_d_investissement' => 'Calculateurs de ROI
+d\'investissement et estimateurs de rendement locatif',
+    'x_projets_reels_resultats_reels_decouvrez' => 'Projets réels, résultats réels. Découvrez
+comment nous avons aidé les entreprises en',
+    'x_cabinet_d_architecture_et_de' => 'Cabinet d\'architecture et de design d\'intérieur : portfolio de résidences, villas et bureaux',
+    'x_tourisme' => 'Tourisme',
+    'x_agence_de_voyage_et_circuits' => 'Agence de voyage et circuits privés au Maroc',
+    'x_maroc' => 'Maroc',
+    'x_maquettes_fil_de_fer_de' => 'Maquettes fil de fer de pages
+d\'annonces avec filtres de recherche',
+    'x_outils_agents_amp_gestion_de' => 'Outils Agents &amp; Gestion de
+Prospects',
+    'x_crm_de_gestion_de_prospects_2' => 'CRM de gestion de prospects avec
+suivi de statut',
+    'x_configuration_de_google_analytics_et' => 'Configuration de Google Analytics
+et du suivi de conversion',
+    'x_projet_de_site_web' => 'projet de
+site web ?',
+    'x_design_responsive_mobile_first' => 'Design responsive mobile-first',
+    'x_connectez_sur_whatsapp' => 'Connectez
+sur WhatsApp',
+    'x_obtenir_votre_devis_gratuit' => 'Obtenir
+Votre Devis Gratuit',
+    'x_audit_seo' => 'Audit SEO',
+    'x_analyser_votre_site_web_100' => 'Analyser Votre Site Web - 100 %
+Gratuit',
+    'x_agences' => 'Agences',
+    'x_agences_internationales' => 'Agences Internationales',
+    'x_recherche_multi_filtres' => 'Recherche
+Multi-Filtres',
+    'x_visites_virtuelles' => 'Visites Virtuelles',
+    'x_galeries_d_images_statiques_uniquement' => 'Galeries
+d\'images statiques uniquement',
+    'x_tableau_de_bord_agent' => 'Tableau de Bord
+Agent',
+    'x_crm_complet_avec_suivi_des' => 'CRM complet avec suivi des prospects,
+planification, analytiques',
+    'x_gestion_basique_des_annonces_pas' => 'Gestion
+basique des annonces, pas de CRM',
+    'x_tableurs_manuels_or_expensive_third' => 'Tableurs
+manuels or expensive third-party tools',
+    'x_gestion_de_prospects' => 'Gestion de Prospects',
+    'x_formulaire_de_contact_basiques_no' => 'Formulaire
+de contact basiques, no automation',
+    'x_design_desktop_first_mobile_maladroit' => 'Design
+desktop-first, mobile maladroit',
+    'x_calendrier_de_lancement' => 'Calendrier de
+Lancement',
+    'x_comparaison_indicative_avec_les_offres' => '* Comparaison indicative avec les offres généralement constatées en',
+    'x_entreprises_2' => 'Entreprises',
+    'x_ne_nous_croyez_pas_sur' => 'Ne nous croyez pas sur parole. Écoutez les
+entreprises en',
+    'x_suivant_testimonials' => 'Suivant testimonials',
+    'x_pdg_chez_glamworlds' => 'PDG chez GlamWorlds',
+    'x_proprietaire_de_dental_pro' => 'Propriétaire de Dental Pro',
+    'x_aller_au_groupe_de_temoignages' => 'Aller au groupe de témoignages 1',
+    'x_aller_au_groupe_de_temoignages_2' => 'Aller au groupe de témoignages 2',
+    'x_questions_frequemment_posees_sur_le' => 'Questions Fréquemment Posées sur le Développement Web en',
+    'x_contactez_notre' => 'Contactez
+notre',
+    'x_londres' => 'Londres',
+    'x_royaume_uni' => 'Royaume-Uni',
+    'x_nos_clients_immobiliers_sont_presents' => 'Nos clients
+immobiliers sont présents sur plusieurs continents,',
+    'x_exemple_nos_clients_immobiliers_a' => 'exemple : nos clients immobiliers à
+Casablanca',
+    'x_et_a' => 'et à',
+    'x_dubai_ou_le_marche_immobilier' => 'Dubaï, où le marché immobilier est
+particulièrement actif',
+    'x_vous_cherchez' => 'Vous cherchez',
+    'x_boutiques_en_ligne_sur_mesure' => 'Boutiques en ligne sur mesure avec paiement sécurisé, gestion de catalogue et parcours d\'achat optimisé pour la conversion.',
+    'x_conseil_en_immigration' => 'Conseil en Immigration',
+    'x_sites_web_professionnels_pour_les' => 'Sites web
+professionnels pour les consultants en visa et immigration avec suivi de dossiers et
+gestion de documents.',
+    'x_plateformes_saas' => 'Plateformes SaaS',
+    'x_audit_gratuit_de_site_web' => 'Audit Gratuit de Site Web',
+    'x_contactez_nous' => 'Contactez-nous',
+    'x_contactez_nous_pour_les_exigences' => 'Contactez-nous pour les
+exigences de votre projet',
+    'x_explorez_tous_nos_services_et' => 'Explorez tous nos services et
+offres',
+    'x_rejoignez_les_entreprises_visionnaires_q' => 'Rejoignez les entreprises
+visionnaires qui ont choisi l\'excellence',
+    'x_analyser_mon_site_gratuitement' => 'Analyser Mon Site Gratuitement',
+    'x_analyser_votre_site_web' => 'Analyser
+Votre Site Web',
 ];

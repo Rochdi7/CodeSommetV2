@@ -6,6 +6,7 @@
 (function () {
     'use strict';
 
+    var csT = window.csT || function (s, v) { if (v) { for (var k in v) { s = String(s).split('{' + k + '}').join(v[k]); } } return s; };
     /* ── Mobile Menu Toggle ───────────────────────────────────────────── */
     const menuToggle = document.getElementById('mobile-menu-toggle');
     const mobileMenu = document.getElementById('mobile-menu');
@@ -1062,7 +1063,7 @@
             }
 
             var oldWidth = wrapperEl.offsetWidth;
-            textEl.textContent = phrases[idx];
+            textEl.textContent = csT(phrases[idx]);
             wrapperEl.style.transition = 'none';
             wrapperEl.style.width = '';
             var newWidth = wrapperEl.offsetWidth;
@@ -1297,7 +1298,7 @@
         var sections = document.querySelectorAll('section');
         sections.forEach(function (section) {
             var heading = section.querySelector('h2');
-            if (!heading || heading.textContent.indexOf('Clients Say') === -1) return;
+            if (!heading || document.documentElement.lang === 'en' || heading.textContent.indexOf('Clients Say') === -1) return; // EN : titres traduits (« What Our … Clients Say ») ; ces carrousels ne s'activent sur aucune page FR (carrousels inline dans les vues) — même comportement en EN.
 
             var grid = section.querySelector('.grid.grid-cols-1.lg\\:grid-cols-2');
             if (!grid) return;
@@ -1405,7 +1406,7 @@
 
     /* ── FAQ Accordion (location pages) ──────────────────────────────── */
     (function () {
-        if (window.location.pathname.indexOf('/services/') === 0) return;
+        if (/^\/(en\/)?services\//.test(window.location.pathname)) return;
 
         // Accent-insensitive matching (same approach as the services FAQ block):
         // questions are French (sometimes half-English), so match normalized
@@ -1470,12 +1471,12 @@
     /* ── FAQ Accordion (tool pages) ──────────────────────────────────── */
     /* Services Testimonials Carousel */
     (function () {
-        if (window.location.pathname.indexOf('/services/') !== 0) return;
+        if (!/^\/(en\/)?services\//.test(window.location.pathname)) return;
 
         var sections = document.querySelectorAll('section');
         sections.forEach(function (section) {
             var heading = section.querySelector('h2');
-            if (!heading || heading.textContent.indexOf('Les Clients Disent de Nous') === -1) return;
+            if (!heading || document.documentElement.lang === 'en' || heading.textContent.indexOf('Les Clients Disent de Nous') === -1) return;
 
             var grid = section.querySelector('.grid.grid-cols-1.lg\\:grid-cols-2');
             var prevBtn = section.querySelector('button[aria-label="Previous testimonials"]') || section.querySelector('button[aria-label="Precedent testimonials"]') || section.querySelector('button[aria-label="Précédent testimonials"]');
@@ -1519,7 +1520,7 @@
                 for (var i = 0; i < totalPages; i += 1) {
                     var dot = document.createElement('button');
                     dot.type = 'button';
-                    dot.setAttribute('aria-label', 'Aller à la page de témoignages ' + (i + 1));
+                    dot.setAttribute('aria-label', csT('Aller à la page de témoignages {n}', { n: (i + 1) }));
                     dot.addEventListener('click', (function (pageIndex) {
                         return function () {
                             stopAutoRotate();
@@ -1598,7 +1599,7 @@
 
     /* Services FAQ Accordion */
     (function () {
-        if (window.location.pathname.indexOf('/services/') !== 0) return;
+        if (!/^\/(en\/)?services\//.test(window.location.pathname)) return;
 
         function normalizeText(value) {
             return (value || '')
@@ -1680,7 +1681,7 @@
 
     /* Tool FAQ Accordion */
     (function () {
-        if (window.location.pathname.indexOf('/tools/') !== 0) return;
+        if (!/^\/(en\/tools|outils)\//.test(window.location.pathname)) return;
 
         var faqAnswers = document.querySelectorAll('.faq-answer');
         if (!faqAnswers.length) return;
@@ -1724,7 +1725,7 @@
     /* The per-tab screenshot assets from the original site were not exported,
      * so the tabs only reflect the active selection state. */
     (function () {
-        if (window.location.pathname.indexOf('/our-work/') !== 0) return;
+        if (!/^\/(en\/our-work|realisations)\//.test(window.location.pathname)) return;
 
         var containers = document.querySelectorAll('div.flex.justify-center.gap-2.mb-8.flex-wrap');
         containers.forEach(function (container) {
@@ -1813,10 +1814,10 @@
 
         // Social features HTML to inject
         var socialFeaturesHTML = '<div class="retainer-social-features" style="display:none">' +
-            '<div class="flex items-start gap-3 py-3"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-share2 w-5 h-5 text-[var(--color-primary-orange)] mt-0.5 flex-shrink-0"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"></line><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"></line></svg><span class="text-[var(--color-primary-orange)]">Gestion professionnelle des réseaux sociaux</span></div>' +
-            '<div class="flex items-start gap-3 py-3"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sparkles w-5 h-5 text-[var(--color-primary-orange)] mt-0.5 flex-shrink-0"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"></path><path d="M20 2v4"></path><path d="M22 4h-4"></path><circle cx="4" cy="20" r="2"></circle></svg><span class="text-[var(--color-primary-orange)]">Création de contenu pour toutes les plateformes</span></div>' +
-            '<div class="flex items-start gap-3 py-3"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calendar w-5 h-5 text-[var(--color-primary-orange)] mt-0.5 flex-shrink-0"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect width="18" height="18" x="3" y="4" rx="2"></rect><path d="M3 10h18"></path></svg><span class="text-[var(--color-primary-orange)]">Publication stratégique & planification</span></div>' +
-            '<div class="flex items-start gap-3 py-3"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chart-column w-5 h-5 text-[var(--color-primary-orange)] mt-0.5 flex-shrink-0"><path d="M3 3v16a2 2 0 0 0 2 2h16"></path><path d="M18 17V9"></path><path d="M13 17V5"></path><path d="M8 17v-3"></path></svg><span class="text-[var(--color-primary-orange)]">Rapports mensuels d\'analytique & croissance</span></div>' +
+            '<div class="flex items-start gap-3 py-3"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-share2 w-5 h-5 text-[var(--color-primary-orange)] mt-0.5 flex-shrink-0"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"></line><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"></line></svg><span class="text-[var(--color-primary-orange)]">' + csT('Gestion professionnelle des réseaux sociaux') + '</span></div>' +
+            '<div class="flex items-start gap-3 py-3"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sparkles w-5 h-5 text-[var(--color-primary-orange)] mt-0.5 flex-shrink-0"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"></path><path d="M20 2v4"></path><path d="M22 4h-4"></path><circle cx="4" cy="20" r="2"></circle></svg><span class="text-[var(--color-primary-orange)]">' + csT('Création de contenu pour toutes les plateformes') + '</span></div>' +
+            '<div class="flex items-start gap-3 py-3"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calendar w-5 h-5 text-[var(--color-primary-orange)] mt-0.5 flex-shrink-0"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect width="18" height="18" x="3" y="4" rx="2"></rect><path d="M3 10h18"></path></svg><span class="text-[var(--color-primary-orange)]">' + csT('Publication stratégique & planification') + '</span></div>' +
+            '<div class="flex items-start gap-3 py-3"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chart-column w-5 h-5 text-[var(--color-primary-orange)] mt-0.5 flex-shrink-0"><path d="M3 3v16a2 2 0 0 0 2 2h16"></path><path d="M18 17V9"></path><path d="M13 17V5"></path><path d="M8 17v-3"></path></svg><span class="text-[var(--color-primary-orange)]">' + csT('Rapports mensuels d\'analytique & croissance') + '</span></div>' +
             '</div>';
 
         var variantCopy = {
@@ -1825,10 +1826,10 @@
         }[variant];
         if (variant === 'local') {
             socialFeaturesHTML = '<div class="retainer-social-features" style="display:none">' +
-                '<div class="flex items-start gap-3 py-3"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5 text-[var(--color-primary-orange)] mt-0.5 flex-shrink-0"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg><span class="text-[var(--color-primary-orange)]">Pages locales « service + ville » optimisées</span></div>' +
-                '<div class="flex items-start gap-3 py-3"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5 text-[var(--color-primary-orange)] mt-0.5 flex-shrink-0"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20"></path></svg><span class="text-[var(--color-primary-orange)]">Citations et cohérence NAP dans les annuaires marocains</span></div>' +
-                '<div class="flex items-start gap-3 py-3"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5 text-[var(--color-primary-orange)] mt-0.5 flex-shrink-0"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"></path></svg><span class="text-[var(--color-primary-orange)]">Collecte et gestion des avis Google</span></div>' +
-                '<div class="flex items-start gap-3 py-3"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5 text-[var(--color-primary-orange)] mt-0.5 flex-shrink-0"><path d="M3 3v16a2 2 0 0 0 2 2h16"></path><path d="M18 17V9"></path><path d="M13 17V5"></path><path d="M8 17v-3"></path></svg><span class="text-[var(--color-primary-orange)]">Suivi des positions dans le pack local Google Maps</span></div>' +
+                '<div class="flex items-start gap-3 py-3"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5 text-[var(--color-primary-orange)] mt-0.5 flex-shrink-0"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg><span class="text-[var(--color-primary-orange)]">' + csT('Pages locales « service + ville » optimisées') + '</span></div>' +
+                '<div class="flex items-start gap-3 py-3"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5 text-[var(--color-primary-orange)] mt-0.5 flex-shrink-0"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20"></path></svg><span class="text-[var(--color-primary-orange)]">' + csT('Citations et cohérence NAP dans les annuaires marocains') + '</span></div>' +
+                '<div class="flex items-start gap-3 py-3"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5 text-[var(--color-primary-orange)] mt-0.5 flex-shrink-0"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"></path></svg><span class="text-[var(--color-primary-orange)]">' + csT('Collecte et gestion des avis Google') + '</span></div>' +
+                '<div class="flex items-start gap-3 py-3"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5 text-[var(--color-primary-orange)] mt-0.5 flex-shrink-0"><path d="M3 3v16a2 2 0 0 0 2 2h16"></path><path d="M18 17V9"></path><path d="M13 17V5"></path><path d="M8 17v-3"></path></svg><span class="text-[var(--color-primary-orange)]">' + csT('Suivi des positions dans le pack local Google Maps') + '</span></div>' +
                 '</div>';
         }
         // Original description, restored when the add-on is switched off.
@@ -1885,7 +1886,7 @@
                     }
                 }
                 if (descP) {
-                    descP.textContent = variantCopy.descOn;
+                    descP.textContent = csT(variantCopy.descOn);
                 }
                 if (socialFeatures) {
                     socialFeatures.style.display = '';
@@ -1914,7 +1915,7 @@
                 var badge = titleH3 ? titleH3.querySelector('.retainer-social-badge') : null;
                 if (badge) badge.remove();
                 if (descP) {
-                    descP.textContent = descOff || 'Parfait pour les entreprises ayant besoin de fonctionnalités IA continues, de tableaux de bord et d\'améliorations de site web.';
+                    descP.textContent = descOff || csT('Parfait pour les entreprises ayant besoin de fonctionnalités IA continues, de tableaux de bord et d\'améliorations de site web.');
                 }
                 if (socialFeatures) {
                     socialFeatures.style.display = 'none';

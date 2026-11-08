@@ -60,19 +60,19 @@ class CrawlVisualizerTest extends TestCase
 
     public function test_page_renders_with_its_controls(): void
     {
-        $html = $this->get('/tools/crawl-visualizer')->assertOk()->getContent();
+        $html = $this->get(lurl('/tools/crawl-visualizer'))->assertOk()->getContent();
 
         foreach (['cv-form', 'cv-url', 'tool-action-btn', 'cv-canvas', 'cv-results', 'cv-table-body'] as $id) {
             $this->assertStringContainsString('id="' . $id . '"', $html);
         }
-        $this->assertStringContainsString('<title>Visualiseur d&#039;Exploration de Site', $html);
+        $this->assertStringContainsString('<title>Visualiseur de Crawl - Carte des Liens Internes', $html);
         $this->assertStringContainsString('js/tools/crawl-visualizer.js', $html);
     }
 
     /** Les sept types de visualisation (ids lus par crawl-visualizer.js) et le filtre par type de page. */
     public function test_view_picker_lists_every_visualisation_type(): void
     {
-        $html = $this->get('/tools/crawl-visualizer')->assertOk()->getContent();
+        $html = $this->get(lurl('/tools/crawl-visualizer'))->assertOk()->getContent();
 
         foreach (['cv-view-btn', 'cv-view-menu', 'cv-view-current', 'cv-view-icon', 'cv-hint', 'cv-filter'] as $id) {
             $this->assertStringContainsString('id="' . $id . '"', $html);
@@ -92,8 +92,11 @@ class CrawlVisualizerTest extends TestCase
 
     public function test_tool_is_listed_on_index_and_sitemap(): void
     {
-        $this->get('/tools')->assertOk()->assertSee('/tools/crawl-visualizer', false);
-        $this->get('/sitemap.xml')->assertOk()->assertSee('/tools/crawl-visualizer', false);
+        // URL publiques localisées : /outils/visualiseur-crawl (FR), /en/tools/crawl-visualizer (EN).
+        $this->get(lurl('/tools'))->assertOk()->assertSee(lurl('/tools/crawl-visualizer').'"', false);
+        $this->get('/sitemap.xml')->assertOk()
+            ->assertSee(lurl('/tools/crawl-visualizer').'<', false)
+            ->assertSee(lurl('/tools/crawl-visualizer', 'en').'<', false);
     }
 
     public function test_rejects_bad_input(): void

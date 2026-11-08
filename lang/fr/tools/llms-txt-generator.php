@@ -45,4 +45,12 @@ return [
     ],
     'card_title' => 'Générateur LLMs.txt',
     'card_desc' => 'Créez le fichier llms.txt de votre site à partir de ses pages réelles, au format llmstxt.org',
+    'x_stat_listed' => 'Pages listées',
+    'x_stat_crawled' => 'Pages explorées',
+    'x_stat_excluded' => 'Pages exclues',
+    'x_stat_sections' => 'Sections',
+    'x_your_file' => 'Votre fichier llms.txt',
+    'x_download' => 'Télécharger llms.txt',
+    'x_output_label' => 'Contenu du fichier llms.txt',
+    'x_publish_note' => 'Relisez le fichier, puis publiez-le à la racine de votre site :',
 ];

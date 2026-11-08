@@ -84,4 +84,16 @@ return [
     'text_462' => 'Automatisation',
     'text_463' => 'Automatisation',
     'ml_863' => 'intégrations',
+    'x_tech_stack' => 'Stack
+                        Technologique',
+    'x_impact' => 'Impact Mesurable',
+    'x_next_project' => 'Projet suivant',
+    'x_duration' => '4 jours',
+    'x_monthly_traffic' => 'Trafic Mensuel',
+    'x_monthly_visitors' => 'Visiteurs Mensuels',
+    'x_metric_ops' => '5 000+ opérations',
+    'x_metric_ops_label' => 'Cotisations Traitées',
+    'x_metric_adoption' => '90-95% d\'adoption',
+    'x_testimonial_role' => 'Retour d\'un bureau d\'association
+                                            utilisateur de la plateforme',
 ];

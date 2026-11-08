@@ -6,7 +6,11 @@
 @php
     $sdSiteUrl = rtrim(config('app.url'), '/');
     $sdOrgId = $sdSiteUrl.'/#organization';
-    $sdPageUrl = $seoCanonical ?? $sdSiteUrl.(request()->getPathInfo() === '/' ? '' : request()->getPathInfo());
+    $sdPageUrl = $seoCanonical ?? \App\Support\Localizer::canonical();
+    // URL absolue publique (langue courante) d'un chemin interne.
+    $sdUrl = fn (string $internal): string => $sdSiteUrl.(($p = \App\Support\Localizer::localizePath($internal)) === '/' ? '/' : $p);
+    $sdLang = config('localization.locales.'.app()->getLocale().'.schema', 'fr');
+    $sdHomeUrl = $sdUrl('/');
 
     $sdSchemas = [
         [
@@ -21,15 +25,7 @@
             'foundingDate' => '2018',
             'address' => ['@type' => 'PostalAddress', 'addressCountry' => 'MA'],
             'areaServed' => 'Worldwide',
-            'knowsAbout' => [
-                'Développement web sur mesure',
-                'Développement de plateformes SaaS',
-                'Sites e-commerce',
-                'Design UI/UX',
-                'SEO',
-                'Développement Next.js et React',
-                'Tableaux de bord et applications métier',
-            ],
+            'knowsAbout' => explode('|', __('sd.knows_about')),
             'sameAs' => [
                 'https://www.linkedin.com/in/codesommet',
                 'https://www.instagram.com/code_sommet/',
@@ -50,7 +46,7 @@
             '@id' => $sdSiteUrl.'/#website',
             'url' => $sdSiteUrl,
             'name' => 'CodeSommet',
-            'inLanguage' => 'fr',
+            'inLanguage' => config('localization.default', 'fr'), // langue principale du site (entité unique, même @id partout)
             'publisher' => ['@id' => $sdOrgId],
         ],
     ];
@@ -66,7 +62,7 @@
     };
 
     // Article pour les pages de contenu éditorial (guides d'outils, pages légales).
-    $sdArticle = function (string $title, string $description) use ($__env, $sdOrgId, $sdPageUrl, $sdSiteUrl): array {
+    $sdArticle = function (string $title, string $description) use ($__env, $sdOrgId, $sdPageUrl, $sdSiteUrl, $sdLang): array {
         $sdImage = trim($__env->yieldContent('og_image')) ?: asset('heros/saas-hero.webp');
         return [
             '@context' => 'https://schema.org',
@@ -76,7 +72,7 @@
             'url' => $sdPageUrl,
             'mainEntityOfPage' => ['@type' => 'WebPage', '@id' => $sdPageUrl],
             'image' => $sdImage,
-            'inLanguage' => 'fr',
+            'inLanguage' => $sdLang,
             'author' => ['@id' => $sdOrgId],
             'publisher' => ['@id' => $sdOrgId],
             'isPartOf' => ['@id' => $sdSiteUrl.'/#website'],
@@ -89,7 +85,7 @@
 
     if ($sdRouteName === 'service' && ($sdSlug = $sdRoute->parameter('slug'))) {
         $sdLeaf = $sdShortTitle(__("services/{$sdSlug}-agency.title"), $sdSlug);
-        $sdCrumbs = [['Accueil', $sdSiteUrl.'/'], ['Industries', $sdSiteUrl.'/industries'], [$sdLeaf, $sdPageUrl]];
+        $sdCrumbs = [[__('sd.home'), $sdHomeUrl], [__('sd.industries'), $sdUrl('/industries')], [$sdLeaf, $sdPageUrl]];
         $sdSchemas[] = [
             '@context' => 'https://schema.org',
             '@type' => 'Service',
@@ -102,7 +98,7 @@
         ];
     } elseif ($sdRouteName === 'tool' && ($sdSlug = $sdRoute->parameter('slug'))) {
         $sdLeaf = $sdShortTitle(__("tools/{$sdSlug}.title"), $sdSlug);
-        $sdCrumbs = [['Accueil', $sdSiteUrl.'/'], ['Outils', $sdSiteUrl.'/tools'], [$sdLeaf, $sdPageUrl]];
+        $sdCrumbs = [[__('sd.home'), $sdHomeUrl], [__('sd.tools'), $sdUrl('/tools')], [$sdLeaf, $sdPageUrl]];
         $sdSchemas[] = [
             '@context' => 'https://schema.org',
             '@type' => 'WebApplication',
@@ -125,7 +121,7 @@
             // Outils réellement gratuits : offre à 0. Aucune note / avis n'est ajouté.
             'offers' => ['@type' => 'Offer', 'price' => '0', 'priceCurrency' => 'EUR'],
             'provider' => ['@id' => $sdOrgId],
-            'inLanguage' => 'fr',
+            'inLanguage' => $sdLang,
         ];
         // La page outil porte aussi un guide (mode d'emploi, FAQ) : Article décrivant ce contenu.
         $sdSchemas[] = $sdArticle(__("tools/{$sdSlug}.title"), __("tools/{$sdSlug}.meta_description"));
@@ -133,11 +129,11 @@
         $sdSchemas[] = $sdArticle(__("legal/{$sdRouteName}.title"), __("legal/{$sdRouteName}.meta_description"));
     } elseif ($sdRouteName === 'location' && ($sdCity = $sdRoute->parameter('city'))) {
         $sdLeaf = $sdShortTitle(__("locations/web-development-company-{$sdCity}.title"), $sdCity);
-        $sdCrumbs = [['Accueil', $sdSiteUrl.'/'], ['Emplacements', $sdSiteUrl.'/locations'], [$sdLeaf, $sdPageUrl]];
+        $sdCrumbs = [[__('sd.home'), $sdHomeUrl], [__('sd.locations'), $sdUrl('/locations')], [$sdLeaf, $sdPageUrl]];
     } elseif ($sdRouteName === 'case-study' && ($sdSlug = $sdRoute->parameter('slug'))
         && ! in_array($sdSlug, config('pages.noindexed_case_studies', []), true)) {
         $sdLeaf = $sdShortTitle(__("our-work/{$sdSlug}.title"), $sdSlug);
-        $sdCrumbs = [['Accueil', $sdSiteUrl.'/'], ['Nos Projets', $sdSiteUrl.'/our-work'], [$sdLeaf, $sdPageUrl]];
+        $sdCrumbs = [[__('sd.home'), $sdHomeUrl], [__('sd.our_work'), $sdUrl('/our-work')], [$sdLeaf, $sdPageUrl]];
         // Le produit livré au client (site / SaaS) conçu et développé par CodeSommet.
         // Aucun prix ni avis : rien n'est inventé.
         $sdCaseImage = [
@@ -165,9 +161,9 @@
         // Watch page : seule page du site qui déclare la vidéo (VideoObject).
         $sdCaseLeaf = $sdShortTitle(__("our-work/{$videoSlug}.title"), $videoSlug);
         $sdCrumbs = [
-            ['Accueil', $sdSiteUrl.'/'],
-            ['Nos Projets', $sdSiteUrl.'/our-work'],
-            [$sdCaseLeaf, $sdSiteUrl.'/our-work/'.$videoSlug],
+            [__('sd.home'), $sdHomeUrl],
+            [__('sd.our_work'), $sdUrl('/our-work')],
+            [$sdCaseLeaf, $sdUrl('/our-work/'.$videoSlug)],
             [__('videos.breadcrumb'), $sdPageUrl],
         ];
         $sdSchemas[] = [
@@ -183,29 +179,29 @@
             'encodingFormat' => 'video/mp4',
             'width' => $video['width'],
             'height' => $video['height'],
-            'inLanguage' => 'fr',
+            'inLanguage' => $sdLang,
             'isFamilyFriendly' => true,
             'url' => $sdPageUrl,
             'mainEntityOfPage' => $sdPageUrl,
             'publisher' => ['@id' => $sdOrgId],
             'creator' => ['@id' => $sdOrgId],
-            'about' => ['@type' => 'CreativeWork', 'name' => $sdCaseLeaf, 'url' => $sdSiteUrl.'/our-work/'.$videoSlug],
+            'about' => ['@type' => 'CreativeWork', 'name' => $sdCaseLeaf, 'url' => $sdUrl('/our-work/'.$videoSlug)],
         ];
     } elseif ($sdRouteName === 'blog.show' && isset($post)) {
-        $sdCrumbs = [['Accueil', $sdSiteUrl.'/'], ['Blog', $sdSiteUrl.'/blog'], [$post->title, $sdPageUrl]];
+        $sdCrumbs = [[__('sd.home'), $sdHomeUrl], ['Blog', $sdUrl('/blog')], [$post->title, $sdPageUrl]];
     }
 
     if ($sdRouteName === 'home') {
         $sdSchemas[] = [
             '@context' => 'https://schema.org',
             '@type' => 'WebPage',
-            '@id' => $sdSiteUrl.'/#webpage',
-            'url' => $sdSiteUrl.'/',
+            '@id' => rtrim($sdHomeUrl, '/').'/#webpage',
+            'url' => $sdHomeUrl,
             'name' => __('home.title'),
             'description' => __('home.meta_description'),
             'isPartOf' => ['@id' => $sdSiteUrl.'/#website'],
             'about' => ['@id' => $sdOrgId],
-            'inLanguage' => 'fr',
+            'inLanguage' => $sdLang,
             'primaryImageOfPage' => ['@type' => 'ImageObject', 'url' => asset('heros/saas-hero.webp')],
         ];
     }

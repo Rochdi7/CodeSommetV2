@@ -2,6 +2,7 @@
 
 namespace Tests\Feature;
 
+use App\Services\Audit\CertificateInspector;
 use Illuminate\Support\Facades\Cache;
 use Illuminate\Support\Facades\Http;
 use Illuminate\Support\Facades\RateLimiter;
@@ -36,7 +37,18 @@ class WebsiteAnalyzerPilotTest extends TestCase
             '8.8.8.8/sitemap.xml' => fn () => Http::response('<?xml version="1.0"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://8.8.8.8/</loc></url></urlset>', 200, ['Content-Type' => 'application/xml']),
             '8.8.8.8/*' => $html,
             '8.8.8.8' => $html,
+            // Lien externe du gabarit : jamais de vraie requête en test.
+            'example.org*' => fn () => Http::response('', 200, ['Content-Type' => 'text/html']),
         ]);
+
+        // Certificat TLS figé : aucune connexion réelle, résultat stable.
+        app()->instance(CertificateInspector::class, new class extends CertificateInspector
+        {
+            public function inspect(string $host, array $ips, int $timeout = 5): ?array
+            {
+                return ['daysLeft' => 200, 'validTo' => '2099-01-01', 'issuer' => 'Test CA', 'matchesHost' => true];
+            }
+        });
     }
 
     public static function html(): string

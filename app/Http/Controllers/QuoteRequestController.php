@@ -40,7 +40,7 @@ class QuoteRequestController extends Controller
             Log::error('Quote request could not be stored: '.$e->getMessage());
 
             return response()->json([
-                'error' => 'Une erreur est survenue. Veuillez réessayer.',
+                'error' => __('Une erreur est survenue. Veuillez réessayer.'),
             ], 500);
         }
 
@@ -58,26 +58,26 @@ class QuoteRequestController extends Controller
         // has actually been sent — a saved-but-unsent request must surface as an
         // error so the visitor knows to retry or contact us another way.
         try {
-            Mail::to(config('mail.from.address'))->send(new QuoteRequestReceived($quoteRequest));
+            Mail::to(config('mail.from.address'))->locale(config('localization.default', 'fr'))->send(new QuoteRequestReceived($quoteRequest));
         } catch (\Throwable $e) {
             Log::error('Quote request #'.$quoteRequest->id.' stored but notification email failed: '.$e->getMessage());
 
             return response()->json([
-                'error' => 'Votre demande a été enregistrée, mais l\'envoi de l\'e-mail de confirmation a échoué. Veuillez réessayer ou nous écrire à codesommet@gmail.com.',
+                'error' => __('Votre demande a été enregistrée, mais l\'envoi de l\'e-mail de confirmation a échoué. Veuillez réessayer ou nous écrire à codesommet@gmail.com.'),
             ], 502);
         }
 
         // Best-effort auto-reply to the sender — its failure must not fail the
         // request, since the internal notification above already succeeded.
         try {
-            Mail::to($quoteRequest->email)->send(new QuoteRequestConfirmation($quoteRequest));
+            Mail::to($quoteRequest->email)->locale(app()->getLocale())->send(new QuoteRequestConfirmation($quoteRequest));
         } catch (\Throwable $e) {
             Log::error('Quote request #'.$quoteRequest->id.' confirmation email to sender failed: '.$e->getMessage());
         }
 
         return response()->json([
             'success' => true,
-            'message' => 'Votre demande de devis a bien été envoyée.',
+            'message' => __('Votre demande de devis a bien été envoyée.'),
         ]);
     }
 }

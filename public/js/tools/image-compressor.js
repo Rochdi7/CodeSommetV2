@@ -4,6 +4,7 @@
  */
 (function (root) {
     'use strict';
+    var csT = (typeof window !== 'undefined' && window.csT) || function (s, v) { if (v) { for (var k in v) { s = String(s).split('{' + k + '}').join(v[k]); } } return s; };
 
     var MAX_FILES = 30;
     var MAX_BYTES = 25 * 1024 * 1024;
@@ -21,9 +22,9 @@
     }
 
     function formatBytes(n) {
-        if (n < 1024) return n + ' o';
-        if (n < 1048576) return (n / 1024).toFixed(1).replace('.', ',') + ' Ko';
-        return (n / 1048576).toFixed(2).replace('.', ',') + ' Mo';
+        if (n < 1024) return n + csT(' o');
+        if (n < 1048576) return (n / 1024).toFixed(1).replace('.', ',') + csT(' Ko');
+        return (n / 1048576).toFixed(2).replace('.', ',') + csT(' Mo');
     }
 
     if (typeof module !== 'undefined' && module.exports) { module.exports = { targetSize: targetSize, outputName: outputName, formatBytes: formatBytes }; }
@@ -40,7 +41,7 @@
             var url = URL.createObjectURL(file);
             var img = new Image();
             img.onload = function () { resolve({ img: img, url: url }); };
-            img.onerror = function () { URL.revokeObjectURL(url); reject(new Error('Image illisible')); };
+            img.onerror = function () { URL.revokeObjectURL(url); reject(new Error(csT('Image illisible'))); };
             img.src = url;
         });
     }
@@ -65,8 +66,8 @@
 
     function run() {
         var files = Array.prototype.slice.call($('ix-files').files || []);
-        if (!files.length) throw new Error('Sélectionnez au moins une image.');
-        if (files.length > MAX_FILES) throw new Error('Maximum ' + MAX_FILES + ' images par lot.');
+        if (!files.length) throw new Error(csT('Sélectionnez au moins une image.'));
+        if (files.length > MAX_FILES) throw new Error(csT('Maximum {n} images par lot.', { n: MAX_FILES }));
         var format = $('ix-format').value;
         var quality = parseFloat($('ix-quality').value);
         var maxWidth = parseInt($('ix-width').value, 10) || 0;
@@ -75,11 +76,11 @@
 
         return files.reduce(function (chain, file) {
             return chain.then(function (rows) {
-                if (!ACCEPTED.test(file.type)) { rows.push({ name: file.name, before: file.size, error: 'Format non pris en charge (JPEG, PNG ou WebP uniquement)' }); return rows; }
-                if (file.size > MAX_BYTES) { rows.push({ name: file.name, before: file.size, error: 'Fichier trop lourd (25 Mo maximum)' }); return rows; }
+                if (!ACCEPTED.test(file.type)) { rows.push({ name: file.name, before: file.size, error: csT('Format non pris en charge (JPEG, PNG ou WebP uniquement)') }); return rows; }
+                if (file.size > MAX_BYTES) { rows.push({ name: file.name, before: file.size, error: csT('Fichier trop lourd (25 Mo maximum)') }); return rows; }
                 var mime = format === 'keep' ? file.type : format;
                 return encode(file, mime, quality, maxWidth).then(function (r) {
-                    if (!r.blob) { rows.push({ name: file.name, before: file.size, error: 'Ce navigateur ne sait pas produire ce format' }); return rows; }
+                    if (!r.blob) { rows.push({ name: file.name, before: file.size, error: csT('Ce navigateur ne sait pas produire ce format') }); return rows; }
                     var url = URL.createObjectURL(r.blob);
                     objectUrls.push(url);
                     rows.push({ name: file.name, out: outputName(file.name, r.blob.type || mime), before: file.size, after: r.blob.size, url: url, width: r.width, height: r.height, original: r.original });
@@ -97,14 +98,14 @@
             T.stat('ix-stat-saving', before ? Math.round((1 - after / before) * 100) + ' %' : '—');
             $('ix-table').innerHTML = T.table([
                 { key: 'name', label: 'Image', render: function (r) { return '<span class="tv-break">' + esc(r.name) + '</span>' + (r.original ? '<div class="text-xs text-gray-500">' + r.original.width + '×' + r.original.height + (r.width !== r.original.width ? ' → ' + r.width + '×' + r.height : '') + '</div>' : ''); } },
-                { key: 'before', label: 'Avant', render: function (r) { return formatBytes(r.before); } },
-                { key: 'after', label: 'Après', render: function (r) {
+                { key: 'before', label: csT('Avant'), render: function (r) { return formatBytes(r.before); } },
+                { key: 'after', label: csT('Après'), render: function (r) {
                     if (r.error) return T.badge('fail', r.error);
                     var gain = Math.round((1 - r.after / r.before) * 100);
-                    return formatBytes(r.after) + ' ' + (gain > 0 ? T.badge('pass', '−' + gain + ' %') : T.badge('warn', 'plus lourd : gardez l\'original'));
+                    return formatBytes(r.after) + ' ' + (gain > 0 ? T.badge('pass', '−' + gain + ' %') : T.badge('warn', csT('plus lourd : gardez l\'original')));
                 } },
-                { key: 'dl', label: 'Fichier', render: function (r) { return r.url ? '<a class="text-[#00AEEF] font-semibold hover:underline" href="' + r.url + '" download="' + esc(r.out) + '">Télécharger</a>' : ''; } }
-            ], rows, 'Aucune image traitée.');
+                { key: 'dl', label: csT('Fichier'), render: function (r) { return r.url ? '<a class="text-[#00AEEF] font-semibold hover:underline" href="' + r.url + '" download="' + esc(r.out) + '">' + csT('Télécharger') + '</a>' : ''; } }
+            ], rows, csT('Aucune image traitée.'));
             return last;
         });
     }
@@ -112,11 +113,11 @@
     T.onReady(function () {
         $('ix-files').addEventListener('change', function () {
             var n = ($('ix-files').files || []).length;
-            $('ix-picked').textContent = n ? n + ' image(s) sélectionnée(s). Elles restent sur votre appareil.' : 'Aucun fichier sélectionné. Les images restent sur votre appareil.';
+            $('ix-picked').textContent = n ? csT('{n} image(s) sélectionnée(s). Elles restent sur votre appareil.', { n: n }) : csT('Aucun fichier sélectionné. Les images restent sur votre appareil.');
         });
         T.register({
             slug: 'image-compressor',
-            usageText: 'lots compressés',
+            usageText: csT('lots compressés'),
             run: run,
             fileHint: function () { return 'images'; },
             summary: function () {

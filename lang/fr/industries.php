@@ -36,4 +36,16 @@ return [
     'text_124' => 'Sites web FinTech',
     'text_125' => 'Découvrir les villes où nous intervenons',
     'attr_622' => 'Services de développement web spécifiques à chaque secteur',
+    'x_breadcrumb_industries' => 'Industries',
+    'x_sectors' => 'secteurs',
+    'x_elearning_platform' => 'Plateforme E-Learning',
+    'x_edtech_elearning' => 'EdTech &amp; E-Learning',
+    'x_seo_natural' => 'SEO & Référencement Naturel',
+    'x_saas_tech' => 'SaaS &amp;
+Technologie',
+    'x_ecommerce' => 'E-commerce',
+    'x_saas_b2b' => 'SaaS &amp; Logiciels B2B',
+    'x_finance_pro' => 'Finance &amp;
+Professionnel',
+    'x_fintech_platforms' => 'Plateformes FinTech',
 ];

@@ -322,4 +322,117 @@ return [
     'seo_fix_4b42a1ce' => 'Vous avez des questions ? Nous avons les réponses. Voici les questions les plus courantes des agences d\'études à l\'étranger.',
     'seo_fix_136d4991' => 'Des résultats réels obtenus avec des agences d\'études à l\'étranger',
     'seo_fix_14693cbd' => 'Adopté par les agences d\'études à l\'étranger',
+    'x_accueil' => 'Accueil',
+    'x_accepte_actuellement_les' => 'Accepte Actuellement les',
+    'x_pourquoi_choisir_codesommet_dans_le' => 'Pourquoi Choisir CodeSommet dans le secteur',
+    'x_une_expertise_locale_alliee_a' => 'Une expertise locale alliée à des
+standards
+internationaux. Voici ce qui fait de nous le partenaire idéal en développement web dans le
+secteur',
+    'x_multilingue_et_multi_devises' => 'Multilingue et
+Multi-Devises',
+    'x_lancement_en_2_5_jours' => 'Lancement en 2-5 jours
+pour capter les pics d&#x27;admission. Délai court pour les rentrées urgentes (automne, printemps, hiver).',
+    'x_projets_livres_sur_mesure' => 'Projets livrés sur mesure',
+    'x_prospects_generes_pour_nos_clients' => 'Prospects générés pour nos clients',
+    'x_clients_accompagnes' => 'Clients accompagnés',
+    'x_les_conseillers_passent_de_nombreuses' => 'Les conseillers passent de nombreuses heures chaque semaine à répondre aux questions de base d&#x27;étudiants qui ne remplissent pas les critères d&#x27;éligibilité ou ne peuvent pas financer leur programme. Vérificateur d&#x27;éligibilité IA, calculateur d&#x27;aide financière, moteur de recommandation de programmes et scoring des prospects pour prioriser les étudiants qualifiés et motivés.',
+    'x_cela_vous_semble_familier_nous' => 'Cela vous semble familier ? Nous avons résolu ces problèmes
+exacts pour de nombreuses',
+    'x_entreprises' => 'entreprises.',
+    'x_notifications_email_sms_automatiques_at' => 'Notifications email/SMS
+automatiques at each stage',
+    'x_portail_de_candidature' => 'Portail de Candidature',
+    'x_chatbot_ia' => 'Chatbot IA',
+    'x_nombreuses_langues_hindi_arabe_ourdou' => 'Nombreuses langues (hindi, arabe,
+ourdou, chinois)',
+    'x_synchronisation_crm_automatique_pour_qua' => 'Synchronisation CRM automatique
+pour qualified leads',
+    'x_messagerie_directe_avec_le_conseiller' => 'Messagerie directe avec le
+conseiller',
+    'x_gestion_de_prospects_avec_notation' => 'Gestion de prospects avec notation
+automatique, suivis et analytiques de conversion.',
+    'x_notation_automatique_des_leads_budget' => 'Notation automatique des leads
+(Budget + Grades + Test Scores)',
+    'x_rappels_de_suivi_pour_counselors' => 'Rappels de suivi pour
+counselors',
+    'x_crm_et_pipeline' => 'CRM et Pipeline',
+    'x_projets_reels_resultats_reels_decouvrez' => 'Projets réels, résultats réels. Découvrez
+comment nous avons aidé les entreprises en',
+    'x_education' => 'Éducation',
+    'x_centre_de_langues_allemand_avec' => 'Centre de langues allemand avec inscription en ligne',
+    'x_maroc_allemagne' => 'Maroc → Allemagne',
+    'x_tourisme' => 'Tourisme',
+    'x_agence_de_voyage_et_circuits' => 'Agence de voyage et circuits privés au Maroc',
+    'x_maroc' => 'Maroc',
+    'x_pour' => 'pour',
+    'x_recherche_et_documentation_des_exigences' => 'Recherche et documentation des
+exigences de visa',
+    'x_formation_du_chatbot_ia_sur' => 'Formation du chatbot IA sur les
+exigences de visa et les cours',
+    'x_tests_amp_lancement' => 'Tests &amp; Lancement',
+    'x_tests_multi_appareils_et_qa' => 'Tests multi-appareils et QA sur
+tous les navigateurs',
+    'x_configuration_du_tableau_de_bord' => 'Configuration du tableau de bord
+analytique pour le suivi des conversions',
+    'x_design_responsive_mobile_first' => 'Design responsive mobile-first',
+    'x_connectez_sur_whatsapp' => 'Connectez
+sur WhatsApp',
+    'x_obtenir_votre_devis_gratuit' => 'Obtenir
+Votre Devis Gratuit',
+    'x_audit_seo' => 'Audit SEO',
+    'x_analyser_votre_site_web_100' => 'Analyser Votre Site Web - 100 %
+Gratuit',
+    'x_agences' => 'Agences',
+    'x_agences_internationales' => 'Agences Internationales',
+    'x_formulaires_basiques_uniquement' => 'Formulaires
+basiques uniquement',
+    'x_support_multilingue' => 'Support Multilingue',
+    'x_anglais_uniquement' => 'Anglais
+uniquement',
+    'x_2_5_jours' => '2-5 jours',
+    'x_4_6_semaines' => '4-6
+semaines',
+    'x_8_12_semaines' => '8-12
+semaines',
+    'x_support_en_saison_d_admission' => 'Support en Saison
+d\'Admission',
+    'x_support_prioritaire' => 'Support prioritaire',
+    'x_file_d_attente_standard' => 'File
+d\'attente standard',
+    'x_comparaison_indicative_avec_les_offres' => '* Comparaison indicative avec les offres généralement constatées en',
+    'x_ne_nous_croyez_pas_sur' => 'Ne nous croyez pas sur parole. Écoutez les
+entreprises en',
+    'x_suivant_testimonials' => 'Suivant testimonials',
+    'x_pdg_chez_glamworlds' => 'PDG chez GlamWorlds',
+    'x_proprietaire_de_dental_pro' => 'Propriétaire de Dental Pro',
+    'x_aller_au_groupe_de_temoignages' => 'Aller au groupe de témoignages 1',
+    'x_aller_au_groupe_de_temoignages_2' => 'Aller au groupe de témoignages 2',
+    'x_questions_frequemment_posees_sur_le' => 'Questions Fréquemment Posées sur le Développement Web en',
+    'x_contactez_notre' => 'Contactez
+notre',
+    'x_londres' => 'Londres',
+    'x_royaume_uni' => 'Royaume-Uni',
+    'x_plateformes_de_cours_en_ligne' => 'Plateformes de Cours en Ligne',
+    'x_conseil_en_immigration' => 'Conseil en Immigration',
+    'x_sites_web_professionnels_pour_les' => 'Sites web
+professionnels pour les consultants en visa et immigration avec suivi de dossiers et
+gestion de documents.',
+    'x_universites_enseignement_superieur' => 'Universités & Enseignement Supérieur',
+    'x_sites_universitaires_avec_portails_d' => 'Sites universitaires avec portails d\'admission, catalogues de programmes et espaces étudiants.',
+    'x_education_edtech' => 'Éducation & EdTech',
+    'x_sites_web_d_ecoles_et' => 'Sites web d\'écoles et d\'établissements avec portails de candidature, gestion des admissions et espaces étudiants.',
+    'x_vous_etes_une_universite_cherchant' => 'vous êtes une université cherchant à gérer vos admissions internationales directement ? Voir nos',
+    'x_sites_web_universitaires' => 'sites web universitaires',
+    'x_audit_gratuit_de_site_web' => 'Audit Gratuit de Site Web',
+    'x_contactez_nous' => 'Contactez-nous',
+    'x_contactez_nous_pour_les_exigences' => 'Contactez-nous pour les
+exigences de votre projet',
+    'x_explorez_tous_nos_services_et' => 'Explorez tous nos services et
+offres',
+    'x_rejoignez_les_entreprises_visionnaires_q' => 'Rejoignez les entreprises
+visionnaires qui ont choisi l\'excellence',
+    'x_analyser_mon_site_gratuitement' => 'Analyser Mon Site Gratuitement',
+    'x_analyser_votre_site_web' => 'Analyser
+Votre Site Web',
 ];

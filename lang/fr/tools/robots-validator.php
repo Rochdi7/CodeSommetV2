@@ -41,4 +41,13 @@ return [
     'text_30' => '50+ projets réussis • Livraison en 48h • Sans engagement à long terme',
     'label_130' => 'URL du Site Web',
     'text_131' => 'Valider le Robots.txt',
+    'x_breadcrumb_tools' => 'Outils SEO',
+    'x_free_tools' => 'Outils Gratuits',
+    'x_try_free' => 'Essayez gratuitement',
+    'x_cat_seo' => 'seo',
+    'x_breadcrumb_current' => 'Validateur Robots.txt',
+    'x_rel_robots_generator' => 'Générateur Robots.txt',
+    'x_rel_sitemap_validator' => 'Validateur de Sitemap',
+    'x_heading_tree_desc' => 'Arbre visuel H1-H6 avec validation
+SEO',
 ];

@@ -23,6 +23,7 @@ window.CodeSommetTools.onReady = function (fn) {
 (function () {
     'use strict';
 
+    var csT = window.csT || function (s, v) { if (v) { for (var k in v) { s = String(s).split('{' + k + '}').join(v[k]); } } return s; };
     /* ── FAQ Accordion ─────────────────────────────────────────────────────
      * Volontairement absent ici. L'accordéon FAQ des pages /tools/ est déjà
      * géré par public/js/app.js ("Tool FAQ Accordion"), chargé sur toutes les
@@ -132,7 +133,7 @@ window.CodeSommetTools.onReady = function (fn) {
      * the French site and the tool silently never initialises.
      */
     window.CodeSommetTools.currentToolSlug = function () {
-        var m = window.location.pathname.match(/\/tools\/([a-z0-9-]+)/i);
+        var m = (document.documentElement.getAttribute('data-cs-path') || window.location.pathname).match(/\/tools\/([a-z0-9-]+)/i);
         return m ? m[1].toLowerCase() : '';
     };
 
@@ -186,7 +187,7 @@ window.CodeSommetTools.onReady = function (fn) {
             container.id = 'tool-usage-counter';
             container.className = 'flex items-center justify-center gap-2 text-sm text-gray-600 mt-3';
             container.innerHTML = '<svg class="w-4 h-4 text-[#00AEEF]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 7h6v6"/><path d="m22 7-8.5 8.5-5-5L2 17"/></svg>' +
-                '<span><span id="usage-counter-value" class="font-semibold text-[#00AEEF]">0</span> ' + actionText + '</span>';
+                '<span><span id="usage-counter-value" class="font-semibold text-[#00AEEF]">0</span> ' + csT(actionText) + '</span>';
             actionBtn.insertAdjacentElement('afterend', container);
         } else {
             setCounterText(0);
@@ -294,12 +295,12 @@ window.CodeSommetTools.onReady = function (fn) {
         // refuse la permission. Sans .catch(), l'échec était silencieux et le
         // bouton restait figé : on informe explicitement l'utilisateur.
         if (!navigator.clipboard || !navigator.clipboard.writeText) {
-            flash('Copie indisponible', false);
+            flash(csT('Copie indisponible'), false);
             return;
         }
         navigator.clipboard.writeText(text).then(
-            function () { flash('Copié !', true); },
-            function () { flash('Échec de la copie', false); }
+            function () { flash(csT('Copié !'), true); },
+            function () { flash(csT('Échec de la copie'), false); }
         );
     };
 
@@ -356,7 +357,7 @@ window.CodeSommetTools.onReady = function (fn) {
             el.setAttribute('role', 'alert');
             actionBtn.parentElement.appendChild(el);
         }
-        el.textContent = msg;
+        el.textContent = csT(msg);
         el.classList.remove('hidden');
     };
 
@@ -372,7 +373,7 @@ window.CodeSommetTools.onReady = function (fn) {
         if (isLoading) {
             btn._origText = btn.innerHTML;
             btn.disabled = true;
-            btn.innerHTML = '<svg class="animate-spin mr-2 h-4 w-4 inline" viewBox="0 0 24 24"><circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4" fill="none"/><path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4z"/></svg> Traitement en cours…';
+            btn.innerHTML = '<svg class="animate-spin mr-2 h-4 w-4 inline" viewBox="0 0 24 24"><circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4" fill="none"/><path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4z"/></svg> ' + csT('Traitement en cours…');
         } else {
             btn.disabled = false;
             if (btn._origText) btn.innerHTML = btn._origText;

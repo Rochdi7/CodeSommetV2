@@ -62,11 +62,11 @@
                                             class="jsx-5c81c8c63985dc3f absolute w-3 h-3 -bottom-[6px] -right-[6px]"></span></span><span
                                         style="z-index:2"
                                         class="jsx-5c81c8c63985dc3f relative inline-flex items-center justify-center whitespace-nowrap animate-[textFadeIn_0.3s_ease-in-out,textReveal_1.2s_cubic-bezier(0.22,1,0.36,1)]"
-                                        id="hero-rotating-text">DES RÉSULTATS</span></span></span></h1>
+                                        id="hero-rotating-text">{{ __('home.x_hero_rotating') }}</span></span></span></h1>
                         <p
                             class="text-sm sm:text-base lg:text-lg text-[var(--text-secondary)] leading-relaxed max-w-2xl mx-auto lg:mx-0">
                             {{ __('home.ml_524') }}
-                            <a href="{{ route('contact') }}" class="underline hover:no-underline text-[var(--text-secondary)]">Parlez-nous de votre projet</a>.
+                            <a href="{{ route('contact') }}" class="underline hover:no-underline text-[var(--text-secondary)]">{{ __('home.x_hero_talk_project') }}</a>.
                         </p>
                     </div>
                     <div class="flex flex-col sm:flex-row justify-center lg:justify-start gap-3 sm:gap-4"><a target="_blank"
@@ -124,9 +124,7 @@
                         </button><a
                             class="group relative inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-white border-2 border-[#00AEEF] hover:bg-[#00AEEF] hover:text-white transition-all w-full sm:w-auto"
                             href="{{ route('tool', 'website-analyzer') }}"><span
-                                class="text-sm md:text-base font-medium text-[#0071BC] group-hover:text-white">Audit
-                                Gratuit
-                                de Votre Site</span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                class="text-sm md:text-base font-medium text-[#0071BC] group-hover:text-white">{{ __('home.x_free_site_audit') }}</span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
                                 viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                                 stroke-linecap="round" stroke-linejoin="round"
                                 class="lucide lucide-arrow-right w-4 h-4 text-[#0071BC] group-hover:text-white"
@@ -166,8 +164,7 @@
                                     <path d="M12 6v6l4 2"></path>
                                     <circle cx="12" cy="12" r="10"></circle>
                                 </svg>
-                            </div><span class="text-sm font-medium text-[var(--text-primary)]">Livraison Rapide
-                                Garantie</span>
+                            </div><span class="text-sm font-medium text-[var(--text-primary)]">{{ __('home.x_fast_delivery') }}</span>
                         </div>
                         <div class="flex items-center gap-3">
                             <div
@@ -181,8 +178,7 @@
                                         d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z">
                                     </path>
                                 </svg>
-                            </div><span class="text-sm font-medium text-[var(--text-primary)]">Processus 100%
-                                Transparent</span>
+                            </div><span class="text-sm font-medium text-[var(--text-primary)]">{{ __('home.x_transparent_process') }}</span>
                         </div>
                         <div class="flex items-center gap-3">
                             <div
@@ -201,8 +197,7 @@
                                     <circle cx="12" cy="17" r="5"></circle>
                                     <path d="M12 18v-2h-.5"></path>
                                 </svg>
-                            </div><span class="text-sm font-medium text-[var(--text-primary)]">Consultation
-                                Gratuite</span>
+                            </div><span class="text-sm font-medium text-[var(--text-primary)]">{{ __('home.x_free_consultation') }}</span>
                         </div>
                     </div>
                 </div>
@@ -216,8 +211,7 @@
                                 aria-hidden="true">
                                 <path d="M12 6v6l4 2"></path>
                                 <circle cx="12" cy="12" r="10"></circle>
-                            </svg></div><span class="text-sm font-medium text-[var(--text-primary)]">Livraison Rapide
-                            Garantie</span>
+                            </svg></div><span class="text-sm font-medium text-[var(--text-primary)]">{{ __('home.x_fast_delivery') }}</span>
                     </div>
                     <div
                         class="bg-white border-2 border-dashed border-[#E5E5E5] rounded-xl px-4 py-3 flex items-center gap-2.5">
@@ -230,8 +224,7 @@
                                 <path
                                     d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z">
                                 </path>
-                            </svg></div><span class="text-sm font-medium text-[var(--text-primary)]">Service Complet :
-                            Du Design au Lancement</span>
+                            </svg></div><span class="text-sm font-medium text-[var(--text-primary)]">{{ __('home.x_full_service') }}</span>
                     </div>
                     <div
                         class="bg-white border-2 border-dashed border-[#E5E5E5] rounded-xl px-4 py-3 flex items-center gap-2.5">
@@ -248,8 +241,7 @@
                                 <path d="M8 7h8"></path>
                                 <circle cx="12" cy="17" r="5"></circle>
                                 <path d="M12 18v-2h-.5"></path>
-                            </svg></div><span class="text-sm font-medium text-[var(--text-primary)]">Satisfaction
-                            Garantie</span>
+                            </svg></div><span class="text-sm font-medium text-[var(--text-primary)]">{{ __('home.x_satisfaction') }}</span>
                     </div>
                 </div>
             </div>
@@ -265,158 +257,158 @@
                         {{-- Set 1 --}}
                         <div style="height:45px;width:auto"
                             class="jsx-fbe667a4dcceba66 flex-shrink-0 relative transition-transform duration-200 hover:scale-105">
-                            <img src="{{ asset('images/partners/akoubri.webp') }}" alt="Logo d'Akoubri, cabinet d'architecture à Marrakech, client de CodeSommet" loading="lazy" width="176" height="45"
+                            <img src="{{ asset('images/partners/akoubri.webp') }}" alt="{{ __('home.x_logo_akoubri') }}" loading="lazy" width="176" height="45"
                                 style="filter:grayscale(100%);height:45px;width:auto;opacity:0.8"
                                 class="jsx-fbe667a4dcceba66 object-contain transition-all duration-300" />
                         </div>
                         <div style="height:45px;width:auto"
                             class="jsx-fbe667a4dcceba66 flex-shrink-0 relative transition-transform duration-200 hover:scale-105">
-                            <img src="{{ asset('images/partners/authentic-morocco-adventures-wordmark.webp') }}" alt="Logo d'Authentic Morocco Adventures, guide de circuits privés à Marrakech, client de CodeSommet" loading="lazy" width="252" height="45"
+                            <img src="{{ asset('images/partners/authentic-morocco-adventures-wordmark.webp') }}" alt="{{ __('home.x_logo_ama') }}" loading="lazy" width="252" height="45"
                                 style="filter:grayscale(100%);height:45px;width:auto;opacity:0.8"
                                 class="jsx-fbe667a4dcceba66 object-contain transition-all duration-300" />
                         </div>
                         <div style="height:45px;width:auto"
                             class="jsx-fbe667a4dcceba66 flex-shrink-0 relative transition-transform duration-200 hover:scale-105">
-                            <img src="{{ asset('images/partners/gls-hd.webp') }}" alt="Logo de GLS Sprachenzentrum, client de CodeSommet" loading="lazy" width="247" height="135"
+                            <img src="{{ asset('images/partners/gls-hd.webp') }}" alt="{{ __('home.x_logo_gls') }}" loading="lazy" width="247" height="135"
                                 style="filter:grayscale(100%);height:45px;width:auto;opacity:0.8"
                                 class="jsx-fbe667a4dcceba66 object-contain transition-all duration-300" />
                         </div>
                         <div style="height:45px;width:auto"
                             class="jsx-fbe667a4dcceba66 flex-shrink-0 relative transition-transform duration-200 hover:scale-105">
-                            <img src="{{ asset('images/partners/Glamworlds.webp') }}" alt="Logo de Glamworlds, client de CodeSommet" loading="lazy" width="41" height="41"
+                            <img src="{{ asset('images/partners/Glamworlds.webp') }}" alt="{{ __('home.x_logo_glamworlds') }}" loading="lazy" width="41" height="41"
                                 style="filter:grayscale(100%);height:45px;width:auto;opacity:0.8"
                                 class="jsx-fbe667a4dcceba66 object-contain transition-all duration-300" />
                         </div>
                         <div style="height:45px;width:auto"
                             class="jsx-fbe667a4dcceba66 flex-shrink-0 relative transition-transform duration-200 hover:scale-105">
-                            <img src="{{ asset('images/partners/localmoroccotours-hd.webp') }}" alt="Logo de Local Morocco Tours, client de CodeSommet"
+                            <img src="{{ asset('images/partners/localmoroccotours-hd.webp') }}" alt="{{ __('home.x_logo_lmt') }}"
                                 loading="lazy" width="404" height="135" style="filter:grayscale(100%);height:45px;width:auto;opacity:0.8"
                                 class="jsx-fbe667a4dcceba66 object-contain transition-all duration-300" />
                         </div>
                         <div style="height:45px;width:auto"
                             class="jsx-fbe667a4dcceba66 flex-shrink-0 relative transition-transform duration-200 hover:scale-105">
-                            <img src="{{ asset('images/partners/dentalpro-hd.webp') }}" alt="Logo de Dental Pro, client de CodeSommet" loading="lazy" width="504" height="135"
+                            <img src="{{ asset('images/partners/dentalpro-hd.webp') }}" alt="{{ __('home.x_logo_dentalpro') }}" loading="lazy" width="504" height="135"
                                 style="filter:grayscale(100%);height:45px;width:auto;opacity:0.8"
                                 class="jsx-fbe667a4dcceba66 object-contain transition-all duration-300" />
                         </div>
                         <div style="height:45px;width:auto"
                             class="jsx-fbe667a4dcceba66 flex-shrink-0 relative transition-transform duration-200 hover:scale-105">
-                            <img src="{{ asset('images/partners/discovermorocco.webp') }}" alt="Logo de Discover Morocco, client de CodeSommet"
+                            <img src="{{ asset('images/partners/discovermorocco.webp') }}" alt="{{ __('home.x_logo_discover') }}"
                                 loading="lazy" width="112" height="52" style="filter:grayscale(100%);height:45px;width:auto;opacity:0.8"
                                 class="jsx-fbe667a4dcceba66 object-contain transition-all duration-300" />
                         </div>
                         <div style="height:45px;width:auto"
                             class="jsx-fbe667a4dcceba66 flex-shrink-0 relative transition-transform duration-200 hover:scale-105">
-                            <img src="{{ asset('images/partners/locationbuggy.webp') }}" alt="Logo de Location Buggy, client de CodeSommet"
+                            <img src="{{ asset('images/partners/locationbuggy.webp') }}" alt="{{ __('home.x_logo_buggy') }}"
                                 loading="lazy" width="41" height="41" style="filter:grayscale(100%);height:45px;width:auto;opacity:0.8"
                                 class="jsx-fbe667a4dcceba66 object-contain transition-all duration-300" />
                         </div>
                         <div style="height:45px;width:auto"
                             class="jsx-fbe667a4dcceba66 flex-shrink-0 relative transition-transform duration-200 hover:scale-105">
-                            <img src="{{ asset('images/partners/monasso-hd.webp') }}" alt="Logo de Monasso, client de CodeSommet" loading="lazy" width="585" height="135"
+                            <img src="{{ asset('images/partners/monasso-hd.webp') }}" alt="{{ __('home.x_logo_monasso') }}" loading="lazy" width="585" height="135"
                                 style="filter:grayscale(100%);height:45px;width:auto;opacity:0.8"
                                 class="jsx-fbe667a4dcceba66 object-contain transition-all duration-300" />
                         </div>
                         <div style="height:45px;width:auto"
                             class="jsx-fbe667a4dcceba66 flex-shrink-0 relative transition-transform duration-200 hover:scale-105">
-                            <img src="{{ asset('images/partners/hssabek-hd.webp') }}" alt="Logo de Hssabek, SaaS de facturation développé par CodeSommet" loading="lazy" width="627" height="135"
+                            <img src="{{ asset('images/partners/hssabek-hd.webp') }}" alt="{{ __('home.x_logo_hssabek') }}" loading="lazy" width="627" height="135"
                                 style="filter:grayscale(100%);height:45px;width:auto;opacity:0.8"
                                 class="jsx-fbe667a4dcceba66 object-contain transition-all duration-300" />
                         </div>
                         <div style="height:45px;width:auto"
                             class="jsx-fbe667a4dcceba66 flex-shrink-0 relative transition-transform duration-200 hover:scale-105">
-                            <img src="{{ asset('images/partners/moroccoquest-hd.webp') }}" alt="Logo de Morocco Quest DMC, client de CodeSommet"
+                            <img src="{{ asset('images/partners/moroccoquest-hd.webp') }}" alt="{{ __('home.x_logo_mqd') }}"
                                 loading="lazy" width="399" height="135" style="filter:grayscale(100%);height:45px;width:auto;opacity:0.8"
                                 class="jsx-fbe667a4dcceba66 object-contain transition-all duration-300" />
                         </div>
                         <div style="height:45px;width:auto"
                             class="jsx-fbe667a4dcceba66 flex-shrink-0 relative transition-transform duration-200 hover:scale-105">
-                            <img src="{{ asset('images/partners/premiumkech-hd.webp') }}" alt="Logo de Premium Kech, client de CodeSommet" loading="lazy" width="363" height="135"
+                            <img src="{{ asset('images/partners/premiumkech-hd.webp') }}" alt="{{ __('home.x_logo_premiumkech') }}" loading="lazy" width="363" height="135"
                                 style="filter:grayscale(100%);height:45px;width:auto;opacity:0.8"
                                 class="jsx-fbe667a4dcceba66 object-contain transition-all duration-300" />
                         </div>
                         <div style="height:45px;width:auto"
                             class="jsx-fbe667a4dcceba66 flex-shrink-0 relative transition-transform duration-200 hover:scale-105">
-                            <img src="{{ asset('images/partners/wmcars-hd.webp') }}" alt="Logo de WM Cars, client de CodeSommet" loading="lazy" width="444" height="135"
+                            <img src="{{ asset('images/partners/wmcars-hd.webp') }}" alt="{{ __('home.x_logo_wmcars') }}" loading="lazy" width="444" height="135"
                                 style="filter:grayscale(100%);height:45px;width:auto;opacity:0.8"
                                 class="jsx-fbe667a4dcceba66 object-contain transition-all duration-300" />
                         </div>
                         {{-- Set 2 (duplicate for seamless infinite scroll) --}}
                         <div style="height:45px;width:auto"
                             class="jsx-fbe667a4dcceba66 flex-shrink-0 relative transition-transform duration-200 hover:scale-105">
-                            <img src="{{ asset('images/partners/akoubri.webp') }}" alt="Logo d'Akoubri, cabinet d'architecture à Marrakech, client de CodeSommet" loading="lazy" width="176" height="45"
+                            <img src="{{ asset('images/partners/akoubri.webp') }}" alt="{{ __('home.x_logo_akoubri') }}" loading="lazy" width="176" height="45"
                                 style="filter:grayscale(100%);height:45px;width:auto;opacity:0.8"
                                 class="jsx-fbe667a4dcceba66 object-contain transition-all duration-300" />
                         </div>
                         <div style="height:45px;width:auto"
                             class="jsx-fbe667a4dcceba66 flex-shrink-0 relative transition-transform duration-200 hover:scale-105">
-                            <img src="{{ asset('images/partners/authentic-morocco-adventures-wordmark.webp') }}" alt="Logo d'Authentic Morocco Adventures, guide de circuits privés à Marrakech, client de CodeSommet" loading="lazy" width="252" height="45"
+                            <img src="{{ asset('images/partners/authentic-morocco-adventures-wordmark.webp') }}" alt="{{ __('home.x_logo_ama') }}" loading="lazy" width="252" height="45"
                                 style="filter:grayscale(100%);height:45px;width:auto;opacity:0.8"
                                 class="jsx-fbe667a4dcceba66 object-contain transition-all duration-300" />
                         </div>
                         <div style="height:45px;width:auto"
                             class="jsx-fbe667a4dcceba66 flex-shrink-0 relative transition-transform duration-200 hover:scale-105">
-                            <img src="{{ asset('images/partners/gls-hd.webp') }}" alt="Logo de GLS Sprachenzentrum, client de CodeSommet" loading="lazy" width="247" height="135"
+                            <img src="{{ asset('images/partners/gls-hd.webp') }}" alt="{{ __('home.x_logo_gls') }}" loading="lazy" width="247" height="135"
                                 style="filter:grayscale(100%);height:45px;width:auto;opacity:0.8"
                                 class="jsx-fbe667a4dcceba66 object-contain transition-all duration-300" />
                         </div>
                         <div style="height:45px;width:auto"
                             class="jsx-fbe667a4dcceba66 flex-shrink-0 relative transition-transform duration-200 hover:scale-105">
-                            <img src="{{ asset('images/partners/Glamworlds.webp') }}" alt="Logo de Glamworlds, client de CodeSommet" loading="lazy" width="41" height="41"
+                            <img src="{{ asset('images/partners/Glamworlds.webp') }}" alt="{{ __('home.x_logo_glamworlds') }}" loading="lazy" width="41" height="41"
                                 style="filter:grayscale(100%);height:45px;width:auto;opacity:0.8"
                                 class="jsx-fbe667a4dcceba66 object-contain transition-all duration-300" />
                         </div>
                         <div style="height:45px;width:auto"
                             class="jsx-fbe667a4dcceba66 flex-shrink-0 relative transition-transform duration-200 hover:scale-105">
-                            <img src="{{ asset('images/partners/localmoroccotours-hd.webp') }}" alt="Logo de Local Morocco Tours, client de CodeSommet"
+                            <img src="{{ asset('images/partners/localmoroccotours-hd.webp') }}" alt="{{ __('home.x_logo_lmt') }}"
                                 loading="lazy" width="404" height="135" style="filter:grayscale(100%);height:45px;width:auto;opacity:0.8"
                                 class="jsx-fbe667a4dcceba66 object-contain transition-all duration-300" />
                         </div>
                         <div style="height:45px;width:auto"
                             class="jsx-fbe667a4dcceba66 flex-shrink-0 relative transition-transform duration-200 hover:scale-105">
-                            <img src="{{ asset('images/partners/dentalpro-hd.webp') }}" alt="Logo de Dental Pro, client de CodeSommet" loading="lazy" width="504" height="135"
+                            <img src="{{ asset('images/partners/dentalpro-hd.webp') }}" alt="{{ __('home.x_logo_dentalpro') }}" loading="lazy" width="504" height="135"
                                 style="filter:grayscale(100%);height:45px;width:auto;opacity:0.8"
                                 class="jsx-fbe667a4dcceba66 object-contain transition-all duration-300" />
                         </div>
                         <div style="height:45px;width:auto"
                             class="jsx-fbe667a4dcceba66 flex-shrink-0 relative transition-transform duration-200 hover:scale-105">
-                            <img src="{{ asset('images/partners/discovermorocco.webp') }}" alt="Logo de Discover Morocco, client de CodeSommet"
+                            <img src="{{ asset('images/partners/discovermorocco.webp') }}" alt="{{ __('home.x_logo_discover') }}"
                                 loading="lazy" width="112" height="52" style="filter:grayscale(100%);height:45px;width:auto;opacity:0.8"
                                 class="jsx-fbe667a4dcceba66 object-contain transition-all duration-300" />
                         </div>
                         <div style="height:45px;width:auto"
                             class="jsx-fbe667a4dcceba66 flex-shrink-0 relative transition-transform duration-200 hover:scale-105">
-                            <img src="{{ asset('images/partners/locationbuggy.webp') }}" alt="Logo de Location Buggy, client de CodeSommet"
+                            <img src="{{ asset('images/partners/locationbuggy.webp') }}" alt="{{ __('home.x_logo_buggy') }}"
                                 loading="lazy" width="41" height="41" style="filter:grayscale(100%);height:45px;width:auto;opacity:0.8"
                                 class="jsx-fbe667a4dcceba66 object-contain transition-all duration-300" />
                         </div>
                         <div style="height:45px;width:auto"
                             class="jsx-fbe667a4dcceba66 flex-shrink-0 relative transition-transform duration-200 hover:scale-105">
-                            <img src="{{ asset('images/partners/monasso-hd.webp') }}" alt="Logo de Monasso, client de CodeSommet" loading="lazy" width="585" height="135"
+                            <img src="{{ asset('images/partners/monasso-hd.webp') }}" alt="{{ __('home.x_logo_monasso') }}" loading="lazy" width="585" height="135"
                                 style="filter:grayscale(100%);height:45px;width:auto;opacity:0.8"
                                 class="jsx-fbe667a4dcceba66 object-contain transition-all duration-300" />
                         </div>
                         <div style="height:45px;width:auto"
                             class="jsx-fbe667a4dcceba66 flex-shrink-0 relative transition-transform duration-200 hover:scale-105">
-                            <img src="{{ asset('images/partners/hssabek-hd.webp') }}" alt="Logo de Hssabek, SaaS de facturation développé par CodeSommet" loading="lazy" width="627" height="135"
+                            <img src="{{ asset('images/partners/hssabek-hd.webp') }}" alt="{{ __('home.x_logo_hssabek') }}" loading="lazy" width="627" height="135"
                                 style="filter:grayscale(100%);height:45px;width:auto;opacity:0.8"
                                 class="jsx-fbe667a4dcceba66 object-contain transition-all duration-300" />
                         </div>
                         <div style="height:45px;width:auto"
                             class="jsx-fbe667a4dcceba66 flex-shrink-0 relative transition-transform duration-200 hover:scale-105">
-                            <img src="{{ asset('images/partners/moroccoquest-hd.webp') }}" alt="Logo de Morocco Quest DMC, client de CodeSommet"
+                            <img src="{{ asset('images/partners/moroccoquest-hd.webp') }}" alt="{{ __('home.x_logo_mqd') }}"
                                 loading="lazy" width="399" height="135" style="filter:grayscale(100%);height:45px;width:auto;opacity:0.8"
                                 class="jsx-fbe667a4dcceba66 object-contain transition-all duration-300" />
                         </div>
                         <div style="height:45px;width:auto"
                             class="jsx-fbe667a4dcceba66 flex-shrink-0 relative transition-transform duration-200 hover:scale-105">
-                            <img src="{{ asset('images/partners/premiumkech-hd.webp') }}" alt="Logo de Premium Kech, client de CodeSommet" loading="lazy" width="363" height="135"
+                            <img src="{{ asset('images/partners/premiumkech-hd.webp') }}" alt="{{ __('home.x_logo_premiumkech') }}" loading="lazy" width="363" height="135"
                                 style="filter:grayscale(100%);height:45px;width:auto;opacity:0.8"
                                 class="jsx-fbe667a4dcceba66 object-contain transition-all duration-300" />
                         </div>
                         <div style="height:45px;width:auto"
                             class="jsx-fbe667a4dcceba66 flex-shrink-0 relative transition-transform duration-200 hover:scale-105">
-                            <img src="{{ asset('images/partners/wmcars-hd.webp') }}" alt="Logo de WM Cars, client de CodeSommet" loading="lazy" width="444" height="135"
+                            <img src="{{ asset('images/partners/wmcars-hd.webp') }}" alt="{{ __('home.x_logo_wmcars') }}" loading="lazy" width="444" height="135"
                                 style="filter:grayscale(100%);height:45px;width:auto;opacity:0.8"
                                 class="jsx-fbe667a4dcceba66 object-contain transition-all duration-300" />
                         </div>
@@ -446,7 +438,7 @@
                                 class="absolute bottom-0 left-0 right-0 p-4 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-400">
                                 <span
                                     class="inline-flex items-center gap-1.5 text-white text-xs font-semibold tracking-wide uppercase">
-                                    Découvrir nos services digitaux
+                                    {{ __('home.x_discover_services') }}
                                     <svg class="w-3.5 h-3.5 transition-transform duration-300 group-hover:translate-x-1"
                                         fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
                                         <path d="M5 12h14M12 5l7 7-7 7" />
@@ -487,7 +479,7 @@
                     {{ __('home.ml_527') }}</h2>
                 <p class="font-body leading-relaxed font-normal text-[var(--text-secondary)] max-w-2xl mx-auto">
                     {{ __('home.ml_528') }}
-                    Découvrez <a href="{{ route('industries') }}" class="underline hover:no-underline text-[var(--color-primary-orange)]">nos spécialisations par secteur</a>.
+                    {{ __('home.x_discover') }} <a href="{{ route('industries') }}" class="underline hover:no-underline text-[var(--color-primary-orange)]">{{ __('home.x_industry_specialties') }}</a>.
                 </p>
             </div>
         </div>
@@ -617,7 +609,7 @@
                         class="jsx-2447671171 flex-shrink-0 relative group transition-transform duration-300 hover:scale-[1.02] hover:z-20">
                         <div
                             class="jsx-2447671171 relative w-full h-full rounded-xl md:rounded-2xl overflow-hidden bg-white shadow-[0_4px_20px_rgba(0,0,0,0.08)] group-hover:shadow-[0_8px_32px_rgba(0,0,0,0.12)] transition-shadow duration-300">
-                            <img alt="Plateforme SaaS développée par CodeSommet, avec gestion des abonnements et architecture multi-tenant"
+                            <img alt="{{ __('home.x_saas_alt') }}"
                                 loading="lazy" decoding="async" class="object-cover"
                                 style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;color:transparent"
                                 sizes="480px"
@@ -758,7 +750,7 @@
                         class="jsx-2447671171 flex-shrink-0 relative group transition-transform duration-300 hover:scale-[1.02] hover:z-20">
                         <div
                             class="jsx-2447671171 relative w-full h-full rounded-xl md:rounded-2xl overflow-hidden bg-white shadow-[0_4px_20px_rgba(0,0,0,0.08)] group-hover:shadow-[0_8px_32px_rgba(0,0,0,0.12)] transition-shadow duration-300">
-                            <img alt="Plateforme SaaS développée par CodeSommet, avec gestion des abonnements et architecture multi-tenant"
+                            <img alt="{{ __('home.x_saas_alt') }}"
                                 loading="lazy" decoding="async" class="object-cover"
                                 style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;color:transparent"
                                 sizes="480px"
@@ -822,13 +814,13 @@
                                     class="font-bold leading-none z-0">8+</span>
                                 <div class="absolute bg-white px-3 py-1.5 rounded-full shadow-md text-xs font-medium whitespace-nowrap z-10"
                                     style="left:calc(50% + 140px);top:calc(50% + -50px);transform:translate(-50%, -50%)">
-                                    Design Web</div>
+                                    {{ __('home.x_bubble_web_design') }}</div>
                                 <div class="absolute bg-white px-3 py-1.5 rounded-full shadow-md text-xs font-medium whitespace-nowrap z-10"
                                     style="left:calc(50% + -80px);top:calc(50% + -60px);transform:translate(-50%, -50%)">
-                                    Pages d'atterrissage</div>
+                                    {{ __('home.x_bubble_landing') }}</div>
                                 <div class="absolute bg-white px-3 py-1.5 rounded-full shadow-md text-xs font-medium whitespace-nowrap z-10"
                                     style="left:calc(50% + -130px);top:calc(50% + -20px);transform:translate(-50%, -50%)">
-                                    Logos</div>
+                                    {{ __('home.x_bubble_logos') }}</div>
                                 <div class="absolute bg-white px-3 py-1.5 rounded-full shadow-md text-xs font-medium whitespace-nowrap z-10"
                                     style="left:calc(50% + -80px);top:calc(50% + 60px);transform:translate(-50%, -50%)">
                                     {{ __('home.ml_532') }}</div>
@@ -945,8 +937,7 @@
                                                         <path d="M9 13v2"></path>
                                                     </svg>
                                                 </div><span
-                                                    class="text-sm font-medium text-white whitespace-nowrap tracking-tight">Chatbots
-                                                    IA</span>
+                                                    class="text-sm font-medium text-white whitespace-nowrap tracking-tight">{{ __('home.x_feat_ai_chatbots') }}</span>
                                             </div>
                                         </div>
                                     </div>
@@ -997,9 +988,7 @@
                                                             y2="10"></line>
                                                     </svg>
                                                 </div><span
-                                                    class="text-sm font-medium text-white whitespace-nowrap tracking-tight">Passerelle
-                                                    de
-                                                    Paiement</span>
+                                                    class="text-sm font-medium text-white whitespace-nowrap tracking-tight">{{ __('home.x_feat_payment') }}</span>
                                             </div>
                                         </div>
                                     </div>
@@ -1053,9 +1042,7 @@
                                                         </rect>
                                                     </svg>
                                                 </div><span
-                                                    class="text-sm font-medium text-white whitespace-nowrap tracking-tight">Tableaux
-                                                    de Bord
-                                                    Utilisateur</span>
+                                                    class="text-sm font-medium text-white whitespace-nowrap tracking-tight">{{ __('home.x_feat_dashboards') }}</span>
                                             </div>
                                         </div>
                                     </div>
@@ -1078,8 +1065,7 @@
                                                         <path d="m22 7-8.5 8.5-5-5L2 17"></path>
                                                     </svg>
                                                 </div><span
-                                                    class="text-sm font-medium text-white whitespace-nowrap tracking-tight">Optimisation
-                                                    SEO</span>
+                                                    class="text-sm font-medium text-white whitespace-nowrap tracking-tight">{{ __('home.x_feat_seo') }}</span>
                                             </div>
                                         </div>
                                     </div>
@@ -1106,8 +1092,7 @@
                                                         <path d="M9 13v2"></path>
                                                     </svg>
                                                 </div><span
-                                                    class="text-sm font-medium text-white whitespace-nowrap tracking-tight">Chatbots
-                                                    IA</span>
+                                                    class="text-sm font-medium text-white whitespace-nowrap tracking-tight">{{ __('home.x_feat_ai_chatbots') }}</span>
                                             </div>
                                         </div>
                                     </div>
@@ -1158,9 +1143,7 @@
                                                             y2="10"></line>
                                                     </svg>
                                                 </div><span
-                                                    class="text-sm font-medium text-white whitespace-nowrap tracking-tight">Passerelle
-                                                    de
-                                                    Paiement</span>
+                                                    class="text-sm font-medium text-white whitespace-nowrap tracking-tight">{{ __('home.x_feat_payment') }}</span>
                                             </div>
                                         </div>
                                     </div>
@@ -1214,9 +1197,7 @@
                                                         </rect>
                                                     </svg>
                                                 </div><span
-                                                    class="text-sm font-medium text-white whitespace-nowrap tracking-tight">Tableaux
-                                                    de Bord
-                                                    Utilisateur</span>
+                                                    class="text-sm font-medium text-white whitespace-nowrap tracking-tight">{{ __('home.x_feat_dashboards') }}</span>
                                             </div>
                                         </div>
                                     </div>
@@ -1239,8 +1220,7 @@
                                                         <path d="m22 7-8.5 8.5-5-5L2 17"></path>
                                                     </svg>
                                                 </div><span
-                                                    class="text-sm font-medium text-white whitespace-nowrap tracking-tight">Optimisation
-                                                    SEO</span>
+                                                    class="text-sm font-medium text-white whitespace-nowrap tracking-tight">{{ __('home.x_feat_seo') }}</span>
                                             </div>
                                         </div>
                                     </div>
@@ -1279,8 +1259,7 @@
                                                         <path d="M8 17v-3"></path>
                                                     </svg>
                                                 </div><span
-                                                    class="text-sm font-medium text-white whitespace-nowrap tracking-tight">Analytiques
-                                                    &amp; Cartes de Chaleur</span>
+                                                    class="text-sm font-medium text-white whitespace-nowrap tracking-tight">{!! __('home.x_feat_analytics') !!}</span>
                                             </div>
                                         </div>
                                     </div>
@@ -1382,7 +1361,7 @@
                                                         <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
                                                     </svg>
                                                 </div><span
-                                                    class="text-sm font-medium text-white whitespace-nowrap tracking-tight">Authentification</span>
+                                                    class="text-sm font-medium text-white whitespace-nowrap tracking-tight">{{ __('home.x_feat_auth') }}</span>
                                             </div>
                                         </div>
                                     </div>
@@ -1408,8 +1387,7 @@
                                                         </path>
                                                     </svg>
                                                 </div><span
-                                                    class="text-sm font-medium text-white whitespace-nowrap tracking-tight">Notifications
-                                                    Push</span>
+                                                    class="text-sm font-medium text-white whitespace-nowrap tracking-tight">{{ __('home.x_feat_push') }}</span>
                                             </div>
                                         </div>
                                     </div>
@@ -1435,8 +1413,7 @@
                                                         <path d="M8 17v-3"></path>
                                                     </svg>
                                                 </div><span
-                                                    class="text-sm font-medium text-white whitespace-nowrap tracking-tight">Analytiques
-                                                    &amp; Cartes de Chaleur</span>
+                                                    class="text-sm font-medium text-white whitespace-nowrap tracking-tight">{!! __('home.x_feat_analytics') !!}</span>
                                             </div>
                                         </div>
                                     </div>
@@ -1538,7 +1515,7 @@
                                                         <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
                                                     </svg>
                                                 </div><span
-                                                    class="text-sm font-medium text-white whitespace-nowrap tracking-tight">Authentification</span>
+                                                    class="text-sm font-medium text-white whitespace-nowrap tracking-tight">{{ __('home.x_feat_auth') }}</span>
                                             </div>
                                         </div>
                                     </div>
@@ -1564,8 +1541,7 @@
                                                         </path>
                                                     </svg>
                                                 </div><span
-                                                    class="text-sm font-medium text-white whitespace-nowrap tracking-tight">Notifications
-                                                    Push</span>
+                                                    class="text-sm font-medium text-white whitespace-nowrap tracking-tight">{{ __('home.x_feat_push') }}</span>
                                             </div>
                                         </div>
                                     </div>
@@ -1603,8 +1579,7 @@
                                                             rx="2"></rect>
                                                     </svg>
                                                 </div><span
-                                                    class="text-sm font-medium text-white whitespace-nowrap tracking-tight">Automatisation
-                                                    Email</span>
+                                                    class="text-sm font-medium text-white whitespace-nowrap tracking-tight">{{ __('home.x_feat_email') }}</span>
                                             </div>
                                         </div>
                                     </div>
@@ -1632,7 +1607,7 @@
                                                         <path d="M14 18h6"></path>
                                                     </svg>
                                                 </div><span
-                                                    class="text-sm font-medium text-white whitespace-nowrap tracking-tight">Multilingue</span>
+                                                    class="text-sm font-medium text-white whitespace-nowrap tracking-tight">{{ __('home.x_feat_multilingual') }}</span>
                                             </div>
                                         </div>
                                     </div>
@@ -1657,8 +1632,7 @@
                                                         <path d="M12 18h.01"></path>
                                                     </svg>
                                                 </div><span
-                                                    class="text-sm font-medium text-white whitespace-nowrap tracking-tight">PWA
-                                                    Mobile</span>
+                                                    class="text-sm font-medium text-white whitespace-nowrap tracking-tight">{{ __('home.x_feat_pwa') }}</span>
                                             </div>
                                         </div>
                                     </div>
@@ -1686,8 +1660,7 @@
                                                         <circle cx="4" cy="20" r="2"></circle>
                                                     </svg>
                                                 </div><span
-                                                    class="text-sm font-medium text-white whitespace-nowrap tracking-tight">Automatisation
-                                                    IA</span>
+                                                    class="text-sm font-medium text-white whitespace-nowrap tracking-tight">{{ __('home.x_feat_ai_automation') }}</span>
                                             </div>
                                         </div>
                                     </div>
@@ -1711,8 +1684,7 @@
                                                         <circle cx="11" cy="11" r="8"></circle>
                                                     </svg>
                                                 </div><span
-                                                    class="text-sm font-medium text-white whitespace-nowrap tracking-tight">Recherche
-                                                    Intelligente</span>
+                                                    class="text-sm font-medium text-white whitespace-nowrap tracking-tight">{{ __('home.x_feat_smart_search') }}</span>
                                             </div>
                                         </div>
                                     </div>
@@ -1737,8 +1709,7 @@
                                                         <path d="M2 12h20"></path>
                                                     </svg>
                                                 </div><span
-                                                    class="text-sm font-medium text-white whitespace-nowrap tracking-tight">CDN
-                                                    Mondial</span>
+                                                    class="text-sm font-medium text-white whitespace-nowrap tracking-tight">{{ __('home.x_feat_cdn') }}</span>
                                             </div>
                                         </div>
                                     </div>
@@ -1763,8 +1734,7 @@
                                                             rx="2"></rect>
                                                     </svg>
                                                 </div><span
-                                                    class="text-sm font-medium text-white whitespace-nowrap tracking-tight">Automatisation
-                                                    Email</span>
+                                                    class="text-sm font-medium text-white whitespace-nowrap tracking-tight">{{ __('home.x_feat_email') }}</span>
                                             </div>
                                         </div>
                                     </div>
@@ -1792,7 +1762,7 @@
                                                         <path d="M14 18h6"></path>
                                                     </svg>
                                                 </div><span
-                                                    class="text-sm font-medium text-white whitespace-nowrap tracking-tight">Multilingue</span>
+                                                    class="text-sm font-medium text-white whitespace-nowrap tracking-tight">{{ __('home.x_feat_multilingual') }}</span>
                                             </div>
                                         </div>
                                     </div>
@@ -1817,8 +1787,7 @@
                                                         <path d="M12 18h.01"></path>
                                                     </svg>
                                                 </div><span
-                                                    class="text-sm font-medium text-white whitespace-nowrap tracking-tight">PWA
-                                                    Mobile</span>
+                                                    class="text-sm font-medium text-white whitespace-nowrap tracking-tight">{{ __('home.x_feat_pwa') }}</span>
                                             </div>
                                         </div>
                                     </div>
@@ -1846,8 +1815,7 @@
                                                         <circle cx="4" cy="20" r="2"></circle>
                                                     </svg>
                                                 </div><span
-                                                    class="text-sm font-medium text-white whitespace-nowrap tracking-tight">Automatisation
-                                                    IA</span>
+                                                    class="text-sm font-medium text-white whitespace-nowrap tracking-tight">{{ __('home.x_feat_ai_automation') }}</span>
                                             </div>
                                         </div>
                                     </div>
@@ -1871,8 +1839,7 @@
                                                         <circle cx="11" cy="11" r="8"></circle>
                                                     </svg>
                                                 </div><span
-                                                    class="text-sm font-medium text-white whitespace-nowrap tracking-tight">Recherche
-                                                    Intelligente</span>
+                                                    class="text-sm font-medium text-white whitespace-nowrap tracking-tight">{{ __('home.x_feat_smart_search') }}</span>
                                             </div>
                                         </div>
                                     </div>
@@ -1897,8 +1864,7 @@
                                                         <path d="M2 12h20"></path>
                                                     </svg>
                                                 </div><span
-                                                    class="text-sm font-medium text-white whitespace-nowrap tracking-tight">CDN
-                                                    Mondial</span>
+                                                    class="text-sm font-medium text-white whitespace-nowrap tracking-tight">{{ __('home.x_feat_cdn') }}</span>
                                             </div>
                                         </div>
                                     </div>
@@ -1914,7 +1880,7 @@
                             class="font-semibold text-white">{{ __('home.ml_545') }}</span> {{ __('home.text_9') }}
                     </p>
                     <p class="text-sm md:text-base text-gray-500 mt-2">
-                        Envie d'en savoir plus sur notre équipe ? <a href="{{ route('about') }}" class="underline hover:no-underline text-white">Découvrir notre histoire depuis 2018</a>.
+                        {{ __('home.x_team_question') }} <a href="{{ route('about') }}" class="underline hover:no-underline text-white">{{ __('home.x_team_story') }}</a>.
                     </p>
                 </div>
             </div>
@@ -1927,7 +1893,7 @@
             <div class="text-center mb-12 md:mb-16" style="opacity:0;transform:translateY(30px)">
                 <h2
                     class="font-heading font-semibold tracking-tight text-[var(--text-3xl)] md:text-[var(--text-4xl)] lg:text-[var(--text-5xl)] mb-4 text-3xl md:text-4xl lg:text-5xl">
-                    Pourquoi les Leaders du Secteur Choisissent CodeSommet</h2>
+                    {{ __('home.x_benefits_h2') }}</h2>
                 <p class="font-body leading-relaxed font-normal text-[var(--text-secondary)] max-w-3xl mx-auto">
                     {{ __('home.ml_546') }}</p>
             </div>
@@ -2000,11 +1966,11 @@
                     <div
                         class="bg-gradient-to-br from-teal-50 to-cyan-50 border-teal-100 border-2 rounded-2xl p-6 relative overflow-hidden">
                         <div class="relative z-10 mb-4">
-                            <p class="text-lg font-bold text-gray-900 mb-2">Expertise Sectorielle</p>
+                            <p class="text-lg font-bold text-gray-900 mb-2">{{ __('home.x_industry_expertise') }}</p>
                             <p class="text-sm text-gray-600 leading-relaxed">{{ __('home.ml_551') }}</p>
                         </div>
                         <div class="flex justify-center">
-                            <div class="w-32 h-32 opacity-90"><img alt="Illustration de l'expertise sectorielle de CodeSommet dans le développement web" loading="lazy"
+                            <div class="w-32 h-32 opacity-90"><img alt="{{ __('home.x_industry_expertise_alt') }}" loading="lazy"
                                     width="128" height="128" decoding="async" class="object-contain"
                                     style="color:transparent"
                                     srcset="{{ asset('images/benefits-industry-expertise-224w.webp') }} 224w, {{ asset('images/benefits-industry-expertise-512w.webp') }} 512w, {{ asset('images/benefits-industry-expertise.webp') }} 800w"
@@ -2020,7 +1986,7 @@
                             <p class="text-sm text-gray-600 leading-relaxed">{{ __('home.ml_552') }}</p>
                         </div>
                         <div class="flex justify-center">
-                            <div class="w-32 h-32 opacity-90"><img alt="Technologie de Pointe" loading="lazy"
+                            <div class="w-32 h-32 opacity-90"><img alt="{{ __('home.x_alt_tech') }}" loading="lazy"
                                     width="128" height="128" decoding="async" class="object-contain"
                                     style="color:transparent"
                                     srcset="{{ asset('images/benefits-tech-stack-224w.webp') }} 224w, {{ asset('images/benefits-tech-stack-512w.webp') }} 512w, {{ asset('images/benefits-tech-stack.webp') }} 800w"
@@ -2074,7 +2040,7 @@
                         </div>
                         <div class="flex-1 flex items-center justify-center mt-6">
                             <div class="w-64 h-64 opacity-90 group-hover:scale-110 transition-transform duration-500"><img
-                                    alt="Intelligence IA" loading="lazy" width="256" height="256"
+                                    alt="{{ __('home.x_alt_ai') }}" loading="lazy" width="256" height="256"
                                     decoding="async" class="object-contain" style="color:transparent"
                                     srcset="{{ asset('images/benefits-ai-intelligence-224w.webp') }} 224w, {{ asset('images/benefits-ai-intelligence-512w.webp') }} 512w, {{ asset('images/benefits-ai-intelligence.webp') }} 800w"
                                     sizes="(min-width: 1024px) 256px, 112px"
@@ -2091,7 +2057,7 @@
                             </div>
                             <div
                                 class="w-40 h-40 opacity-80 group-hover:scale-110 transition-transform duration-500 flex-shrink-0 ml-4">
-                                <img alt="Design de tableau de bord" loading="lazy" width="160" height="160"
+                                <img alt="{{ __('home.x_alt_dashboard') }}" loading="lazy" width="160" height="160"
                                     decoding="async" class="object-contain" style="color:transparent"
                                     srcset="{{ asset('images/benefits-dashboard-design-224w.webp') }} 224w, {{ asset('images/benefits-dashboard-design-512w.webp') }} 512w, {{ asset('images/benefits-dashboard-design.webp') }} 800w"
                                     sizes="(min-width: 1024px) 256px, 112px"
@@ -2181,12 +2147,12 @@
                         class="bg-gradient-to-br from-teal-50 to-cyan-50 rounded-3xl p-6 relative overflow-hidden group hover:shadow-xl transition-all duration-300 border-2 border-teal-100">
                         <div class="flex items-center justify-between h-full">
                             <div class="relative z-10 flex-1">
-                                <h3 class="text-xl font-bold text-gray-900 mb-2">Expertise Sectorielle</h3>
+                                <h3 class="text-xl font-bold text-gray-900 mb-2">{{ __('home.x_industry_expertise') }}</h3>
                                 <p class="text-sm text-gray-600 leading-relaxed">{{ __('home.ml_557') }}</p>
                             </div>
                             <div
                                 class="w-32 h-32 opacity-80 group-hover:scale-110 transition-transform duration-500 flex-shrink-0 ml-4">
-                                <img alt="Illustration de l'expertise sectorielle de CodeSommet dans le développement web" loading="lazy" width="128" height="128"
+                                <img alt="{{ __('home.x_industry_expertise_alt') }}" loading="lazy" width="128" height="128"
                                     decoding="async" class="object-contain" style="color:transparent"
                                     srcset="{{ asset('images/benefits-industry-expertise-224w.webp') }} 224w, {{ asset('images/benefits-industry-expertise-512w.webp') }} 512w, {{ asset('images/benefits-industry-expertise.webp') }} 800w"
                                     sizes="(min-width: 1024px) 256px, 112px"
@@ -2202,7 +2168,7 @@
                         </div>
                         <div
                             class="absolute bottom-4 right-4 w-40 h-40 opacity-80 group-hover:scale-110 transition-transform duration-500">
-                            <img alt="Stack technologique" loading="lazy" width="160" height="160"
+                            <img alt="{{ __('home.x_alt_stack') }}" loading="lazy" width="160" height="160"
                                 decoding="async" class="object-contain" style="color:transparent"
                                 srcset="{{ asset('images/benefits-tech-stack-224w.webp') }} 224w, {{ asset('images/benefits-tech-stack-512w.webp') }} 512w, {{ asset('images/benefits-tech-stack.webp') }} 800w"
                                     sizes="(min-width: 1024px) 256px, 112px"
@@ -2220,7 +2186,7 @@
             <a href="{{ route('get-quote') }}"
                 class="promo-banner promo-banner--wide group relative block w-full overflow-hidden rounded-2xl">
                 <img src="{{ asset('images/new-flyers/maintenance-site-web-securite-support-codesommet.webp') }}"
-                    alt="Maintenance CodeSommet"
+                    alt="{{ __('home.x_alt_maintenance') }}"
                     loading="lazy" decoding="async"
                     class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-[1.03]" />
                 <div class="absolute inset-0 rounded-2xl ring-1 ring-inset ring-black/5"></div>
@@ -2228,7 +2194,7 @@
                     class="promo-banner__label absolute bottom-0 left-0 right-0 p-6 md:p-8 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-400">
                     <span
                         class="inline-flex items-center gap-2 text-white text-sm md:text-base font-semibold tracking-wide uppercase">
-                        Maintenance et support de site web
+                        {{ __('home.x_maintenance_banner') }}
                         <svg class="w-5 h-5 transition-transform duration-300 group-hover:translate-x-1"
                             fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
                             <path d="M5 12h14M12 5l7 7-7 7" />

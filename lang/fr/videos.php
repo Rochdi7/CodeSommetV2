@@ -82,4 +82,7 @@ return [
         'shown' => "La vidéo montre la page d'accueil « Private Morocco Tours & Luxury Desert Journeys Tailored For You » sur ordinateur portable et sur smartphone, avec son moteur de recherche de circuits.",
         'about' => "Site d'une agence de voyage de luxe au Maroc : circuits privés, aventures dans le Sahara et expériences sur mesure, développé avec Laravel et une administration Filament.",
     ],
+
+    // Format de date (Carbon isoFormat)
+    'x_date_format' => 'D MMMM YYYY',
 ];

@@ -13,7 +13,7 @@
 
 @section('tool_results')
     <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-6">
-        @foreach (['pages' => 'Pages explorées', 'depth' => 'Profondeur max.', 'redirects' => 'Redirections liées', 'errors' => 'Erreurs liées'] as $key => $label)
+        @foreach (['pages' => $t('x_pages_explorees'), 'depth' => $t('x_profondeur_max'), 'redirects' => $t('x_redirections_liees'), 'errors' => $t('x_erreurs_liees')] as $key => $label)
             <div class="bg-white rounded-xl border border-gray-200 p-4 text-center"><div id="co-crawl-{{ $key }}" class="text-2xl font-bold text-gray-900">0</div><div class="text-xs text-gray-500">{{ $label }}</div></div>
         @endforeach
     </div>

@@ -48,4 +48,16 @@ return [
     'text_136' => 'Analyser la Compression d\'Images',
     'text_137' => 'Page Speed Analyzer',
     'text_16_answer' => 'Oui, absolument. Les CDN comme Cloudflare, Cloudinary ou imgix servent vos images depuis des serveurs répartis géographiquement, plus proches de vos utilisateurs, ce qui réduit la latence. Beaucoup de CDN proposent aussi la conversion automatique de format (WebP pour les navigateurs compatibles), la génération d\'images responsives et la compression à la volée, ce qui vous fait gagner des heures d\'optimisation manuelle.',
+    'x_outils_seo' => 'Outils SEO',
+    'x_pensez_aussi_verifier_balises_alt' => 'Pensez aussi à vérifier vos
+                                balises alt avec notre',
+    'x_analyseur_texte_alt_image' => 'analyseur de texte alt
+                                    d\'image',
+    'x_autre_facteur_cle_seo_images' => ', un autre facteur clé du SEO des images.',
+    'x_essayer_gratuitement' => 'Essayer gratuitement',
+    'x_minificateur_html_css_js' => 'Minificateur HTML/CSS/JS',
+    'x_compresseur_images' => 'Compresseur d&#039;Images',
+    'x_compressez_convertissez_images_webp_jpeg' => 'Compressez et convertissez vos images en WebP, JPEG ou PNG, directement dans le navigateur.',
+    'x_outils_gratuits' => 'Outils
+                    Gratuits',
 ];

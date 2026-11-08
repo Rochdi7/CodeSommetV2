@@ -33,7 +33,7 @@
                         class="hover:text-gray-600 transition-colors" href="{{ route('home') }}">CodeSommet</a><span>/</span><a
                         class="hover:text-gray-600 transition-colors"
                         href="{{ route('our-work') }}">{{ __('industries.text_0') }}</a><span>/</span><span
-                        class="text-gray-600 font-medium">Industries</span></nav>
+                        class="text-gray-600 font-medium">{{ __('industries.x_breadcrumb_industries') }}</span></nav>
                 <div class="grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
                     <div class="space-y-6 text-center lg:text-left">
                         <div class="inline-flex items-center gap-2 px-4 py-2 bg-[#00AEEF]/10 rounded-full"><svg
@@ -83,7 +83,7 @@
                             style="font-family:var(--font-heading);opacity:0;transform:translateY(30px)">
                             {{ __('industries.text_6') }}<span
                                 class="text-[#0F0F0F]/40 ml-2 text-lg font-normal">(<!-- -->8<!-- -->
-                                <!-- -->secteurs<!-- -->)</span></h2>
+                                <!-- -->{{ __('industries.x_sectors') }}<!-- -->)</span></h2>
                         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4"
                             style="opacity:0;transform:translateY(30px)" data-delay="1"><div class="lx-card lx-v5 group bg-white rounded-2xl p-5 hover:shadow-xl transition-all duration-300 hover:-translate-y-1 border border-gray-100 card-link">
                                 <div class="flex items-center justify-between">
@@ -103,7 +103,7 @@
                                             </svg></div>
                                         <div>
                                             <div class="text-base font-semibold text-[#0F0F0F] group-hover:text-[#00AEEF] transition-colors hd-3"><a href="{{ route('service', 'elearning-platform-development') }}" class="stretched-link">
-                                                Plateforme E-Learning</a></div>
+                                                {{ __('industries.x_elearning_platform') }}</a></div>
                                         </div>
                                     </div><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
                                         viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
@@ -132,7 +132,7 @@
                                             </svg></div>
                                         <div>
                                             <div class="text-base font-semibold text-[#0F0F0F] group-hover:text-[#00AEEF] transition-colors hd-3"><a href="{{ route('service', 'edtech-platform-development') }}" class="stretched-link">
-                                                EdTech &amp; E-Learning</a></div>
+                                                {!! __('industries.x_edtech_elearning') !!}</a></div>
                                         </div>
                                     </div><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
                                         viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
@@ -324,7 +324,7 @@
                             style="font-family:var(--font-heading);opacity:0;transform:translateY(30px)">
                             {{ __('industries.text_11') }}<span
                                 class="text-[#0F0F0F]/40 ml-2 text-lg font-normal">(<!-- -->3<!-- -->
-                                <!-- -->secteurs<!-- -->)</span></h2>
+                                <!-- -->{{ __('industries.x_sectors') }}<!-- -->)</span></h2>
                         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4"
                             style="opacity:0;transform:translateY(30px)" data-delay="1"><div class="lx-card lx-v1 group bg-white rounded-2xl p-5 hover:shadow-xl transition-all duration-300 hover:-translate-y-1 border border-gray-100 card-link">
                                 <div class="flex items-center justify-between">
@@ -368,7 +368,7 @@
                                             </svg></div>
                                         <div>
                                             <div class="text-base font-semibold text-[#0F0F0F] group-hover:text-[#00AEEF] transition-colors hd-3"><a href="{{ route('service', 'seo-maroc') }}" class="stretched-link">
-                                                SEO & Référencement Naturel</a></div>
+                                                {!! __('industries.x_seo_natural') !!}</a></div>
                                         </div>
                                     </div><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
                                         viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
@@ -437,9 +437,8 @@
                     </div>
                     <div>
                         <h2 class="text-2xl md:text-3xl font-semibold text-[#0F0F0F] mb-6"
-                            style="font-family:var(--font-heading);opacity:0;transform:translateY(30px)">SaaS &amp;
-                            Technologie<span class="text-[#0F0F0F]/40 ml-2 text-lg font-normal">(<!-- -->2<!-- -->
-                                <!-- -->secteurs<!-- -->)</span></h2>
+                            style="font-family:var(--font-heading);opacity:0;transform:translateY(30px)">{!! __('industries.x_saas_tech') !!}<span class="text-[#0F0F0F]/40 ml-2 text-lg font-normal">(<!-- -->2<!-- -->
+                                <!-- -->{{ __('industries.x_sectors') }}<!-- -->)</span></h2>
                         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4"
                             style="opacity:0;transform:translateY(30px)" data-delay="1"><div class="lx-card lx-v3 group bg-white rounded-2xl p-5 hover:shadow-xl transition-all duration-300 hover:-translate-y-1 border border-gray-100 card-link">
                                 <div class="flex items-center justify-between">
@@ -458,7 +457,7 @@
                                             </svg></div>
                                         <div>
                                             <div class="text-base font-semibold text-[#0F0F0F] group-hover:text-[#00AEEF] transition-colors hd-3"><a href="{{ route('service', 'ecommerce-website-development') }}" class="stretched-link">
-                                                E-commerce</a></div>
+                                                {{ __('industries.x_ecommerce') }}</a></div>
                                         </div>
                                     </div><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
                                         viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
@@ -486,7 +485,7 @@
                                             </svg></div>
                                         <div>
                                             <div class="text-base font-semibold text-[#0F0F0F] group-hover:text-[#00AEEF] transition-colors hd-3"><a href="{{ route('service', 'saas-platform-development') }}" class="stretched-link">
-                                                SaaS &amp; Logiciels B2B</a></div>
+                                                {!! __('industries.x_saas_b2b') !!}</a></div>
                                         </div>
                                     </div><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
                                         viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
@@ -501,8 +500,7 @@
                     </div>
                     <div>
                         <h2 class="text-2xl md:text-3xl font-semibold text-[#0F0F0F] mb-6"
-                            style="font-family:var(--font-heading);opacity:0;transform:translateY(30px)">Finance &amp;
-                            Professionnel<span class="text-[#0F0F0F]/40 ml-2 text-lg font-normal">(<!-- -->2<!-- -->
+                            style="font-family:var(--font-heading);opacity:0;transform:translateY(30px)">{!! __('industries.x_finance_pro') !!}<span class="text-[#0F0F0F]/40 ml-2 text-lg font-normal">(<!-- -->2<!-- -->
                                 <!-- -->{{ __('industries.text_119') }}<!-- -->)</span></h2>
                         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4"
                             style="opacity:0;transform:translateY(30px)" data-delay="1"><div class="lx-card lx-v2 group bg-white rounded-2xl p-5 hover:shadow-xl transition-all duration-300 hover:-translate-y-1 border border-gray-100 card-link">
@@ -521,7 +519,7 @@
                                             </svg></div>
                                         <div>
                                             <div class="text-base font-semibold text-[#0F0F0F] group-hover:text-[#00AEEF] transition-colors hd-3"><a href="{{ route('service', 'fintech-platform-development') }}" class="stretched-link">
-                                                Plateformes FinTech</a></div>
+                                                {{ __('industries.x_fintech_platforms') }}</a></div>
                                         </div>
                                     </div><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
                                         viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"

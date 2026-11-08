@@ -172,14 +172,14 @@ class FreeSeoToolsTest extends TestCase
     public function test_tool_pages_render_with_form_and_index_cards(): void
     {
         foreach (['llms-txt-generator', 'meta-extractor', 'expired-domain-checker'] as $slug) {
-            $this->get("/tools/{$slug}")->assertOk()
+            $this->get(lurl("/tools/{$slug}"))->assertOk()
                 ->assertSee('id="tool-action-btn"', false)
                 ->assertSee("js/tools/{$slug}.js", false)
                 ->assertSee('js/tools/run-api.js', false)
                 ->assertSee(__("tools/{$slug}.h1"));
         }
 
-        $index = $this->get('/tools')->assertOk();
+        $index = $this->get(lurl('/tools'))->assertOk();
         foreach (['llms-txt-generator', 'meta-extractor', 'expired-domain-checker'] as $slug) {
             $index->assertSee(route('tool', $slug), false)->assertSee(__("tools/{$slug}.card_title"));
         }

@@ -29,9 +29,9 @@
         </div>
         <div class="relative z-10 max-w-5xl mx-auto px-4 text-center">
             <nav class="flex items-center justify-center gap-2 text-sm text-gray-600 mb-8"><a
-                    class="hover:text-[#00AEEF] transition-colors" href="/">CodeSommet</a><span>/</span><a
-                    class="hover:text-[#00AEEF] transition-colors" href="/tools">Outils SEO</a><span>/</span><span
-                    class="text-black font-medium">Formateur/Validateur JSON</span></nav>
+                    class="hover:text-[#00AEEF] transition-colors" href="{{ lurl('/') }}">CodeSommet</a><span>/</span><a
+                    class="hover:text-[#00AEEF] transition-colors" href="{{ lurl('/tools') }}">{{ __('tools/json-formatter.x_outils_seo') }}</a><span>/</span><span
+                    class="text-black font-medium">{{ __('tools/json-formatter.x_formateur_validateur_json') }}</span></nav>
             <div class="mb-8">
                 <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-black mb-4 leading-tight">{{ __('tools/json-formatter.h1_seo') }}</h1>
                 <p class="text-lg md:text-xl text-gray-600 leading-relaxed max-w-3xl mx-auto">
@@ -50,9 +50,9 @@
         <div class="space-y-8">
             <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
                 <div class="bg-white rounded-2xl border-2 border-gray-200 p-2 inline-flex items-center gap-2"><button
-                        class="px-6 py-3 rounded-full font-semibold transition-all bg-[#00AEEF] text-white shadow-md">Formater</button><button
-                        class="px-6 py-3 rounded-full font-semibold transition-all text-[#0F0F0F] hover:bg-gray-50">Minifier</button><button
-                        class="px-6 py-3 rounded-full font-semibold transition-all text-[#0F0F0F] hover:bg-gray-50">Valider</button>
+                        class="px-6 py-3 rounded-full font-semibold transition-all bg-[#00AEEF] text-white shadow-md">{{ __('tools/json-formatter.x_formater') }}</button><button
+                        class="px-6 py-3 rounded-full font-semibold transition-all text-[#0F0F0F] hover:bg-gray-50">{{ __('tools/json-formatter.x_minifier') }}</button><button
+                        class="px-6 py-3 rounded-full font-semibold transition-all text-[#0F0F0F] hover:bg-gray-50">{{ __('tools/json-formatter.x_valider') }}</button>
                 </div>
                 <div class="flex items-center gap-3"><label
                         class="text-sm font-medium text-[#0F0F0F]">{{ __('tools/json-formatter.text_639') }}</label><select
@@ -79,14 +79,12 @@
                 <div class="space-y-4 text-sm text-gray-700">
                     <p>{{ __('tools/json-formatter.text_4') }}</p>
                     <ul class="space-y-2 ml-6 list-disc">
-                        <li><strong>Formater :</strong> {{ __('tools/json-formatter.text_5') }}</li>
-                        <li><strong>Minifier :</strong> {{ __('tools/json-formatter.text_6') }}</li>
-                        <li><strong>Valider :</strong> {{ __('tools/json-formatter.text_7') }}</li>
+                        <li><strong>{{ __('tools/json-formatter.x_formater_2') }}</strong> {{ __('tools/json-formatter.text_5') }}</li>
+                        <li><strong>{{ __('tools/json-formatter.x_minifier_2') }}</strong> {{ __('tools/json-formatter.text_6') }}</li>
+                        <li><strong>{{ __('tools/json-formatter.x_valider_2') }}</strong> {{ __('tools/json-formatter.text_7') }}</li>
                     </ul>
-                    <p>Si vos données JSON contiennent des champs binaires ou nécessitent un transit sécurisé dans une
-                        requête API, utilisez notre <a href="{{ route('tool', 'base64-encoder') }}"
-                            class="text-[#00AEEF] font-semibold hover:underline">outil d'encodage Base64</a> pour
-                        encoder ou décoder ces valeurs avant de les intégrer à votre payload.</p>
+                    <p>{{ __('tools/json-formatter.x_si_donnees_json_contiennent_champs') }} <a href="{{ route('tool', 'base64-encoder') }}"
+                            class="text-[#00AEEF] font-semibold hover:underline">{{ __('tools/json-formatter.x_outil_encodage_base64') }}</a> {{ __('tools/json-formatter.x_encoder_ou_decoder_ces_valeurs') }}</p>
                     <div class="bg-white rounded-lg p-4 border border-gray-200 mt-4">
                         <p class="text-xs text-gray-600 mb-2"><strong>Example:</strong></p>
                         <div class="space-y-2 font-mono text-xs">
@@ -106,7 +104,7 @@
                             </div>
                         </div>
                     </div>
-                    <p class="text-xs text-gray-500 mt-4">💡 <strong>Astuce :</strong> utilisez Cmd+Entrée (Mac) ou Ctrl+Entrée (Windows) pour traiter rapidement votre JSON</p>
+                    <p class="text-xs text-gray-500 mt-4">💡 <strong>{{ __('tools/json-formatter.x_astuce') }}</strong> {{ __('tools/json-formatter.x_utilisez_cmd_entree_mac_ou') }}</p>
                 </div>
             </div>
             <div class="bg-gradient-to-br from-gray-50 to-white border border-gray-200 rounded-lg p-6 md:p-8">
@@ -280,7 +278,7 @@
                     </div>
                 </div>
                 <div class="mt-6 text-center">
-                    <p class="text-sm text-gray-600 mb-2">{{ __('tools/json-formatter.text_25') }}</p><a href="/contact"
+                    <p class="text-sm text-gray-600 mb-2">{{ __('tools/json-formatter.text_25') }}</p><a href="{{ lurl('/contact') }}"
                         class="text-[#00AEEF] font-semibold hover:underline inline-flex items-center gap-2 text-sm md:text-base">{{ __('tools/json-formatter.text_26') }}<svg
                             class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
@@ -312,11 +310,11 @@
                             </svg>
                         </div>
                     </div>
-                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="/tools/faq-schema-generator" class="stretched-link">Générateur de Schema FAQ</a></div>
+                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="{{ lurl('/tools/faq-schema-generator') }}" class="stretched-link">{{ __('tools/json-formatter.x_generateur_schema_faq') }}</a></div>
                     <p class="text-sm text-gray-600 leading-relaxed mb-4">{{ __('tools/json-formatter.text_29') }}</p>
                     <div
                         class="flex items-center gap-2 text-[#00AEEF] font-semibold text-sm group-hover:gap-3 transition-all">
-                        <span>Essayer gratuitement</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
+                        <span>{{ __('tools/json-formatter.x_essayer_gratuitement') }}</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
                             height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                             stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right w-4 h-4"
                             aria-hidden="true">
@@ -340,11 +338,11 @@
                                     </svg>
                         </div>
                     </div>
-                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="/tools/base64-encoder" class="stretched-link">{{ __('tools.text_30') }}</a></div>
+                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="{{ lurl('/tools/base64-encoder') }}" class="stretched-link">{{ __('tools.text_30') }}</a></div>
                     <p class="text-sm text-gray-600 leading-relaxed mb-4">{{ __('tools.ml_575') }}</p>
                     <div
                         class="flex items-center gap-2 text-[#00AEEF] font-semibold text-sm group-hover:gap-3 transition-all">
-                        <span>Essayer gratuitement</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
+                        <span>{{ __('tools/json-formatter.x_essayer_gratuitement') }}</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
                             height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                             stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right w-4 h-4"
                             aria-hidden="true">
@@ -369,11 +367,11 @@
                             </svg>
                         </div>
                     </div>
-                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="/tools/word-counter" class="stretched-link">Compteur de Mots &amp; Caractères</a></div>
+                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="{{ lurl('/tools/word-counter') }}" class="stretched-link">{!! __('tools/json-formatter.x_compteur_mots_caracteres') !!}</a></div>
                     <p class="text-sm text-gray-600 leading-relaxed mb-4">{{ __('tools/json-formatter.text_32') }}</p>
                     <div
                         class="flex items-center gap-2 text-[#00AEEF] font-semibold text-sm group-hover:gap-3 transition-all">
-                        <span>Essayer gratuitement</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
+                        <span>{{ __('tools/json-formatter.x_essayer_gratuitement') }}</span><svg xmlns="http://www.w3.org/2000/svg" width="24"
                             height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                             stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right w-4 h-4"
                             aria-hidden="true">
@@ -387,7 +385,7 @@
                 </div></div>
             <div class="text-center"><a
                     class="inline-flex items-center gap-2 px-6 py-3 border-2 border-[#00AEEF] text-[#00AEEF] rounded-full font-semibold hover:bg-[#00AEEF] hover:text-white transition-colors"
-                    href="/tools">{{ __('tools/json-formatter.text_33') }} <!-- -->{{ \App\Support\ToolsCatalog::count() }}<!-- --> Outils Gratuits<svg
+                    href="{{ lurl('/tools') }}">{{ __('tools/json-formatter.text_33') }} <!-- -->{{ \App\Support\ToolsCatalog::count() }}<!-- --> {{ __('tools/json-formatter.x_outils_gratuits') }}<svg
                         xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
                         fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                         stroke-linejoin="round" class="lucide lucide-arrow-right w-4 h-4" aria-hidden="true">

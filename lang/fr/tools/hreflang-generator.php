@@ -54,4 +54,10 @@ return [
     'placeholder_142' => 'en-US or x-default',
     'placeholder_143' => 'en-US or x-default',
     'ml_543' => ') sont les plus courantes et les plus faciles à implémenter. Les en-têtes HTTP sont utiles pour les fichiers non-HTML comme les PDF. Les deux méthodes sont également valides d\'un point de vue SEO, mais n\'utilisez pas les deux simultanément pour la même page.',
+    'x_outils_seo' => 'Outils SEO',
+    'x_versions_linguistiques' => 'Versions Linguistiques',
+    'x_supprimer_cette_version_linguistique' => 'Supprimer cette version linguistique',
+    'x_balises_html_dans_section' => 'Les balises HTML (dans la section',
+    'x_essayer_gratuitement' => 'Essayer gratuitement',
+    'x_outils_gratuits' => 'Outils Gratuits',
 ];

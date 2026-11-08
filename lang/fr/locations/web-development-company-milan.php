@@ -199,4 +199,108 @@ return [
     'seo_fix_318c268e' => 'Découvrez pourquoi les entreprises de Milan choisissent CodeSommet plutôt que d\'autres agences locales et internationales.',
     'seo_fix_f6fa7774' => 'Expertise approfondie dans les secteurs clés de Milan. Nous comprenons les défis uniques de votre secteur et les exigences de conformité.',
     'seo_fix_a26a5f1e' => 'Nos secteurs de spécialisation à Milan',
+    'x_aria_home' => 'Accueil',
+    'x_breadcrumb_locations' => 'Emplacements',
+    'x_hero_badge' => 'Nouveaux projets acceptés
+                                    à Milan',
+    'x_h1_rotator' => 'LA CROISSANCE COMMERCIALE À MILAN',
+    'x_view_portfolio' => 'Voir le Portfolio
+                                    Milan',
+    'x_why_choose_us' => 'Pourquoi Nous Choisir',
+    'x_end_to_end_service' => 'Service Complet de Bout
+                                        en Bout',
+    'x_modern_tech_stack' => 'Stack Technologique
+                                        Moderne',
+    'x_conversion_sites' => 'Sites orientés conversion',
+    'x_ongoing_support' => 'Accompagnement continu',
+    'x_approach_for' => 'Une approche pensée pour les entreprises de',
+    'x_industry_expertise' => 'Expertise Sectorielle',
+    'x_alt_fintech' => 'Illustration FinTech',
+    'x_trading_platforms' => 'Plateformes
+                                                de trading',
+    'x_wallet_apps' => 'Applications
+                                                wallet',
+    'x_alt_legal' => 'Illustration Cabinet Juridique',
+    'x_legal_practice' => 'Cabinet Juridique',
+    'x_legal_desc' => 'Sites
+                                        web professionnels pour cabinets d\'avocats avec gestion des dossiers et portails
+                                        clients',
+    'x_case_management' => 'Gestion des
+                                                dossiers',
+    'x_client_portals' => 'Portails
+                                                clients',
+    'x_document_automation' => 'Automatisation
+                                                documentaire',
+    'x_alt_consulting' => 'Illustration Cabinets de Conseil',
+    'x_consulting_firms' => 'Cabinets de Conseil',
+    'x_service_portfolio' => 'Portfolio de
+                                                services',
+    'x_patient_portals' => 'Portails
+                                                patients',
+    'x_alt_real_estate' => 'Illustration Immobilier',
+    'x_virtual_tours' => 'Visites
+                                                virtuelles',
+    'x_agent_dashboards' => 'Tableaux de
+                                                bord agents',
+    'x_alt_saas' => 'Illustration Plateformes SaaS',
+    'x_saas_platforms' => 'Plateformes SaaS',
+    'x_user_auth' => 'Authentification
+                                                utilisateur',
+    'x_subscription_billing' => 'Facturation
+                                                par abonnement',
+    'x_portfolio_intro' => 'Des projets réels, livrés à distance.
+                        Découvrez ce que nous pouvons construire pour votre entreprise à',
+    'x_beauty' => 'Beauté',
+    'x_morocco' => 'Maroc',
+    'x_our_solution' => 'Notre
+                                Solution',
+    'x_discover' => 'Découvrez',
+    'x_measurable_impact' => 'Impact Mesurable',
+    'x_whatsapp_business_api' => 'API
+                            WhatsApp Business',
+    'x_mobile_first_design' => 'Design responsive mobile-first',
+    'x_auth_user_management' => 'Authentification &amp; gestion des
+                                        utilisateurs',
+    'x_custom_pricing' => 'Sur
+                                            Mesure',
+    'x_connect_whatsapp' => 'Connectez-vous
+                                    sur WhatsApp',
+    'x_monthly_plan' => 'Forfait Mensuel',
+    'x_custom_pricing_2' => 'Sur
+                                                Mesure',
+    'x_write_whatsapp' => 'Écrivez-nous sur WhatsApp',
+    'x_seo_audit' => 'Audit SEO',
+    'x_analyze_website_free' => 'Analyser Votre Site Web - 100%
+                                Gratuit',
+    'x_other_agencies_in' => 'Autres Agences de',
+    'x_international_agencies' => 'Agences Internationales',
+    'x_dashboard_expertise' => 'Expertise Tableaux
+                                    de Bord',
+    'x_custom_pricing_3' => 'Sur
+                                        Mesure',
+    'x_modern_tech_stack_2' => 'Stack Technologique
+                                    Moderne',
+    'x_say_about_us' => 'Disent de Nous',
+    'x_testimonials_intro' => 'Ne nous croyez pas sur parole. Écoutez les
+                        entreprises de',
+    'x_aria_next_testimonials' => 'Suivant testimonials',
+    'x_dental_pro_owner' => 'Propriétaire de Dental Pro',
+    'x_aria_testimonials_group_1' => 'Aller au groupe de témoignages 1',
+    'x_aria_testimonials_group_2' => 'Aller au groupe de témoignages 2',
+    'x_barcelona' => 'Barcelone',
+    'x_spain' => 'Espagne',
+    'x_lisbon' => 'Lisbonne',
+    'x_italy' => 'Italie',
+    'x_free_website_audit' => 'Audit Gratuit de Site Web',
+    'x_view_projects' => 'Voir Nos Projets',
+    'x_contact_us_cta' => 'Nous Contacter',
+    'x_contact_project_needs' => 'Contactez-nous pour vos besoins
+                                de projet',
+    'x_explore_services' => 'Explorez tous nos services et
+                                offres',
+    'x_cta_join' => 'Rejoignez les entreprises
+                            visionnaires qui ont choisi l\'excellence',
+    'x_analyze_my_site_free' => 'Analyser Mon Site Gratuitement',
+    'x_analyze_your_website' => 'Analyser
+                                        Votre Site Web',
 ];

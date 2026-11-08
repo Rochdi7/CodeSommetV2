@@ -16,7 +16,7 @@
     $videoUrl = asset($video['file']);
     $thumbUrl = asset($video['thumbnail']);
     $caseUrl = url("/our-work/{$videoSlug}");
-    $published = \Illuminate\Support\Carbon::parse($video['upload_date'])->locale('fr');
+    $published = \Illuminate\Support\Carbon::parse($video['upload_date'])->locale(app()->getLocale());
 @endphp
 
 @section('title', __("{$vt}.title"))
@@ -117,7 +117,7 @@
                                 [__('videos.fact_duration'), __('videos.fact_duration_value')],
                                 [__('videos.fact_format'), __('videos.fact_format_value')],
                                 [__('videos.fact_audio'), __('videos.fact_audio_value')],
-                                [__('videos.fact_published'), $published->isoFormat('D MMMM YYYY')],
+                                [__('videos.fact_published'), $published->isoFormat(__('videos.x_date_format'))],
                             ] as [$factLabel, $factValue])
                                 <div class="p-4 bg-white rounded-2xl border border-gray-100">
                                     <dt class="text-xs text-gray-500 uppercase tracking-wide">{{ $factLabel }}</dt>

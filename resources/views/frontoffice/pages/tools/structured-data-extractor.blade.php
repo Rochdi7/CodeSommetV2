@@ -18,7 +18,7 @@
 
 @section('tool_results')
     <div class="grid grid-cols-2 md:grid-cols-4 gap-3 mb-6">
-        @foreach (['blocks' => ['Blocs JSON-LD', 'text-black'], 'entities' => ['Entités', 'text-black'], 'errors' => ['Erreurs', 'text-red-600'], 'warnings' => ['Avertissements', 'text-orange-600']] as $key => [$label, $color])
+        @foreach (['blocks' => [__('tools/structured-data-extractor.x_jsonld_blocks'), 'text-black'], 'entities' => [__('tools/structured-data-extractor.x_stat_entities'), 'text-black'], 'errors' => [__('tools/structured-data-extractor.x_stat_errors'), 'text-red-600'], 'warnings' => [__('tools/structured-data-extractor.x_stat_warnings'), 'text-orange-600']] as $key => [$label, $color])
             <div class="bg-white rounded-xl border border-gray-200 p-4">
                 <div id="sd-stat-{{ $key }}" class="text-2xl md:text-3xl font-bold {{ $color }}">0</div>
                 <div class="text-xs md:text-sm text-gray-500 mt-1">{{ $label }}</div>
@@ -27,11 +27,11 @@
     </div>
     <div id="sd-page" class="mb-4 flex flex-wrap gap-2 text-sm"></div>
     <div class="bg-white rounded-xl border border-gray-200 p-4 md:p-6 mb-6">
-        <h2 class="text-lg font-semibold text-gray-900 mb-3">Entités détectées</h2>
+        <h2 class="text-lg font-semibold text-gray-900 mb-3">{{ __('tools/structured-data-extractor.x_detected_entities') }}</h2>
         <div id="sd-entities" class="space-y-3"></div>
     </div>
     <div class="bg-white rounded-xl border border-gray-200 p-4 md:p-6">
-        <h2 class="text-lg font-semibold text-gray-900 mb-3">Blocs JSON-LD</h2>
+        <h2 class="text-lg font-semibold text-gray-900 mb-3">{{ __('tools/structured-data-extractor.x_jsonld_blocks') }}</h2>
         <div id="sd-blocks" class="space-y-4"></div>
     </div>
 @endsection

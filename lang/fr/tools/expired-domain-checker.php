@@ -44,4 +44,11 @@ return [
     ],
     'card_title' => 'Vérificateur de Domaines Expirés',
     'card_desc' => 'Disponibilité, registraire, création et expiration de 25 domaines depuis les registres officiels (RDAP)',
+    'x_domaines' => 'Domaines',
+    'x_disponibles' => 'Disponibles',
+    'x_enregistres' => 'Enregistrés',
+    'x_verifier' => 'À vérifier',
+    'x_expirent_sous_30_j' => 'Expirent sous 30 j',
+    'x_resultats' => 'Résultats',
+    'x_source_registres_officiels_rdap_via' => 'Source : registres officiels (RDAP via l\'annuaire IANA) et DNS. La disponibilité se confirme toujours chez un registraire au moment de l\'achat.',
 ];

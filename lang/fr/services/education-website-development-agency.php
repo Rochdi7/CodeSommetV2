@@ -284,4 +284,123 @@ return [
     'seo_fix_cbad64fa' => 'Des résultats réels obtenus avec des établissements d\'enseignement',
     'seo_fix_2e1ec1c3' => 'Adopté par les établissements d\'enseignement',
     'seo_fix_ed3cf615' => 'Fonctionnalités essentielles pour les établissements d\'enseignement',
+    'x_accueil' => 'Accueil',
+    'x_accepte_actuellement' => 'Accepte Actuellement les',
+    'x_projets' => 'Projets',
+    'x_education_edtech' => '🎓 Éducation et
+EdTech,',
+    'x_partenaire_clients' => 'Partenaire des Clients',
+    'x_pourquoi_nous_choisir' => 'Pourquoi Nous Choisir',
+    'x_pourquoi_choisir_codesommet_dans' => 'Pourquoi Choisir CodeSommet dans le secteur',
+    'x_expertise_locale_rencontre_standards' => 'L\'expertise locale rencontre les standards
+internationaux. Voici ce qui fait de nous le partenaire idéal en développement web dans le secteur',
+    'x_multilingue_multi_devises' => 'Multilingue et
+Multi-Devises',
+    'x_projets_livres_mesure' => 'Projets livrés sur mesure',
+    'x_prospects_generes_clients' => 'Prospects générés pour nos clients',
+    'x_clients_accompagnes' => 'Clients accompagnés',
+    'x_mauvais_classements_seo' => 'Mauvais Classements SEO',
+    'x_cela_vous_semble_familier' => 'Cela vous semble familier ? Nous avons résolu ces problèmes
+exacts pour de nombreuses',
+    'x_entreprises' => 'entreprises.',
+    'x_notifications_email_sms_automatiques' => 'Notifications email/SMS
+automatiques',
+    'x_plus_populaire' => 'LE PLUS POPULAIRE',
+    'x_portail_candidature' => 'Portail de Candidature',
+    'x_chatbot_ia' => 'Chatbot IA',
+    'x_synchronisation_crm_automatique' => 'Synchronisation CRM
+automatique',
+    'x_chronologie_visuelle_progression' => 'Chronologie visuelle de
+progression',
+    'x_messagerie_directe' => 'Messagerie directe',
+    'x_notation_automatique_leads' => 'Notation automatique des
+leads',
+    'x_crm_pipeline' => 'CRM et Pipeline',
+    'x_projets_reels_resultats_reels' => 'Projets réels, résultats réels. Découvrez
+comment nous avons aidé les entreprises en',
+    'x_dela_allemagne_maroc_decouvrez' => 'Au-delà de l\'Allemagne et du Maroc,
+découvrez',
+    'x_travail_avec_morocco_quest' => 'notre travail avec Morocco Quest',
+    'x_exemple_plateforme_educative_interna' => ', un exemple de plateforme éducative internationale.',
+    'x_education' => 'Éducation',
+    'x_centre_langues_allemand_avec' => 'Centre de langues allemand avec inscription en ligne',
+    'x_maroc_allemagne' => 'Maroc → Allemagne',
+    'x_plateforme_saas_gestion_associations' => 'Plateforme SaaS de gestion d\'associations',
+    'x_maroc' => 'Maroc',
+    'x_calendrier_lancement_2_5' => 'Calendrier de Lancement en 2-5 Jours',
+    'x_etape_1' => 'Étape 1',
+    'x_rapport_analyse_concurrentielle' => 'Rapport d\'analyse
+concurrentielle',
+    'x_etape_2' => 'Étape 2',
+    'x_design_responsive_mobile' => 'Design responsive mobile',
+    'x_etape_3' => 'Étape 3',
+    'x_etape_4' => 'Étape 4',
+    'x_configuration_analytique' => 'Configuration analytique',
+    'x_projet_site_web' => 'projet de site web ?',
+    'x_design_responsive_mobile_first' => 'Design responsive mobile-first',
+    'x_connectez_vous_whatsapp' => 'Connectez-vous
+sur WhatsApp',
+    'x_obtenir_devis_gratuit' => 'Obtenir
+Votre Devis Gratuit',
+    'x_ecrivez_nous_whatsapp' => 'Écrivez-nous sur WhatsApp',
+    'x_audit_seo' => 'Audit SEO',
+    'x_analyser_site_web_100' => 'Analyser Votre Site Web - 100%
+Gratuit',
+    'x_vs_autres' => 'vs
+Autres',
+    'x_agences' => 'Agences',
+    'x_agences_internationales' => 'Agences Internationales',
+    'x_formulaires_basiques_uniquement' => 'Formulaires
+basiques uniquement',
+    'x_support_multilingue' => 'Support Multilingue',
+    'x_anglais_uniquement' => 'Anglais
+uniquement',
+    'x_2_5_jours' => '2-5 jours',
+    'x_4_6_semaines' => '4-6
+semaines',
+    'x_8_12_semaines' => '8-12
+semaines',
+    'x_support_saison_admission' => 'Support en Saison
+d\'Admission',
+    'x_support_prioritaire' => 'Support prioritaire',
+    'x_file_attente_standard' => 'File
+d\'attente standard',
+    'x_comparaison_indicative_avec_offres' => '* Comparaison indicative avec les offres généralement constatées en',
+    'x_entreprises_2' => 'Entreprises',
+    'x_ce_que_clients_disent' => 'Ce que Nos Clients Disent de Nous',
+    'x_ne_nous_croyez_pas' => 'Ne nous croyez pas sur parole. Écoutez les
+entreprises en',
+    'x_suivant_testimonials' => 'Suivant testimonials',
+    'x_aller_groupe_temoignages_1' => 'Aller au groupe de témoignages 1',
+    'x_aller_groupe_temoignages_2' => 'Aller au groupe de témoignages 2',
+    'x_questions_frequemment_posees_develop' => 'Questions Fréquemment Posées sur le Développement Web en',
+    'x_londres' => 'Londres',
+    'x_royaume_uni' => 'Royaume-Uni',
+    'x_vous_cherchez_education_edtech' => 'Vous cherchez éducation et
+edtech',
+    'x_plateformes_cours_ligne' => 'Plateformes de Cours en Ligne',
+    'x_plateforme_e_learning' => 'Plateforme E-Learning',
+    'x_lms_mesure_ecoles_centres' => 'LMS sur mesure pour écoles, centres de formation et entreprises : cours, suivi des apprenants et certifications.',
+    'x_vous_avez_besoin' => 'Vous avez
+besoin d\'un',
+    'x_site_universitaire_dedie_admissions' => 'site universitaire dédié aux admissions',
+    'x_gestion_campus_ou_plutot' => 'et à la gestion de campus ?
+Ou plutôt vous avez
+besoin d\'un',
+    'x_produit_lms_commercialisable' => 'produit LMS commercialisable',
+    'x_plutot_qu_site_institutionnel' => 'plutôt qu\'un site institutionnel ?',
+    'x_audit_gratuit_site_web' => 'Audit Gratuit de Site Web',
+    'x_contactez_nous' => 'Contactez-nous',
+    'x_contactez_nous_exigences_projet' => 'Contactez-nous pour les
+exigences de votre projet',
+    'x_explorez_tous_services_offres' => 'Explorez tous nos services et
+offres',
+    'x_rejoignez_entreprises_visionnaires_q' => 'Rejoignez les entreprises
+visionnaires qui ont choisi l\'excellence',
+    'x_analyser_mon_site_gratuitement' => 'Analyser Mon Site Gratuitement',
+    'x_analyser_site_web' => 'Analyser
+Votre Site Web',
+    'x_contactez' => 'Contactez
+notre',
+    'x_team' => 'team',
 ];

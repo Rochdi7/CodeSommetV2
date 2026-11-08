@@ -298,4 +298,117 @@ return [
     'seo_fix_7f4fff8b' => 'Le Défi : les écoles de langues font face à des défis web uniques',
     'seo_fix_b9cf3c53' => 'Des résultats réels obtenus avec des écoles de langues',
     'seo_fix_2a24cbbc' => 'Adopté par les écoles de langues',
+    'x_accueil' => 'Accueil',
+    'x_accepte_actuellement' => 'Accepte Actuellement les',
+    'x_projets' => 'Projets',
+    'x_ecoles_langues' => '🌐 Écoles de
+Langues,',
+    'x_ecoles_langues_2' => 'Écoles de
+Langues',
+    'x_pourquoi_choisir_codesommet_dans' => 'Pourquoi Choisir CodeSommet dans le secteur',
+    'x_expertise_locale_alliee_standards' => 'Une expertise locale alliée à des standards
+internationaux. Voici ce qui fait de nous le partenaire idéal en développement web dans le secteur',
+    'x_projets_livres_mesure' => 'Projets livrés sur mesure',
+    'x_prospects_generes_clients' => 'Prospects générés pour nos clients',
+    'x_clients_accompagnes' => 'Clients accompagnés',
+    'x_cela_vous_semble_familier' => 'Cela vous semble familier ? Nous avons résolu ces problèmes
+exacts pour de nombreuses',
+    'x_entreprises' => 'entreprises.',
+    'x_ecoles_langues_sites_web' => 'Écoles de
+Langues Sites Web',
+    'x_inscription_cours_amp_test' => 'Inscription aux Cours &amp; Test de
+Placement',
+    'x_notifications_email_sms_automatiques' => 'Notifications email/SMS
+automatiques',
+    'x_portail_candidature' => 'Portail de Candidature',
+    'x_chatbot_ia_pratique_linguistique' => 'Chatbot IA de Pratique Linguistique',
+    'x_synchronisation_crm_automatique' => 'Synchronisation CRM
+automatique',
+    'x_chatbot_ia' => 'Chatbot IA',
+    'x_chronologie_visuelle_progression' => 'Chronologie visuelle de
+progression',
+    'x_messagerie_directe' => 'Messagerie directe',
+    'x_crm_gestion_amp_planification' => 'CRM de Gestion &amp; Planification des
+Tuteurs',
+    'x_notation_automatique_leads' => 'Notation automatique des
+leads',
+    'x_crm_pipeline' => 'CRM et Pipeline',
+    'x_projets_reels_resultats_reels' => 'Projets réels, résultats réels. Découvrez
+comment nous avons aidé les entreprises en',
+    'x_education' => 'Éducation',
+    'x_centre_langues_allemand_avec' => 'Centre de langues allemand avec inscription en ligne',
+    'x_maroc_allemagne' => 'Maroc → Allemagne',
+    'x_plateforme_saas_gestion_associations' => 'Plateforme SaaS de gestion d\'associations',
+    'x_maroc' => 'Maroc',
+    'x_pour' => 'pour',
+    'x_rapport_analyse_concurrentielle' => 'Rapport d\'analyse
+concurrentielle',
+    'x_design_responsive_mobile' => 'Design responsive mobile',
+    'x_configuration_analytique' => 'Configuration analytique',
+    'x_projet_site_web' => 'projet de site web ?',
+    'x_design_responsive_mobile_first' => 'Design responsive mobile-first',
+    'x_connectez_whatsapp' => 'Connectez
+sur WhatsApp',
+    'x_obtenir_devis_gratuit' => 'Obtenir
+Votre Devis Gratuit',
+    'x_audit_seo' => 'Audit SEO',
+    'x_analyser_site_web_100' => 'Analyser Votre Site Web - 100 %
+Gratuit',
+    'x_vs_autres' => 'vs
+Autres',
+    'x_agences' => 'Agences',
+    'x_agences_internationales' => 'Agences Internationales',
+    'x_test_placement_amp_attribution' => 'Test de Placement
+&amp; Attribution de Niveau',
+    'x_retour_prononciation_ia' => 'Retour de
+Prononciation IA',
+    'x_non_disponible' => 'Non
+disponible',
+    'x_frais_tiers_par_session' => 'Frais tiers
+par session',
+    'x_gestion_programmes_multi_langues' => 'Gestion de
+Programmes Multi-Langues',
+    'x_ludification_amp_engagement' => 'Ludification &amp;
+Engagement',
+    'x_horaire_forfaits_abonnements_multi' => 'Horaire, forfaits, abonnements,
+multi-devises',
+    'x_commission_plateforme_prelevee' => 'Commission
+de plateforme prélevée',
+    'x_bureau_uniquement_ou_mobile' => 'Bureau
+uniquement ou mobile basique',
+    'x_comparaison_indicative_avec_offres' => '* Comparaison indicative avec les offres généralement constatées en',
+    'x_entreprises_2' => 'Entreprises',
+    'x_ne_nous_croyez_pas' => 'Ne nous croyez pas sur parole. Écoutez les
+entreprises en',
+    'x_suivant_testimonials' => 'Suivant testimonials',
+    'x_pdg_chez_glamworlds' => 'PDG chez GlamWorlds',
+    'x_proprietaire_dental_pro' => 'Propriétaire de Dental Pro',
+    'x_aller_groupe_temoignages_1' => 'Aller au groupe de témoignages 1',
+    'x_aller_groupe_temoignages_2' => 'Aller au groupe de témoignages 2',
+    'x_questions_frequemment_posees_develop' => 'Questions Fréquemment Posées sur le Développement Web en',
+    'x_londres' => 'Londres',
+    'x_royaume_uni' => 'Royaume-Uni',
+    'x_vous_cherchez_ecoles_langues' => 'Vous cherchez écoles de
+langues',
+    'x_education_edtech' => 'Éducation & EdTech',
+    'x_sites_web_ecoles_etablissements' => 'Sites web d\'écoles et d\'établissements avec portails de candidature, gestion des admissions et espaces étudiants.',
+    'x_plateformes_cours_ligne' => 'Plateformes de Cours en Ligne',
+    'x_conseil_immigration' => 'Conseil en Immigration',
+    'x_sites_web_professionnels_consultants' => 'Sites web
+professionnels pour les consultants en visa et immigration avec suivi de dossiers et
+gestion de documents.',
+    'x_audit_gratuit_site_web' => 'Audit Gratuit de Site Web',
+    'x_contactez_nous' => 'Contactez-nous',
+    'x_contactez_nous_exigences_projet' => 'Contactez-nous pour les
+exigences de votre projet',
+    'x_explorez_tous_services_offres' => 'Explorez tous nos services et
+offres',
+    'x_rejoignez_entreprises_visionnaires_q' => 'Rejoignez les entreprises
+visionnaires qui ont choisi l\'excellence',
+    'x_analyser_mon_site_gratuitement' => 'Analyser Mon Site Gratuitement',
+    'x_analyser_site_web' => 'Analyser
+Votre Site Web',
+    'x_contactez' => 'Contactez
+notre',
+    'x_sites_web_enseignement_superieur' => 'Sites web pour l\'enseignement supérieur',
 ];

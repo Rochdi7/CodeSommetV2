@@ -80,4 +80,16 @@ return [
     'text_460' => 'Automatisation',
     'text_461' => 'Automatisation',
     'ml_861' => 'intégrations',
+    'x_tech_stack' => 'Stack
+                        Technologique',
+    'x_impact' => 'Impact Mesurable',
+    'x_next_project' => 'Projet suivant',
+    'x_duration' => '4 jours',
+    'x_monthly_traffic' => 'Trafic Mensuel',
+    'x_solution_pre' => 'Découvrez',
+    'x_solution_link' => 'notre offre pour écoles de langues',
+    'x_monthly_visitors' => 'Visiteurs Mensuels',
+    'x_testimonial_role' => 'Administration, GLS Sprachenzentrum',
+    'x_related_text' => 'Cette plateforme CRM/paie sur mesure s\'inscrit dans nos projets de backoffice métier complexes : découvrez',
+    'x_related_link' => 'un autre exemple de plateforme SaaS métier sur mesure',
 ];

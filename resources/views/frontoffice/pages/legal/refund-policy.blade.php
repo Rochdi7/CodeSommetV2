@@ -41,8 +41,7 @@
                     style="font-family:var(--font-heading)">{{ __('legal/refund-policy.text_263') }}</h1>
                 <p class="text-lg md:text-xl text-[#0F0F0F]/70 max-w-2xl mx-auto">{{ __('legal/refund-policy.text_1') }}</p>
                 <div class="flex flex-wrap justify-center gap-3 pt-4"><a href="#retainer-refunds"
-                        class="px-4 py-2 text-sm font-medium text-[#00AEEF] hover:bg-[#00AEEF]/5 rounded-lg transition-colors">Remboursements
-                        Forfait</a><a href="#project-refunds"
+                        class="px-4 py-2 text-sm font-medium text-[#00AEEF] hover:bg-[#00AEEF]/5 rounded-lg transition-colors">{{ __('legal/refund-policy.x_nav_retainer_refunds') }}</a><a href="#project-refunds"
                         class="px-4 py-2 text-sm font-medium text-[#00AEEF] hover:bg-[#00AEEF]/5 rounded-lg transition-colors">{{ __('legal/refund-policy.text_264') }}</a><a
                         href="#how-to-request"
                         class="px-4 py-2 text-sm font-medium text-[#00AEEF] hover:bg-[#00AEEF]/5 rounded-lg transition-colors">{{ __('legal/refund-policy.text_265') }}</a>
@@ -90,7 +89,7 @@
                     </div>
                     <div class="space-y-6 text-[#0F0F0F]/70">
                         <div>
-                            <h3 class="text-xl font-semibold text-[#0F0F0F] mb-3">Conditions d'annulation</h3>
+                            <h3 class="text-xl font-semibold text-[#0F0F0F] mb-3">{{ __('legal/refund-policy.x_cancellation_terms') }}</h3>
                             <ul class="list-disc pl-6 space-y-2">
                                 <li><span class="tx-strong">{{ __('legal/refund-policy.text_8') }}</span>
                                     {{ __('legal/refund-policy.text_9') }}</li>
@@ -98,7 +97,7 @@
                                     {{ __('legal/refund-policy.text_11') }} <a href="mailto:codesommet@gmail.com"
                                         class="text-[#00AEEF] hover:underline">{{ __('legal/refund-policy.text_480') }}</a>
                                     {{ __('legal/refund-policy.text_12') }}</li>
-                                <li><span class="tx-strong">Date d'effet :</span> {{ __('legal/refund-policy.text_13') }}</li>
+                                <li><span class="tx-strong">{{ __('legal/refund-policy.x_label_effective_date') }}</span> {{ __('legal/refund-policy.text_13') }}</li>
                                 <li><span class="tx-strong">{{ __('legal/refund-policy.text_14') }}</span>
                                     {{ __('legal/refund-policy.text_15') }}</li>
                             </ul>
@@ -159,8 +158,7 @@
                                                     class="bg-[#22C55E]/10 rounded-md p-1 flex-shrink-0 mt-1 transition-transform group-hover:scale-110">
                                                     <div class="w-1.5 h-1.5 rounded-full bg-[#22C55E]"></div>
                                                 </div>
-                                                <div class="flex-1"><span class="font-semibold text-[#0F0F0F]">Doubles
-                                                        facturations<!-- -->:</span> <span
+                                                <div class="flex-1"><span class="font-semibold text-[#0F0F0F]">{{ __('legal/refund-policy.x_label_duplicate_charges') }}<!-- -->:</span> <span
                                                         class="text-[#0F0F0F]/70">{{ __('legal/refund-policy.text_21') }}</span>
                                                 </div>
                                             </div>
@@ -169,8 +167,7 @@
                                                     class="bg-[#22C55E]/10 rounded-md p-1 flex-shrink-0 mt-1 transition-transform group-hover:scale-110">
                                                     <div class="w-1.5 h-1.5 rounded-full bg-[#22C55E]"></div>
                                                 </div>
-                                                <div class="flex-1"><span class="font-semibold text-[#0F0F0F]">Service non
-                                                        fourni<!-- -->:</span> <span
+                                                <div class="flex-1"><span class="font-semibold text-[#0F0F0F]">{{ __('legal/refund-policy.x_label_service_not_provided') }}<!-- -->:</span> <span
                                                         class="text-[#0F0F0F]/70">{{ __('legal/refund-policy.text_22') }}</span>
                                                 </div>
                                             </div>
@@ -230,8 +227,7 @@
                                                     class="bg-[#EF4444]/10 rounded-md p-1 flex-shrink-0 mt-1 transition-transform group-hover:scale-110">
                                                     <div class="w-1.5 h-1.5 rounded-full bg-[#EF4444]"></div>
                                                 </div>
-                                                <div class="flex-1"><span class="font-semibold text-[#0F0F0F]">Changement
-                                                        d'avis<!-- -->:</span> <span
+                                                <div class="flex-1"><span class="font-semibold text-[#0F0F0F]">{{ __('legal/refund-policy.x_label_change_of_mind') }}<!-- -->:</span> <span
                                                         class="text-[#0F0F0F]/70">{{ __('legal/refund-policy.text_268') }}</span>
                                                 </div>
                                             </div>
@@ -321,13 +317,13 @@
                             <h3 class="text-xl font-semibold text-[#0F0F0F] mb-3">{{ __('legal/refund-policy.text_269') }}
                             </h3>
                             <ul class="list-disc pl-6 space-y-2">
-                                <li><span class="tx-strong">Acompte initial :</span> {{ __('legal/refund-policy.text_42') }}</li>
-                                <li><span class="tx-strong">Paiement final :</span> {{ __('legal/refund-policy.text_43') }}</li>
+                                <li><span class="tx-strong">{{ __('legal/refund-policy.x_label_initial_deposit') }}</span> {{ __('legal/refund-policy.text_42') }}</li>
+                                <li><span class="tx-strong">{{ __('legal/refund-policy.x_label_final_payment') }}</span> {{ __('legal/refund-policy.text_43') }}</li>
                             </ul>
                             <p class="mt-3 text-sm italic">{{ __('legal/refund-policy.text_44') }}</p>
-                            <p class="mt-3">Avant de démarrer un projet, vous pouvez <a
+                            <p class="mt-3">{{ __('legal/refund-policy.x_deposit_pre') }} <a
                                     class="text-[#00AEEF] hover:underline"
-                                    href="{{ route('get-quote') }}">voir la structure d'acompte lors d'une demande de devis</a>.
+                                    href="{{ route('get-quote') }}">{{ __('legal/refund-policy.x_deposit_link') }}</a>.
                             </p>
                         </div>
                         <div>
@@ -352,8 +348,8 @@
                                     <ul class="list-disc pl-6 space-y-1">
                                         <li><span class="tx-strong">{{ __('legal/refund-policy.text_271') }}</span>
                                             {{ __('legal/refund-policy.text_53') }}</li>
-                                        <li><span class="tx-strong">Montant retenu :</span> {{ __('legal/refund-policy.text_54') }}</li>
-                                        <li><span class="tx-strong">Livrables :</span> {{ __('legal/refund-policy.text_55') }}</li>
+                                        <li><span class="tx-strong">{{ __('legal/refund-policy.x_label_amount_retained') }}</span> {{ __('legal/refund-policy.text_54') }}</li>
+                                        <li><span class="tx-strong">{{ __('legal/refund-policy.x_label_deliverables') }}</span> {{ __('legal/refund-policy.text_55') }}</li>
                                     </ul>
                                 </div>
                                 <div class="bg-[#F8F8F8] rounded-lg p-6 border border-[#0F0F0F]/10">
@@ -362,8 +358,8 @@
                                     <ul class="list-disc pl-6 space-y-1">
                                         <li><span class="tx-strong">{{ __('legal/refund-policy.text_272') }}</span>
                                             {{ __('legal/refund-policy.text_57') }}</li>
-                                        <li><span class="tx-strong">Montant retenu :</span> {{ __('legal/refund-policy.text_58') }}</li>
-                                        <li><span class="tx-strong">Livrables :</span> {{ __('legal/refund-policy.text_59') }}</li>
+                                        <li><span class="tx-strong">{{ __('legal/refund-policy.x_label_amount_retained') }}</span> {{ __('legal/refund-policy.text_58') }}</li>
+                                        <li><span class="tx-strong">{{ __('legal/refund-policy.x_label_deliverables') }}</span> {{ __('legal/refund-policy.text_59') }}</li>
                                     </ul>
                                 </div>
                                 <div class="bg-[#F8F8F8] rounded-lg p-6 border border-[#0F0F0F]/10">
@@ -372,8 +368,8 @@
                                     <ul class="list-disc pl-6 space-y-1">
                                         <li><span class="tx-strong">{{ __('legal/refund-policy.text_61') }}</span>
                                             {{ __('legal/refund-policy.text_62') }}</li>
-                                        <li><span class="tx-strong">Raison :</span> {{ __('legal/refund-policy.text_63') }}</li>
-                                        <li><span class="tx-strong">Alternative :</span> {{ __('legal/refund-policy.text_64') }}</li>
+                                        <li><span class="tx-strong">{{ __('legal/refund-policy.x_label_reason') }}</span> {{ __('legal/refund-policy.text_63') }}</li>
+                                        <li><span class="tx-strong">{{ __('legal/refund-policy.x_label_alternative') }}</span> {{ __('legal/refund-policy.text_64') }}</li>
                                     </ul>
                                 </div>
                                 <div class="bg-[#F8F8F8] rounded-lg p-6 border border-[#0F0F0F]/10">
@@ -382,9 +378,9 @@
                                     <ul class="list-disc pl-6 space-y-1">
                                         <li><span class="tx-strong">{{ __('legal/refund-policy.text_273') }}</span>
                                             {{ __('legal/refund-policy.text_66') }}</li>
-                                        <li><span class="tx-strong">Garantie post-lancement :</span>
+                                        <li><span class="tx-strong">{{ __('legal/refund-policy.x_label_post_launch_warranty') }}</span>
                                             {{ __('legal/refund-policy.text_67') }}</li>
-                                        <li><span class="tx-strong">Support continu :</span> {{ __('legal/refund-policy.text_68') }}</li>
+                                        <li><span class="tx-strong">{{ __('legal/refund-policy.x_label_ongoing_support') }}</span> {{ __('legal/refund-policy.text_68') }}</li>
                                     </ul>
                                 </div>
                             </div>
@@ -416,7 +412,7 @@
                                         <line x1="12" x2="12.01" y1="16" y2="16"></line>
                                     </svg></div>
                                 <div class="flex-1 text-sm text-[#0F0F0F]/80">
-                                    <p class="font-medium text-[#0F0F0F]"><span class="tx-strong">Exemple :</span>
+                                    <p class="font-medium text-[#0F0F0F]"><span class="tx-strong">{{ __('legal/refund-policy.x_label_example') }}</span>
                                         {{ __('legal/refund-policy.text_75') }}</p>
                                 </div>
                             </div>
@@ -458,8 +454,8 @@
                             <ul class="list-disc pl-6 space-y-2">
                                 <li><span class="tx-strong">{{ __('legal/refund-policy.text_81') }}</span>
                                     {{ __('legal/refund-policy.text_82') }}</li>
-                                <li><span class="tx-strong">Plugins/Outils premium :</span> {{ __('legal/refund-policy.text_83') }}</li>
-                                <li><span class="tx-strong">Photos/Assets stock :</span> {{ __('legal/refund-policy.text_84') }}</li>
+                                <li><span class="tx-strong">{{ __('legal/refund-policy.x_label_premium_plugins') }}</span> {{ __('legal/refund-policy.text_83') }}</li>
+                                <li><span class="tx-strong">{{ __('legal/refund-policy.x_label_stock_assets') }}</span> {{ __('legal/refund-policy.text_84') }}</li>
                                 <li><span class="tx-strong">{{ __('legal/refund-policy.text_85') }}</span>
                                     {{ __('legal/refund-policy.text_86') }}</li>
                             </ul>
@@ -490,7 +486,7 @@
                                         <path d="m9 9 6 6"></path>
                                     </svg></div>
                                 <div class="flex-1 text-sm text-[#0F0F0F]/80">
-                                    <p class="font-medium text-[#0F0F0F] mb-2">Avis important :</p>
+                                    <p class="font-medium text-[#0F0F0F] mb-2">{{ __('legal/refund-policy.x_label_important_notice') }}</p>
                                     <p>{{ __('legal/refund-policy.text_90') }}</p>
                                     <ul class="list-disc pl-6 space-y-1 mt-2">
                                         <li>{{ __('legal/refund-policy.text_91') }}</li>
@@ -529,7 +525,7 @@
                                     {{ __('legal/refund-policy.text_100') }} <a href="mailto:codesommet@gmail.com"
                                         class="text-[#00AEEF] hover:underline">{{ __('legal/refund-policy.text_482') }}</a>
                                 </li>
-                                <li><span class="tx-strong">Objet :</span> {{ __('legal/refund-policy.text_101') }}</li>
+                                <li><span class="tx-strong">{{ __('legal/refund-policy.x_label_subject') }}</span> {{ __('legal/refund-policy.text_101') }}</li>
                                 <li><span class="tx-strong">{{ __('legal/refund-policy.text_102') }}</span>
                                     <ul class="list-disc pl-6 mt-2 space-y-1">
                                         <li>{{ __('legal/refund-policy.text_103') }}</li>
@@ -543,7 +539,7 @@
                                     {{ __('legal/refund-policy.text_108') }}</li>
                                 <li><span class="tx-strong">{{ __('legal/refund-policy.text_109') }}</span>
                                     {{ __('legal/refund-policy.text_110') }}</li>
-                                <li><span class="tx-strong">Traitement :</span> {{ __('legal/refund-policy.text_111') }}</li>
+                                <li><span class="tx-strong">{{ __('legal/refund-policy.x_label_processing') }}</span> {{ __('legal/refund-policy.text_111') }}</li>
                                 <li><span class="tx-strong">{{ __('legal/refund-policy.text_112') }}</span>
                                     {{ __('legal/refund-policy.text_113') }}</li>
                             </ol>
@@ -556,7 +552,7 @@
                                     {{ __('legal/refund-policy.text_116') }}</li>
                                 <li><span class="tx-strong">{{ __('legal/refund-policy.text_783') }}</span>
                                     {{ __('legal/refund-policy.text_117') }}</li>
-                                <li><span class="tx-strong">Mode alternatif :</span> {{ __('legal/refund-policy.text_118') }}</li>
+                                <li><span class="tx-strong">{{ __('legal/refund-policy.x_label_alternative_method') }}</span> {{ __('legal/refund-policy.text_118') }}</li>
                             </ul>
                         </div>
                         <div>
@@ -568,7 +564,7 @@
                                 <li>{{ __('legal/refund-policy.text_122') }}</li>
                                 <li>{{ __('legal/refund-policy.text_123') }}</li>
                                 <li>{{ __('legal/refund-policy.text_124') }} <a class="text-[#00AEEF] hover:underline"
-                                        href="/legal/terms-of-service#dispute-resolution">{{ __('legal/refund-policy.text_125') }}</a>
+                                        href="{{ lurl('/legal/terms-of-service#dispute-resolution') }}">{{ __('legal/refund-policy.text_125') }}</a>
                                     {{ __('legal/refund-policy.text_126') }}</li>
                             </ol>
                         </div>
@@ -579,7 +575,7 @@
                         style="font-family:var(--font-heading)">{{ __('legal/refund-policy.text_127') }}</h2>
                     <div class="space-y-6 text-[#0F0F0F]/70">
                         <div>
-                            <h3 class="text-xl font-semibold text-[#0F0F0F] mb-3">Situations d'urgence</h3>
+                            <h3 class="text-xl font-semibold text-[#0F0F0F] mb-3">{{ __('legal/refund-policy.x_emergency_situations') }}</h3>
                             <p class="mb-2">{{ __('legal/refund-policy.text_128') }}</p>
                             <ul class="list-disc pl-6 space-y-1">
                                 <li>{{ __('legal/refund-policy.text_129') }}</li>
@@ -630,7 +626,7 @@
                                 <p>{{ __('legal/refund-policy.text_145') }}</p>
                             </div>
                             <div class="space-y-2">
-                                <p><span class="tx-strong">Email :</span> <a href="mailto:codesommet@gmail.com"
+                                <p><span class="tx-strong">{{ __('legal/refund-policy.x_label_email') }}</span> <a href="mailto:codesommet@gmail.com"
                                         class="text-[#00AEEF] hover:underline">{{ __('legal/refund-policy.text_483') }}</a>
                                 </p>
                                 <p><span class="tx-strong">{{ __('legal/refund-policy.text_146') }}</span> <a href="tel:+212632582096"
@@ -640,8 +636,8 @@
                                         class="text-[#00AEEF] hover:underline">+212 6 32 58 20 96</a></p>
                             </div>
                             <div>
-                                <p><span class="tx-strong">{{ __('legal/refund-policy.text_148') }}</span> Maroc</p>
-                                <p><span class="tx-strong">{{ __('legal/refund-policy.text_149') }}</span> Monde entier</p>
+                                <p><span class="tx-strong">{{ __('legal/refund-policy.text_148') }}</span> {{ __('legal/refund-policy.x_location_morocco') }}</p>
+                                <p><span class="tx-strong">{{ __('legal/refund-policy.text_149') }}</span> {{ __('legal/refund-policy.x_location_worldwide') }}</p>
                             </div>
                             <div class="pt-3 border-t border-[#0F0F0F]/10">
                                 <p class="text-sm">{{ __('legal/refund-policy.text_150') }}</p>
@@ -693,10 +689,10 @@
                                         <circle cx="12" cy="12" r="10"></circle>
                                         <line x1="12" x2="12" y1="8" y2="12"></line>
                                         <line x1="12" x2="12.01" y1="16" y2="16"></line>
-                                    </svg><span><span class="tx-strong">Droit applicable :</span>
+                                    </svg><span><span class="tx-strong">{{ __('legal/refund-policy.x_label_governing_law') }}</span>
                                         {{ __('legal/refund-policy.text_155') }} <a
                                             class="text-[#00AEEF] hover:underline"
-                                            href="{{ route('terms-of-service') }}">Conditions Générales d'Utilisation</a>
+                                            href="{{ route('terms-of-service') }}">{{ __('legal/refund-policy.x_link_terms_full') }}</a>
                                         {{ __('legal/refund-policy.text_156') }}</span></li>
                                 <li class="flex items-start gap-2"><svg xmlns="http://www.w3.org/2000/svg" width="24"
                                         height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
@@ -706,7 +702,7 @@
                                         <circle cx="12" cy="12" r="10"></circle>
                                         <line x1="12" x2="12" y1="8" y2="12"></line>
                                         <line x1="12" x2="12.01" y1="16" y2="16"></line>
-                                    </svg><span><span class="tx-strong">Conditions Stripe :</span>
+                                    </svg><span><span class="tx-strong">{{ __('legal/refund-policy.x_label_stripe_terms') }}</span>
                                         {{ __('legal/refund-policy.text_157') }} <a
                                             href="https://stripe.com/legal/consumer" target="_blank"
                                             rel="noopener noreferrer"
@@ -733,23 +729,23 @@
                                     </svg><span><span class="tx-strong">{{ __('legal/refund-policy.text_160') }}</span>
                                         {{ __('legal/refund-policy.text_161') }} <a
                                             class="text-[#00AEEF] hover:underline"
-                                            href="/legal/terms-of-service#dispute-resolution">{{ __('legal/refund-policy.text_162') }}</a>.</span>
+                                            href="{{ lurl('/legal/terms-of-service#dispute-resolution') }}">{{ __('legal/refund-policy.text_162') }}</a>.</span>
                                 </li>
                             </ul>
                         </div>
                     </div>
                 </div>
                 <div class="mt-12 text-center">
-                    <p class="text-[#0F0F0F]/70 mb-4">Documents juridiques connexes :</p>
+                    <p class="text-[#0F0F0F]/70 mb-4">{{ __('legal/refund-policy.x_related_docs') }}</p>
                     <div class="flex flex-wrap justify-center gap-3"><a
                             class="px-6 py-3 text-sm font-medium text-[#00AEEF] border-2 border-[#00AEEF] hover:bg-[#00AEEF] hover:text-white rounded-full transition-colors"
-                            href="{{ route('terms-of-service') }}">Conditions d'Utilisation</a><a
+                            href="{{ route('terms-of-service') }}">{{ __('legal/refund-policy.x_link_terms') }}</a><a
                             class="px-6 py-3 text-sm font-medium text-[#00AEEF] border-2 border-[#00AEEF] hover:bg-[#00AEEF] hover:text-white rounded-full transition-colors"
                             href="{{ route('privacy-policy') }}">{{ __('legal/refund-policy.text_163') }}</a><a
                             class="px-6 py-3 text-sm font-medium text-[#00AEEF] border-2 border-[#00AEEF] hover:bg-[#00AEEF] hover:text-white rounded-full transition-colors"
                             href="{{ route('cookie-policy') }}">{{ __('legal/refund-policy.text_280') }}</a><a
                             class="px-6 py-3 text-sm font-medium text-[#00AEEF] border-2 border-[#00AEEF] hover:bg-[#00AEEF] hover:text-white rounded-full transition-colors"
-                            href="{{ route('acceptable-use') }}">Politique d'Utilisation Acceptable</a></div>
+                            href="{{ route('acceptable-use') }}">{{ __('legal/refund-policy.x_link_aup') }}</a></div>
                 </div>
             </div>
         </div>
