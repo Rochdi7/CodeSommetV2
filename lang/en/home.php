@@ -1,11 +1,11 @@
 <?php
 
 return [
-    'h1_seo' => 'Website Development in Morocco: Web & SaaS Agency That Drives',
-    'title' => 'Website Development in Morocco – Web & SaaS | CodeSommet',
-    'meta_description' => 'Web development agency in Morocco: custom websites, e-commerce stores and SaaS platforms that drive results. Get a free quote within 24 hours.',
+    'h1_seo' => 'Custom Web Development Company in Morocco: Web & SaaS That Drives',
+    'title' => 'Custom Web Development Company in Morocco | CodeSommet',
+    'meta_description' => 'Custom web development company in Morocco: websites, ecommerce stores and SaaS platforms for clients worldwide. Get a free quote within 24 hours.',
     'meta_keywords' => 'web development Morocco,digital agency Morocco,UI UX design,branding agency,SEO services,e-commerce development,mobile app development,SaaS development,web design Morocco,React development,Next.js development,custom web solutions',
-    'og_title' => 'Website Development in Morocco – Web & SaaS | CodeSommet',
+    'og_title' => 'Custom Web Development Company in Morocco | CodeSommet',
     'og_description' => 'Morocco-based web agency: custom websites, e-commerce and SaaS platforms that drive results. Free quote within 24 hours.',
     'twitter_description' => 'Morocco-based web agency: custom websites, e-commerce and SaaS platforms that drive results. Free quote within 24 hours.',
     'text_0' => 'Now Accepting New Projects',
@@ -127,6 +127,7 @@ return [
     'x_full_service' => 'Full Service: From Design to Launch',
     'x_satisfaction' => 'Satisfaction Guaranteed',
     'x_logo_akoubri' => 'Logo of Akoubri, an architecture firm in Marrakech, a CodeSommet client',
+    'x_logo_mednoukhal' => 'MN Visual logo of Med Noukhal, a videographer and photographer in Marrakech, a CodeSommet client',
     'x_logo_ama' => 'Logo of Authentic Morocco Adventures, a private tour guide in Marrakech, a CodeSommet client',
     'x_logo_gls' => 'Logo of GLS Sprachenzentrum, a CodeSommet client',
     'x_logo_glamworlds' => 'Logo of Glamworlds, a CodeSommet client',

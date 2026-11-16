@@ -11,6 +11,15 @@
 
 return [
 
+    // Landing pages EN sans version française, en attente de validation du propriétaire.
+    // Servies seulement si EN_DRAFT_PAGES=true, en noindex et hors sitemap.
+    'en_draft_enabled' => (bool) env('EN_DRAFT_PAGES', false),
+    'en_draft_services' => [
+        'custom-software-development',
+        'website-maintenance-services',
+        'website-redesign-services',
+    ],
+
     'services' => [
         'ecommerce-website-development',
         'saas-platform-development',

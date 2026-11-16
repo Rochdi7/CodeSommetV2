@@ -1,15 +1,15 @@
 <?php
 
 return [
-    'title' => 'Free Bot Viewer – See Your Page as Googlebot | CodeSommet',
-    'meta_description' => 'Free bot viewer: load a page as Googlebot, Bingbot, GPTBot or ClaudeBot and compare it to a browser: status, redirects, content, cloaking. Try it.',
+    'title' => 'Free Googlebot Simulator - Bot Page Viewer | CodeSommet',
+    'meta_description' => 'Free Googlebot simulator: load a page as Googlebot, Bingbot, GPTBot or ClaudeBot and compare it to a browser: status, redirects, cloaking. Try it.',
     'meta_keywords' => 'bot viewer,view as googlebot,fetch as google,googlebot user-agent,cloaking checker,gptbot test,page as seen by bots,waf blocking googlebot',
     'og_title' => 'Free Bot Viewer - See Your Page as Googlebot, Bingbot and AI Bots',
     'og_description' => 'Compare what Googlebot, Bingbot, GPTBot or Facebook receive with what a browser receives: status, redirects, title, words, links. Detect cloaking and blocking.',
     'twitter_description' => 'Your page as seen by Googlebot, Bingbot, GPTBot: compare it with a browser and detect cloaking and blocking.',
 
     'breadcrumb' => 'Bot Viewer',
-    'h1' => 'Free Bot Viewer: See Your Page as Googlebot',
+    'h1' => 'Free Googlebot Simulator: See Your Page as a Bot',
     'intro' => 'Does your server send Googlebot the same response as a visitor? Load the page with each bot\'s User-Agent and compare status, redirects, title, content and links.',
     'usage' => 'pages compared',
 

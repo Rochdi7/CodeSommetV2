@@ -1,9 +1,9 @@
 <?php
 
 return [
-    'h1_seo' => 'Ecommerce Website Development in Morocco: Online Stores That Drive',
-    'title' => 'Ecommerce Website Development in Morocco | CodeSommet',
-    'meta_description' => 'Ecommerce website development in Morocco: custom online stores with secure payments, inventory management and higher conversions. Get a free quote.',
+    'h1_seo' => 'Custom Ecommerce Website Development: Online Stores That Drive',
+    'title' => 'Custom Ecommerce Website Development | CodeSommet',
+    'meta_description' => 'Custom ecommerce website development: online stores with secure payments, inventory management and higher conversions. Get a free quote.',
     'meta_keywords' => 'ecommerce website development,online store development,shopping cart platform,payment gateway integration,product catalog,inventory management,ecommerce SEO',
     'og_title' => 'Custom Ecommerce Website Development | CodeSommet',
     'og_description' => 'Custom ecommerce websites with secure payments, inventory management, AI recommendations and conversion optimization. Launch your online store in 2-5 days.',

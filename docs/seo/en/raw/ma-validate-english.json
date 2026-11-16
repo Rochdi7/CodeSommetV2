@@ -1,0 +1,117 @@
+{
+    "job": {
+        "id": "ma-validate-english",
+        "report": "phrase_these",
+        "db": "ma",
+        "phrases": [
+            "web design morocco",
+            "web development morocco",
+            "web design agency morocco",
+            "website design morocco",
+            "seo morocco",
+            "seo agency morocco",
+            "software development morocco",
+            "digital agency morocco",
+            "web design casablanca",
+            "web development casablanca",
+            "web design marrakech",
+            "web design rabat",
+            "web design tangier",
+            "web design agadir",
+            "ecommerce website morocco",
+            "website development morocco"
+        ]
+    },
+    "rows": [
+        {
+            "Keyword": "digital agency morocco",
+            "Search Volume": "30",
+            "CPC": "0.32",
+            "Competition": "0.29",
+            "Number of Results": "0",
+            "Trends": "0.33,0.11,1.00,0.11,0.22,0.44,0.11,0.11,0.11,0.78,0.11,0.11",
+            "Intent": "",
+            "Keyword Difficulty Index": "0"
+        },
+        {
+            "Keyword": "ecommerce website morocco",
+            "Search Volume": "0",
+            "CPC": "0",
+            "Competition": "0",
+            "Number of Results": "0",
+            "Trends": "0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00",
+            "Intent": "",
+            "Keyword Difficulty Index": "0"
+        },
+        {
+            "Keyword": "seo morocco",
+            "Search Volume": "90",
+            "CPC": "0.8",
+            "Competition": "0.04",
+            "Number of Results": "0",
+            "Trends": "0.33,0.24,0.24,0.52,0.43,0.24,0.52,1.00,0.67,0.33,0.43,0.67",
+            "Intent": "",
+            "Keyword Difficulty Index": "0"
+        },
+        {
+            "Keyword": "web design agadir",
+            "Search Volume": "20",
+            "CPC": "0",
+            "Competition": "0.37",
+            "Number of Results": "0",
+            "Trends": "0.43,0.14,0.14,0.14,0.43,0.14,0.14,1.00,0.57,0.14,0.29,0.14",
+            "Intent": "",
+            "Keyword Difficulty Index": "0"
+        },
+        {
+            "Keyword": "web design casablanca",
+            "Search Volume": "10",
+            "CPC": "0",
+            "Competition": "1",
+            "Number of Results": "0",
+            "Trends": "0.33,1.00,0.33,0.33,0.33,0.33,0.33,0.33,0.33,0.33,0.33,0.33",
+            "Intent": "",
+            "Keyword Difficulty Index": "0"
+        },
+        {
+            "Keyword": "web design marrakech",
+            "Search Volume": "30",
+            "CPC": "0",
+            "Competition": "0.03",
+            "Number of Results": "0",
+            "Trends": "0.14,1.00,0.14,0.14,0.43,0.71,0.14,0.14,1.00,0.14,0.14,0.14",
+            "Intent": "",
+            "Keyword Difficulty Index": "0"
+        },
+        {
+            "Keyword": "web design rabat",
+            "Search Volume": "0",
+            "CPC": "0",
+            "Competition": "0",
+            "Number of Results": "0",
+            "Trends": "0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00",
+            "Intent": "",
+            "Keyword Difficulty Index": "0"
+        }
+    ],
+    "units": 70,
+    "retrieved_at": "2026-11-09T20:35:46+00:00",
+    "cached": false,
+    "data_freshness": "Semrush report retrieved at 2026-11-09 20:35 UTC. The exact update date of the underlying search-volume data was not available.",
+    "report": "phrase_these",
+    "params": {
+        "database": "ma",
+        "export_columns": [
+            "keyword",
+            "volume",
+            "cpc",
+            "competitive_density",
+            "results",
+            "trend",
+            "intent",
+            "keyword_difficulty"
+        ],
+        "phrase": "digital agency morocco;ecommerce website morocco;seo agency morocco;seo morocco;software development morocco;web design agadir;web design agency morocco;web design casablanca;web design marrakech;web design morocco;web design rabat;web design tangier;web development casablanca;web development morocco;website design morocco;website development morocco"
+    },
+    "no_data": false
+}

@@ -1,0 +1,72 @@
+{
+    "job": {
+        "id": "us-serp-offshore-web-company",
+        "report": "phrase_organic",
+        "db": "us",
+        "phrase": "offshore web development company",
+        "limit": 10
+    },
+    "rows": [
+        {
+            "Domain": "belitsoft.com",
+            "Url": "https://belitsoft.com/offshore-software-development-company",
+            "Keywords SERP Features": "6,7,9,21,36,52"
+        },
+        {
+            "Domain": "gteams.ai",
+            "Url": "https://gteams.ai/blogs/how-to-hire-an-offshore-web-developer/",
+            "Keywords SERP Features": "6,7,9,21,36,52"
+        },
+        {
+            "Domain": "onix-systems.com",
+            "Url": "https://onix-systems.com/web-design-and-development",
+            "Keywords SERP Features": "6,7,9,21,36,52"
+        },
+        {
+            "Domain": "somewhere.com",
+            "Url": "https://somewhere.com/post/offshore-web-development-companies",
+            "Keywords SERP Features": "6,7,9,21,36,52"
+        },
+        {
+            "Domain": "diceus.com",
+            "Url": "https://diceus.com/services/offshore-web-development-company/",
+            "Keywords SERP Features": "6,7,9,21,36,52"
+        },
+        {
+            "Domain": "www.hirewithnear.com",
+            "Url": "https://www.hirewithnear.com/blog/offshore-web-developer",
+            "Keywords SERP Features": "6,7,9,21,36,52"
+        },
+        {
+            "Domain": "fireart.studio",
+            "Url": "https://fireart.studio/offshore-web-design-development-company/",
+            "Keywords SERP Features": "6,7,9,21,36,52"
+        },
+        {
+            "Domain": "www.quora.com",
+            "Url": "https://www.quora.com/What-is-the-best-website-for-hiring-affordable-offshore-developers",
+            "Keywords SERP Features": "6,7,9,21,36,52"
+        },
+        {
+            "Domain": "www.rorixtech.com",
+            "Url": "https://www.rorixtech.com/blogs/hiring/best-offshore-software-development-companies",
+            "Keywords SERP Features": "6,7,9,21,36,52"
+        },
+        {
+            "Domain": "devsdata.com",
+            "Url": "https://devsdata.com/top-offshore-software-development-companies-globally/",
+            "Keywords SERP Features": "6,7,9,21,36,52"
+        }
+    ],
+    "units": 100,
+    "retrieved_at": "2026-11-09T20:36:29+00:00",
+    "cached": false,
+    "data_freshness": "Semrush report retrieved at 2026-11-09 20:36 UTC. The exact update date of the underlying search-volume data was not available.",
+    "report": "phrase_organic",
+    "params": {
+        "database": "us",
+        "display_limit": 10,
+        "phrase": "offshore web development company"
+    },
+    "no_data": false
+}

@@ -1,0 +1,493 @@
+{
+    "job": {
+        "id": "au-validate-shortlist",
+        "report": "phrase_these",
+        "db": "au",
+        "phrases": [
+            "web development company",
+            "web development agency",
+            "website design company",
+            "website design services",
+            "custom software development",
+            "custom software development services",
+            "custom software development company",
+            "web application development company",
+            "custom web application development",
+            "saas development company",
+            "saas development services",
+            "mvp development company",
+            "mvp development services",
+            "software development for startups",
+            "offshore web development company",
+            "offshore web development",
+            "outsource web development",
+            "web development outsourcing",
+            "white label web development",
+            "white label web design",
+            "shopify development agency",
+            "custom ecommerce development",
+            "ecommerce development company",
+            "ecommerce website development",
+            "website redesign services",
+            "website redesign company",
+            "website maintenance services",
+            "seo agency",
+            "technical seo agency",
+            "international seo agency",
+            "custom lms development",
+            "lms development company",
+            "school website design",
+            "healthcare website design",
+            "medical website design",
+            "telemedicine software development",
+            "fintech software development company",
+            "real estate website design",
+            "api integration services",
+            "crm development company",
+            "how much does a website cost",
+            "custom software development cost"
+        ]
+    },
+    "rows": [
+        {
+            "Keyword": "api integration services",
+            "Search Volume": "210",
+            "CPC": "17.78",
+            "Competition": "0.33",
+            "Number of Results": "119",
+            "Trends": "0.53,0.34,0.81,0.81,0.65,0.65,0.65,0.65,0.81,0.34,0.34,0.34",
+            "Intent": "1",
+            "Keyword Difficulty Index": "14"
+        },
+        {
+            "Keyword": "crm development company",
+            "Search Volume": "50",
+            "CPC": "0",
+            "Competition": "0.43",
+            "Number of Results": "132",
+            "Trends": "0.35,0.14,0.14,0.14,0.28,0.28,0.35,0.50,0.50,0.50,0.28,0.21",
+            "Intent": "1",
+            "Keyword Difficulty Index": "13"
+        },
+        {
+            "Keyword": "custom ecommerce development",
+            "Search Volume": "110",
+            "CPC": "0",
+            "Competition": "0.33",
+            "Number of Results": "186",
+            "Trends": "0.64,0.64,0.64,0.64,0.82,0.52,0.64,0.52,0.17,0.52,0.64,0.64",
+            "Intent": "1",
+            "Keyword Difficulty Index": "28"
+        },
+        {
+            "Keyword": "custom lms development",
+            "Search Volume": "10",
+            "CPC": "0",
+            "Competition": "0",
+            "Number of Results": "0",
+            "Trends": "0.00,0.66,0.66,0.00,0.00,0.66,0.66,0.00,0.66,0.66,0.00,0.66",
+            "Intent": "",
+            "Keyword Difficulty Index": "0"
+        },
+        {
+            "Keyword": "custom software development",
+            "Search Volume": "1300",
+            "CPC": "16.38",
+            "Competition": "0.2",
+            "Number of Results": "131",
+            "Trends": "0.44,0.36,0.44,0.36,0.44,0.36,0.27,0.36,0.52,0.27,0.66,1.00",
+            "Intent": "1",
+            "Keyword Difficulty Index": "11"
+        },
+        {
+            "Keyword": "custom software development company",
+            "Search Volume": "880",
+            "CPC": "18.39",
+            "Competition": "0.09",
+            "Number of Results": "126",
+            "Trends": "1.00,0.67,0.67,0.55,0.67,0.55,0.55,0.76,0.67,0.67,0.67,0.76",
+            "Intent": "0",
+            "Keyword Difficulty Index": "14"
+        },
+        {
+            "Keyword": "custom software development cost",
+            "Search Volume": "40",
+            "CPC": "0",
+            "Competition": "0.33",
+            "Number of Results": "0",
+            "Trends": "0.44,0.33,0.55,0.33,0.22,0.22,0.22,0.33,0.33,0.33,0.77,1.00",
+            "Intent": "",
+            "Keyword Difficulty Index": "0"
+        },
+        {
+            "Keyword": "custom software development services",
+            "Search Volume": "720",
+            "CPC": "25.86",
+            "Competition": "0.04",
+            "Number of Results": "127",
+            "Trends": "0.88,0.72,0.72,0.59,0.72,0.59,0.59,0.88,0.72,0.14,1.00,0.11",
+            "Intent": "1",
+            "Keyword Difficulty Index": "9"
+        },
+        {
+            "Keyword": "custom web application development",
+            "Search Volume": "260",
+            "CPC": "18.73",
+            "Competition": "0.09",
+            "Number of Results": "129",
+            "Trends": "0.03,0.03,0.03,0.02,0.03,0.04,0.03,0.03,0.03,0.01,0.01,0.01",
+            "Intent": "1",
+            "Keyword Difficulty Index": "6"
+        },
+        {
+            "Keyword": "ecommerce development company",
+            "Search Volume": "320",
+            "CPC": "0",
+            "Competition": "0.15",
+            "Number of Results": "127",
+            "Trends": "0.81,0.66,0.54,0.81,0.81,0.54,0.43,0.43,0.43,0.22,0.22,0.22",
+            "Intent": "0",
+            "Keyword Difficulty Index": "17"
+        },
+        {
+            "Keyword": "ecommerce website development",
+            "Search Volume": "1600",
+            "CPC": "10.91",
+            "Competition": "0.12",
+            "Number of Results": "137",
+            "Trends": "0.79,0.79,0.79,0.79,0.79,0.66,0.79,0.66,0.66,0.05,0.41,0.04",
+            "Intent": "0",
+            "Keyword Difficulty Index": "33"
+        },
+        {
+            "Keyword": "fintech software development company",
+            "Search Volume": "90",
+            "CPC": "0",
+            "Competition": "0.48",
+            "Number of Results": "95300",
+            "Trends": "0.64,0.28,0.50,0.64,0.78,0.78,0.78,0.64,0.50,0.35,0.35,0.64",
+            "Intent": "1",
+            "Keyword Difficulty Index": "27"
+        },
+        {
+            "Keyword": "healthcare website design",
+            "Search Volume": "260",
+            "CPC": "19.21",
+            "Competition": "0.38",
+            "Number of Results": "137",
+            "Trends": "1.00,0.82,0.82,0.82,0.53,0.53,0.82,0.82,1.00,0.28,0.28,0.28",
+            "Intent": "1",
+            "Keyword Difficulty Index": "16"
+        },
+        {
+            "Keyword": "how much does a website cost",
+            "Search Volume": "320",
+            "CPC": "3.16",
+            "Competition": "0.62",
+            "Number of Results": "130",
+            "Trends": "1.00,1.00,1.00,0.82,1.00,0.82,0.66,0.82,0.82,0.66,0.82,0.82",
+            "Intent": "1",
+            "Keyword Difficulty Index": "39"
+        },
+        {
+            "Keyword": "international seo agency",
+            "Search Volume": "880",
+            "CPC": "0",
+            "Competition": "0.02",
+            "Number of Results": "0",
+            "Trends": "1.00,0.67,0.55,0.67,0.67,0.67,1.00,0.76,0.76,0.08,0.08,0.08",
+            "Intent": "1",
+            "Keyword Difficulty Index": "26"
+        },
+        {
+            "Keyword": "lms development company",
+            "Search Volume": "30",
+            "CPC": "0",
+            "Competition": "0.33",
+            "Number of Results": "0",
+            "Trends": "0.80,0.60,0.60,0.60,0.40,0.40,0.40,0.40,0.40,0.60,0.60,0.60",
+            "Intent": "",
+            "Keyword Difficulty Index": "0"
+        },
+        {
+            "Keyword": "medical website design",
+            "Search Volume": "590",
+            "CPC": "10.99",
+            "Competition": "0.36",
+            "Number of Results": "139",
+            "Trends": "0.88,0.59,0.59,0.59,0.59,0.48,0.59,0.59,0.59,0.11,0.11,0.11",
+            "Intent": "1",
+            "Keyword Difficulty Index": "38"
+        },
+        {
+            "Keyword": "mvp development company",
+            "Search Volume": "110",
+            "CPC": "0",
+            "Competition": "0.24",
+            "Number of Results": "117",
+            "Trends": "0.52,0.66,1.00,0.52,0.52,0.33,0.52,0.42,0.42,0.42,0.52,0.52",
+            "Intent": "0",
+            "Keyword Difficulty Index": "12"
+        },
+        {
+            "Keyword": "mvp development services",
+            "Search Volume": "140",
+            "CPC": "0",
+            "Competition": "0.14",
+            "Number of Results": "125",
+            "Trends": "0.64,1.00,1.00,1.00,1.00,0.64,0.82,1.00,1.00,0.64,0.64,0.64",
+            "Intent": "1",
+            "Keyword Difficulty Index": "22"
+        },
+        {
+            "Keyword": "offshore web development",
+            "Search Volume": "210",
+            "CPC": "0",
+            "Competition": "0.07",
+            "Number of Results": "120",
+            "Trends": "0.65,0.81,0.65,1.00,1.00,0.65,0.65,0.81,0.81,0.34,0.34,0.34",
+            "Intent": "1",
+            "Keyword Difficulty Index": "7"
+        },
+        {
+            "Keyword": "offshore web development company",
+            "Search Volume": "40",
+            "CPC": "0",
+            "Competition": "0.67",
+            "Number of Results": "0",
+            "Trends": "0.23,0.19,0.14,0.14,0.14,0.19,0.19,0.19,0.23,0.23,0.23,0.23",
+            "Intent": "",
+            "Keyword Difficulty Index": "0"
+        },
+        {
+            "Keyword": "outsource web development",
+            "Search Volume": "320",
+            "CPC": "33.18",
+            "Competition": "0.25",
+            "Number of Results": "104",
+            "Trends": "0.81,0.66,0.66,0.66,0.81,0.54,0.81,0.81,1.00,0.22,0.22,0.22",
+            "Intent": "1",
+            "Keyword Difficulty Index": "14"
+        },
+        {
+            "Keyword": "real estate website design",
+            "Search Volume": "590",
+            "CPC": "5.19",
+            "Competition": "0.21",
+            "Number of Results": "133",
+            "Trends": "0.30,0.24,0.30,0.24,0.20,0.20,0.16,0.20,0.24,0.04,0.20,0.24",
+            "Intent": "1",
+            "Keyword Difficulty Index": "17"
+        },
+        {
+            "Keyword": "saas development company",
+            "Search Volume": "260",
+            "CPC": "0",
+            "Competition": "0.33",
+            "Number of Results": "120",
+            "Trends": "0.54,0.43,0.54,0.35,0.22,0.35,0.81,1.00,0.54,0.22,0.22,0.22",
+            "Intent": "0",
+            "Keyword Difficulty Index": "17"
+        },
+        {
+            "Keyword": "saas development services",
+            "Search Volume": "90",
+            "CPC": "0",
+            "Competition": "0.01",
+            "Number of Results": "122",
+            "Trends": "0.41,0.52,0.52,0.82,0.52,0.41,0.64,0.52,0.41,0.29,0.29,0.29",
+            "Intent": "1",
+            "Keyword Difficulty Index": "21"
+        },
+        {
+            "Keyword": "school website design",
+            "Search Volume": "90",
+            "CPC": "0",
+            "Competition": "0",
+            "Number of Results": "135",
+            "Trends": "0.22,0.18,0.18,0.18,0.18,0.14,0.14,0.14,0.18,0.18,0.18,0.04",
+            "Intent": "1",
+            "Keyword Difficulty Index": "5"
+        },
+        {
+            "Keyword": "seo agency",
+            "Search Volume": "14800",
+            "CPC": "15.08",
+            "Competition": "0.32",
+            "Number of Results": "1180000000",
+            "Trends": "0.81,0.81,0.81,0.81,0.81,0.81,0.81,0.81,0.81,0.81,0.81,0.81",
+            "Intent": "0",
+            "Keyword Difficulty Index": "51"
+        },
+        {
+            "Keyword": "shopify development agency",
+            "Search Volume": "210",
+            "CPC": "28.92",
+            "Competition": "0.11",
+            "Number of Results": "132",
+            "Trends": "0.81,0.65,0.65,0.81,0.65,0.81,0.65,0.53,0.81,0.34,0.34,0.34",
+            "Intent": "1",
+            "Keyword Difficulty Index": "37"
+        },
+        {
+            "Keyword": "software development for startups",
+            "Search Volume": "30",
+            "CPC": "0",
+            "Competition": "0.43",
+            "Number of Results": "0",
+            "Trends": "0.07,0.07,0.07,0.07,0.07,0.07,0.07,0.07,0.07,0.15,0.15,0.15",
+            "Intent": "",
+            "Keyword Difficulty Index": "0"
+        },
+        {
+            "Keyword": "technical seo agency",
+            "Search Volume": "880",
+            "CPC": "21.81",
+            "Competition": "0.01",
+            "Number of Results": "151",
+            "Trends": "1.00,0.55,0.55,0.67,0.67,0.55,0.67,0.55,0.67,0.76,0.76,0.76",
+            "Intent": "1",
+            "Keyword Difficulty Index": "11"
+        },
+        {
+            "Keyword": "telemedicine software development",
+            "Search Volume": "50",
+            "CPC": "0",
+            "Competition": "0.57",
+            "Number of Results": "0",
+            "Trends": "0.60,1.00,1.00,1.00,1.00,1.00,1.00,1.00,1.00,0.40,0.80,0.80",
+            "Intent": "",
+            "Keyword Difficulty Index": "0"
+        },
+        {
+            "Keyword": "web application development company",
+            "Search Volume": "480",
+            "CPC": "0",
+            "Competition": "0.06",
+            "Number of Results": "131",
+            "Trends": "1.00,1.00,1.00,0.54,0.66,0.54,0.66,0.66,0.81,0.18,0.18,0.18",
+            "Intent": "1",
+            "Keyword Difficulty Index": "11"
+        },
+        {
+            "Keyword": "web development agency",
+            "Search Volume": "2400",
+            "CPC": "12.07",
+            "Competition": "0.26",
+            "Number of Results": "0",
+            "Trends": "1.00,1.00,1.00,0.82,0.82,0.65,0.82,0.82,0.82,0.82,0.34,0.34",
+            "Intent": "0",
+            "Keyword Difficulty Index": "39"
+        },
+        {
+            "Keyword": "web development company",
+            "Search Volume": "2400",
+            "CPC": "9.39",
+            "Competition": "0.3",
+            "Number of Results": "0",
+            "Trends": "0.80,0.80,0.80,0.66,0.52,0.52,0.52,0.52,0.52,0.27,0.27,0.27",
+            "Intent": "",
+            "Keyword Difficulty Index": "34"
+        },
+        {
+            "Keyword": "web development outsourcing",
+            "Search Volume": "170",
+            "CPC": "0",
+            "Competition": "0.33",
+            "Number of Results": "122",
+            "Trends": "1.00,0.80,0.65,0.80,1.00,0.65,0.80,0.65,0.80,0.42,0.42,0.42",
+            "Intent": "1",
+            "Keyword Difficulty Index": "12"
+        },
+        {
+            "Keyword": "website design company",
+            "Search Volume": "1600",
+            "CPC": "8.08",
+            "Competition": "0.29",
+            "Number of Results": "10700000000",
+            "Trends": "0.66,0.52,0.44,0.44,0.44,0.36,0.44,0.44,0.44,0.27,0.27,0.27",
+            "Intent": "0",
+            "Keyword Difficulty Index": "48"
+        },
+        {
+            "Keyword": "website design services",
+            "Search Volume": "1900",
+            "CPC": "6.72",
+            "Competition": "0.16",
+            "Number of Results": "0",
+            "Trends": "0.82,0.34,0.34,0.65,0.65,0.55,0.65,0.55,0.55,0.55,0.55,0.65",
+            "Intent": "0",
+            "Keyword Difficulty Index": "59"
+        },
+        {
+            "Keyword": "website maintenance services",
+            "Search Volume": "1600",
+            "CPC": "5.51",
+            "Competition": "0.14",
+            "Number of Results": "127",
+            "Trends": "0.84,0.68,0.84,0.84,1.00,0.84,0.84,0.84,1.00,0.52,0.52,0.52",
+            "Intent": "1",
+            "Keyword Difficulty Index": "24"
+        },
+        {
+            "Keyword": "website redesign company",
+            "Search Volume": "170",
+            "CPC": "0",
+            "Competition": "0.34",
+            "Number of Results": "0",
+            "Trends": "0.43,0.35,0.29,0.43,0.43,0.43,0.35,0.43,0.43,0.22,0.22,0.35",
+            "Intent": "1",
+            "Keyword Difficulty Index": "17"
+        },
+        {
+            "Keyword": "website redesign services",
+            "Search Volume": "880",
+            "CPC": "6.72",
+            "Competition": "0.16",
+            "Number of Results": "137",
+            "Trends": "1.00,0.76,0.55,0.45,0.67,1.00,0.67,0.55,0.55,0.45,0.36,0.55",
+            "Intent": "1,0",
+            "Keyword Difficulty Index": "11"
+        },
+        {
+            "Keyword": "white label web design",
+            "Search Volume": "260",
+            "CPC": "5.85",
+            "Competition": "0.55",
+            "Number of Results": "126",
+            "Trends": "0.66,0.43,0.54,0.54,0.43,0.43,0.54,0.43,0.54,0.22,0.22,0.22",
+            "Intent": "1",
+            "Keyword Difficulty Index": "13"
+        },
+        {
+            "Keyword": "white label web development",
+            "Search Volume": "210",
+            "CPC": "6.05",
+            "Competition": "0.29",
+            "Number of Results": "161000",
+            "Trends": "0.65,0.43,0.81,0.65,0.43,0.53,0.65,0.65,0.81,0.34,0.34,0.34",
+            "Intent": "1",
+            "Keyword Difficulty Index": "12"
+        }
+    ],
+    "units": 420,
+    "retrieved_at": "2026-11-09T20:35:45+00:00",
+    "cached": false,
+    "data_freshness": "Semrush report retrieved at 2026-11-09 20:35 UTC. The exact update date of the underlying search-volume data was not available.",
+    "report": "phrase_these",
+    "params": {
+        "database": "au",
+        "export_columns": [
+            "keyword",
+            "volume",
+            "cpc",
+            "competitive_density",
+            "results",
+            "trend",
+            "intent",
+            "keyword_difficulty"
+        ],
+        "phrase": "api integration services;crm development company;custom ecommerce development;custom lms development;custom software development;custom software development company;custom software development cost;custom software development services;custom web application development;ecommerce development company;ecommerce website development;fintech software development company;healthcare website design;how much does a website cost;international seo agency;lms development company;medical website design;mvp development company;mvp development services;offshore web development;offshore web development company;outsource web development;real estate website design;saas development company;saas development services;school website design;seo agency;shopify development agency;software development for startups;technical seo agency;telemedicine software development;web application development company;web development agency;web development company;web development outsourcing;website design company;website design services;website maintenance services;website redesign company;website redesign services;white label web design;white label web development"
+    },
+    "no_data": false
+}

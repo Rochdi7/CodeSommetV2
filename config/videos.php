@@ -31,6 +31,14 @@ return [
         'width' => 1280,
         'height' => 720,
     ],
+    'mednoukhal' => [
+        'file' => 'videos/mednoukhal-videographer-portfolio-showcase.mp4',
+        'thumbnail' => 'videos/thumbs/mednoukhal-videographer-portfolio-showcase.jpg',
+        'upload_date' => '2026-11-16T21:45:00+01:00',
+        'duration' => 'PT10S',
+        'width' => 1280,
+        'height' => 720,
+    ],
     'authentic-morocco-adventures' => [
         'file' => 'videos/authentic-morocco-adventures-travel-website-showcase.mp4',
         'thumbnail' => 'videos/thumbs/authentic-morocco-adventures-travel-website-showcase.jpg',

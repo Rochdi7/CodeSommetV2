@@ -1,0 +1,42 @@
+{
+    "job": {
+        "id": "us-validate-json-formatter",
+        "report": "phrase_these",
+        "db": "us",
+        "phrases": [
+            "json formatter"
+        ]
+    },
+    "rows": [
+        {
+            "Keyword": "json formatter",
+            "Search Volume": "74000",
+            "CPC": "1.95",
+            "Competition": "0.33",
+            "Number of Results": "0",
+            "Trends": "0.54,0.44,0.54,0.36,0.44,0.44,0.66,0.44,0.44,0.36,0.44,0.36",
+            "Intent": "0",
+            "Keyword Difficulty Index": "69"
+        }
+    ],
+    "units": 10,
+    "retrieved_at": "2026-11-09T20:51:11+00:00",
+    "cached": false,
+    "data_freshness": "Semrush report retrieved at 2026-11-09 20:51 UTC. The exact update date of the underlying search-volume data was not available.",
+    "report": "phrase_these",
+    "params": {
+        "database": "us",
+        "export_columns": [
+            "keyword",
+            "volume",
+            "cpc",
+            "competitive_density",
+            "results",
+            "trend",
+            "intent",
+            "keyword_difficulty"
+        ],
+        "phrase": "json formatter"
+    },
+    "no_data": false
+}

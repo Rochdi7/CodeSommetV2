@@ -58,6 +58,11 @@
         }
         $t = trim(\Illuminate\Support\Str::before($full, '|'));
         $t = trim(\Illuminate\Support\Str::before($t, ' - ')) ?: $t;
+        if (app()->getLocale() === 'en') {
+            // Titres EN historiques : « Nom – Sous-titre » ou « Nom: Sous-titre ».
+            $t = trim(\Illuminate\Support\Str::before($t, ' – ')) ?: $t;
+            $t = trim(\Illuminate\Support\Str::before($t, ': ')) ?: $t;
+        }
         return $t !== '' ? $t : \Illuminate\Support\Str::headline($fallbackSlug);
     };
 
@@ -143,6 +148,7 @@
             'glamworlds' => 'mockups/glamworlds-top.webp',
             'gls-sprachenzentrum' => 'mockups/gls-top.webp',
             'morocco-quest' => 'mockups/morocco-quest-top.webp',
+            'mednoukhal' => 'mockups/mednoukhal-top.webp',
             'mon-asso' => 'images/partners/monasso-hd.webp',
         ][$sdSlug] ?? null;
         $sdCaseTitle = trim(\Illuminate\Support\Str::before(__("our-work/{$sdSlug}.title"), '|'));

@@ -1,9 +1,9 @@
 <?php
 
 return [
-    'h1_seo' => 'Free Open Graph Preview: OG Image Tester',
-    'title' => 'Free Open Graph Preview – OG Image Tester | CodeSommet',
-    'meta_description' => 'Free Open Graph preview tool: see how your page looks on Facebook, X and LinkedIn and test your OG tags and social cards. Check your link now.',
+    'h1_seo' => 'Free Open Graph Checker: OG Preview',
+    'title' => 'Free Open Graph Checker - OG Preview | CodeSommet',
+    'meta_description' => 'Free Open Graph checker: see how your page looks on Facebook, X and LinkedIn and test your OG tags and social cards. Check your link now.',
     'meta_keywords' => 'open graph preview,OG tester,social media preview,Facebook preview,Twitter card preview,meta tag preview',
     'og_title' => 'Free Open Graph Preview Generator – OG Image Tester',
     'og_description' => 'Preview how your page will look on Facebook, Twitter and LinkedIn',

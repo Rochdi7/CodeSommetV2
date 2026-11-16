@@ -72,6 +72,8 @@ return [
     'text_159' => 'Site de réservation de voyages',
     'akoubri_tag' => 'Architecture',
     'akoubri_badge' => 'Portfolio de cabinet d\'architecture',
+    'mednoukhal_tag' => 'Vidéo & Photo',
+    'mednoukhal_badge' => 'Portfolio de vidéaste trilingue',
     'text_160' => 'Immobilier & PropTech',
     'text_161' => 'Délai adapté à la portée du projet',
     'text_163' => 'Revue du design',

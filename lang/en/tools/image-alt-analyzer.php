@@ -1,9 +1,9 @@
 <?php
 
 return [
-    'h1_seo' => 'Free Image Alt Text Analyzer for SEO',
-    'title' => 'Free Image Alt Text Analyzer – SEO Check | CodeSommet',
-    'meta_description' => 'Analyze the image alt text on any page: instantly spot missing or empty alt attributes and improve your SEO and accessibility. Free, no sign-up.',
+    'h1_seo' => 'Free Image Alt Text Checker for SEO',
+    'title' => 'Free Image Alt Text Checker - SEO Audit | CodeSommet',
+    'meta_description' => 'Check the image alt text on any page: instantly spot missing or empty alt attributes and improve your SEO and accessibility. Free, no sign-up.',
     'meta_keywords' => 'image alt analyzer,alt text checker,image SEO,alt tag optimizer,image accessibility,alt text tool,missing alt text checker,alt attribute analyzer,image SEO audit,accessibility checker,screen reader optimization,image optimization tool',
     'og_title' => 'Image Alt Text Analyzer - Free Image SEO Tool',
     'og_description' => 'Analyze and optimize image alt text for better SEO and accessibility. Free tool to find missing alt tags, detect keyword stuffing and improve image descriptions for search engines and screen readers.',

@@ -38,6 +38,7 @@ class SeoMetadataTest extends TestCase
         '/tools/website-analyzer',
         '/our-work/hssabek',
         '/our-work/akoubri',
+        '/our-work/mednoukhal',
         '/our-work/authentic-morocco-adventures',
     ];
 

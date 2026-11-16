@@ -31,7 +31,7 @@ $jobs = [
     ],
     // Testimonial avatars (256×256, rendered 33–48 CSS px)
     'images/testimonials' => [
-        'files' => ['mounira-kajia', 'dental-pro', 'gls-ceo', 'mohammed-chajia', 'mohammed-al-raba', 'sarah-al-mansouri'],
+        'files' => ['mounira-kajia', 'dental-pro', 'gls-ceo', 'mohammed-chajia', 'mohammed-al-raba', 'sarah-al-mansouri', 'mednoukhal'],
         'widths' => [96],
     ],
     // Case-study mockups (640×983/991, rendered 146–300 CSS px)
@@ -40,7 +40,7 @@ $jobs = [
             'morocco-quest-top', 'morocco-quest-bottom', 'dental-pro-top', 'dental-pro-bottom',
             'gls-top', 'gls-bottom', 'local-morocco-tours-top', 'local-morocco-tours-bottom',
             'authentic-morocco-adventures-top', 'authentic-morocco-adventures-bottom',
-            'akoubri-top', 'akoubri-bottom',
+            'akoubri-top', 'akoubri-bottom', 'mednoukhal-top', 'mednoukhal-bottom',
         ],
         'widths' => [320],
     ],

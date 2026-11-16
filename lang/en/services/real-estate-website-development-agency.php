@@ -1,11 +1,11 @@
 <?php
 
 return [
-    'h1_seo' => 'Real Estate Website Development: Custom Portals That Showcase Your',
-    'title' => 'Real Estate Website Development | CodeSommet',
-    'meta_description' => 'Real estate website development for agencies and developers: property search, SEO-ready listings, agent portal and lead management. Get a free quote.',
+    'h1_seo' => 'Real Estate Website Design and Development: Custom Portals That Showcase Your',
+    'title' => 'Real Estate Website Design & Development | CodeSommet',
+    'meta_description' => 'Real estate website design and development for agencies and developers: property search, SEO-ready listings, agent portal and lead management.',
     'meta_keywords' => 'real estate website development,real estate portal development,virtual tour platform,agent dashboard,MLS integration,real estate CRM,property listings website',
-    'og_title' => 'Real Estate Website Development | CodeSommet',
+    'og_title' => 'Real Estate Website Design & Development | CodeSommet',
     'og_description' => 'Real estate website development for agencies and developers: property search, SEO-ready listings, agent portal and lead management. Get a free quote.',
     'twitter_description' => 'Real estate website development for agencies and developers: property search, SEO-ready listings, agent portal and lead management. Get a free quote.',
     'text_0' => 'Specialized Industry',

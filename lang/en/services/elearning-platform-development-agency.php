@@ -1,11 +1,11 @@
 <?php
 
 return [
-    'h1_seo' => 'Custom eLearning Platform Development:',
-    'title' => 'Custom eLearning Platform Development | CodeSommet',
-    'meta_description' => 'Custom eLearning platform development and LMS for schools, training centers and companies: learning paths, learner tracking and certification.',
+    'h1_seo' => 'Custom LMS and eLearning Platform Development',
+    'title' => 'Custom LMS & eLearning Platform Development | CodeSommet',
+    'meta_description' => 'Custom LMS and eLearning platform development for schools, training centers and companies: learning paths, learner tracking and certification.',
     'meta_keywords' => 'elearning platform development,LMS development,learning management system,online course platform,custom LMS,course marketplace development,e-learning platform,education software development',
-    'og_title' => 'Custom eLearning Platform & LMS Development | CodeSommet',
+    'og_title' => 'Custom LMS & eLearning Platform Development | CodeSommet',
     'og_description' => 'Custom eLearning platform and LMS development for schools, training centers and companies: learning paths, learner tracking and certification.',
     'twitter_description' => 'Custom eLearning platform and LMS development for schools, training centers and companies: learning paths, learner tracking and certification.',
     'text_0' => 'Specialized Industry',
@@ -130,8 +130,8 @@ return [
     'text_518' => 'Automation',
     'text_519' => 'Automation',
     'text_520' => 'Automation',
-    'ml_920' => 'LMS FOR SCHOOLS, TRAINING CENTERS AND COMPANIES',
-    'ml_921' => 'LMS FOR SCHOOLS, TRAINING CENTERS AND COMPANIES',
+    'ml_920' => 'FOR SCHOOLS, TRAINING CENTERS AND COMPANIES',
+    'ml_921' => 'FOR SCHOOLS, TRAINING CENTERS AND COMPANIES',
     'ml_922' => 'Custom eLearning platform and LMS development for schools, training centers and companies that train their own learners or employees: structured learning paths, progress tracking, assessments and certificates, integrated with your internal tools.',
     'ml_923' => 'Book a Free LMS Demo',
     'ml_924' => 'E-Learning Technology Specialists',

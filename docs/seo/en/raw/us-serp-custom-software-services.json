@@ -1,0 +1,72 @@
+{
+    "job": {
+        "id": "us-serp-custom-software-services",
+        "report": "phrase_organic",
+        "db": "us",
+        "phrase": "custom software development services",
+        "limit": 10
+    },
+    "rows": [
+        {
+            "Domain": "www.itransition.com",
+            "Url": "https://www.itransition.com/software-development",
+            "Keywords SERP Features": "3,5,7,9,21,36,52"
+        },
+        {
+            "Domain": "www.gartner.com",
+            "Url": "https://www.gartner.com/reviews/market/custom-software-development-services",
+            "Keywords SERP Features": "3,5,7,9,21,36,52"
+        },
+        {
+            "Domain": "www.luxoft.com",
+            "Url": "http://www.luxoft.com/services/custom-software-development",
+            "Keywords SERP Features": "3,5,7,9,21,36,52"
+        },
+        {
+            "Domain": "intellias.com",
+            "Url": "https://intellias.com/custom-software-development/",
+            "Keywords SERP Features": "3,5,7,9,21,36,52"
+        },
+        {
+            "Domain": "www.chetu.com",
+            "Url": "https://www.chetu.com/services.php",
+            "Keywords SERP Features": "3,5,7,9,21,36,52"
+        },
+        {
+            "Domain": "wtt-solutions.com",
+            "Url": "https://wtt-solutions.com/blog/best-custom-software-development-companies-in-usa",
+            "Keywords SERP Features": "3,5,7,9,21,36,52"
+        },
+        {
+            "Domain": "softjourn.com",
+            "Url": "https://softjourn.com/custom-software-development-services",
+            "Keywords SERP Features": "3,5,7,9,21,36,52"
+        },
+        {
+            "Domain": "www.simform.com",
+            "Url": "https://www.simform.com/blog/top-custom-software-development-companies/",
+            "Keywords SERP Features": "3,5,7,9,21,36,52"
+        },
+        {
+            "Domain": "www.softura.com",
+            "Url": "https://www.softura.com/blog/bespoke-software-development-help-your-company-grow/",
+            "Keywords SERP Features": "3,5,7,9,21,36,52"
+        },
+        {
+            "Domain": "www.youtube.com",
+            "Url": "https://www.youtube.com/watch?v=GSjjVwPKP8Y",
+            "Keywords SERP Features": "3,5,7,9,21,36,52"
+        }
+    ],
+    "units": 100,
+    "retrieved_at": "2026-11-09T20:36:29+00:00",
+    "cached": false,
+    "data_freshness": "Semrush report retrieved at 2026-11-09 20:36 UTC. The exact update date of the underlying search-volume data was not available.",
+    "report": "phrase_organic",
+    "params": {
+        "database": "us",
+        "display_limit": 10,
+        "phrase": "custom software development services"
+    },
+    "no_data": false
+}

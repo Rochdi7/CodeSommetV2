@@ -1,15 +1,15 @@
 <?php
 
 return [
-    'title' => 'Free SERP Snippet Preview – Google Title & Meta | CodeSommet',
-    'meta_description' => 'Free SERP snippet preview: see your Google result on desktop and mobile and measure title and meta description width in pixels. Try it now.',
+    'title' => 'Free SERP Preview Tool - Google Snippets | CodeSommet',
+    'meta_description' => 'Free SERP preview tool: see your Google result on desktop and mobile and measure title and meta description width in pixels. Try it now.',
     'meta_keywords' => 'serp preview,serp snippet preview,google snippet simulator,seo title length,meta description pixels,google preview tool,title tag checker,meta description checker',
     'og_title' => 'Free SERP Snippet Preview – Google Title & Meta Simulator',
     'og_description' => 'Simulate your Google snippet (desktop, mobile, dark mode), measure your title and description in pixels and fix truncation before you publish.',
     'twitter_description' => 'Simulate your Google snippet and measure your title and meta description in pixels to avoid truncation.',
 
     'breadcrumb' => 'SERP Preview',
-    'h1' => 'Free SERP Snippet Preview: Google Title & Meta',
+    'h1' => 'Free SERP Preview Tool: Google Title & Meta',
     'intro' => 'See your page the way Google will display it, on desktop and mobile, and check that the title and description fit the available space – measured in pixels, not just characters.',
     'usage' => 'snippets simulated',
 

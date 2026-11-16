@@ -1,8 +1,8 @@
 <?php
 
 return [
-    'h1_seo' => 'Free Keyword Density Analyzer',
-    'title' => 'Free Keyword Density Analyzer – SEO Check | CodeSommet',
+    'h1_seo' => 'Free Keyword Density Checker',
+    'title' => 'Free Keyword Density Checker - SEO Analyzer | CodeSommet',
     'meta_description' => 'Analyze keyword density and frequency on any page to avoid over-optimization and improve your content SEO. Free keyword density checker, no sign-up.',
     'meta_keywords' => 'keyword density analyzer,keyword frequency,keyword checker,SEO keyword tool,content analysis,keyword optimization',
     'og_title' => 'Keyword Density Analyzer - Optimize Your Content',

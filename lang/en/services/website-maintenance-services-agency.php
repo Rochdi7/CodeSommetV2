@@ -1,0 +1,95 @@
+<?php
+
+return [
+    'title' => 'Website Maintenance Services | CodeSommet',
+    'meta_description' => 'Website maintenance services to keep your site secure, updated and fast: fixes, updates and ongoing support, scoped to your site. Get a free quote.',
+    'meta_keywords' => 'website maintenance services,website maintenance cost,website support,website updates,website security maintenance',
+    'og_title' => 'Website Maintenance Services | CodeSommet',
+    'og_description' => 'Ongoing updates, security and fixes for your website, with a scope agreed in writing and a team you can actually reach.',
+    'twitter_description' => 'Ongoing updates, security and fixes for your website, with a scope agreed in writing.',
+
+    'crumb' => 'Website Maintenance',
+    'badge' => 'Now accepting maintenance clients',
+    'badge_place' => 'Remote from Morocco, clients worldwide',
+    'h1' => 'Website Maintenance Services',
+    'h1_box' => 'Without The Stress',
+    'intro' => 'A website is never finished. Software ages, security issues appear and small things quietly break. We look after the technical side so your site stays safe, up to date and working, and you can get on with running your business.',
+    'cta_primary' => 'Book a Discovery Call',
+    'cta_secondary' => 'Get a Free Quote',
+    'pills' => ['Security and updates', 'Fixes and small changes', 'Scope agreed in writing'],
+
+    'why_badge' => 'Why It Matters',
+    'why_title' => 'What Happens When Nobody Maintains a Website',
+    'why_intro' => 'Most website problems build up slowly, which is why they tend to be noticed only after they have started costing money.',
+    'why' => [
+        ['title' => 'Outdated software becomes a security risk', 'text' => 'Old plugins, themes and frameworks are one of the most common ways websites get compromised.'],
+        ['title' => 'Forms and checkouts break silently', 'text' => 'An update or an expired key can stop enquiries and orders, and you may not find out until someone complains.'],
+        ['title' => 'Speed drifts downward', 'text' => 'Heavier images, added scripts and growing databases gradually make pages slower for visitors.'],
+        ['title' => 'Search visibility suffers', 'text' => 'Broken links, missing pages and technical errors make it harder for search engines to crawl and trust your site.'],
+        ['title' => 'Small edits never get done', 'text' => 'Prices, team members and offers stay out of date because nobody owns the job of changing them.'],
+        ['title' => 'Emergencies cost more than prevention', 'text' => 'Repairing a hacked or broken site under pressure takes longer than keeping it healthy in the first place.'],
+    ],
+
+    'what_badge' => 'What Is Covered',
+    'what_title' => 'What Website Maintenance Can Include',
+    'what_intro' => 'Every site needs something different, so the exact list is agreed with you and written into your quote before work begins.',
+    'what' => [
+        ['title' => 'Software updates', 'text' => 'Framework, CMS, theme and plugin updates, applied with care so that a routine update does not break the site.'],
+        ['title' => 'Security updates', 'text' => 'Security patches applied to the software your site runs on, so that known vulnerabilities do not stay open.'],
+        ['title' => 'Bug fixes', 'text' => 'Fixing errors, broken layouts and features that stop working, on desktop and on mobile.'],
+        ['title' => 'Performance fixes', 'text' => 'Addressing what is slowing your pages down when it comes up, such as images, scripts and caching.'],
+        ['title' => 'Content updates', 'text' => 'Text, image and price changes, new pages and other small edits when you need them.'],
+        ['title' => 'Hosting support', 'text' => 'Help with the hosting your site runs on, if you want it included in your plan.'],
+    ],
+
+    'process_badge' => 'How It Works',
+    'process_title' => 'How Website Maintenance Works',
+    'process_intro' => 'We start by understanding what your site runs on and what condition it is in.',
+    'process' => [
+        ['title' => 'Technical review', 'text' => 'We look at what your site runs on and its current condition, and tell you what we find.'],
+        ['title' => 'Agreed scope', 'text' => 'You receive a written quote that lists what is included and how requests are handled.'],
+        ['title' => 'Stabilize', 'text' => 'Urgent issues come first: outdated software and anything already broken.'],
+        ['title' => 'Ongoing care', 'text' => 'Regular maintenance continues, with changes handled as you need them.'],
+    ],
+
+    'guide_title' => 'Planning Your Website Maintenance',
+    'guide' => [
+        ['h' => 'How much does website maintenance cost?', 'p' => 'The cost depends mostly on what the site is built with and what it does. A simple brochure site needs far less attention than an online store or a platform with user accounts and payments. Traffic, the number of integrations and how often you need content changes also matter. That is why we quote maintenance on your actual site instead of selling one fixed package to everybody.'],
+        ['h' => 'How often does a website need maintenance?', 'p' => 'Security updates should be applied soon after they are released, while most other checks can follow a regular rhythm. Sites that take payments or store personal data need closer attention than a simple site that rarely changes. The right schedule is something we agree with you, based on the risks your site actually carries.'],
+        ['h' => 'What if another agency built your site?', 'p' => 'Tell us what it is built on and we will look at it and confirm whether we can take it on before you commit to anything. Inherited code can hide problems, so we would rather check first than promise. Our team works with Laravel, React, WordPress and Shopify.'],
+    ],
+
+    'proof' => [],
+
+    'faq_badge' => 'Questions',
+    'faq_title' => 'Website Maintenance FAQ',
+    'faq_intro' => 'What site owners usually ask before handing over maintenance.',
+    'faq_q1' => 'What is included in website maintenance services?',
+    'faq_a1' => 'Typically software updates, security updates, bug fixes, performance fixes and small content changes. The exact scope depends on your site and is listed in your quote, so you know precisely what is covered before anything starts.',
+    'faq_q2' => 'How much do website maintenance services cost?',
+    'faq_a2' => 'It depends on the technology, the complexity of the site and how much ongoing work you need. An online store or a platform with accounts takes more care than a brochure site. Tell us about your website and we will send a custom quote within 24 hours, with no commitment.',
+    'faq_q3' => 'Do I really need website maintenance if my site is small?',
+    'faq_a3' => 'Even small sites run software that needs updating, especially when they use a CMS and plugins. A small site may only need light, occasional care, and we will not recommend more than it requires.',
+    'faq_q4' => 'Can you maintain a website built by another agency?',
+    'faq_a4' => 'It depends on how the site is built. Tell us what it runs on and we will look at it and confirm whether we can take it on before you commit to anything.',
+    'faq_q5' => 'Do you also make content changes?',
+    'faq_a5' => 'Yes. Text, images, prices and new pages can be part of your maintenance scope. Larger work such as new features or a full redesign is quoted separately.',
+    'faq_q6' => 'What happens if my site breaks or gets hacked?',
+    'faq_a6' => 'Contact us and we will assess the situation and tell you what is needed to restore it. How urgent requests are handled, including response times, is agreed in writing in your quote rather than promised in general terms.',
+    'faq_q7' => 'Can you maintain a site for a client outside Morocco?',
+    'faq_a7' => 'Yes. Maintenance is done remotely, so where your business is based makes no difference. Our team works from Morocco with clients abroad and agrees communication times at the start.',
+
+    'related_title' => 'Related Services',
+    'related_intro' => 'When maintenance is not enough on its own.',
+    'related' => [
+        ['route' => 'service', 'param' => 'website-redesign-services', 'name' => 'Website Redesign Services', 'text' => 'When your site needs a rebuild rather than more repairs.'],
+        ['route' => 'service', 'param' => 'custom-software-development', 'name' => 'Custom Software Development', 'text' => 'Business software and web applications built around your workflow.'],
+        ['route' => 'tool', 'param' => 'website-analyzer', 'name' => 'Free Website Analyzer', 'text' => 'Run a free check of your site and see what needs attention.'],
+    ],
+
+    'cta_title' => 'Hand Over the Technical Worries',
+    'cta_sub' => 'Tell us about your website and we will come back with a clear, written quote.',
+    'cta_primary_bottom' => 'Book a Discovery Call',
+    'cta_tool' => 'Analyze Your Website',
+    'cta_note' => 'Custom quote within 24 hours, with no commitment.',
+];

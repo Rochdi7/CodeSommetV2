@@ -1,9 +1,9 @@
 <?php
 
 return [
-    'h1_seo' => 'Free HTML/CSS/JS Minifier',
-    'title' => 'Free HTML/CSS/JS Minifier – Compress Code | CodeSommet',
-    'meta_description' => 'Minify your HTML, CSS and JavaScript online to make pages lighter and load faster. Free code minifier, no sign-up required. Paste your code and go.',
+    'h1_seo' => 'Free HTML Minifier for HTML, CSS and JS',
+    'title' => 'Free HTML Minifier - Compress HTML, CSS, JS | CodeSommet',
+    'meta_description' => 'Free HTML minifier: compress your HTML, CSS and JavaScript online to make pages lighter and load faster. No sign-up required. Paste your code and go.',
     'meta_keywords' => 'HTML minifier,CSS minifier,JS minifier,code compressor,minify code,code optimizer,HTML compressor,CSS compressor,JavaScript minifier,code minification,web performance,optimize code,reduce file size,compress HTML,compress CSS,compress JavaScript',
     'og_title' => 'HTML/CSS/JS Minifier - Free Code Compressor',
     'og_description' => 'Free online HTML, CSS and JavaScript minifier. Compress and optimize your code for faster load times, better SEO rankings and better performance. Cut file sizes by 30 to 50% instantly.',

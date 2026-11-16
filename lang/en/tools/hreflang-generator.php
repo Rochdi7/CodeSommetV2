@@ -1,9 +1,9 @@
 <?php
 
 return [
-    'h1_seo' => 'Free Hreflang Tag Generator',
-    'title' => 'Free Hreflang Tag Generator | CodeSommet',
-    'meta_description' => 'Generate hreflang tags for multilingual and multi-regional websites. Set up international SEO in seconds with our free hreflang tag generator.',
+    'h1_seo' => 'Free Hreflang Generator',
+    'title' => 'Free Hreflang Generator - Create Tags | CodeSommet',
+    'meta_description' => 'Generate hreflang tags for multilingual and multi-regional websites. Set up international SEO in seconds with our free hreflang generator.',
     'meta_keywords' => 'hreflang generator,hreflang tags,international SEO,multilingual SEO,hreflang tag generator,multi-regional SEO',
     'og_title' => 'Hreflang Tag Generator - Free International SEO Tool',
     'og_description' => 'Generate correct hreflang tags for multilingual websites instantly',

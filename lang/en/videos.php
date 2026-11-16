@@ -33,6 +33,13 @@ return [
         'shown' => 'The video presents the “Architecture & design firm” homepage on a laptop and a smartphone: hero visual, navigation menu and quote request button, showing the website’s responsive layout.',
         'about' => 'Akoubri is a premium showcase website for an architecture and interior design firm based in Marrakech: project portfolio, 3D renderings, an SEO-optimized journal and online quote requests.',
     ],
+    'mednoukhal' => [
+        'title' => 'Med Noukhal Video – Videographer Website | CodeSommet',
+        'name' => 'Med Noukhal: video showcase of the videographer website in Marrakech',
+        'description' => 'Showcase video of the Med Noukhal Visuals website, a videographer and photographer in Marrakech, on desktop, tablet and mobile.',
+        'shown' => 'The video moves through the site’s presentation mockups: the homepage on laptop, tablet and phone, the films section on a film strip, the popup film player, every page in perspective, and the five mobile pages.',
+        'about' => 'Med Noukhal Visuals is a cinematic portfolio for a videographer and photographer in Marrakech: films, photo albums, client reviews, three languages including Arabic, and a custom publishing dashboard.',
+    ],
     'authentic-morocco-adventures' => [
         'title' => 'Authentic Morocco Adventures Video – Travel | CodeSommet',
         'name' => 'Authentic Morocco Adventures: video showcase of the private tours website',

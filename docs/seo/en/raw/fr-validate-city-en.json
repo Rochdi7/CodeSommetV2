@@ -1,0 +1,31 @@
+{
+    "job": {
+        "id": "fr-validate-city-en",
+        "report": "phrase_these",
+        "db": "fr",
+        "phrases": [
+            "web development company paris"
+        ]
+    },
+    "rows": [],
+    "units": null,
+    "retrieved_at": "2026-11-09T20:35:48+00:00",
+    "cached": false,
+    "data_freshness": "Semrush report retrieved at 2026-11-09 20:35 UTC. The exact update date of the underlying search-volume data was not available.",
+    "report": "phrase_these",
+    "params": {
+        "database": "fr",
+        "export_columns": [
+            "keyword",
+            "volume",
+            "cpc",
+            "competitive_density",
+            "results",
+            "trend",
+            "intent",
+            "keyword_difficulty"
+        ],
+        "phrase": "web development company paris"
+    },
+    "no_data": true
+}

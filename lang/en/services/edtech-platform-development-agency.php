@@ -1,11 +1,11 @@
 <?php
 
 return [
-    'h1_seo' => 'EdTech Platform Development:',
-    'title' => 'EdTech Platform Development Company | CodeSommet',
-    'meta_description' => 'B2B EdTech platform development: sellable LMS products, course marketplaces and student engagement platforms for publishers and startups. Book a demo.',
+    'h1_seo' => 'EdTech Software Development:',
+    'title' => 'EdTech Software Development Company | CodeSommet',
+    'meta_description' => 'EdTech software development for publishers and startups: sellable LMS products, course marketplaces and student engagement platforms. Book a demo.',
     'meta_keywords' => 'edtech platform development,LMS development,learning management system,online course platform,custom LMS,course marketplace development,e-learning platform,education software development',
-    'og_title' => 'EdTech Platform Development for Publishers & Education Startups | CodeSommet',
+    'og_title' => 'EdTech Software Development for Publishers & Startups | CodeSommet',
     'og_description' => 'B2B EdTech product development: sellable LMS platforms, course marketplaces and student engagement platforms, built for publishers and education startups.',
     'twitter_description' => 'B2B EdTech product development: sellable LMS platforms, course marketplaces and student engagement platforms, built for publishers and education startups.',
     'text_0' => 'Specialized Industry',

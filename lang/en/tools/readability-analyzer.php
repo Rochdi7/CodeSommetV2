@@ -1,9 +1,9 @@
 <?php
 
 return [
-    'h1_seo' => 'Free Readability Analyzer for Content',
-    'title' => 'Free Readability Analyzer – Flesch-Kincaid Test | CodeSommet',
-    'meta_description' => 'Free readability analyzer: check your content with Flesch-Kincaid scores, see its reading level and get tips for clearer writing. Paste your text now.',
+    'h1_seo' => 'Free Readability Checker for Content',
+    'title' => 'Free Readability Checker - Flesch-Kincaid | CodeSommet',
+    'meta_description' => 'Free readability checker: test your content with Flesch-Kincaid scores, see its reading level and get tips for clearer writing. Paste your text now.',
     'meta_keywords' => 'readability analyzer,Flesch-Kincaid,reading level,content readability,readability score,text analysis',
     'og_title' => 'Free Readability Analyzer – Content Readability Tool',
     'og_description' => 'Analyze readability and make your content easier to understand',

@@ -1,0 +1,53 @@
+{
+    "job": {
+        "id": "probe",
+        "report": "phrase_these",
+        "db": "us",
+        "phrases": [
+            "web development agency",
+            "web development company"
+        ]
+    },
+    "rows": [
+        {
+            "Keyword": "web development agency",
+            "Search Volume": "9900",
+            "CPC": "17.48",
+            "Competition": "0.05",
+            "Number of Results": "1300000000",
+            "Trends": "0.81,0.66,0.66,0.54,0.66,0.44,0.44,0.44,0.44,0.44,0.44,0.44",
+            "Intent": "0",
+            "Keyword Difficulty Index": "55"
+        },
+        {
+            "Keyword": "web development company",
+            "Search Volume": "14800",
+            "CPC": "16.9",
+            "Competition": "0.1",
+            "Number of Results": "0",
+            "Trends": "0.81,0.66,0.66,0.66,0.66,0.54,0.66,0.54,0.54,0.44,0.54,0.54",
+            "Intent": "1",
+            "Keyword Difficulty Index": "64"
+        }
+    ],
+    "units": 20,
+    "retrieved_at": "2026-11-09T20:34:46+00:00",
+    "cached": false,
+    "data_freshness": "Semrush report retrieved at 2026-11-09 20:34 UTC. The exact update date of the underlying search-volume data was not available.",
+    "report": "phrase_these",
+    "params": {
+        "database": "us",
+        "export_columns": [
+            "keyword",
+            "volume",
+            "cpc",
+            "competitive_density",
+            "results",
+            "trend",
+            "intent",
+            "keyword_difficulty"
+        ],
+        "phrase": "web development agency;web development company"
+    },
+    "no_data": false
+}

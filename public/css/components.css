@@ -706,6 +706,11 @@ body {
 
 /* ── Blog Content Typography ─────────────────────────────────────────── */
 
+/* Cover column on blog details/preview (utility absent from main.css). */
+.max-w-\[900px\] {
+    max-width: 900px;
+}
+
 .blog-content {
     max-width: 720px;
     margin-left: auto;

@@ -1,0 +1,53 @@
+{
+    "job": {
+        "id": "es-validate-city-en",
+        "report": "phrase_these",
+        "db": "es",
+        "phrases": [
+            "web development company madrid",
+            "web development company barcelona"
+        ]
+    },
+    "rows": [
+        {
+            "Keyword": "web development company barcelona",
+            "Search Volume": "0",
+            "CPC": "0",
+            "Competition": "0",
+            "Number of Results": "0",
+            "Trends": "0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00",
+            "Intent": "",
+            "Keyword Difficulty Index": "0"
+        },
+        {
+            "Keyword": "web development company madrid",
+            "Search Volume": "0",
+            "CPC": "0",
+            "Competition": "0",
+            "Number of Results": "0",
+            "Trends": "0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00",
+            "Intent": "",
+            "Keyword Difficulty Index": "0"
+        }
+    ],
+    "units": 20,
+    "retrieved_at": "2026-11-09T20:35:52+00:00",
+    "cached": false,
+    "data_freshness": "Semrush report retrieved at 2026-11-09 20:35 UTC. The exact update date of the underlying search-volume data was not available.",
+    "report": "phrase_these",
+    "params": {
+        "database": "es",
+        "export_columns": [
+            "keyword",
+            "volume",
+            "cpc",
+            "competitive_density",
+            "results",
+            "trend",
+            "intent",
+            "keyword_difficulty"
+        ],
+        "phrase": "web development company barcelona;web development company madrid"
+    },
+    "no_data": false
+}

@@ -33,6 +33,13 @@ return [
         'shown' => "La vidéo présente la page d'accueil « Cabinet d'architecture & design » sur ordinateur portable et sur smartphone : visuel d'en-tête, menu de navigation et bouton de demande de devis, pour montrer le rendu responsive du site.",
         'about' => "Akoubri est un site vitrine premium pour un cabinet d'architecture et de design d'intérieur basé à Marrakech : portfolio de projets, images 3D, journal optimisé pour le référencement et demande de devis en ligne.",
     ],
+    'mednoukhal' => [
+        'title' => "Vidéo Med Noukhal - Site de Vidéaste | CodeSommet",
+        'name' => "Med Noukhal : présentation vidéo du site de vidéaste à Marrakech",
+        'description' => "Vidéo de présentation du site Med Noukhal Visuals, vidéaste et photographe à Marrakech, affiché sur ordinateur, tablette et mobile.",
+        'shown' => "La vidéo parcourt les visuels de présentation du site : la page d'accueil sur ordinateur, tablette et téléphone, la section films sur une pellicule, le lecteur de films en popup, toutes les pages en perspective et les cinq pages mobiles.",
+        'about' => "Med Noukhal Visuals est un portfolio cinématographique pour un vidéaste et photographe à Marrakech : films, albums photo, avis clients, trois langues dont l'arabe, et un tableau de bord de publication sur mesure.",
+    ],
     'authentic-morocco-adventures' => [
         'title' => 'Vidéo Authentic Morocco Adventures - Voyages | CodeSommet',
         'name' => 'Authentic Morocco Adventures : présentation vidéo du site de circuits privés',

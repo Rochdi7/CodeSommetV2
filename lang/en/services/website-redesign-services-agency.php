@@ -1,0 +1,103 @@
+<?php
+
+return [
+    'title' => 'Website Redesign Services | CodeSommet',
+    'meta_description' => 'Website redesign services that protect your SEO: new design, faster pages and a clean URL migration plan, scoped to your site. Get a free quote.',
+    'meta_keywords' => 'website redesign services,website redesign company,website redesign cost,website redesign agency,redesign website SEO',
+    'og_title' => 'Website Redesign Services | CodeSommet',
+    'og_description' => 'A new website, with a migration plan for the URLs and search visibility you have already earned.',
+    'twitter_description' => 'A new website, with a migration plan for the URLs and search visibility you have already earned.',
+
+    'crumb' => 'Website Redesign',
+    'badge' => 'Now accepting redesign projects',
+    'badge_place' => 'Remote from Morocco, clients worldwide',
+    'h1' => 'Website Redesign Services',
+    'h1_box' => 'Planned Around Your SEO',
+    'intro' => 'A redesign should give you a better website without throwing away what already works. We rework the design, the speed and the conversion path, and we plan the migration to protect the URLs and search visibility you have earned.',
+    'cta_primary' => 'Book a Discovery Call',
+    'cta_secondary' => 'Get a Free Quote',
+    'pills' => ['Design and development', 'URL and SEO migration', 'Custom quote within 24 hours'],
+
+    'why_badge' => 'Is It Time?',
+    'why_title' => 'Signs Your Website Needs a Redesign',
+    'why_intro' => 'A redesign is a big decision. These are the situations where repairs have usually stopped being enough.',
+    'why' => [
+        ['title' => 'It no longer reflects your business', 'text' => 'Your services, positioning or quality have moved on, and the site still presents the company you were years ago.'],
+        ['title' => 'It performs badly on mobile', 'text' => 'Layouts that were never designed for phones lose the visitors who now make up a large part of most traffic.'],
+        ['title' => 'Visitors arrive but do not convert', 'text' => 'Traffic exists, yet unclear messaging and a confusing path mean few people ever contact you or buy.'],
+        ['title' => 'Pages are slow and hard to fix', 'text' => 'The underlying code or theme makes performance improvements disproportionately expensive.'],
+        ['title' => 'Simple changes need a developer', 'text' => 'Your team cannot update content, so the site falls behind and every small edit becomes a project.'],
+        ['title' => 'The technology has reached its limit', 'text' => 'An outdated platform blocks the features, integrations or security your business now needs.'],
+    ],
+
+    'what_badge' => 'What We Do',
+    'what_title' => 'What a CodeSommet Redesign Covers',
+    'what_intro' => 'A redesign is more than a new look. These are the parts that decide whether the new site actually performs better than the old one.',
+    'what' => [
+        ['title' => 'Audit of the existing site', 'text' => 'What works, what does not and which pages carry your traffic, so that nothing valuable is lost by accident.'],
+        ['title' => 'New structure and messaging', 'text' => 'Clearer navigation and page content organized around what your visitors are actually looking for.'],
+        ['title' => 'Custom design', 'text' => 'A responsive, mobile-first interface designed for your brand rather than adapted from a generic theme.'],
+        ['title' => 'Development and performance', 'text' => 'A clean rebuild on the right technology, with fast pages and a content system your team can use.'],
+        ['title' => 'URL mapping and redirects', 'text' => 'Every important old URL is mapped to its new home with 301 redirects, so visitors and search engines are not lost.'],
+        ['title' => 'Technical SEO at launch', 'text' => 'Metadata, structured data, sitemaps and analytics carried across and verified when the new site goes live.'],
+    ],
+
+    'process_badge' => 'How We Work',
+    'process_title' => 'Our Website Redesign Process',
+    'process_intro' => 'The risk in a redesign sits in the details of the switchover, so those details are planned from the first step.',
+    'process' => [
+        ['title' => 'Audit and scope', 'text' => 'We review your site, your goals and your traffic, then send a written quote.'],
+        ['title' => 'Structure and design', 'text' => 'You approve the new structure and the key page designs before development starts.'],
+        ['title' => 'Build and migrate', 'text' => 'We develop the new site separately from the live one and prepare your content and redirect map.'],
+        ['title' => 'Launch and verify', 'text' => 'We go live, test redirects and tracking, and check how search engines pick up the new site.'],
+    ],
+
+    'guide_title' => 'Redesigning Without Losing Your SEO',
+    'guide' => [
+        ['h' => 'Redesign or repair?', 'p' => 'Not every disappointing website needs replacing. When the structure is sound, we often fix and enrich what already exists, which is faster and cheaper. A full redesign is justified when the platform, the architecture or the brand can no longer support what the business needs. Our first job is to tell you honestly which situation you are in.'],
+        ['h' => 'Redesign or rebuild?', 'p' => 'A redesign changes how a site looks and how it is organized, usually on the technology you already have. A rebuild also replaces the code or platform underneath, which is what we did for Authentic Morocco Adventures when we rebuilt it on Laravel. A rebuild costs more and is worth it when the platform itself is the problem. We tell you which one your site needs before you commit.'],
+        ['h' => 'What changes when you switch platform', 'p' => 'Moving to a different platform adds work: content has to be transferred, URLs usually change and integrations may need replacing. During scoping we check what can move across cleanly and what cannot, and the redirect plan is part of the quote.'],
+        ['h' => 'How much does a website redesign cost?', 'p' => 'It depends on the number of templates, how much content has to be rewritten or moved, the features involved and how much custom design you want. Migrating a large site with a lot of search traffic also takes more planning than replacing a five-page brochure site. We quote each redesign on its real scope, within 24 hours and with no commitment.'],
+        ['h' => 'Why redesigns lose traffic, and how to avoid it', 'p' => 'Traffic usually drops because URLs change without redirects, valuable content disappears or the launch breaks technical signals such as metadata and internal links. The prevention is unglamorous and thorough: inventory the pages that matter, map each old URL to a new one, keep or improve the content on those pages and verify everything immediately after launch.'],
+    ],
+
+    'proof_badge' => 'Real Projects',
+    'proof_title' => 'Website Redesigns We Have Delivered',
+    'proof_intro' => 'Two real projects where the previous website was holding the business back.',
+    'proof' => [
+        ['slug' => 'authentic-morocco-adventures', 'name' => 'Authentic Morocco Adventures', 'type' => 'Complete redesign', 'text' => 'The old site had a dated design, a confusing structure and slow mobile pages. We rebuilt it on Laravel with a clear catalog of 62 private tours and a direct inquiry path on every page.'],
+        ['slug' => 'glamworlds', 'name' => 'GlamWorlds', 'type' => 'Ecommerce redesign', 'text' => 'The previous storefront failed to show the quality of this luxury eyewear brand. We rebuilt it as a mobile-first Shopify store with reworked product pages, structured data and a full technical SEO setup.'],
+    ],
+
+    'faq_badge' => 'Questions',
+    'faq_title' => 'Website Redesign FAQ',
+    'faq_intro' => 'What companies usually ask before redesigning their website.',
+    'faq_q1' => 'How much do website redesign services cost?',
+    'faq_a1' => 'It depends on the size of the site, the amount of custom design, the features involved and how much content must be migrated. Describe your current site and what you want to change, and we will send a custom quote within 24 hours, with no commitment.',
+    'faq_q2' => 'Will a redesign hurt my Google rankings?',
+    'faq_a2' => 'It can if it is handled carelessly, which is why URL mapping, 301 redirects and content preservation are part of our process. No agency can honestly guarantee rankings after a migration, but careful planning removes the most common causes of traffic loss.',
+    'faq_q3' => 'How do I know if I need a redesign or just some fixes?',
+    'faq_a3' => 'If the structure and platform are sound, targeted fixes are often enough. If the site cannot be made fast, mobile-friendly or easy to update without rebuilding it, a redesign makes more sense. We review your site and tell you which applies.',
+    'faq_q4' => 'Do you keep my existing URLs?',
+    'faq_a4' => 'Wherever it makes sense, yes. When a URL has to change, we redirect the old address to the most relevant new page so that visitors and search engines are not lost.',
+    'faq_q5' => 'How long does a website redesign take?',
+    'faq_a5' => 'It depends on the scope, particularly the number of page types and the volume of content to move. We confirm a timeline during scoping rather than quoting a generic figure.',
+    'faq_q6' => 'Can you redesign a site built on another platform?',
+    'faq_a6' => 'We work with Laravel, React, WordPress and Shopify. If your site runs on something else, tell us what it is and we will confirm during scoping whether a redesign on that platform or a rebuild makes more sense.',
+    'faq_q7' => 'Can you work with companies outside Morocco?',
+    'faq_a7' => 'Yes. Our team is based in Morocco and runs projects remotely with clients abroad, using video calls, messaging and shared project tracking.',
+
+    'related_title' => 'Related Services',
+    'related_intro' => 'What often goes alongside a redesign.',
+    'related' => [
+        ['route' => 'service', 'param' => 'ecommerce-website-development', 'name' => 'Ecommerce Website Development', 'text' => 'Custom online stores with secure payments and inventory management.'],
+        ['route' => 'service', 'param' => 'website-maintenance-services', 'name' => 'Website Maintenance Services', 'text' => 'Keep the new site secure, updated and performing after launch.'],
+        ['route' => 'tool', 'param' => 'website-analyzer', 'name' => 'Free Website Analyzer', 'text' => 'Check your current site and see where it falls short.'],
+    ],
+
+    'cta_title' => 'Ready for a Website That Works Harder?',
+    'cta_sub' => 'Tell us about your current site and we will come back with a clear, written quote.',
+    'cta_primary_bottom' => 'Book a Discovery Call',
+    'cta_tool' => 'Analyze Your Website',
+    'cta_note' => 'Custom quote within 24 hours, with no commitment.',
+];

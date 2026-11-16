@@ -1,0 +1,72 @@
+{
+    "job": {
+        "id": "us-serp-shopify-agency",
+        "report": "phrase_organic",
+        "db": "us",
+        "phrase": "shopify development agency",
+        "limit": 10
+    },
+    "rows": [
+        {
+            "Domain": "netlynxinc.com",
+            "Url": "https://netlynxinc.com/shopify-development-services/",
+            "Keywords SERP Features": "6,7,9,21,36,52"
+        },
+        {
+            "Domain": "www.reddit.com",
+            "Url": "https://www.reddit.com/r/shopify/comments/1al93je/top_shopify_agencies_high_end/",
+            "Keywords SERP Features": "6,7,9,21,36,52"
+        },
+        {
+            "Domain": "www.conspireagency.com",
+            "Url": "https://www.conspireagency.com/",
+            "Keywords SERP Features": "6,7,9,21,36,52"
+        },
+        {
+            "Domain": "www.charleagency.com",
+            "Url": "https://www.charleagency.com/",
+            "Keywords SERP Features": "6,7,9,21,36,52"
+        },
+        {
+            "Domain": "www.sleeplessmedia.com",
+            "Url": "https://www.sleeplessmedia.com/articles/shopify-plus-development-agency-checklist",
+            "Keywords SERP Features": "6,7,9,21,36,52"
+        },
+        {
+            "Domain": "swiftotter.com",
+            "Url": "https://swiftotter.com/technical/merchant-articles/best-shopify-development-agencies",
+            "Keywords SERP Features": "6,7,9,21,36,52"
+        },
+        {
+            "Domain": "sherocommerce.com",
+            "Url": "https://sherocommerce.com/blogs/insights/top-shopify-agencies-in-the-us",
+            "Keywords SERP Features": "6,7,9,21,36,52"
+        },
+        {
+            "Domain": "eastsideco.com",
+            "Url": "https://eastsideco.com/",
+            "Keywords SERP Features": "6,7,9,21,36,52"
+        },
+        {
+            "Domain": "conversionwise.com",
+            "Url": "https://conversionwise.com/services/shopify-development",
+            "Keywords SERP Features": "6,7,9,21,36,52"
+        },
+        {
+            "Domain": "www.fhfa.gov",
+            "Url": "https://www.fhfa.gov/",
+            "Keywords SERP Features": "6,7,9,21,36,52"
+        }
+    ],
+    "units": 100,
+    "retrieved_at": "2026-11-09T20:36:31+00:00",
+    "cached": false,
+    "data_freshness": "Semrush report retrieved at 2026-11-09 20:36 UTC. The exact update date of the underlying search-volume data was not available.",
+    "report": "phrase_organic",
+    "params": {
+        "database": "us",
+        "display_limit": 10,
+        "phrase": "shopify development agency"
+    },
+    "no_data": false
+}

@@ -1,11 +1,11 @@
 <?php
 
 return [
-    'h1_seo' => 'Healthcare Website Development: Medical and Telehealth Websites With',
-    'title' => 'Healthcare Website Development | CodeSommet',
-    'meta_description' => 'Healthcare website development for clinics, medical centers and health organizations: custom websites, patient portals and online booking. Free quote.',
+    'h1_seo' => 'Healthcare Website Design and Development: Medical and Telehealth Websites With',
+    'title' => 'Healthcare Website Design & Development | CodeSommet',
+    'meta_description' => 'Healthcare website design and development for clinics, medical centers and health organizations: patient portals and online booking. Free quote.',
     'meta_keywords' => 'healthcare website development,patient portal development,healthcare video consultations,medical website design,hospital website development,clinic website,healthcare CRM,appointment booking system',
-    'og_title' => 'Healthcare Website Development - Medical Websites | CodeSommet',
+    'og_title' => 'Healthcare Website Design & Development | CodeSommet',
     'og_description' => 'Healthcare website development for clinics, medical centers and health organizations: custom websites, patient portals and online appointment booking. Get a free quote.',
     'twitter_description' => 'Healthcare website development for clinics, medical centers and health organizations: custom websites, patient portals and online appointment booking. Get a free quote.',
     'text_0' => 'Healthcare and Medical',

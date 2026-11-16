@@ -1,9 +1,9 @@
 <?php
 
 return [
-    'h1_seo' => 'Free HTML to Plain Text Converter',
-    'title' => 'Free HTML to Plain Text Converter | CodeSommet',
-    'meta_description' => 'Convert HTML to plain text: tags stripped, clean content ready to copy. Handy for editing and content analysis. Free online converter, no sign-up.',
+    'h1_seo' => 'Free HTML to Text Converter',
+    'title' => 'Free HTML to Text Converter - Plain Text | CodeSommet',
+    'meta_description' => 'Convert HTML to text: tags stripped, clean content ready to copy. Handy for editing and content analysis. Free online converter, no sign-up.',
     'meta_keywords' => 'HTML to text,HTML stripper,remove HTML tags,HTML converter,plain text converter,strip HTML,HTML tag remover,convert HTML to text,email plain text,HTML parser,text extractor,content extractor',
     'og_title' => 'HTML to Plain Text Converter - Free Tool',
     'og_description' => 'Convert HTML into clean plain text instantly. Strip HTML tags and formatting and extract readable content. Free and fast.',

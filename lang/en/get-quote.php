@@ -2,7 +2,7 @@
 
 return [
     'h1_seo' => 'Get a Free Website Quote for Your Project',
-    'text_0' => 'Free Website Quote in Morocco | CodeSommet',
+    'text_0' => 'Get a Free Website Quote | CodeSommet',
     'text_1' => 'Free Quote for Your Website',
     'text_2' => 'Tell us about your project and we will send you a custom quote based on your needs.',
     'text_3' => 'Free quote',
@@ -88,9 +88,9 @@ return [
     'faq_a1' => 'Our quote details the project scope (pages, features, languages), what is included (design, development, content integration, basic SEO optimization), any options (copywriting, online payments, maintenance), the delivery schedule and the payment schedule: a deposit to get started, the balance on delivery. It is free, with no commitment, and sent to you within 24 hours.',
     'faq_q2' => 'How much does a website cost?',
     'faq_a2' => 'There is no single price: a brochure website, an e-commerce store and a custom platform do not involve the same amount of work. Rather than a fixed price list, we price each project based on the number of pages, the features, the languages and the level of support you want, so you only pay for what you need. The more precisely you describe your project in the form, the more accurate the estimate will be. You can also browse our <a href="/our-work" class="underline">portfolio</a> to see where your project fits.',
-    'x_meta_description' => 'Request your free website quote: describe your website project in Morocco and get an estimate within 24 hours, with no commitment.',
+    'x_meta_description' => 'Request a free website quote: describe your project and get a custom estimate within 24 hours, with no commitment.',
     'x_meta_keywords' => 'web development Morocco, AI web agency, Next.js development agency, SaaS development',
-    'x_og_title' => 'Free Website Quote in Morocco | CodeSommet',
+    'x_og_title' => 'Get a Free Website Quote | CodeSommet',
     'x_og_description' => 'Tell us about your project and get a custom quote within 24 hours.',
     'x_twitter_title' => 'Get a Free Quote | CodeSommet',
     'x_og_image_alt' => 'CodeSommet - Digital Agency',

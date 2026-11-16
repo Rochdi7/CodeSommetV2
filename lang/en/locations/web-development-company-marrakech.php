@@ -72,6 +72,8 @@ return [
     'text_159' => 'Travel booking website',
     'akoubri_tag' => 'Architecture',
     'akoubri_badge' => 'Architecture firm portfolio',
+    'mednoukhal_tag' => 'Video & Photo',
+    'mednoukhal_badge' => 'Trilingual videographer portfolio',
     'text_160' => 'Real Estate & PropTech',
     'text_161' => 'Timeline matched to project scope',
     'text_163' => 'Design review',

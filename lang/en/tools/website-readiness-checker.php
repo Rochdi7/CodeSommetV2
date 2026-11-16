@@ -1,9 +1,9 @@
 <?php
 
 return [
-    'h1_seo' => 'Free Website Readiness Checker',
-    'title' => 'Free Website Readiness Checker – Launch Audit | CodeSommet',
-    'meta_description' => 'Free website readiness checker: check your site is ready to launch with an automated SEO, security, performance and accessibility checklist. Try it now.',
+    'h1_seo' => 'Free Website Launch Checklist and Readiness Checker',
+    'title' => 'Website Launch Checklist - Free Readiness Check | CodeSommet',
+    'meta_description' => 'Free website launch checklist: confirm your site is ready to go live with an automated SEO, security, performance and accessibility audit. Try it now.',
     'meta_keywords' => 'website readiness checker,launch checklist,website audit,pre-launch check,website launch,readiness tool,seo audit,website health check,pre-launch audit,website launch checklist',
     'og_title' => 'Free Website Readiness Checker – Launch Checklist Tool',
     'og_description' => 'Check your website’s launch readiness with our free 14-point audit tool. Review your SEO setup, analytics, performance and security before going live.',

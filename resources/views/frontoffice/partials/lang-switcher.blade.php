@@ -22,10 +22,9 @@
             class="w-11 h-11 rounded-full flex items-center justify-center bg-white/90 backdrop-blur-xl border border-[var(--border-light)] shadow-[0_4px_12px_rgba(0,0,0,0.05),0_2px_6px_rgba(0,0,0,0.03)] hover:shadow-[0_6px_16px_rgba(0,0,0,0.08)] transition-all duration-200 hover:-translate-y-0.5"
         @endif
         >
-        <svg class="w-5 h-5 {{ $lsVariant === 'mobile' ? '' : 'text-[var(--text-secondary)]' }}" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
-            <circle cx="12" cy="12" r="10" />
-            <path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10A15.3 15.3 0 0 1 12 2z" />
-        </svg>
+        {{-- Drapeau de la langue courante (rond) à la place du globe --}}
+        <img src="{{ asset_v($lsLocales[$lsCurrent]['flag'] ?? $lsLocales['fr']['flag']) }}" alt="" aria-hidden="true" width="24" height="24" decoding="async"
+            style="width:24px;height:24px;max-width:none;object-fit:cover;border-radius:9999px;box-shadow:0 0 0 1px rgba(0,0,0,.12)" />
     </button>
 
     <div id="{{ $lsId }}-dropdown" data-lang-dropdown

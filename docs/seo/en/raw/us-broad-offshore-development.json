@@ -1,0 +1,132 @@
+{
+    "job": {
+        "id": "us-broad-offshore-development",
+        "report": "phrase_fullsearch",
+        "db": "us",
+        "phrase": "offshore web development",
+        "limit": 10
+    },
+    "rows": [
+        {
+            "Keyword": "offshore web development experts in india",
+            "Search Volume": "590",
+            "CPC": "0",
+            "Competition": "0",
+            "Number of Results": "105",
+            "Trends": "0.02,0.01,0.13,0.01,0.01,0.01,0.80,1.00,0.01,0.02,0.03,0.03",
+            "Intent": "1",
+            "Keyword Difficulty Index": "13"
+        },
+        {
+            "Keyword": "offshore web development",
+            "Search Volume": "390",
+            "CPC": "17.57",
+            "Competition": "0.11",
+            "Number of Results": "123",
+            "Trends": "1.00,0.32,0.48,0.17,0.48,0.26,0.26,0.17,0.48,0.11,0.11,0.11",
+            "Intent": "1",
+            "Keyword Difficulty Index": "16"
+        },
+        {
+            "Keyword": "offshore web development company",
+            "Search Volume": "210",
+            "CPC": "0",
+            "Competition": "0.05",
+            "Number of Results": "115",
+            "Trends": "0.35,0.23,0.23,0.53,1.00,0.53,1.00,0.82,0.43,0.28,0.66,0.82",
+            "Intent": "1",
+            "Keyword Difficulty Index": "8"
+        },
+        {
+            "Keyword": "offshore web development company india",
+            "Search Volume": "210",
+            "CPC": "84.85",
+            "Competition": "0.45",
+            "Number of Results": "0",
+            "Trends": "0.22,0.35,0.66,0.43,0.18,0.22,1.00,0.54,0.29,0.22,0.22,0.22",
+            "Intent": "0",
+            "Keyword Difficulty Index": "11"
+        },
+        {
+            "Keyword": "offshore web development services",
+            "Search Volume": "170",
+            "CPC": "0",
+            "Competition": "0.18",
+            "Number of Results": "99",
+            "Trends": "0.53,0.42,0.42,0.53,0.80,1.00,0.65,0.53,0.80,0.42,0.42,0.42",
+            "Intent": "",
+            "Keyword Difficulty Index": "19"
+        },
+        {
+            "Keyword": "hire offshore web developers",
+            "Search Volume": "140",
+            "CPC": "0",
+            "Competition": "0",
+            "Number of Results": "110",
+            "Trends": "0.34,0.34,0.34,0.43,0.34,0.28,0.34,0.43,0.53,0.81,1.00,1.00",
+            "Intent": "1,0",
+            "Keyword Difficulty Index": "20"
+        },
+        {
+            "Keyword": "offshore php web development",
+            "Search Volume": "110",
+            "CPC": "0",
+            "Competition": "0.33",
+            "Number of Results": "130",
+            "Trends": "0.52,0.33,0.23,0.52,0.33,0.09,0.42,0.42,0.42,0.42,0.52,0.52",
+            "Intent": "1",
+            "Keyword Difficulty Index": "2"
+        },
+        {
+            "Keyword": "offshore web application development",
+            "Search Volume": "110",
+            "CPC": "0",
+            "Competition": "0.12",
+            "Number of Results": "158000",
+            "Trends": "0.42,0.23,0.19,0.52,0.80,0.42,0.52,0.52,1.00,0.52,0.52,0.52",
+            "Intent": "1",
+            "Keyword Difficulty Index": "9"
+        },
+        {
+            "Keyword": "offshore web developers",
+            "Search Volume": "90",
+            "CPC": "0",
+            "Competition": "0.33",
+            "Number of Results": "124",
+            "Trends": "0.52,0.41,0.64,0.41,0.23,0.17,0.64,0.64,1.00,0.64,0.64,0.64",
+            "Intent": "1",
+            "Keyword Difficulty Index": "15"
+        },
+        {
+            "Keyword": "hire offshore web developer",
+            "Search Volume": "50",
+            "CPC": "0",
+            "Competition": "0",
+            "Number of Results": "112",
+            "Trends": "0.81,0.63,0.63,0.63,0.63,0.36,0.36,0.45,0.18,0.27,0.27,0.18",
+            "Intent": "1,0",
+            "Keyword Difficulty Index": "14"
+        }
+    ],
+    "units": 200,
+    "retrieved_at": "2026-11-09T20:36:21+00:00",
+    "cached": false,
+    "data_freshness": "Semrush report retrieved at 2026-11-09 20:36 UTC. The exact update date of the underlying search-volume data was not available.",
+    "report": "phrase_fullsearch",
+    "params": {
+        "database": "us",
+        "display_limit": 10,
+        "export_columns": [
+            "keyword",
+            "volume",
+            "cpc",
+            "competitive_density",
+            "results",
+            "trend",
+            "intent",
+            "keyword_difficulty"
+        ],
+        "phrase": "offshore web development"
+    },
+    "no_data": false
+}

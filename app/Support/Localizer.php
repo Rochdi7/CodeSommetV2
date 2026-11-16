@@ -84,7 +84,21 @@ class Localizer
             }
         }
 
-        return self::isFrOnly($internal) || self::isFrContent($internal);
+        return self::isFrOnly($internal) || self::isFrContent($internal) || self::isEnOnly($internal);
+    }
+
+    /** Landing page qui n'existe qu'en anglais (config/pages.php : en_draft_services). */
+    public static function isEnOnly(string $internal): bool
+    {
+        $internal = self::normalize($internal);
+
+        foreach (config('pages.en_draft_services', []) as $slug) {
+            if ($internal === '/services/'.$slug) {
+                return true;
+            }
+        }
+
+        return false;
     }
 
     /** Article de blog : URL /en disponible, mais contenu unique rédigé dans l'admin. */
@@ -119,6 +133,10 @@ class Localizer
     {
         if (! self::isPage($internal)) {
             return false;
+        }
+
+        if (self::isEnOnly($internal)) {
+            return $locale === 'en';
         }
 
         return $locale === self::defaultLocale() || ! self::isFrOnly($internal);

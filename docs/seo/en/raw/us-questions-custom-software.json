@@ -1,0 +1,132 @@
+{
+    "job": {
+        "id": "us-questions-custom-software",
+        "report": "phrase_questions",
+        "db": "us",
+        "phrase": "custom software development",
+        "limit": 10
+    },
+    "rows": [
+        {
+            "Keyword": "how to choose the right custom software development",
+            "Search Volume": "2400",
+            "CPC": "0",
+            "Competition": "0",
+            "Number of Results": "124",
+            "Trends": "0.00,0.02,0.13,0.24,1.00,0.29,0.05,0.16",
+            "Intent": "1",
+            "Keyword Difficulty Index": "8"
+        },
+        {
+            "Keyword": "what is custom software development",
+            "Search Volume": "170",
+            "CPC": "0",
+            "Competition": "0.01",
+            "Number of Results": "116",
+            "Trends": "0.34,0.26,1.00,0.53,0.80,1.00,0.80,0.80,0.65,0.42,0.65,0.65",
+            "Intent": "1",
+            "Keyword Difficulty Index": "27"
+        },
+        {
+            "Keyword": "how much does custom software development cost",
+            "Search Volume": "140",
+            "CPC": "6.28",
+            "Competition": "0.02",
+            "Number of Results": "121",
+            "Trends": "0.10,0.43,0.54,0.43,0.10,0.22,0.08,0.35,0.43,0.35,1.00,0.66",
+            "Intent": "1",
+            "Keyword Difficulty Index": "4"
+        },
+        {
+            "Keyword": "how to choose a custom software development company",
+            "Search Volume": "140",
+            "CPC": "0",
+            "Competition": "0.33",
+            "Number of Results": "110",
+            "Trends": "0.42,0.66,0.80,0.80,0.66,0.52,0.66,1.00,1.00,0.52,1.00,0.52",
+            "Intent": "1",
+            "Keyword Difficulty Index": "5"
+        },
+        {
+            "Keyword": "why custom software development is important",
+            "Search Volume": "110",
+            "CPC": "0",
+            "Competition": "0.33",
+            "Number of Results": "127",
+            "Trends": "0.33,0.66,0.19,0.52,0.52,0.42,0.52,0.52,0.52,0.42,0.42,0.23",
+            "Intent": "1",
+            "Keyword Difficulty Index": "11"
+        },
+        {
+            "Keyword": "how to choose custom software development partner",
+            "Search Volume": "70",
+            "CPC": "0",
+            "Competition": "0",
+            "Number of Results": "114",
+            "Trends": "0.09,0.63,1.00,0.45,0.18",
+            "Intent": "1",
+            "Keyword Difficulty Index": "0"
+        },
+        {
+            "Keyword": "what is custom developed software",
+            "Search Volume": "50",
+            "CPC": "0",
+            "Competition": "0.33",
+            "Number of Results": "120",
+            "Trends": "0.15,0.11,0.15,0.07,0.15,0.26,0.19,0.26,0.26,0.19,0.19,0.26",
+            "Intent": "1",
+            "Keyword Difficulty Index": "22"
+        },
+        {
+            "Keyword": "how to choose a custom software development company in toronto",
+            "Search Volume": "40",
+            "CPC": "0",
+            "Competition": "0",
+            "Number of Results": "143",
+            "Trends": "1.00,0.42,0.14,0.00,0.00,0.00",
+            "Intent": "1",
+            "Keyword Difficulty Index": "0"
+        },
+        {
+            "Keyword": "how to choose a custom software development partner",
+            "Search Volume": "40",
+            "CPC": "0",
+            "Competition": "0",
+            "Number of Results": "117",
+            "Trends": "0.57,1.00,0.57,0.57,0.28,0.71,0.42,0.57,0.42,0.42,0.71,1.00",
+            "Intent": "1",
+            "Keyword Difficulty Index": "0"
+        },
+        {
+            "Keyword": "how can i outsource custom software development to the philippines",
+            "Search Volume": "20",
+            "CPC": "0",
+            "Competition": "0",
+            "Number of Results": "0",
+            "Trends": "0.00,0.25,1.00,0.25",
+            "Intent": "",
+            "Keyword Difficulty Index": "0"
+        }
+    ],
+    "units": 400,
+    "retrieved_at": "2026-11-09T20:36:17+00:00",
+    "cached": false,
+    "data_freshness": "Semrush report retrieved at 2026-11-09 20:36 UTC. The exact update date of the underlying search-volume data was not available.",
+    "report": "phrase_questions",
+    "params": {
+        "database": "us",
+        "display_limit": 10,
+        "export_columns": [
+            "keyword",
+            "volume",
+            "cpc",
+            "competitive_density",
+            "results",
+            "trend",
+            "intent",
+            "keyword_difficulty"
+        ],
+        "phrase": "custom software development"
+    },
+    "no_data": false
+}

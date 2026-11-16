@@ -1,0 +1,72 @@
+{
+    "job": {
+        "id": "us-serp-redesign-company",
+        "report": "phrase_organic",
+        "db": "us",
+        "phrase": "website redesign company",
+        "limit": 10
+    },
+    "rows": [
+        {
+            "Domain": "phenomenonstudio.com",
+            "Url": "https://phenomenonstudio.com/service/website-redesign-services/",
+            "Keywords SERP Features": "3,6,7,9,21,36,52"
+        },
+        {
+            "Domain": "www.superside.com",
+            "Url": "https://www.superside.com/blog/website-redesign-services",
+            "Keywords SERP Features": "3,6,7,9,21,36,52"
+        },
+        {
+            "Domain": "huemor.rocks",
+            "Url": "https://huemor.rocks/services/website-redesign-agency/",
+            "Keywords SERP Features": "3,6,7,9,21,36,52"
+        },
+        {
+            "Domain": "www.3plains.com",
+            "Url": "https://www.3plains.com/web-services/website-redesign/",
+            "Keywords SERP Features": "3,6,7,9,21,36,52"
+        },
+        {
+            "Domain": "debuggersstudio.com",
+            "Url": "https://debuggersstudio.com/services/website-redesign-packages/",
+            "Keywords SERP Features": "3,6,7,9,21,36,52"
+        },
+        {
+            "Domain": "www.designrush.com",
+            "Url": "https://www.designrush.com/agency/website-design-development/us",
+            "Keywords SERP Features": "3,6,7,9,21,36,52"
+        },
+        {
+            "Domain": "www.vividsites.com",
+            "Url": "https://www.vividsites.com/services/website-redesign/",
+            "Keywords SERP Features": "3,6,7,9,21,36,52"
+        },
+        {
+            "Domain": "musemind.agency",
+            "Url": "https://musemind.agency/blog/top-website-redesign-companies",
+            "Keywords SERP Features": "3,6,7,9,21,36,52"
+        },
+        {
+            "Domain": "www.rickwhittington.com",
+            "Url": "https://www.rickwhittington.com/services/website-redesign",
+            "Keywords SERP Features": "3,6,7,9,21,36,52"
+        },
+        {
+            "Domain": "www.youtube.com",
+            "Url": "https://www.youtube.com/watch?v=pdONh29xLtg&vl=en",
+            "Keywords SERP Features": "3,6,7,9,21,36,52"
+        }
+    ],
+    "units": 100,
+    "retrieved_at": "2026-11-09T20:36:32+00:00",
+    "cached": false,
+    "data_freshness": "Semrush report retrieved at 2026-11-09 20:36 UTC. The exact update date of the underlying search-volume data was not available.",
+    "report": "phrase_organic",
+    "params": {
+        "database": "us",
+        "display_limit": 10,
+        "phrase": "website redesign company"
+    },
+    "no_data": false
+}

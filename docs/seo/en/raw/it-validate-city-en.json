@@ -1,0 +1,32 @@
+{
+    "job": {
+        "id": "it-validate-city-en",
+        "report": "phrase_these",
+        "db": "it",
+        "phrases": [
+            "web development company rome",
+            "web development company milan"
+        ]
+    },
+    "rows": [],
+    "units": null,
+    "retrieved_at": "2026-11-09T20:35:53+00:00",
+    "cached": false,
+    "data_freshness": "Semrush report retrieved at 2026-11-09 20:35 UTC. The exact update date of the underlying search-volume data was not available.",
+    "report": "phrase_these",
+    "params": {
+        "database": "it",
+        "export_columns": [
+            "keyword",
+            "volume",
+            "cpc",
+            "competitive_density",
+            "results",
+            "trend",
+            "intent",
+            "keyword_difficulty"
+        ],
+        "phrase": "web development company milan;web development company rome"
+    },
+    "no_data": true
+}

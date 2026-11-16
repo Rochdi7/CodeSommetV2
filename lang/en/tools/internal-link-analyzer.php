@@ -1,9 +1,9 @@
 <?php
 
 return [
-    'h1_seo' => 'Free Internal Link Analyzer',
-    'title' => 'Free Internal Link Analyzer – Map Your Links | CodeSommet',
-    'meta_description' => 'Map the internal links on any page: link count, anchor text and potential orphan pages, so you can strengthen your internal linking. Free tool.',
+    'h1_seo' => 'Free Internal Link Checker',
+    'title' => 'Free Internal Link Checker - Link Analyzer | CodeSommet',
+    'meta_description' => 'Free internal link checker: see link count, anchor text and potential orphan pages on any page, so you can strengthen your internal linking.',
     'meta_keywords' => 'internal link analyzer,link structure,internal linking,SEO links,link checker,site architecture,orphan pages,link depth,broken links,link equity,site structure,internal link checker',
     'og_title' => 'Internal Link Analyzer - Free Link Structure Tool',
     'og_description' => 'Analyze your website\'s internal link structure for SEO. Find broken links and orphan pages, and optimize your site architecture with detailed link analysis.',

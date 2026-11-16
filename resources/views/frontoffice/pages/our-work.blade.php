@@ -107,6 +107,7 @@
         $workProjects = [
             ['slug' => 'gls-sprachenzentrum', 'name' => 'GLS Sprachenzentrum', 'category' => 'education', 'label' => 'text_14', 'key' => 'gls', 'video' => 'gls-sprachenzentrum-language-school-showcase.mp4'],
             ['slug' => 'akoubri', 'name' => 'Akoubri', 'category' => 'technology', 'label' => 'akoubri_tag', 'key' => 'akoubri', 'video' => 'akoubri-architecture-website-showcase.mp4'],
+            ['slug' => 'mednoukhal', 'name' => 'Med Noukhal', 'category' => 'technology', 'label' => 'mednoukhal_tag', 'key' => 'mednoukhal', 'video' => 'mednoukhal-videographer-portfolio-showcase.mp4'],
             ['slug' => 'authentic-morocco-adventures', 'name' => 'Authentic Morocco Adventures', 'category' => 'technology', 'label' => 'ama_tag', 'key' => 'ama', 'video' => 'authentic-morocco-adventures-travel-website-showcase.mp4'],
             ['slug' => 'glamworlds', 'name' => 'GlamWorlds', 'category' => 'technology', 'label' => 'text_7', 'key' => 'glamworlds', 'video' => 'glamworlds-luxury-ecommerce-showcase.mp4'],
             ['slug' => 'mon-asso', 'name' => 'Mon Asso', 'category' => 'technology', 'label' => 'monasso_tag', 'key' => 'monasso', 'video' => 'monasso-association-platform-showcase.mp4'],
