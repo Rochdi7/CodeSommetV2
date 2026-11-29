@@ -802,11 +802,12 @@ details[open] > summary .srp-chev { transform: rotate(180deg); }
 .rcap-btn {
     display: inline-flex; align-items: center; justify-content: center; gap: .5rem; flex-shrink: 0;
     height: 3rem; padding: 0 1.5rem; border: 0; border-radius: 999px; cursor: pointer;
-    background: #00AEEF; color: #fff; font-weight: 600; font-size: .9375rem;
-    box-shadow: 0 8px 20px rgba(0,174,239,.3); transition: background .2s ease, transform .2s ease;
+    /* Rouge « PDF » (demande du propriétaire), assorti au fichier téléchargé. */
+    background: #DC2626; color: #fff; font-weight: 600; font-size: .9375rem;
+    box-shadow: 0 8px 20px rgba(220,38,38,.28); transition: background .2s ease, transform .2s ease;
 }
-.rcap-btn:hover { background: #0071BC; transform: translateY(-1px); }
-.rcap-btn:focus-visible { outline: 2px solid #0071BC; outline-offset: 3px; }
+.rcap-btn:hover { background: #B91C1C; transform: translateY(-1px); }
+.rcap-btn:focus-visible { outline: 2px solid #B91C1C; outline-offset: 3px; }
 .rcap-btn:disabled { opacity: .6; cursor: wait; transform: none; }
 .rcap-ico { width: 1.125rem; height: 1.125rem; }
 .rcap-note { margin: .75rem 0 0; font-size: .8125rem; color: #6B7280; }
