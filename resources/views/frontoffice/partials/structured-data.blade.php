@@ -78,8 +78,11 @@
             'mainEntityOfPage' => ['@type' => 'WebPage', '@id' => $sdPageUrl],
             'image' => $sdImage,
             'inLanguage' => $sdLang,
-            'author' => ['@id' => $sdOrgId],
-            'publisher' => ['@id' => $sdOrgId],
+            // Nom + URL en ligne (comme les articles de blog) : un @id seul est
+            // signalé « author.name manquant » par certains validateurs.
+            'author' => ['@type' => 'Organization', '@id' => $sdOrgId, 'name' => 'CodeSommet', 'url' => $sdSiteUrl],
+            'publisher' => ['@type' => 'Organization', '@id' => $sdOrgId, 'name' => 'CodeSommet',
+                'logo' => ['@type' => 'ImageObject', 'url' => asset('logo.svg')]],
             'isPartOf' => ['@id' => $sdSiteUrl.'/#website'],
         ];
     };
@@ -139,8 +142,10 @@
         && ! in_array($sdSlug, config('pages.noindexed_case_studies', []), true)) {
         $sdLeaf = $sdShortTitle(__("our-work/{$sdSlug}.title"), $sdSlug);
         $sdCrumbs = [[__('sd.home'), $sdHomeUrl], [__('sd.our_work'), $sdUrl('/our-work')], [$sdLeaf, $sdPageUrl]];
-        // Le produit livré au client (site / SaaS) conçu et développé par CodeSommet.
-        // Aucun prix ni avis : rien n'est inventé.
+        // Le site / SaaS livré au client, conçu et développé par CodeSommet.
+        // CreativeWork et non Product : Google exige offers, review ou
+        // aggregateRating pour un Product (rich results « invalide » sinon),
+        // et nous n'inventons ni prix ni avis.
         $sdCaseImage = [
             'akoubri' => 'mockups/akoubri-top.webp',
             'authentic-morocco-adventures' => 'mockups/authentic-morocco-adventures-top.webp',
@@ -154,14 +159,15 @@
         $sdCaseTitle = trim(\Illuminate\Support\Str::before(__("our-work/{$sdSlug}.title"), '|'));
         $sdSchemas[] = array_filter([
             '@context' => 'https://schema.org',
-            '@type' => 'Product',
+            '@type' => 'CreativeWork',
             'name' => $sdLeaf,
             'description' => __("our-work/{$sdSlug}.meta_description"),
             'url' => $sdPageUrl,
-            'category' => str_contains($sdCaseTitle, ' - ') ? trim(\Illuminate\Support\Str::after($sdCaseTitle, ' - ')) : null,
+            'genre' => str_contains($sdCaseTitle, ' - ') ? trim(\Illuminate\Support\Str::after($sdCaseTitle, ' - ')) : null,
             'image' => $sdCaseImage ? asset($sdCaseImage) : null,
-            'brand' => ['@type' => 'Brand', 'name' => $sdLeaf],
-            'manufacturer' => ['@id' => $sdOrgId],
+            'inLanguage' => $sdLang,
+            'creator' => ['@id' => $sdOrgId],
+            'publisher' => ['@id' => $sdOrgId],
         ]);
     } elseif ($sdRouteName === 'case-study.video' && isset($video, $videoSlug)) {
         // Watch page : seule page du site qui déclare la vidéo (VideoObject).

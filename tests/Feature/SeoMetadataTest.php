@@ -235,9 +235,12 @@ class SeoMetadataTest extends TestCase
         }
     }
 
-    public function test_case_study_has_product_schema_and_content_pages_have_article_schema(): void
+    /** Pas de Product sans offers/review/aggregateRating : Google le marque invalide. */
+    public function test_case_study_has_creative_work_schema_and_content_pages_have_article_schema(): void
     {
-        $this->assertStringContainsString('"@type":"Product"', $this->get(lurl('/our-work/dental-pro'))->getContent());
+        $case = $this->get(lurl('/our-work/dental-pro'))->getContent();
+        $this->assertStringContainsString('"@type":"CreativeWork"', $case);
+        $this->assertStringNotContainsString('"@type":"Product"', $case);
         $this->assertStringContainsString('"@type":"Article"', $this->get(lurl('/tools/canonical-checker'))->getContent());
         $this->assertStringContainsString('"@type":"Article"', $this->get(lurl('/legal/acceptable-use'))->getContent());
     }
