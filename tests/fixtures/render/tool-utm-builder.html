@@ -43,12 +43,12 @@
     <link href="http://localhost:8000/css/main.css?v=VERSION" rel="stylesheet">
     <link href="http://localhost:8000/css/components.min.css?v=VERSION" rel="stylesheet">
     <link href="http://localhost:8000/css/tool-results.min.css?v=VERSION" rel="stylesheet">
-    <script defer="defer" src="http://localhost:8000/js/tools/report-capture.js?v=VERSION">
+    <script defer="defer" src="http://localhost:8000/js/tools/report-capture.min.js?v=VERSION">
     <link href="http://localhost:8000/vendor/toastr/toastr-2.1.4.min.css?v=VERSION" media="print" onload="this.media='all'" rel="stylesheet">
-    <link href="http://localhost:8000/css/toastr-theme.css?v=VERSION" media="print" onload="this.media='all'" rel="stylesheet">
+    <link href="http://localhost:8000/css/toastr-theme.min.css?v=VERSION" media="print" onload="this.media='all'" rel="stylesheet">
     <noscript>
       <link href="http://localhost:8000/vendor/toastr/toastr-2.1.4.min.css?v=VERSION" rel="stylesheet">
-      <link href="http://localhost:8000/css/toastr-theme.css?v=VERSION" rel="stylesheet">
+      <link href="http://localhost:8000/css/toastr-theme.min.css?v=VERSION" rel="stylesheet">
     <script type="application/ld+json">
       #raw {"@context":"https://schema.org","@type":"Organization","@id":"http://localhost:8000/#organization","name":"CodeSommet","alternateName":"Code Sommet","url":"http://localhost:8000","logo":"http://localhost:8000/logo.svg","description":"Agence digitale spécialisée en développement web sur mesure, design UI/UX, branding, SEO, solutions e-commerce et marketing digital.","foundingDate":"2018","address":{"@type":"PostalAddress","addressCountry":"MA"},"areaServed":"Worldwide","knowsAbout":["Développement web sur mesure","Développement de plateformes SaaS","Sites e-commerce","Design UI/UX","SEO","Développement Next.js et React","Tableaux de bord et applications métier"],"sameAs":["https://www.linkedin.com/in/codesommet","https://www.instagram.com/code_sommet/","https://www.facebook.com/codesommetagency","https://www.youtube.com/@codesommet"],"contactPoint":{"@type":"ContactPoint","contactType":"sales","telephone":"+212632582096","email":"codesommet@gmail.com","availableLanguage":["English","French","Arabic"]}}
     <script type="application/ld+json">
@@ -56,7 +56,7 @@
     <script type="application/ld+json">
       #raw {"@context":"https://schema.org","@type":"WebApplication","name":"Générateur d'URL UTM Gratuit","url":"http://localhost:8000/outils/generateur-url-utm","description":"Créez les URL de suivi UTM de vos campagnes (utm_source, utm_medium, utm_campaign) et suivez leurs performances dans Google Analytics.","applicationCategory":"BusinessApplication","operatingSystem":"Web","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"provider":{"@id":"http://localhost:8000/#organization"},"inLanguage":"fr"}
     <script type="application/ld+json">
-      #raw {"@context":"https://schema.org","@type":"Article","headline":"Générateur d'URL UTM Gratuit","description":"Créez les URL de suivi UTM de vos campagnes (utm_source, utm_medium, utm_campaign) et suivez leurs performances dans Google Analytics.","url":"http://localhost:8000/outils/generateur-url-utm","mainEntityOfPage":{"@type":"WebPage","@id":"http://localhost:8000/outils/generateur-url-utm"},"image":"http://localhost:8000/heros/saas-hero.webp","inLanguage":"fr","author":{"@id":"http://localhost:8000/#organization"},"publisher":{"@id":"http://localhost:8000/#organization"},"isPartOf":{"@id":"http://localhost:8000/#website"}}
+      #raw {"@context":"https://schema.org","@type":"Article","headline":"Générateur d'URL UTM Gratuit","description":"Créez les URL de suivi UTM de vos campagnes (utm_source, utm_medium, utm_campaign) et suivez leurs performances dans Google Analytics.","url":"http://localhost:8000/outils/generateur-url-utm","mainEntityOfPage":{"@type":"WebPage","@id":"http://localhost:8000/outils/generateur-url-utm"},"image":"http://localhost:8000/heros/saas-hero.webp","inLanguage":"fr","author":{"@type":"Organization","@id":"http://localhost:8000/#organization","name":"CodeSommet","url":"http://localhost:8000"},"publisher":{"@type":"Organization","@id":"http://localhost:8000/#organization","name":"CodeSommet","logo":{"@type":"ImageObject","url":"http://localhost:8000/logo.svg"}},"isPartOf":{"@id":"http://localhost:8000/#website"}}
     <script type="application/ld+json">
       #raw {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"http://localhost:8000/"},{"@type":"ListItem","position":2,"name":"Outils","item":"http://localhost:8000/outils"},{"@type":"ListItem","position":3,"name":"Générateur d'URL UTM Gratuit","item":"http://localhost:8000/outils/generateur-url-utm"}]}
     <noscript>
@@ -111,9 +111,7 @@
                 #text Réserver un Appel
         <div class="relative" data-lang-switcher="" id="lang-switcher">
           <button aria-controls="lang-dropdown" aria-expanded="false" aria-haspopup="true" aria-label="Changer de langue" class="w-11 h-11 rounded-full flex items-center justify-center bg-white/90 backdrop-blur-xl border border-[var(--border-light)] shadow-[0_4px_12px_rgba(0,0,0,0.05),0_2px_6px_rgba(0,0,0,0.03)] hover:shadow-[0_6px_16px_rgba(0,0,0,0.08)] transition-all duration-200 hover:-translate-y-0.5" data-lang-toggle="" type="button">
-            <svg aria-hidden="true" class="w-5 h-5 text-[var(--text-secondary)]" fill="none" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24">
-              <circle cx="12" cy="12" r="10">
-              <path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10A15.3 15.3 0 0 1 12 2z">
+            <img alt="" aria-hidden="true" decoding="async" height="24" src="http://localhost:8000/images/flags/fr.svg?v=VERSION" style="width:24px;height:24px;max-width:none;object-fit:cover;border-radius:9999px;box-shadow:0 0 0 1px rgba(0,0,0,.12)" width="24">
           <div class="hidden absolute right-0 top-full mt-2 rounded-2xl bg-white/95 backdrop-blur-xl border border-[var(--border-light)] shadow-[0_8px_30px_rgba(0,0,0,0.1)] py-2 z-50 transition-all duration-200 origin-top-right" data-lang-dropdown="" id="lang-dropdown" style="width:72px">
             <a aria-current="true" class="flex items-center justify-center px-3 py-2.5 hover:bg-gray-50 transition-colors bg-gray-50" href="/outils/generateur-url-utm" hreflang="fr" lang="fr">
               <img alt="Français" decoding="async" height="22" loading="lazy" src="http://localhost:8000/images/flags/fr.svg?v=VERSION" style="width:32px;height:22px;max-width:none;object-fit:cover;border-radius:3px;box-shadow:0 0 0 2px #fff,0 0 0 4px var(--color-primary-orange)" width="32">
@@ -142,9 +140,7 @@
                 #text CodeSommet
           <div class="relative" data-lang-switcher="" id="mobile-lang-switcher">
             <button aria-controls="mobile-lang-dropdown" aria-expanded="false" aria-haspopup="true" aria-label="Changer de langue" class="h-11 w-11 rounded-full flex items-center justify-center text-[var(--text-secondary)] transition hover:bg-[var(--bg-secondary)]" data-lang-toggle="" type="button">
-              <svg aria-hidden="true" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24">
-                <circle cx="12" cy="12" r="10">
-                <path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10A15.3 15.3 0 0 1 12 2z">
+              <img alt="" aria-hidden="true" decoding="async" height="24" src="http://localhost:8000/images/flags/fr.svg?v=VERSION" style="width:24px;height:24px;max-width:none;object-fit:cover;border-radius:9999px;box-shadow:0 0 0 1px rgba(0,0,0,.12)" width="24">
             <div class="hidden absolute right-0 top-full mt-2 rounded-2xl bg-white/95 backdrop-blur-xl border border-[var(--border-light)] shadow-[0_8px_30px_rgba(0,0,0,0.1)] py-2 z-50 transition-all duration-200 origin-top-right" data-lang-dropdown="" id="mobile-lang-dropdown" style="width:72px">
               <a aria-current="true" class="flex items-center justify-center px-3 py-2.5 hover:bg-gray-50 transition-colors bg-gray-50" href="/outils/generateur-url-utm" hreflang="fr" lang="fr">
                 <img alt="Français" decoding="async" height="22" loading="lazy" src="http://localhost:8000/images/flags/fr.svg?v=VERSION" style="width:32px;height:22px;max-width:none;object-fit:cover;border-radius:3px;box-shadow:0 0 0 2px #fff,0 0 0 4px var(--color-primary-orange)" width="32">
@@ -1246,10 +1242,10 @@
           #text CodeSommet
     <script defer="defer" src="http://localhost:8000/vendor/jquery/jquery-3.7.1.min.js?v=VERSION">
     <script defer="defer" src="http://localhost:8000/vendor/toastr/toastr-2.1.4.min.js?v=VERSION">
-    <script defer="defer" src="http://localhost:8000/js/toastr-init.js?v=VERSION">
+    <script defer="defer" src="http://localhost:8000/js/toastr-init.min.js?v=VERSION">
     <script src="http://localhost:8000/js/devtools-deterrent.min.js?v=VERSION">
     <script defer="defer" src="http://localhost:8000/js/app.min.js?v=VERSION">
-    <script defer="defer" src="http://localhost:8000/js/rails.js?v=VERSION">
+    <script defer="defer" src="http://localhost:8000/js/rails.min.js?v=VERSION">
     <script defer="defer" src="http://localhost:8000/js/custom-select.min.js?v=VERSION">
     <script defer="defer" src="http://localhost:8000/js/analytics.min.js?v=VERSION">
     <script>
