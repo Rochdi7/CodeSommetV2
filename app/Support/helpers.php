@@ -65,7 +65,10 @@ if (! function_exists('localize_links')) {
         return (string) preg_replace_callback(
             '/<(?:a|link|area)\b[^>]*>/i',
             function ($tag) use ($rewriteHref) {
-                if (stripos($tag[0], 'hreflang=') !== false) {
+                // hreflang et canonique sont déjà calculés par Localizer : les
+                // « relocaliser » cassait la canonique FR des articles /en/blog/*
+                // (seulement sur le domaine de prod, le motif ne visant que codesommet.com).
+                if (stripos($tag[0], 'hreflang=') !== false || preg_match('/\brel=(["\'])canonical\1/i', $tag[0])) {
                     return $tag[0];
                 }
 

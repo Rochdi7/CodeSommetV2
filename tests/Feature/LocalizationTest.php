@@ -179,6 +179,25 @@ class LocalizationTest extends TestCase
         }
     }
 
+    /**
+     * Régression prod (Ahrefs 24/11 : 8 « OG URL ≠ canonique », 8 « absente du
+     * sitemap ») : localize_links() réécrivait <link rel="canonical"> des
+     * articles /en/blog/* vers /en/… — uniquement sous le domaine codesommet.com.
+     */
+    public function test_en_blog_article_keeps_fr_canonical_under_production_domain(): void
+    {
+        config(['app.url' => 'https://codesommet.com']);
+        \Illuminate\Support\Facades\URL::forceRootUrl('https://codesommet.com');
+        $category = \App\Models\Category::create(['name' => 'Test', 'slug' => 'test']);
+        \App\Models\BlogPost::create(['title' => 'Article', 'slug' => 'un-article', 'excerpt' => 'Résumé', 'content' => '<p>Contenu</p>', 'category_id' => $category->id, 'status' => 'published', 'published_at' => now()->subDay()]);
+
+        $html = $this->get('/en/blog/un-article')->assertOk()->getContent();
+        preg_match('#<meta property="og:url" content="([^"]+)"#', $html, $og);
+
+        $this->assertSame('https://codesommet.com/blog/un-article', $this->canonical($html));
+        $this->assertSame($this->canonical($html), $og[1] ?? null, 'og:url must equal the canonical');
+    }
+
     // ─── Language switcher ─────────────────────────────────────────────────
 
     public function test_switcher_links_to_same_page_in_other_language(): void
