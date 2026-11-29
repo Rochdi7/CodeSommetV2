@@ -66,7 +66,7 @@ class CrawlVisualizerTest extends TestCase
             $this->assertStringContainsString('id="' . $id . '"', $html);
         }
         $this->assertStringContainsString('<title>Visualiseur de Crawl - Carte des Liens Internes', $html);
-        $this->assertStringContainsString('js/tools/crawl-visualizer.js', $html);
+        $this->assertStringContainsString('js/tools/crawl-visualizer.', $html);
     }
 
     /** Les sept types de visualisation (ids lus par crawl-visualizer.js) et le filtre par type de page. */

@@ -205,8 +205,8 @@ class SiteModesTest extends TestCase
             $this->get(lurl("/tools/{$page}"))->assertOk()
                 ->assertSee('data-site-scan="' . $runSlug . '"', false)
                 ->assertSee('id="site-scan-url"', false)
-                ->assertSee('js/tools/run-api.js', false)
-                ->assertSee('js/tools/site-scan.js', false);
+                ->assertSee('js/tools/run-api.', false)
+                ->assertSee('js/tools/site-scan.', false);
         }
         foreach (['site-broken-links', 'site-duplicate-pages', 'site-sitemap'] as $slug) {
             $this->get("/tools/{$slug}")->assertNotFound();

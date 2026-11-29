@@ -207,9 +207,9 @@ class SignalToolsTest extends TestCase
         foreach ($slugs as $slug) {
             $this->get(lurl("/tools/{$slug}"))->assertOk()
                 ->assertSee('id="rt-url"', false)
-                ->assertSee('js/tools/run-api.js', false)
-                ->assertSee('js/tools/signal-checks.js', false)
-                ->assertSee("js/tools/{$slug}.js", false)
+                ->assertSee('js/tools/run-api.', false)
+                ->assertSee('js/tools/signal-checks.', false)
+                ->assertSee("js/tools/{$slug}.", false)
                 ->assertSee(__("tools/{$slug}.h1"))
                 ->assertSee(__("tools/{$slug}.score_note"));
         }

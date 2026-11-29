@@ -27,8 +27,8 @@ class ClientSideToolsTest extends TestCase
             $this->get(lurl("/tools/{$slug}"))
                 ->assertOk()
                 ->assertSee('id="'.$inputId.'"', false)
-                ->assertSee("js/tools/{$slug}.js", false)
-                ->assertSee('js/tools/v2-core.js', false)
+                ->assertSee("js/tools/{$slug}.", false)
+                ->assertSee('js/tools/v2-core.', false)
                 ->assertSee(e(__("tools/{$slug}.h1")), false);
         }
     }

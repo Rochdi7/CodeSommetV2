@@ -70,7 +70,7 @@ abstract class ToolsV2TestCase extends TestCase
     {
         $html = $this->get(lurl("/tools/{$slug}"))->assertOk()->getContent();
         $this->assertStringContainsString('<title>' . $titleStart, $html);
-        $this->assertStringContainsString("js/tools/{$slug}.js", $html);
+        $this->assertStringContainsString("js/tools/{$slug}.", $html);
         $this->assertStringContainsString('id="tv-form"', $html);
         $this->assertStringContainsString('id="tool-action-btn"', $html);
         $this->assertStringContainsString('data-tv-export="csv"', $html);

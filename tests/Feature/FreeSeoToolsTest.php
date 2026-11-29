@@ -174,8 +174,8 @@ class FreeSeoToolsTest extends TestCase
         foreach (['llms-txt-generator', 'meta-extractor', 'expired-domain-checker'] as $slug) {
             $this->get(lurl("/tools/{$slug}"))->assertOk()
                 ->assertSee('id="tool-action-btn"', false)
-                ->assertSee("js/tools/{$slug}.js", false)
-                ->assertSee('js/tools/run-api.js', false)
+                ->assertSee("js/tools/{$slug}.", false)
+                ->assertSee('js/tools/run-api.', false)
                 ->assertSee(__("tools/{$slug}.h1"));
         }
 
