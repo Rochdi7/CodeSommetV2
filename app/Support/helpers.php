@@ -8,6 +8,17 @@ if (! function_exists('asset_v')) {
      */
     function asset_v(string $path): string
     {
+        // foo.js / foo.css → foo.min.js / foo.min.css when that build exists and
+        // is not older than the source (npm run minify, scripts/minify-assets.cjs).
+        // A stale .min is ignored, so the readable source is served instead.
+        if (preg_match('/^(.+)(?<!\.min)\.(js|css)$/', $path, $m)) {
+            $src = public_path($path);
+            $min = public_path($m[1].'.min.'.$m[2]);
+            if (is_file($min) && is_file($src) && filemtime($min) >= filemtime($src)) {
+                $path = $m[1].'.min.'.$m[2];
+            }
+        }
+
         $full = public_path($path);
         $version = is_file($full) ? filemtime($full) : null;
 
