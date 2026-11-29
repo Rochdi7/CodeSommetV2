@@ -397,7 +397,7 @@
                                 <div class="bg-[#F8F8F8] rounded-lg p-4">
                                     <h4 class="font-semibold text-[#0F0F0F] mb-2">Google Chrome</h4>
                                     <p class="text-sm">{{ __('legal/cookie-policy.text_78') }}</p><a
-                                        href="https://support.google.com/chrome/answer/95647" target="_blank"
+                                        href="https://support.google.com/chrome/answer/95647?hl={{ app()->getLocale() }}" target="_blank"
                                         rel="noopener noreferrer"
                                         class="text-sm text-[#00AEEF] hover:underline">{{ __('legal/cookie-policy.text_79') }}</a>
                                 </div>

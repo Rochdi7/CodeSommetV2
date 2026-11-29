@@ -8,7 +8,7 @@
     $good = array_values(array_filter($items, fn ($i) => ($i['status'] ?? '') === 'good'));
     $info = array_values(array_filter($items, fn ($i) => ($i['status'] ?? '') === 'info'));
     $tone = $score === null ? '#64748b' : ($score >= 80 ? '#16a34a' : ($score >= 50 ? '#d97706' : '#dc2626'));
-    $calUrl = 'https://app.cal.eu/code-sommet/new-client-meeting';
+    $calUrl = 'https://app.eu.cal.com/code-sommet/new-client-meeting';
     $waUrl = 'https://api.whatsapp.com/send?phone=212632582096&text=' . rawurlencode(__('Bonjour CodeSommet ! J\'ai reçu le rapport :tool pour :host. Pouvez-vous m\'aider à corriger les points relevés ?', ['tool' => $r['tool'] ?? '', 'host' => $host]));
     $heading = __('Votre rapport') . ($lead->name ? ', ' . $lead->name : '');
 @endphp

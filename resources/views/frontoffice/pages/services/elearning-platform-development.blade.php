@@ -100,7 +100,7 @@
                     rgba(0, 0, 0, 0.05) 0px 47.8699px 47.8699px -2.8125px,
                     rgba(0, 0, 0, 0.04) 0px 82.4287px 82.4287px -3.28125px,
                     rgba(0, 0, 0, 0.02) 0px 150px 150px -3.75px"
-                                href="https://app.cal.eu/code-sommet/new-client-meeting"><span
+                                href="https://app.eu.cal.com/code-sommet/new-client-meeting"><span
                                     class="relative text-[15px] font-semibold text-white z-10">{{ __('services/elearning-platform-development-agency.ml_923') }}</span><svg
                                     xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
                                     fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
@@ -538,7 +538,7 @@
                     </p><a
                         class="h-10 px-6 text-base rounded-full inline-flex items-center justify-center font-medium transition-all duration-200 bg-gradient-to-r from-[var(--color-primary-orange)] to-[var(--color-orange-hover)] text-white hover:text-white shadow-[0_4px_16px_rgba(0,174,239,0.25)] hover:shadow-[0_6px_24px_rgba(0,174,239,0.35)] hover:-translate-y-0.5 [&amp;&gt;*]:text-white [&amp;&gt;*]:hover:text-white h-11 md:h-12 px-6 md:px-8 text-sm md:text-base"
                         style="color:white"
-                        href="https://app.cal.eu/code-sommet/new-client-meeting">{{ __('services/elearning-platform-development-agency.text_15') }}</a>
+                        href="https://app.eu.cal.com/code-sommet/new-client-meeting">{{ __('services/elearning-platform-development-agency.text_15') }}</a>
                 </div>
             </div>
         </section>
@@ -1336,7 +1336,7 @@
                     </p><a
                         class="h-10 px-6 text-base rounded-full inline-flex items-center justify-center font-medium transition-all duration-200 bg-gradient-to-r from-[var(--color-primary-orange)] to-[var(--color-orange-hover)] text-white hover:text-white shadow-[0_4px_16px_rgba(0,174,239,0.25)] hover:shadow-[0_6px_24px_rgba(0,174,239,0.35)] hover:-translate-y-0.5 [&amp;&gt;*]:text-white [&amp;&gt;*]:hover:text-white h-11 md:h-12 px-6 md:px-8 text-sm md:text-base"
                         style="color:white"
-                        href="https://app.cal.eu/code-sommet/new-client-meeting">{{ __('services/elearning-platform-development-agency.ml_958') }}</a>
+                        href="https://app.eu.cal.com/code-sommet/new-client-meeting">{{ __('services/elearning-platform-development-agency.ml_958') }}</a>
                 </div>
             </div>
         </section>
@@ -3159,7 +3159,7 @@
                 rgba(0, 0, 0, 0.055) 0px 47.8699px 47.8699px -2.8125px,
                 rgba(0, 0, 0, 0.043) 0px 82.4287px 82.4287px -3.28125px,
                 rgba(0, 0, 0, 0.024) 0px 150px 150px -3.75px"
-                                    href="https://app.cal.eu/code-sommet/new-client-meeting">
+                                    href="https://app.eu.cal.com/code-sommet/new-client-meeting">
                                     <div class="shine-wrapper">
                                         <div class="shine-element"></div>
                                     </div>
