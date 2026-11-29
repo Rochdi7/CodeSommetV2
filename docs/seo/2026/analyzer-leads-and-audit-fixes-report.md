@@ -86,8 +86,8 @@ Legend: **Fixed** (this branch) · **Already fixed** (repo/live clean) · **Owne
 | Links to redirects | 34 | **Fixed** | = the 34 pages linking the Cal URL that 307s (internal links: 0 redirects). |
 | 3XX / HTTP→HTTPS / chain | 3 / 2 / 1 | **Owner** | `http://www` → `https://www` → `https://codesommet.com`: the first hop is answered by Hostinger's CDN edge (`server: hcdn`, cache HIT, app never reached). `.htaccess` already sends www → apex in one hop. Fix in hPanel (CDN / force-HTTPS or drop www DNS). |
 | Page and SERP titles don't match | 2 | **Owner (data)** | Needs the 2 URLs; all titles ≤ 60 and H1 aligned. |
-| OG URL ≠ canonical | 8 | **Already fixed in repo — prod drift** | The 8 `/en/blog/*` pages. Repo: canonical **and** og:url = FR article (by design, `fr_content_prefixes`). Live: canonical = EN URL, og:url = FR → prod serves code that differs from main. See owner check below. |
-| Indexable page not in sitemap | 8 | **Same as above** | Same 8 URLs; correct once their canonical points to FR. |
+| OG URL ≠ canonical | 8 | **Fixed** | The 8 `/en/blog/*` articles. Root cause: the `localize_links()` safety net rewrote `<link rel="canonical" href="https://codesommet.com/blog/…">` to `/en/blog/…`, and only on the production domain (local URLs never matched its regex). Canonical tags are now left untouched; regression test runs under `codesommet.com`. Server checked 29 Nov: clean working tree, no drift. |
+| Indexable page not in sitemap | 8 | **Fixed** | Same 8 URLs: once their canonical is the FR article again, they are correctly absent from the sitemap. |
 | Slow page | 3 | **Won't fix now** | Heaviest HTML: home 421 KB, service pages ≈ 395 KB. Needs a field-data pass (PSI) per page. |
 | CSS file too large | 1 | **Won't fix** | `main.css` 164 KB (extracted original build); splitting risks visual regressions. Home already inlines critical CSS. |
 | External 3XX / 4XX | 1 / 1 | **Fixed** | Cal 307 and Chrome help 404 (above). |
@@ -133,7 +133,6 @@ No `composer dump-autoload` on prod (deploy.sh handles it; `asset_v()` lives in 
 
 ## 5. Owner checklist
 
-- [ ] **Prod code drift**: live `/en/blog/*` canonical differs from main. Run `git status --short` and `git log -1 --oneline` in `app/`; if files are modified on the server, decide before `git pull`.
 - [ ] **Prod mail**: memory says SMTP was fixed on 16 Nov and the app password rotated on 27 Nov. Confirm with `grep ^MAIL_MAILER .env` (must not be `log`) and one test report from the live analyzer.
 - [ ] **reCAPTCHA keys** present in prod `.env` (`RECAPTCHA_SITE_KEY` / `RECAPTCHA_SECRET_KEY`), then `config:clear`.
 - [ ] **HSTS**: already live; nothing to do. Confirm HTTPS-only on Hostinger before ever adding `preload`.
