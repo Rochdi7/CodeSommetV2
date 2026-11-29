@@ -74,6 +74,7 @@ return [
     'x_pp_days' => 'days',
     'x_pp_terms' => 'New clients only. Cannot be combined with other offers.',
     'x_pp_which_project' => 'What is your project?',
+    'x_pp_which_project_sub' => 'One click pre-fills your quote, reply within 24 hours.',
     'x_pp_cta' => 'Get my quote at 30% off',
     'x_pp_dismiss' => 'No thanks, maybe later',
     'x_footer_logo_alt' => 'White CodeSommet logo',

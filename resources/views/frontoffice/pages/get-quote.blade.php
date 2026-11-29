@@ -190,7 +190,7 @@
                                         class="w-full px-3.5 py-2 text-sm border border-gray-200 bg-white focus:outline-none focus:ring-1 focus:ring-[#00AEEF]/30 focus:border-[#00AEEF] transition-all duration-150 placeholder:text-gray-350"
                                         style="border-radius:8px" placeholder="{{ __('get-quote.x_name_placeholder') }}" name="fullName"
                                         value="" />
-                                    <p class="mt-1 text-xs text-red-500 hidden" id="error-fullName"></p>
+                                    <p class="mt-1 text-xs text-red-500 cs-field-error hidden" role="alert" id="error-fullName"></p>
                                 </div>
                                 <div>
                                     <label for="email"
@@ -200,7 +200,7 @@
                                         class="w-full px-3.5 py-2 text-sm border border-gray-200 bg-white focus:outline-none focus:ring-1 focus:ring-[#00AEEF]/30 focus:border-[#00AEEF] transition-all duration-150 placeholder:text-gray-350"
                                         style="border-radius:8px" placeholder="{{ __('get-quote.placeholder_19') }}"
                                         name="email" value="" />
-                                    <p class="mt-1 text-xs text-red-500 hidden" id="error-email"></p>
+                                    <p class="mt-1 text-xs text-red-500 cs-field-error hidden" role="alert" id="error-email"></p>
                                 </div>
                                 <div class="grid sm:grid-cols-2 gap-3.5">
                                     <div>
@@ -211,7 +211,7 @@
                                             class="w-full px-3.5 py-2 text-sm border border-gray-200 bg-white focus:outline-none focus:ring-1 focus:ring-[#00AEEF]/30 focus:border-[#00AEEF] transition-all duration-150 placeholder:text-gray-350"
                                             style="border-radius:8px" placeholder="+33 6 00 00 00 00" name="phone"
                                             value="" />
-                                        <p class="mt-1 text-xs text-red-500 hidden" id="error-phone"></p>
+                                        <p class="mt-1 text-xs text-red-500 cs-field-error hidden" role="alert" id="error-phone"></p>
                                     </div>
                                     <div>
                                         <label for="companyName"
@@ -221,7 +221,7 @@
                                             class="w-full px-3.5 py-2 text-sm border border-gray-200 bg-white focus:outline-none focus:ring-1 focus:ring-[#00AEEF]/30 focus:border-[#00AEEF] transition-all duration-150 placeholder:text-gray-350"
                                             style="border-radius:8px" placeholder="Acme Corp" name="companyName"
                                             value="" />
-                                        <p class="mt-1 text-xs text-red-500 hidden" id="error-companyName"></p>
+                                        <p class="mt-1 text-xs text-red-500 cs-field-error hidden" role="alert" id="error-companyName"></p>
                                     </div>
                                 </div>
                             </div>
@@ -249,7 +249,7 @@
                                     </div>
                                     <p class="mt-1 text-xs text-[var(--text-secondary)]">{{ __('get-quote.text_8') }}
                                     </p>
-                                    <p class="mt-1 text-xs text-red-500 hidden" id="error-referenceWebsite1"></p>
+                                    <p class="mt-1 text-xs text-red-500 cs-field-error hidden" role="alert" id="error-referenceWebsite1"></p>
                                 </div>
                                 <div>
                                     <label for="referenceWebsite2"
@@ -268,7 +268,7 @@
                                             style="border-radius:8px" placeholder="{{ __('get-quote.x_ref2_placeholder') }}"
                                             value="" />
                                     </div>
-                                    <p class="mt-1 text-xs text-red-500 hidden" id="error-referenceWebsite2"></p>
+                                    <p class="mt-1 text-xs text-red-500 cs-field-error hidden" role="alert" id="error-referenceWebsite2"></p>
                                 </div>
                                 <div class="grid sm:grid-cols-2 gap-3.5">
                                     <div>
@@ -319,7 +319,7 @@
                                             class="w-full px-3.5 py-2 text-sm border border-gray-200 bg-white focus:outline-none focus:ring-1 focus:ring-[#00AEEF]/30 focus:border-[#00AEEF] transition-all duration-150 placeholder:text-gray-350"
                                             style="border-radius:8px" placeholder="{{ __('get-quote.x_current_site_placeholder') }}"
                                             value="" />
-                                        <p class="mt-1 text-xs text-red-500 hidden" id="error-currentWebsite"></p>
+                                        <p class="mt-1 text-xs text-red-500 cs-field-error hidden" role="alert" id="error-currentWebsite"></p>
                                     </div>
                                     <div>
                                         <label for="estimatedPages"
@@ -555,15 +555,22 @@
             }
         }
 
+        // Error styling: .cs-invalid / .cs-field-error (components.css →
+        // "Form field errors"). The Tailwind red utilities used before were
+        // never compiled into main.css, so errors showed grey and borderless.
+        function clearFieldError(inputEl) {
+            if (!inputEl) return;
+            var errorEl = document.getElementById('error-' + inputEl.id);
+            if (errorEl) {
+                errorEl.classList.add('hidden');
+                errorEl.textContent = '';
+            }
+            inputEl.classList.remove('cs-invalid');
+            inputEl.removeAttribute('aria-invalid');
+        }
+
         function clearErrors() {
-            document.querySelectorAll('[id^="error-"]').forEach(function(el) {
-                el.classList.add('hidden');
-                el.textContent = '';
-            });
-            // Reset error styling on inputs
-            document.querySelectorAll('#quoteForm input, #quoteForm select, #quoteForm textarea').forEach(function(el) {
-                el.classList.remove('border-red-400', 'bg-red-50/50');
-            });
+            document.querySelectorAll('#quoteForm input, #quoteForm select, #quoteForm textarea').forEach(clearFieldError);
         }
 
         function showError(fieldId, message) {
@@ -574,17 +581,62 @@
                 errorEl.classList.remove('hidden');
             }
             if (inputEl) {
-                inputEl.classList.add('border-red-400');
+                inputEl.classList.add('cs-invalid');
+                inputEl.setAttribute('aria-invalid', 'true');
+                if (errorEl) inputEl.setAttribute('aria-describedby', errorEl.id);
             }
         }
 
-        // Map a Laravel 422 validation payload back onto the form fields.
+        // Focus (and reveal) the first flagged field of the visible step.
+        function focusFirstError() {
+            var step = document.getElementById('step' + currentStep);
+            var first = step && step.querySelector('.cs-invalid');
+            if (!first) return;
+            first.focus({ preventScroll: true });
+            first.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+
+        // Map a Laravel 422 validation payload back onto the form fields, and
+        // bring the visitor back to the earliest step that holds one of them.
         function showFieldErrors(errors) {
+            var firstStep = null;
             Object.keys(errors).forEach(function(field) {
                 var msg = Array.isArray(errors[field]) ? errors[field][0] : errors[field];
-                showError(field.split('.')[0], msg);
+                var id = field.split('.')[0];
+                showError(id, msg);
+                var el = document.getElementById(id);
+                var stepEl = el && el.closest('.quote-step');
+                var n = stepEl ? parseInt(stepEl.id.replace('step', ''), 10) : null;
+                if (n && (firstStep === null || n < firstStep)) firstStep = n;
             });
+            if (firstStep && firstStep !== currentStep) {
+                showStep(firstStep, -1);
+                setTimeout(focusFirstError, 300);
+            } else {
+                focusFirstError();
+            }
         }
+
+        // Live feedback: once a step has been attempted, re-check it as the
+        // visitor corrects it; a flagged field clears as soon as it is edited.
+        var attemptedSteps = {};
+        (function() {
+            var form = document.getElementById('quoteForm');
+            if (!form) return;
+
+            function onEdit(e) {
+                var el = e.target;
+                if (!el || !el.id || !el.classList) return;
+                if (el.classList.contains('cs-invalid')) clearFieldError(el);
+            }
+            form.addEventListener('input', onEdit);
+            form.addEventListener('change', onEdit);
+            form.addEventListener('focusout', function(e) {
+                if (attemptedSteps[currentStep] && e.target && e.target.id) {
+                    validateStep(currentStep, true);
+                }
+            });
+        })();
 
         /**
          * Mirrors App\Rules\BusinessEmail. Returns an error message, or null
@@ -616,9 +668,11 @@
             return null;
         }
 
-        function validateStep(step) {
+        // silent: re-check while the visitor edits (no focus jump).
+        function validateStep(step, silent) {
             clearErrors();
             var valid = true;
+            if (!silent) attemptedSteps[step] = true;
 
             if (step === 1) {
                 var fullName = document.getElementById('fullName').value.trim();
@@ -685,6 +739,7 @@
                 }
             }
 
+            if (!valid && !silent) focusFirstError();
             return valid;
         }
 

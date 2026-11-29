@@ -108,4 +108,11 @@ return [
     'x_toast_sent' => 'Message sent!',
     'x_toast_error' => 'Error',
     'x_img_alt' => 'Contact CodeSommet',
+    'x_err_name_required' => 'Please enter your full name.',
+    'x_err_name_min' => 'Your name must be at least 2 characters.',
+    'x_err_email_required' => 'Please enter your email address.',
+    'x_err_inquiry_required' => 'Please choose the type of request.',
+    'x_err_message_required' => 'Please describe your project or question.',
+    'x_err_message_min' => 'Almost there: at least 20 characters ({count}/20).',
+    'x_err_fix_fields' => 'Please fix the highlighted fields.',
 ];

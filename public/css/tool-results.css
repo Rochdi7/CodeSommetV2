@@ -860,7 +860,15 @@ details[open] > summary .srp-chev { transform: rotate(180deg); }
 
 /* Panneaux */
 .sra-panels { display: grid; grid-template-columns: minmax(0, 1fr); gap: .75rem; margin-bottom: .75rem; align-items: start; }
-@media (min-width: 900px) { .sra-panels { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
+/* Mobile : les piles disparaissent, l'ordre de lecture est rétabli. */
+.sra-col { display: contents; }
+.sra-card--serp { order: 1; } .sra-card--speed { order: 2; } .sra-card--console { order: 3; } .sra-card--kw { order: 4; } .sra-card--tech { order: 5; }
+/* Desktop : deux piles indépendantes, bas alignés (la dernière carte s'étire). */
+@media (min-width: 900px) {
+    .sra-panels { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: stretch; }
+    .sra-col { display: flex; flex-direction: column; gap: .75rem; min-width: 0; }
+    .sra-col > .sra-card:last-child { flex: 1 1 auto; }
+}
 .sra-card { border: 1px solid #E5E7EB; border-radius: 1rem; background: #fff; padding: 1rem 1.125rem 1.125rem; min-width: 0; }
 .sra-card-t { display: flex; align-items: center; gap: .5rem; font-size: .9375rem; font-weight: 700; color: #0a0a0a; margin: 0 0 .875rem; }
 .sra-card-t .sra-i { color: #0071BC; }

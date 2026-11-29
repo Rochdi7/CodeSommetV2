@@ -722,7 +722,7 @@
             return '<li><span class="sra-mono">' + esc(h.url) + '</span><span>' + kb(h.bytes) + '</span></li>';
         }).join('');
 
-        return '<section class="sra-card" aria-label="' + esc(csT('Vitesse estimée')) + '">' +
+        return '<section class="sra-card sra-card--speed" aria-label="' + esc(csT('Vitesse estimée')) + '">' +
             '<h4 class="sra-card-t">' + ico(SECTION_ICONS.performance) + csT('Vitesse estimée') + ' <small>' + csT('mobile 4G') + '</small>' +
             '<span class="sra-score sra-score--' + tone(score) + '">' + score + '</span></h4>' +
             '<div class="sra-kpis">' +
@@ -785,7 +785,7 @@
                 }).join('') + '</tbody></table></div>';
         }).join('');
 
-        return '<section class="sra-card" aria-label="' + esc(csT('Mots-clés')) + '">' +
+        return '<section class="sra-card sra-card--kw" aria-label="' + esc(csT('Mots-clés')) + '">' +
             '<h4 class="sra-card-t">' + ico(SECTION_ICONS.content) + csT('Mots-clés de la page') + '</h4>' +
             '<div class="sra-kw-stats"><span>' + csT('<strong>{n}</strong> mots', { n: num(k.totalWords) }) + '</span><span>' + csT('<strong>{n}</strong> uniques', { n: num(k.uniqueWords) }) + '</span>' +
             '<span>' + csT('<strong>{n} min</strong> de lecture', { n: num(k.readingMinutes) }) + '</span>' +
@@ -807,7 +807,7 @@
             return '<li style="padding-left:' + ((level - 1) * 0.9) + 'rem"><span class="sra-h sra-h--' + level + '">H' + level + '</span>' + esc(h.text || csT('(vide)')) + '</li>';
         }).join('');
 
-        return '<section class="sra-card" aria-label="' + esc(csT('Technologies détectées')) + '">' +
+        return '<section class="sra-card sra-card--tech" aria-label="' + esc(csT('Technologies détectées')) + '">' +
             '<h4 class="sra-card-t">' + ico(ICON.layers) + csT('Technologies détectées') + '</h4>' +
             (chips ? '<ul class="sra-tech">' + chips + '</ul>' : '<p class="sra-empty">' + csT('Aucune technologie identifiable dans le code public.') + '</p>') +
             (outline ? '<details class="sra-more"><summary>' + csT('Structure des titres') + ' (' + headings.length + ')' + ico(ICON.chevron, 'sra-i-xs sra-chev') + '</summary><ul class="sra-outline">' + outline + '</ul></details>' : '') +
@@ -865,11 +865,17 @@
         mount.innerHTML = '<section class="sra srp-in" aria-label="' + esc(csT('Audit complet du site')) + '">' +
             header(audit, data, host) +
             '<div class="sra-panels">' +
+            // Deux piles équilibrées (Google · console · techno | vitesse · mots-clés) :
+            // plus de trous entre cartes de hauteurs différentes. Sous 900px, les
+            // piles s'effacent (display: contents) et l'ordre CSS rétablit le fil.
+            '<div class="sra-col">' +
             serpCard(audit.serp) +
-            speedCard(audit.speed) +
             consoleCard(audit.console, audit.consoleRendered) +
-            keywordsCard(audit.keywords) +
             techCard(audit.tech, audit.headings) +
+            '</div><div class="sra-col">' +
+            speedCard(audit.speed) +
+            keywordsCard(audit.keywords) +
+            '</div>' +
             '</div>' +
             '<div class="sra-secs">' + (audit.sections || []).map(function (s) { return sectionBlock(s, checks); }).join('') + '</div>' +
             '</section>';

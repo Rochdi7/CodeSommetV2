@@ -1746,11 +1746,13 @@ button.text-white:hover svg {
 /* ═══ 1b. Offer pop-up ═══
    Markup: frontoffice/partials/promo-popup.blade.php
    Behaviour: public/js/app.js → promo IIFE (initPopup + initCountdown).
-   Layout mirrors the Cal.com booking widget the site already embeds: a white
-   card split into two columns by a hairline (offer + countdown ·
-   project-type "slots"), close button outside the card, wordmark under it.
+   Two-panel card: a dark "brand" panel (badge, -30 %, perks, countdown tiles,
+   terms) on a blue glow + faint grid, and a white "choice" panel (project
+   cards with icons, CTA, dismiss). Close button sits on the frame, outside
+   the scroll area.
    Site tokens: ink #0F0F0F, brand #00AEEF, Satoshi headings, Phudu figure.
-   < 768px the columns stack; ≤ 560px it is a bottom sheet. */
+   < 900px the panels stack; ≤ 560px it is a bottom sheet with a grab handle
+   and a sticky CTA. */
 .promo-modal {
     position: fixed;
     inset: 0;
@@ -1758,7 +1760,7 @@ button.text-white:hover svg {
     display: flex;
     align-items: center;
     justify-content: center;
-    padding: 1.25rem;
+    padding: 1.5rem;
 }
 
 .promo-modal[hidden] {
@@ -1768,7 +1770,9 @@ button.text-white:hover svg {
 .promo-modal__overlay {
     position: absolute;
     inset: 0;
-    background: rgba(15, 15, 15, .78);
+    background: rgba(10, 10, 12, .72);
+    -webkit-backdrop-filter: blur(6px);
+    backdrop-filter: blur(6px);
     opacity: 0;
     transition: opacity .3s ease;
 }
@@ -1777,53 +1781,16 @@ button.text-white:hover svg {
     opacity: 1;
 }
 
-/* ── Close: outside the card, top-right of the viewport ── */
-.promo-modal__close {
-    position: absolute;
-    top: 1.25rem;
-    right: 1.25rem;
-    z-index: 2;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    width: 2.75rem;
-    height: 2.75rem;
-    border: 0;
-    border-radius: 999px;
-    background: transparent;
-    color: #fff;
-    cursor: pointer;
-    opacity: 0;
-    transition: opacity .3s ease, background .2s ease, transform .2s ease;
-}
-
-.promo-modal.is-visible .promo-modal__close {
-    opacity: 1;
-}
-
-.promo-modal__close:hover {
-    background: rgba(255, 255, 255, .12);
-    transform: rotate(90deg);
-}
-
-.promo-modal__close:focus-visible {
-    outline: 2px solid #fff;
-    outline-offset: 2px;
-}
-
-/* ── Frame (card + wordmark) carries the entrance motion ── */
+/* ── Frame: carries the entrance motion and the close button ── */
 .promo-modal__frame {
     position: relative;
     z-index: 1;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
     width: 100%;
-    max-width: 46rem;
+    max-width: 60rem;
     opacity: 0;
-    transform: translateY(16px) scale(.98);
-    transition: opacity .35s cubic-bezier(0.22, 1, 0.36, 1),
-                transform .35s cubic-bezier(0.22, 1, 0.36, 1);
+    transform: translateY(20px) scale(.97);
+    transition: opacity .4s cubic-bezier(0.22, 1, 0.36, 1),
+                transform .4s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .promo-modal.is-visible .promo-modal__frame {
@@ -1831,18 +1798,47 @@ button.text-white:hover svg {
     transform: none;
 }
 
+.promo-modal__close {
+    position: absolute;
+    top: .875rem;
+    right: .875rem;
+    z-index: 3;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.25rem;
+    height: 2.25rem;
+    border: 0;
+    border-radius: 999px;
+    background: #F3F4F6;
+    color: #0F0F0F;
+    cursor: pointer;
+    transition: background .2s ease, color .2s ease, transform .25s ease;
+}
+
+.promo-modal__close:hover {
+    background: #0F0F0F;
+    color: #fff;
+    transform: rotate(90deg);
+}
+
+.promo-modal__close:focus-visible {
+    outline: 2px solid #00AEEF;
+    outline-offset: 2px;
+}
+
 .promo-modal__dialog {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) 20rem;
+    grid-template-columns: minmax(0, 24rem) minmax(0, 1fr);
     width: 100%;
-    max-height: calc(100vh - 7rem);
-    max-height: calc(100dvh - 7rem);
+    max-height: calc(100vh - 3rem);
+    max-height: calc(100dvh - 3rem);
     overflow: hidden auto;
     overscroll-behavior: contain;
-    border-radius: .75rem;
+    border-radius: 1.5rem;
     background: #fff;
     color: #0F0F0F;
-    box-shadow: 0 24px 64px -16px rgba(0, 0, 0, .45);
+    box-shadow: 0 40px 100px -20px rgba(0, 0, 0, .55), 0 0 0 1px rgba(255, 255, 255, .06);
     font-family: var(--font-body);
 }
 
@@ -1851,7 +1847,7 @@ button.text-white:hover svg {
     outline: none;
 }
 
-/* main.css paints p/div/span with its own colours; let the card's ink
+/* main.css paints p/div/span with its own colours; let each panel's ink
    cascade instead. Coloured elements below use 2-class selectors. */
 .promo-modal__dialog p,
 .promo-modal__dialog div,
@@ -1861,41 +1857,106 @@ button.text-white:hover svg {
 }
 
 .promo-modal__col {
+    position: relative;
     display: flex;
     flex-direction: column;
     min-width: 0;
-    padding: 2.25rem 2rem;
+    padding: 2.5rem 2.25rem;
 }
 
-.promo-modal__col + .promo-modal__col {
-    border-left: 1px solid #E5E7EB;
+/* ── 1. Offer panel (dark) ── */
+.promo-modal__col--offer {
+    overflow: hidden;
+    isolation: isolate;
+    background:
+        radial-gradient(110% 70% at 100% 0%, rgba(0, 174, 239, .38) 0%, rgba(0, 174, 239, 0) 60%),
+        radial-gradient(90% 55% at 0% 100%, rgba(0, 174, 239, .14) 0%, rgba(0, 174, 239, 0) 65%),
+        #0B0B0D;
+    color: #fff;
 }
 
-/* ── 1. Offer column ── */
+/* Faint blueprint grid, fading out towards the bottom. */
+.promo-modal__col--offer::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background-image:
+        linear-gradient(rgba(255, 255, 255, .05) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, .05) 1px, transparent 1px);
+    background-size: 28px 28px;
+    -webkit-mask-image: linear-gradient(180deg, #000 0%, transparent 75%);
+    mask-image: linear-gradient(180deg, #000 0%, transparent 75%);
+    pointer-events: none;
+}
+
+.promo-modal__grab {
+    display: none;
+}
+
+.promo-modal__head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: .75rem;
+    margin-bottom: 2rem;
+}
+
 .promo-modal__logo {
     display: block;
     width: 2.75rem;
     height: auto;
-    margin-bottom: .875rem;
 }
 
-.promo-modal .promo-modal__brand {
-    margin: 0 0 1rem;
-    color: rgba(15, 15, 15, .55);
-    font-size: .8125rem;
-    font-weight: 500;
-    line-height: 1.3;
+.promo-modal .promo-modal__badge {
+    display: inline-flex;
+    align-items: center;
+    gap: .5rem;
+    padding: .375rem .75rem;
+    border: 1px solid rgba(0, 174, 239, .35);
+    border-radius: 999px;
+    background: rgba(0, 174, 239, .12);
+    color: #7FD6F7;
+    font-size: .75rem;
+    font-weight: 600;
+    letter-spacing: .02em;
+    line-height: 1;
+    white-space: nowrap;
+}
+
+.promo-modal .promo-modal__dot {
+    position: relative;
+    width: .4375rem;
+    height: .4375rem;
+    border-radius: 50%;
+    background: #00AEEF;
+}
+
+.promo-modal__dot::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    background: #00AEEF;
+    animation: promo-ping 1.8s cubic-bezier(0, 0, .2, 1) infinite;
+}
+
+@keyframes promo-ping {
+    75%, 100% {
+        transform: scale(2.6);
+        opacity: 0;
+    }
 }
 
 .promo-modal .promo-modal__figure {
     display: flex;
     align-items: flex-start;
-    margin: 0 0 .5rem;
-    color: #00AEEF;
+    margin: 0 0 .75rem;
+    color: #fff;
     font-family: var(--font-display), var(--font-phudu), sans-serif;
-    font-size: 4.25rem;
+    font-size: 6rem;
     font-weight: 700;
-    line-height: .9;
+    line-height: .85;
     letter-spacing: -.02em;
 }
 
@@ -1910,33 +1971,31 @@ button.text-white:hover svg {
 
 .promo-modal__minus {
     align-self: center;
-    margin-right: .06em;
-    font-size: .55em;
+    margin-right: .04em;
+    font-size: .5em;
 }
 
-.promo-modal__pct {
-    margin-top: .12em;
-    margin-left: .04em;
-    font-family: var(--font-heading);
-    font-size: .42em;
-    font-weight: 700;
-    letter-spacing: 0;
+.promo-modal .promo-modal__pct {
+    margin-top: .1em;
+    margin-left: .06em;
+    color: #00AEEF;
+    font-size: .4em;
 }
 
 .promo-modal .promo-modal__title {
-    margin: 0 0 1.25rem;
-    color: #0F0F0F;
+    margin: 0 0 1.5rem;
+    color: #fff;
     font-family: var(--font-heading);
-    font-size: 1.375rem;
+    font-size: 1.5rem;
     font-weight: 700;
     letter-spacing: -.02em;
-    line-height: 1.25;
+    line-height: 1.2;
     text-wrap: balance;
 }
 
 .promo-modal__meta {
     display: grid;
-    gap: .875rem;
+    gap: .75rem;
     margin: 0;
     padding: 0;
     list-style: none;
@@ -1944,9 +2003,9 @@ button.text-white:hover svg {
 
 .promo-modal .promo-modal__meta li {
     display: flex;
-    align-items: flex-start;
+    align-items: center;
     gap: .625rem;
-    color: #374151;
+    color: rgba(255, 255, 255, .82);
     font-size: .9375rem;
     font-weight: 500;
     line-height: 1.35;
@@ -1954,104 +2013,148 @@ button.text-white:hover svg {
 
 .promo-modal__meta svg {
     flex-shrink: 0;
-    margin-top: .05rem;
-    color: #0F0F0F;
+    box-sizing: content-box;
+    padding: .1875rem;
+    border-radius: 50%;
+    background: rgba(0, 174, 239, .18);
+    color: #00AEEF;
+    width: .75rem;
+    height: .75rem;
 }
 
-.promo-modal .promo-modal__terms {
-    margin: auto 0 0;
-    padding-top: 1.5rem;
-    color: rgba(15, 15, 15, .55);
-    font-size: .75rem;
-    line-height: 1.45;
-}
-
-/* ── Countdown (offer column) ── */
+/* ── Countdown tiles ── */
 .promo-modal__timer {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: space-between;
-    gap: .5rem 1rem;
-    margin-top: 1.5rem;
-    padding: .875rem 1rem;
-    border-radius: .625rem;
-    background: #F5F5F5;
+    margin-top: 1.75rem;
 }
 
 .promo-modal .promo-modal__timer-label {
-    margin: 0;
-    color: rgba(15, 15, 15, .62);
-    font-size: .75rem;
+    margin: 0 0 .625rem;
+    color: rgba(255, 255, 255, .55);
+    font-size: .6875rem;
     font-weight: 600;
-    letter-spacing: .08em;
+    letter-spacing: .12em;
     line-height: 1;
     text-transform: uppercase;
 }
 
 .promo-modal__countdown {
-    display: flex;
-    align-items: baseline;
-    gap: .75rem;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: .5rem;
 }
 
-.promo-modal__cd {
-    display: inline-flex;
-    align-items: baseline;
-    gap: .2rem;
+.promo-modal .promo-modal__cd {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: .375rem;
+    padding: .75rem .25rem .625rem;
+    border: 1px solid rgba(255, 255, 255, .1);
+    border-radius: .75rem;
+    background: rgba(255, 255, 255, .05);
 }
 
 .promo-modal .promo-modal__cd-num {
-    color: #0F0F0F;
+    color: #fff;
     font-family: var(--font-heading);
-    font-size: 1.25rem;
+    font-size: 1.5rem;
     font-weight: 700;
     line-height: 1;
     font-variant-numeric: tabular-nums;
 }
 
 .promo-modal .promo-modal__cd-lbl {
-    color: rgba(15, 15, 15, .55);
-    font-size: .75rem;
-    font-weight: 500;
+    color: rgba(255, 255, 255, .5);
+    font-size: .625rem;
+    font-weight: 600;
+    letter-spacing: .08em;
+    line-height: 1;
+    text-transform: uppercase;
 }
 
-/* ── 2. Project-type column ("time slots") ── */
+.promo-modal .promo-modal__terms {
+    margin: auto 0 0;
+    padding-top: 1.5rem;
+    color: rgba(255, 255, 255, .42);
+    font-size: .75rem;
+    line-height: 1.45;
+}
+
+/* ── 2. Choice panel (white) ── */
+.promo-modal__col--actions {
+    justify-content: center;
+    padding-top: 3rem;
+}
+
 .promo-modal .promo-modal__col-title {
-    margin: 0 0 1.25rem;
+    margin: 0 0 .375rem;
+    padding-right: 2.5rem;
     color: #0F0F0F;
     font-family: var(--font-heading);
-    font-size: 1.125rem;
+    font-size: 1.5rem;
     font-weight: 700;
-    line-height: 1.35;
+    letter-spacing: -.02em;
+    line-height: 1.2;
+}
+
+.promo-modal .promo-modal__col-sub {
+    margin: 0 0 1.5rem;
+    color: #6B7280;
+    font-size: .875rem;
+    line-height: 1.45;
 }
 
 .promo-modal__slots {
     display: grid;
-    gap: .5rem;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: .625rem;
 }
 
 .promo-modal a.promo-modal__slot {
     display: flex;
     align-items: center;
-    justify-content: center;
-    min-height: 2.75rem;
-    padding: .5rem .75rem;
+    gap: .75rem;
+    min-height: 4rem;
+    padding: .75rem .875rem;
     border: 1px solid #E5E7EB;
-    border-radius: .5rem;
+    border-radius: .875rem;
     background: #fff;
-    box-shadow: 0 1px 2px rgba(15, 15, 15, .04);
     color: #0F0F0F;
     font-size: .9375rem;
-    font-weight: 500;
-    line-height: 1.2;
-    text-align: center;
-    transition: border-color .15s ease, box-shadow .15s ease;
+    font-weight: 600;
+    line-height: 1.25;
+    text-align: left;
+    transition: border-color .2s ease, background .2s ease, box-shadow .2s ease, transform .2s ease;
+}
+
+.promo-modal .promo-modal__slot-icon {
+    display: inline-flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    width: 2.25rem;
+    height: 2.25rem;
+    border-radius: .625rem;
+    background: #F3F4F6;
+    color: #0F0F0F;
+    transition: background .2s ease, color .2s ease;
+}
+
+.promo-modal .promo-modal__slot-label {
+    min-width: 0;
 }
 
 .promo-modal a.promo-modal__slot:hover {
-    border-color: #0F0F0F;
+    border-color: #00AEEF;
+    background: #F2FBFE;
+    box-shadow: 0 8px 20px -10px rgba(0, 174, 239, .45);
     color: #0F0F0F;
+    transform: translateY(-2px);
+}
+
+.promo-modal a.promo-modal__slot:hover .promo-modal__slot-icon {
+    background: #00AEEF;
+    color: #fff;
 }
 
 .promo-modal a.promo-modal__slot:focus-visible {
@@ -2060,8 +2163,7 @@ button.text-white:hover svg {
 }
 
 .promo-modal__actions {
-    margin-top: auto;
-    padding-top: 1.25rem;
+    padding-top: 1.75rem;
 }
 
 .promo-modal a.promo-modal__cta,
@@ -2072,30 +2174,40 @@ button.text-white:hover svg {
 .promo-modal__cta {
     display: flex;
     align-items: center;
-    justify-content: center;
-    gap: .5rem;
+    justify-content: space-between;
+    gap: .75rem;
     width: 100%;
-    min-height: 3rem;
-    padding: .75rem .875rem;
-    border-radius: .625rem;
+    min-height: 3.5rem;
+    padding: .5rem .5rem .5rem 1.375rem;
+    border-radius: 999px;
     background: #0F0F0F;
-    white-space: nowrap;
-    font-size: .9375rem;
+    box-shadow: 0 12px 24px -12px rgba(15, 15, 15, .6);
+    font-size: 1rem;
     font-weight: 600;
     line-height: 1.2;
-    transition: background .2s ease, transform .2s ease;
+    transition: background .2s ease, transform .2s ease, box-shadow .2s ease;
+}
+
+.promo-modal .promo-modal__cta-arrow {
+    display: inline-flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 50%;
+    background: #00AEEF;
+    color: #fff;
+    transition: transform .25s ease;
 }
 
 .promo-modal__cta:hover {
-    background: #262626;
+    background: #1F1F1F;
+    box-shadow: 0 16px 28px -12px rgba(15, 15, 15, .7);
     transform: translateY(-1px);
 }
 
-.promo-modal__cta svg {
-    transition: transform .2s ease;
-}
-
-.promo-modal__cta:hover svg {
+.promo-modal__cta:hover .promo-modal__cta-arrow {
     transform: translateX(3px);
 }
 
@@ -2107,12 +2219,12 @@ button.text-white:hover svg {
 .promo-modal__dismiss {
     display: block;
     width: 100%;
-    margin-top: .375rem;
-    padding: .55rem;
+    margin-top: .5rem;
+    padding: .625rem;
     border: 0;
-    border-radius: .5rem;
+    border-radius: 999px;
     background: none;
-    color: rgba(15, 15, 15, .62);
+    color: #6B7280;
     font-size: .875rem;
     font-weight: 500;
     text-decoration: none;
@@ -2130,63 +2242,136 @@ button.text-white:hover svg {
     outline-offset: 2px;
 }
 
-/* ── Wordmark under the card ── */
-.promo-modal .promo-modal__wordmark {
-    margin: 1.25rem 0 0;
-    color: #fff;
-    font-family: var(--font-heading);
-    font-size: 1.375rem;
-    font-weight: 700;
-    letter-spacing: -.01em;
-    line-height: 1;
-    opacity: .92;
-}
-
 /* Lock background scroll while the pop-up is open. */
 body.has-promo-modal {
     overflow: hidden;
 }
 
-/* Laptops with short screens: flatter calendar, no wordmark. */
-@media (min-width: 768px) and (max-height: 780px) {
-    .promo-modal .promo-modal__wordmark {
-        display: none;
-    }
+/* Small laptops / tablet landscape: narrower offer panel. */
+@media (min-width: 900px) and (max-width: 1099px) {
     .promo-modal__dialog {
-        max-height: calc(100vh - 2.5rem);
-        max-height: calc(100dvh - 2.5rem);
+        grid-template-columns: minmax(0, 21rem) minmax(0, 1fr);
+    }
+    .promo-modal__col {
+        padding-left: 1.75rem;
+        padding-right: 1.75rem;
     }
 }
 
-/* Small tablets: one column, hairline between the sections. */
-@media (max-width: 767px) {
+/* Laptops with short screens: tighter rhythm so nothing scrolls. */
+@media (min-width: 900px) and (max-height: 760px) {
+    .promo-modal__col {
+        padding: 1.75rem 2rem;
+    }
+    .promo-modal__col--actions {
+        padding-top: 2.25rem;
+    }
+    .promo-modal__head {
+        margin-bottom: 1.25rem;
+    }
+    .promo-modal .promo-modal__figure {
+        font-size: 4.75rem;
+    }
+    .promo-modal .promo-modal__title {
+        margin-bottom: 1rem;
+        font-size: 1.3125rem;
+    }
+    .promo-modal__meta {
+        gap: .5rem;
+    }
+    .promo-modal__timer {
+        margin-top: 1.25rem;
+    }
+    .promo-modal .promo-modal__cd {
+        padding: .5rem .25rem;
+    }
+    .promo-modal a.promo-modal__slot {
+        min-height: 3.5rem;
+    }
+    .promo-modal__actions {
+        padding-top: 1.25rem;
+    }
+}
+
+/* Tablets & phones: panels stack, dark header on top. */
+@media (max-width: 899px) {
     .promo-modal__frame {
-        max-width: 36rem;
+        max-width: 34rem;
     }
     .promo-modal__dialog {
         grid-template-columns: minmax(0, 1fr);
+        border-radius: 1.25rem;
     }
     .promo-modal__col {
-        padding: 1.5rem 1.5rem;
+        padding: 1.5rem;
     }
-    .promo-modal__col + .promo-modal__col {
-        border-left: 0;
-        border-top: 1px solid #E5E7EB;
+    .promo-modal__col--actions {
+        padding-top: 1.5rem;
     }
-    .promo-modal__slots {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+    /* Close sits on the dark header now. */
+    .promo-modal__close {
+        background: rgba(255, 255, 255, .12);
+        color: #fff;
+    }
+    .promo-modal__close:hover {
+        background: #fff;
+        color: #0F0F0F;
+    }
+    .promo-modal__head {
+        justify-content: flex-start;
+        margin-bottom: 1.25rem;
+        padding-right: 2.75rem;
+    }
+    .promo-modal__hero {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        margin-bottom: 1.125rem;
+    }
+    .promo-modal .promo-modal__figure {
+        flex-shrink: 0;
+        margin: 0;
+        font-size: 4rem;
+    }
+    .promo-modal .promo-modal__title {
+        margin: 0;
+        font-size: 1.25rem;
+    }
+    /* Perks become chips. */
+    .promo-modal__meta {
+        display: flex;
+        flex-wrap: wrap;
+        gap: .5rem;
+    }
+    .promo-modal .promo-modal__meta li {
+        gap: .375rem;
+        padding: .375rem .625rem .375rem .375rem;
+        border: 1px solid rgba(255, 255, 255, .1);
+        border-radius: 999px;
+        background: rgba(255, 255, 255, .05);
+        font-size: .8125rem;
+    }
+    .promo-modal__timer {
+        margin-top: 1.25rem;
+    }
+    .promo-modal .promo-modal__terms {
+        padding-top: 1rem;
+        font-size: .6875rem;
+    }
+    .promo-modal .promo-modal__col-title {
+        padding-right: 0;
+        font-size: 1.25rem;
+    }
+    .promo-modal .promo-modal__col-sub {
+        margin-bottom: 1rem;
     }
 }
 
-/* Phones: bottom sheet, calendar grid dropped (countdown stays). */
+/* Phones: bottom sheet with grab handle and a sticky CTA. */
 @media (max-width: 560px) {
     .promo-modal {
         align-items: flex-end;
         padding: 0;
-    }
-    .promo-modal__close {
-        top: .75rem;
-        right: .75rem;
     }
     .promo-modal__frame {
         max-width: none;
@@ -2196,57 +2381,137 @@ body.has-promo-modal {
         transform: none;
     }
     .promo-modal__dialog {
-        max-height: 86vh;
-        max-height: 86dvh;
-        border-radius: 1rem 1rem 0 0;
+        max-height: 92vh;
+        max-height: 92dvh;
+        border-radius: 1.5rem 1.5rem 0 0;
+    }
+    .promo-modal__close {
+        top: 1rem;
+        right: 1rem;
+        width: 2rem;
+        height: 2rem;
     }
     .promo-modal__col {
-        padding: 1.25rem 1.25rem;
+        padding: 1.25rem;
     }
-    .promo-modal__col--actions {
-        padding-bottom: calc(1rem + env(safe-area-inset-bottom, 0px));
+    .promo-modal__col--offer {
+        padding-top: 1.5rem;
+    }
+    .promo-modal .promo-modal__grab {
+        position: absolute;
+        top: .5rem;
+        left: 50%;
+        display: block;
+        width: 2.5rem;
+        height: .25rem;
+        border-radius: 999px;
+        background: rgba(255, 255, 255, .3);
+        transform: translateX(-50%);
+    }
+    .promo-modal__head {
+        margin-bottom: 1rem;
     }
     .promo-modal__logo {
-        display: none;
-    }
-    .promo-modal .promo-modal__brand {
-        margin-bottom: .625rem;
-        font-size: .8125rem;
+        width: 2.25rem;
     }
     .promo-modal .promo-modal__figure {
-        font-size: 3.25rem;
+        font-size: 3.5rem;
     }
     .promo-modal .promo-modal__title {
-        margin-bottom: 1rem;
-        font-size: 1.1875rem;
+        font-size: 1.125rem;
     }
-    .promo-modal__meta {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: .625rem .75rem;
-    }
-    .promo-modal .promo-modal__meta li {
-        font-size: .8125rem;
-    }
-    .promo-modal .promo-modal__terms {
-        padding-top: 1rem;
+    /* "-30 %" and the deadline are already shown by the figure and the
+       countdown: keep the two chips that add information. */
+    .promo-modal .promo-modal__meta li.promo-modal__meta-item--deal,
+    .promo-modal .promo-modal__meta li.promo-modal__meta-item--date {
+        display: none;
     }
     .promo-modal__timer {
         margin-top: 1rem;
-        padding: .75rem .875rem;
+    }
+    .promo-modal .promo-modal__timer-label {
+        margin-bottom: .5rem;
+    }
+    .promo-modal__countdown {
+        gap: .375rem;
+    }
+    .promo-modal .promo-modal__cd {
+        padding: .5rem .25rem;
+        gap: .3125rem;
+        border-radius: .625rem;
+    }
+    .promo-modal .promo-modal__cd-num {
+        font-size: 1.25rem;
+    }
+    .promo-modal .promo-modal__terms {
+        padding-top: .75rem;
     }
     .promo-modal .promo-modal__col-title {
+        font-size: 1.125rem;
+    }
+    .promo-modal .promo-modal__col-sub {
         margin-bottom: .875rem;
+        font-size: .8125rem;
+    }
+    .promo-modal__slots {
+        gap: .5rem;
+    }
+    .promo-modal a.promo-modal__slot {
+        gap: .5rem;
+        min-height: 3.25rem;
+        padding: .5rem .625rem;
+        border-radius: .75rem;
+        font-size: .8125rem;
+    }
+    .promo-modal .promo-modal__slot-icon {
+        width: 1.875rem;
+        height: 1.875rem;
+        border-radius: .5rem;
+    }
+    .promo-modal .promo-modal__slot-icon svg {
+        width: 15px;
+        height: 15px;
+    }
+    .promo-modal a.promo-modal__slot:hover {
+        transform: none;
+    }
+    .promo-modal__col--actions {
+        padding-bottom: 0;
+    }
+    /* CTA stays reachable while the sheet scrolls. */
+    .promo-modal__actions {
+        position: sticky;
+        bottom: 0;
+        z-index: 2;
+        margin: 0 -1.25rem;
+        padding: 1rem 1.25rem calc(.5rem + env(safe-area-inset-bottom, 0px));
+        background: linear-gradient(180deg, rgba(255, 255, 255, 0) 0%, #fff 1rem);
+    }
+    .promo-modal__cta {
+        min-height: 3.25rem;
+        font-size: .9375rem;
+    }
+    .promo-modal .promo-modal__cta-arrow {
+        width: 2.25rem;
+        height: 2.25rem;
+    }
+    .promo-modal__dismiss {
+        margin-top: .25rem;
+        padding: .5rem;
+        font-size: .8125rem;
+    }
+}
+
+@media (max-width: 360px) {
+    .promo-modal .promo-modal__figure {
+        font-size: 3rem;
+    }
+    .promo-modal .promo-modal__title {
         font-size: 1rem;
     }
     .promo-modal a.promo-modal__slot {
-        min-height: 2.5rem;
-        font-size: .8125rem;
-    }
-    .promo-modal__actions {
-        padding-top: 1rem;
-    }
-    .promo-modal .promo-modal__wordmark {
-        display: none;
+        padding: .5rem;
+        font-size: .75rem;
     }
 }
 
@@ -2260,9 +2525,13 @@ body.has-promo-modal {
     .promo-modal.is-visible .promo-modal__frame {
         transform: none;
     }
+    .promo-modal__dot::after {
+        animation: none;
+    }
     .promo-modal__close:hover,
     .promo-modal__cta:hover,
-    .promo-modal__cta:hover svg {
+    .promo-modal__cta:hover .promo-modal__cta-arrow,
+    .promo-modal a.promo-modal__slot:hover {
         transform: none;
     }
 }
@@ -3873,4 +4142,76 @@ section.bg-\[\#F8F8F8\] + section.bg-\[\#F5F5F5\][class*="py-"] { padding-top: 2
 @media (prefers-reduced-motion: reduce) {
     .blog-share__btn, .blog-share__toast { transition: none; }
     .blog-share__btn:hover { transform: none; }
+}
+
+/* ═══ Form field errors ═══
+   Contact: public/js/form-validation.js (inline, before submit).
+   Devis: get-quote.blade.php → showError() / clearErrors().
+   !important: the fields carry Tailwind border/ring utilities and inline
+   styles from the original build. */
+input.cs-invalid,
+select.cs-invalid,
+textarea.cs-invalid {
+    border-color: #EF4444 !important;
+    background-color: #FEF6F6 !important;
+    box-shadow: 0 0 0 3px rgba(239, 68, 68, .12) !important;
+}
+
+input.cs-invalid:focus,
+select.cs-invalid:focus,
+textarea.cs-invalid:focus {
+    border-color: #EF4444 !important;
+    box-shadow: 0 0 0 3px rgba(239, 68, 68, .22) !important;
+    outline: none;
+}
+
+p.cs-field-error {
+    display: flex;
+    align-items: flex-start;
+    gap: .375rem;
+    margin-top: .4rem;
+    color: #DC2626;
+    font-size: .8125rem;
+    font-weight: 500;
+    line-height: 1.4;
+    animation: cs-field-error-in .2s ease-out;
+}
+
+/* Alert-circle icon, drawn in CSS so the message stays plain text. */
+p.cs-field-error::before {
+    content: "";
+    flex-shrink: 0;
+    width: .9375rem;
+    height: .9375rem;
+    margin-top: .05rem;
+    background: currentColor;
+    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='10'/%3E%3Cpath d='M12 8v4M12 16h.01'/%3E%3C/svg%3E") center / contain no-repeat;
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='10'/%3E%3Cpath d='M12 8v4M12 16h.01'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+p.cs-field-error[hidden],
+p.cs-field-error.hidden {
+    display: none;
+}
+
+@keyframes cs-field-error-in {
+    from {
+        opacity: 0;
+        transform: translateY(-3px);
+    }
+    to {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    p.cs-field-error {
+        animation: none;
+    }
+}
+
+/* Advisory hint (e-mail typo suggestion): amber, not blocking. */
+p.cs-field-error.cs-field-error--warn {
+    color: #B45309;
 }

@@ -352,7 +352,10 @@
                                 {{ __('contact.x_before_writing') }}
                             </p>
                         </div>
-                        <form class="space-y-4 sm:space-y-6" method="POST" action="{{ route('contact.store') }}">
+                        {{-- Validation inline avant envoi : public/js/form-validation.js --}}
+                        <form class="space-y-4 sm:space-y-6" method="POST" action="{{ route('contact.store') }}" novalidate
+                            data-cs-validate
+                            @if ($errors->any()) data-cs-server-errors="{{ json_encode($errors->getMessages()) }}" @endif>
                             @csrf
                             {{-- Honeypot: hidden from users, bots fill it. --}}
                             <div style="position:absolute;left:-9999px" aria-hidden="true">
@@ -363,14 +366,17 @@
                                     <span class="text-[#00AEEF]">*</span></label><input type="text" id="name"
                                     class="w-full px-4 py-3 border border-gray-200 focus:outline-none focus:ring-2 focus:ring-[#00AEEF]/40 focus:border-[#00AEEF] transition-colors"
                                     style="border-radius:10px" placeholder="{{ __('contact.x_name_placeholder') }}" name="name"
-                                    value="{{ old('name') }}" /></div>
+                                    value="{{ old('name') }}" autocomplete="name"
+                                    data-v-required="{{ __('contact.x_err_name_required') }}" data-v-min="2"
+                                    data-v-min-msg="{{ __('contact.x_err_name_min') }}" /></div>
                             <div class="grid sm:grid-cols-2 gap-4 sm:gap-6">
                                 <div><label for="email"
                                         class="block text-sm font-medium text-[var(--text-primary)] mb-2">{{ __('contact.label_163') }}
                                         <span class="text-[#00AEEF]">*</span></label><input type="email" id="email"
                                         class="w-full px-4 py-3 border border-gray-200 focus:outline-none focus:ring-2 focus:ring-[#00AEEF]/40 focus:border-[#00AEEF] transition-colors"
                                         style="border-radius:10px" placeholder="{{ __('contact.placeholder_54') }}"
-                                        name="email" value="{{ old('email') }}" /></div>
+                                        name="email" value="{{ old('email') }}" autocomplete="email"
+                                        data-v-required="{{ __('contact.x_err_email_required') }}" data-v-email /></div>
                                 <div><label for="phone"
                                         class="block text-sm font-medium text-[var(--text-primary)] mb-2">{{ __('contact.text_24') }}</label><input
                                         type="tel" id="phone"
@@ -402,6 +408,7 @@
                                     class="block text-sm font-medium text-[var(--text-primary)] mb-2">{{ __('contact.text_28') }}
                                     <span class="text-[#00AEEF]">*</span></label><select id="inquiryType"
                                     name="inquiryType"
+                                    data-v-required="{{ __('contact.x_err_inquiry_required') }}"
                                     class="w-full px-4 py-3 border border-gray-200 focus:outline-none focus:ring-2 focus:ring-[#00AEEF]/40 focus:border-[#00AEEF] transition-colors bg-white"
                                     style="border-radius:10px">
                                     <option value="" selected="">{{ __('contact.text_29') }}</option>
@@ -418,6 +425,8 @@
                                     class="block text-sm font-medium text-[var(--text-primary)] mb-2">{{ __('contact.text_35') }}
                                     <span class="text-[#00AEEF]">*</span></label>
                                 <textarea id="message" name="message" rows="5"
+                                    data-v-required="{{ __('contact.x_err_message_required') }}" data-v-min="20"
+                                    data-v-min-msg="{{ __('contact.x_err_message_min') }}"
                                     class="w-full px-4 py-3 border border-gray-200 focus:outline-none focus:ring-2 focus:ring-[#00AEEF]/40 focus:border-[#00AEEF] transition-colors resize-none"
                                     style="border-radius:10px" placeholder="{{ __('contact.placeholder_56') }}">{{ old('message') }}</textarea>
                                 <p class="mt-1 text-xs text-[var(--text-secondary)]">{{ __('contact.text_36') }}</p>
@@ -640,10 +649,22 @@
                 });
             </script>
         @endif
+        <script src="{{ asset_v('js/form-validation.js') }}" defer></script>
         @if ($errors->any())
+            {{-- Field errors are drawn inline under each field by
+                 form-validation.js; the toast only summarises them, and
+                 carries any error that has no field (spam check, captcha). --}}
+            @php
+                $contactFieldNames = ['name', 'email', 'phone', 'company', 'budget', 'inquiryType', 'message'];
+                $contactOtherErrors = collect($errors->getMessages())->except($contactFieldNames)->flatten()->all();
+                $contactHasFieldErrors = collect($errors->getMessages())->only($contactFieldNames)->isNotEmpty();
+            @endphp
             <script>
                 document.addEventListener('DOMContentLoaded', function() {
-                    @foreach ($errors->all() as $error)
+                    @if ($contactHasFieldErrors)
+                        toastr.error(@json(__('contact.x_err_fix_fields')), @json(__('contact.x_toast_error')));
+                    @endif
+                    @foreach ($contactOtherErrors as $error)
                         toastr.error(@json($error), @json(__('contact.x_toast_error')));
                     @endforeach
                 });

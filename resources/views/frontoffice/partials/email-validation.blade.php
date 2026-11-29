@@ -42,21 +42,24 @@
             var RFC = /^[^\s@]+@[^\s@.]+(\.[^\s@.]+)+$/;
 
             var hint = document.createElement('p');
-            hint.className = 'mt-1 text-xs';
+            hint.className = 'cs-field-error';
+            hint.setAttribute('role', 'alert');
             hint.style.display = 'none';
             input.insertAdjacentElement('afterend', hint);
 
             function show(message, tone) {
                 hint.textContent = message;
-                hint.style.color = tone === 'error' ? '#DC2626' : '#B45309';
+                hint.classList.toggle('cs-field-error--warn', tone !== 'error');
                 hint.style.display = '';
-                input.style.borderColor = tone === 'error' ? '#DC2626' : '#F59E0B';
+                input.classList.toggle('cs-invalid', tone === 'error');
+                input.style.borderColor = tone === 'error' ? '' : '#F59E0B';
                 input.setAttribute('aria-invalid', tone === 'error' ? 'true' : 'false');
             }
 
             function clear() {
                 hint.style.display = 'none';
                 input.style.borderColor = '';
+                input.classList.remove('cs-invalid');
                 input.removeAttribute('aria-invalid');
             }
 
