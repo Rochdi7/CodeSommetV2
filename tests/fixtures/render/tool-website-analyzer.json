@@ -6,251 +6,15 @@
         ],
         [
             2,
-            "Analyser Votre Site Web"
+            "Ce que l'analyse de site vérifie"
         ],
         [
             2,
-            "Comment Fonctionne l'Analyseur de Site Web"
-        ],
-        [
-            3,
-            "Saisie de l'URL & vérifications instantanées"
-        ],
-        [
-            3,
-            "Analyse SEO"
-        ],
-        [
-            3,
-            "Métriques de Performance"
-        ],
-        [
-            3,
-            "Analyse de la Qualité du Design"
-        ],
-        [
-            3,
-            "Personalized Improvement Plan"
+            "Votre site perd des clients ? On s'en occupe."
         ],
         [
             2,
-            "Ce que Nous Analysons : 40+ Points de Contrôle"
-        ],
-        [
-            3,
-            "Analyse SEO"
-        ],
-        [
-            4,
-            "Balise Meta Title"
-        ],
-        [
-            4,
-            "Meta Description"
-        ],
-        [
-            4,
-            "Balise H1"
-        ],
-        [
-            4,
-            "Hiérarchie des Titres"
-        ],
-        [
-            4,
-            "Balises Open Graph"
-        ],
-        [
-            4,
-            "Twitter Card"
-        ],
-        [
-            4,
-            "Balise Canonique"
-        ],
-        [
-            4,
-            "Texte Alt des Images"
-        ],
-        [
-            4,
-            "Liens Internes"
-        ],
-        [
-            4,
-            "Données Structurées"
-        ],
-        [
-            3,
-            "Métriques de Performance"
-        ],
-        [
-            4,
-            "Largest Contentful Paint (LCP)"
-        ],
-        [
-            4,
-            "First Contentful Paint (FCP)"
-        ],
-        [
-            4,
-            "Cumulative Layout Shift (CLS)"
-        ],
-        [
-            4,
-            "Time to Interactive (TTI)"
-        ],
-        [
-            4,
-            "Temps de Chargement"
-        ],
-        [
-            4,
-            "Optimisation des Images"
-        ],
-        [
-            4,
-            "Minification du Code"
-        ],
-        [
-            4,
-            "Ressources Bloquantes"
-        ],
-        [
-            3,
-            "Analyse de la Qualité du Design"
-        ],
-        [
-            4,
-            "Qualité Globale du Design"
-        ],
-        [
-            4,
-            "Harmonie des Couleurs"
-        ],
-        [
-            4,
-            "Typographie"
-        ],
-        [
-            4,
-            "Adaptabilité Mobile"
-        ],
-        [
-            4,
-            "Visibilité des CTA"
-        ],
-        [
-            4,
-            "Utilisation des Espaces Blancs"
-        ],
-        [
-            4,
-            "Clarté de la Navigation"
-        ],
-        [
-            3,
-            "Audit de Sécurité"
-        ],
-        [
-            4,
-            "HTTPS Activé"
-        ],
-        [
-            4,
-            "Validité du Certificat SSL"
-        ],
-        [
-            4,
-            "En-têtes de Sécurité"
-        ],
-        [
-            4,
-            "Politique de Confidentialité"
-        ],
-        [
-            4,
-            "Conditions d'Utilisation"
-        ],
-        [
-            4,
-            "Consentement aux Cookies"
-        ],
-        [
-            4,
-            "Contenu Mixte"
-        ],
-        [
-            3,
-            "Vérifications Instantanées de Santé"
-        ],
-        [
-            4,
-            "Protocole HTTPS"
-        ],
-        [
-            4,
-            "Sitemap.xml"
-        ],
-        [
-            4,
-            "Robots.txt"
-        ],
-        [
-            4,
-            "Favicon"
-        ],
-        [
-            4,
-            "Certificat SSL"
-        ],
-        [
-            4,
-            "Viewport Mobile"
-        ],
-        [
-            4,
-            "Redirection WWW"
-        ],
-        [
-            4,
-            "Temps de Réponse"
-        ],
-        [
-            2,
-            "Pourquoi utiliser cet outil gratuit ?"
-        ],
-        [
-            3,
-            "Analyse Visuelle Avancée"
-        ],
-        [
-            3,
-            "40+ Vérifications Complètes"
-        ],
-        [
-            3,
-            "Feuille de Route Personnalisée"
-        ],
-        [
-            3,
-            "Résultats Progressifs Instantanés"
-        ],
-        [
-            3,
-            "Références Sectorielles Spécifiques"
-        ],
-        [
-            3,
-            "100 % gratuit pour toujours"
-        ],
-        [
-            3,
-            "Prêt à analyser votre site web ?"
-        ],
-        [
-            2,
-            "Analyseur de site web vs audit SEO manuel"
+            "Analyse de site web : outil gratuit ou audit manuel ?"
         ],
         [
             2,
@@ -258,39 +22,31 @@
         ],
         [
             3,
-            "Que vérifie l'Analyseur de site web ?"
-        ],
-        [
-            3,
-            "Comment fonctionne l'analyse du design ?"
-        ],
-        [
-            3,
-            "Que sont les Core Web Vitals et pourquoi sont-ils importants ?"
-        ],
-        [
-            3,
-            "Quel est le niveau de précision de la détection du secteur ?"
-        ],
-        [
-            3,
-            "Qu'est-ce qui est inclus dans le plan d'amélioration personnalisé ?"
-        ],
-        [
-            3,
-            "? quelle fréquence l'analyse est-elle mise en cache ?"
-        ],
-        [
-            3,
-            "Puis-je partager les résultats de mon analyse de site web ?"
-        ],
-        [
-            3,
-            "Qu'est-ce qui différencie cet outil des autres analyseurs de site web ?"
+            "Que vérifie l'analyse SEO de cet analyseur de site web ?"
         ],
         [
             3,
             "L'audit SEO est-il vraiment gratuit et sans inscription ?"
+        ],
+        [
+            3,
+            "Que sont les Core Web Vitals et pourquoi comptent-ils ?"
+        ],
+        [
+            3,
+            "À quelle fréquence l'analyse est-elle mise à jour ?"
+        ],
+        [
+            3,
+            "Puis-je recevoir ou partager le résultat de mon analyse de site web ?"
+        ],
+        [
+            3,
+            "Quelle différence avec un audit SEO manuel ?"
+        ],
+        [
+            3,
+            "Pouvez-vous corriger les problèmes détectés ? Combien ça coûte ?"
         ],
         [
             2,
@@ -298,13 +54,13 @@
         ],
         [
             2,
-            "Besoin d'un Outil Personnalisé pour Votre Entreprise ?"
+            "Un nouveau site ou une refonte ?"
         ]
     ],
     "links": {
-        "internal": 69,
+        "internal": 73,
         "external": 6,
-        "fragment": 2,
+        "fragment": 1,
         "other": 0
     },
     "fragment_ids": [],

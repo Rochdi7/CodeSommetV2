@@ -9,6 +9,11 @@
             <a href="mailto:{{ $lead->email }}" style="color:#00AEEF; text-decoration:none;">{{ $lead->email }}</a>
         </x-mail-field-row>
         <x-mail-field-row label="Nom" :value="$lead->name" />
+        @if ($lead->phone)
+            <x-mail-field-row label="WhatsApp">
+                <a href="https://api.whatsapp.com/send?phone={{ preg_replace('/\D+/', '', $lead->phone) }}" style="color:#00AEEF; text-decoration:none;">{{ $lead->phone }}</a>
+            </x-mail-field-row>
+        @endif
         <x-mail-field-row label="Outil" :value="$r['tool'] ?? $lead->tool_slug" />
         <x-mail-field-row label="Site analysé" :value="$lead->target_url" />
         <x-mail-field-row label="Score" :value="$lead->score !== null ? $lead->score . ' / 100' : null" />

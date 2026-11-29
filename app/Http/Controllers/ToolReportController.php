@@ -37,6 +37,8 @@ class ToolReportController extends Controller
             $v = $request->validate([
                 'email' => 'required|email:rfc|max:255',
                 'name' => 'nullable|string|max:100',
+                // WhatsApp facultatif (bloc lead de l'Analyseur) : chiffres, espaces, + ( ) . - uniquement.
+                'phone' => ['nullable', 'string', 'max:32', 'regex:/^\+?[0-9][0-9 ().-]{5,30}$/'],
                 'slug' => ['required', 'string', 'regex:/^[a-z0-9-]{2,80}$/'],
                 'url' => 'nullable|string|max:2048',
                 'website' => 'nullable|size:0', // honeypot
@@ -96,6 +98,7 @@ class ToolReportController extends Controller
         $lead = ToolReportRequest::create([
             'email' => $email,
             'name' => isset($v['name']) ? trim(strip_tags($v['name'])) ?: null : null,
+            'phone' => $this->phone($v['phone'] ?? null),
             'tool_slug' => $v['slug'],
             'target_url' => $summary['url'],
             'score' => $summary['score'],
@@ -127,6 +130,13 @@ class ToolReportController extends Controller
         }
 
         return response()->json(['success' => true, 'message' => __('C\'est envoyé ! Le rapport arrive dans votre boîte de réception.')]);
+    }
+
+    private function phone(?string $phone): ?string
+    {
+        $phone = trim((string) preg_replace('/\s+/', ' ', (string) $phone));
+
+        return $phone === '' ? null : $phone;
     }
 
     private function sameSite(?string $stored, ?string $given): bool

@@ -217,6 +217,8 @@
     $sdFaqNs = match ($sdRouteName) {
         'service' => isset($sdSlug) ? "services/{$sdSlug}-agency" : null,
         'location' => isset($sdCity) ? "locations/web-development-company-{$sdCity}" : null,
+        // Pages outils dont la FAQ visible lit faq_q1..N (website-analyzer, crawl-visualizer).
+        'tool' => isset($sdSlug) ? "tools/{$sdSlug}" : null,
         default => null,
     };
     if ($sdFaqNs) {

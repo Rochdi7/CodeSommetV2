@@ -65,6 +65,34 @@ class ToolReportEmailTest extends TestCase
         Mail::assertSent(ToolReportReceived::class);
     }
 
+    public function test_optional_whatsapp_number_is_stored_with_the_lead(): void
+    {
+        $this->scan();
+
+        $this->postJson('/tools/report-email', [
+            'email' => 'lead@example.com',
+            'phone' => ' +212  600 000 000 ',
+            'slug' => 'website-analyzer',
+            'url' => 'https://8.8.8.8/',
+        ])->assertOk()->assertJson(['success' => true]);
+
+        $this->assertSame('+212 600 000 000', ToolReportRequest::sole()->phone);
+        Mail::assertSent(ToolReportReceived::class, fn ($m) => str_contains($m->render(), '+212 600 000 000'));
+    }
+
+    public function test_invalid_whatsapp_number_is_rejected(): void
+    {
+        $this->scan();
+
+        $this->postJson('/tools/report-email', [
+            'email' => 'lead@example.com',
+            'phone' => 'https://spam.example',
+            'slug' => 'website-analyzer',
+        ])->assertStatus(422);
+
+        $this->assertSame(0, ToolReportRequest::count());
+    }
+
     public function test_email_renders_the_report(): void
     {
         $this->scan();

@@ -197,6 +197,7 @@
         if (old) old.remove();
         var oldTech = document.getElementById('tool-results');
         if (oldTech) oldTech.remove();
+        removeSticky();
         current = null;
     }
 
@@ -335,15 +336,31 @@
             (data.audit && checksRun ? csT(', puis {n} contrôles techniques détaillés ci-dessous.', { n: checksRun }) : '.');
 
         var sumMount = r.root.querySelector('[data-srp-summary]');
+        var weak = weakest(data);
+        var wa = waLink(r, score, weak);
         if (sumMount && score !== null) sumMount.innerHTML = summaryHtml(r, score, work, goodCount);
 
-        // « Recevez ce rapport par e-mail » juste sous la synthèse (report-capture.js).
-        if (sumMount && window.CodeSommetReportCapture) {
-            window.CodeSommetReportCapture.mount(sumMount, 'beforeend', { slug: 'website-analyzer', url: data.analyzedUrl || r.url });
+        // Bloc lead juste sous le score : rapport complet par e-mail (+ WhatsApp
+        // facultatif, report-capture.js) ou correction par un expert sur WhatsApp.
+        if (sumMount) {
+            sumMount.insertAdjacentHTML('beforeend', leadHtml(r, score, work, weak, wa));
+            var formMount = sumMount.querySelector('[data-srp-lead-form]');
+            if (formMount && window.CodeSommetReportCapture) {
+                window.CodeSommetReportCapture.mount(formMount, 'beforeend', {
+                    slug: 'website-analyzer',
+                    url: data.analyzedUrl || r.url,
+                    phone: true,
+                    title: csT('Recevoir le rapport complet par e-mail'),
+                    button: csT('Recevoir le rapport'),
+                    track: 'Analyseur : rapport complet par e-mail',
+                    onSuccess: function () { leadDone(r); }
+                });
+            }
         }
+        stickyBar(r, wa);
 
         var ctaMount = r.root.querySelector('[data-srp-cta]');
-        if (ctaMount) ctaMount.innerHTML = ctaHtml(r, score, work);
+        if (ctaMount) ctaMount.innerHTML = ctaHtml(r, score, work, wa);
 
         // La carte « On corrige ça pour vous » de bas de page fait doublon ici.
         var pageCta = document.querySelector('[data-tool-fix-cta]');
@@ -372,7 +389,132 @@
             '</div></section>';
     }
 
-    function ctaHtml(r, score, work) {
+    /* Rubrique la plus faible de l'audit complet (clé `audit.sections`).
+     * Les rubriques qui parlent à un dirigeant (SEO, vitesse, sécurité…)
+     * passent avant les rubriques annexes (réseaux, mesure, console). */
+    var CORE_SECTIONS = ['onpage', 'performance', 'security', 'technical', 'content', 'accessibility', 'links', 'images'];
+
+    function weakest(data) {
+        var secs = ((data && data.audit && data.audit.sections) || []).filter(function (s) {
+            return s && s.score !== null && s.score !== undefined && isFinite(Number(s.score));
+        });
+        var pick = function (list) {
+            var w = null;
+            list.forEach(function (s) { if (!w || Number(s.score) < Number(w.score)) w = s; });
+            return w;
+        };
+        var core = secs.filter(function (s) { return CORE_SECTIONS.indexOf(s.key) !== -1 && Number(s.score) < 100; });
+        return pick(core.length ? core : secs);
+    }
+
+    function waLink(r, score, weak) {
+        var txt = csT('Bonjour CodeSommet ! Je viens d\'analyser {url} avec votre analyseur : score {score}/100.', {
+            url: (r.data && r.data.analyzedUrl) || r.url,
+            score: score === null ? '?' : score
+        });
+        if (weak) txt += ' ' + csT('Point le plus faible : {cat} ({s}/100).', { cat: weak.title, s: Math.round(Number(weak.score)) });
+        txt += ' ' + csT('Pouvez-vous corriger les problèmes détectés ?');
+        return 'https://api.whatsapp.com/send?phone=' + WA_PHONE + '&text=' + encodeURIComponent(txt);
+    }
+
+    function leadHtml(r, score, work, weak, wa) {
+        var title;
+        if (weak) {
+            var e = Number(weak.errors) || 0, w = Number(weak.warnings) || 0;
+            var issues = e > 0 ? (e > 1 ? csT('{n} problèmes critiques', { n: e }) : csT('{n} problème critique', { n: e }))
+                : w > 0 ? (w > 1 ? csT('{n} points à améliorer', { n: w }) : csT('{n} point à améliorer', { n: w })) : '';
+            title = csT('Votre score « {cat} » : {score}/100', { cat: weak.title, score: Math.round(Number(weak.score)) }) + (issues ? ' — ' + issues : '');
+        } else if (score !== null) {
+            title = csT('Votre score : {score}/100', { score: score }) +
+                (work.length ? ' — ' + (work.length > 1 ? csT('{n} points à corriger', { n: work.length }) : csT('{n} point à corriger', { n: work.length })) : '');
+        } else {
+            title = csT('Votre rapport est prêt');
+        }
+
+        return '<section class="srp-lead srp-in" id="srp-lead" aria-labelledby="srp-lead-t">' +
+            '<p class="srp-eyebrow">' + csT('Étape suivante') + '</p>' +
+            '<p class="srp-lead-t" id="srp-lead-t">' + esc(title) + '</p>' +
+            '<p class="srp-lead-sub">' + csT('Recevez le rapport complet avec la correction de chaque point, ou confiez les corrections à un expert CodeSommet.') + '</p>' +
+            '<div class="srp-lead-grid">' +
+            '<div class="srp-lead-col" data-srp-lead-form></div>' +
+            '<div class="srp-lead-col srp-lead-col--wa">' +
+            '<p class="srp-lead-or">' + csT('Vous préférez qu\'on s\'en occupe ?') + '</p>' +
+            '<a class="srp-lead-wa" href="' + esc(wa) + '" target="_blank" rel="noopener noreferrer" data-track="Analyseur : corriger avec un expert (WhatsApp)">' +
+            svg('whatsapp') + '<span>' + csT('Corriger avec un expert sur WhatsApp') + '</span></a>' +
+            '<p class="srp-lead-note">' + csT('Votre URL et votre score sont déjà dans le message. Devis gratuit, sans engagement.') + '</p>' +
+            '</div></div></section>';
+    }
+
+    /* E-mail envoyé : le bouton « rapport » de la barre mobile n'a plus d'objet. */
+    function leadDone(r) {
+        var mail = document.querySelector('[data-srp-sticky] .srp-sticky-mail');
+        if (mail) mail.remove();
+        if (r && r.root) r.root.setAttribute('data-srp-lead-sent', '1');
+    }
+
+    /* ── Barre mobile fixe (après les résultats, refermable) ───────────── */
+
+    var STICKY_OFF = 'cs_srp_sticky_off';
+
+    function removeSticky() {
+        var old = document.querySelector('[data-srp-sticky]');
+        if (old) {
+            if (old._srpObs) old._srpObs.disconnect();
+            old.remove();
+        }
+        document.documentElement.classList.remove('srp-sticky-on');
+    }
+
+    function stickyBar(r, wa) {
+        removeSticky();
+        try { if (window.sessionStorage.getItem(STICKY_OFF) === '1') return; } catch (e) { /* stockage bloqué */ }
+
+        document.body.insertAdjacentHTML('beforeend',
+            '<div class="srp-sticky" data-srp-sticky role="region" aria-label="' + esc(csT('Actions sur votre rapport')) + '" hidden>' +
+            '<a class="srp-sticky-wa" href="' + esc(wa) + '" target="_blank" rel="noopener noreferrer" data-track="Analyseur : barre mobile WhatsApp">' +
+            svg('whatsapp', 'srp-i-xs') + '<span>' + csT('Expert WhatsApp') + '</span></a>' +
+            '<a class="srp-sticky-mail" href="#srp-lead" data-track="Analyseur : barre mobile e-mail">' +
+            svg('mail', 'srp-i-xs') + '<span>' + csT('Rapport par e-mail') + '</span></a>' +
+            '<button type="button" class="srp-sticky-x" aria-label="' + esc(csT('Fermer la barre')) + '" data-track="Analyseur : fermer la barre mobile">' +
+            '<svg class="srp-i-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button>' +
+            '</div>');
+        var bar = document.querySelector('[data-srp-sticky]');
+        if (r.root.getAttribute('data-srp-lead-sent') === '1') leadDone(r);
+
+        bar.addEventListener('click', function (e) {
+            if (e.target.closest('.srp-sticky-x')) {
+                try { window.sessionStorage.setItem(STICKY_OFF, '1'); } catch (err) { /* ignore */ }
+                removeSticky();
+                return;
+            }
+            if (e.target.closest('.srp-sticky-mail')) {
+                var lead = document.getElementById('srp-lead');
+                if (!lead) return;
+                e.preventDefault();
+                lead.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                var input = lead.querySelector('input[type="email"]');
+                if (input) setTimeout(function () { input.focus({ preventScroll: true }); }, 450);
+            }
+        });
+
+        // Masquée tant que le bloc lead est à l'écran (pas de doublon visible).
+        var lead = document.getElementById('srp-lead');
+        var show = function (visible) {
+            bar.hidden = !visible;
+            document.documentElement.classList.toggle('srp-sticky-on', visible);
+        };
+        if (lead && 'IntersectionObserver' in window) {
+            var obs = new IntersectionObserver(function (entries) {
+                entries.forEach(function (en) { show(!en.isIntersecting && en.boundingClientRect.top < 0); });
+            });
+            obs.observe(lead);
+            bar._srpObs = obs;
+        } else {
+            show(true);
+        }
+    }
+
+    function ctaHtml(r, score, work, wa) {
         var low = score === null || score < 80;
         var title = score === null
             ? csT('Des points freinent votre site.')
@@ -381,8 +523,7 @@
         var sub = low
             ? csT('À ce niveau, corriger un point à la fois change rarement les résultats. Lors d\'un appel gratuit, nous vous montrons ce que nous referions en premier, et en combien de temps.')
             : csT('Les derniers points sont souvent les plus rentables. Lors d\'un appel gratuit, nous vous montrons quoi corriger en premier.');
-        var wa = 'https://api.whatsapp.com/send?phone=' + WA_PHONE + '&text=' +
-            encodeURIComponent(csT('Bonjour CodeSommet ! Je viens d\'analyser {host} (score {score}/100). Pouvez-vous m\'aider à corriger les points relevés ?', { host: r.host, score: (score === null ? '?' : score) }));
+        wa = wa || waLink(r, score, null);
 
         var audit = r.data && r.data.audit;
         var topIssues = [];
@@ -412,7 +553,7 @@
             '<a href="#" class="srp-cta-btn" ' + CAL_ATTRS + ' data-track="Analyseur : réserver un appel">' +
             svg('call') + '<span>' + csT('Réserver un appel') + '</span>' + svg('arrow', 'srp-i srp-arrow') + '</a>' +
             '<p class="srp-cta-note">' + csT('Un appel court. Sans engagement.') + '</p>' +
-            '<a class="srp-cta-wa" href="' + esc(wa) + '" target="_blank" rel="noopener noreferrer">' +
+            '<a class="srp-cta-wa" href="' + esc(wa) + '" target="_blank" rel="noopener noreferrer" data-track="Analyseur : écrire sur WhatsApp (fin du rapport)">' +
             svg('whatsapp', 'srp-i-xs') + csT('Vous préférez écrire ? Discutons sur WhatsApp') + '</a>' +
             '</section>';
     }

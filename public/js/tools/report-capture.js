@@ -47,16 +47,20 @@
             (Array.isArray(d.recommendations) && d.recommendations.length > 0);
     }
 
-    function html(id, host) {
+    function html(id, host, opts) {
+        opts = opts || {};
         var mailIco = '<svg class="rcap-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>';
         return '<section class="rcap" data-rcap aria-labelledby="' + id + '-t">' +
-            '<p class="rcap-t" id="' + id + '-t">' + csT('Vous voulez ce rapport par écrit ? Nous vous l\'envoyons par e-mail, avec la correction à faire pour chaque point. Gratuit.') + '</p>' +
+            '<p class="rcap-t" id="' + id + '-t">' + esc(opts.title || csT('Vous voulez ce rapport par écrit ? Nous vous l\'envoyons par e-mail, avec la correction à faire pour chaque point. Gratuit.')) + '</p>' +
             '<form class="rcap-form" novalidate>' +
             '<label class="rcap-sr" for="' + id + '-e">' + csT('Votre adresse e-mail') + '</label>' +
             '<input class="rcap-input" id="' + id + '-e" type="email" name="email" required autocomplete="email" inputmode="email" ' +
             'placeholder="' + esc(csT('vous')) + '@' + esc(host || csT('votre-site.ma')) + '" />' +
+            (opts.phone ? '<label class="rcap-sr" for="' + id + '-p">' + csT('Votre numéro WhatsApp (facultatif)') + '</label>' +
+                '<input class="rcap-input rcap-input--phone" id="' + id + '-p" type="tel" name="phone" autocomplete="tel" inputmode="tel" maxlength="32" ' +
+                'placeholder="' + esc(csT('WhatsApp (facultatif)')) + '" />' : '') +
             '<input class="rcap-hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" />' +
-            '<button class="rcap-btn" type="submit" data-track="Outils : rapport par e-mail">' + mailIco + '<span>' + csT('Recevoir le rapport') + '</span></button>' +
+            '<button class="rcap-btn" type="submit" data-track="' + esc(opts.track || 'Outils : rapport par e-mail') + '">' + mailIco + '<span>' + esc(opts.button || csT('Recevoir le rapport')) + '</span></button>' +
             '</form>' +
             '<p class="rcap-note">' + csT('Un seul e-mail avec votre rapport. Pas de newsletter, pas de relance automatique.') + '</p>' +
             '<p class="rcap-msg" role="status" aria-live="polite" hidden></p>' +
@@ -69,7 +73,7 @@
         if (old) old.remove();
 
         var id = 'rcap-' + (++seq);
-        target.insertAdjacentHTML(position || 'beforeend', html(id, hostOf(opts.url)));
+        target.insertAdjacentHTML(position || 'beforeend', html(id, hostOf(opts.url), opts));
         var box = document.querySelector('[data-rcap]');
         bind(box, opts);
         return box;
@@ -78,6 +82,7 @@
     function bind(box, opts) {
         var form = box.querySelector('form');
         var input = box.querySelector('input[type="email"]');
+        var phone = box.querySelector('input[name="phone"]');
         var btn = box.querySelector('button[type="submit"]');
         var msg = box.querySelector('.rcap-msg');
         var busy = false;
@@ -99,6 +104,14 @@
                 return;
             }
             input.removeAttribute('aria-invalid');
+            var tel = phone ? phone.value.trim() : '';
+            if (tel && !/^\+?[0-9][0-9 ().-]{5,30}$/.test(tel)) {
+                phone.setAttribute('aria-invalid', 'true');
+                say(csT('Numéro WhatsApp invalide : chiffres uniquement, avec l\'indicatif (ex. +212 6…).'), false);
+                phone.focus();
+                return;
+            }
+            if (phone) phone.removeAttribute('aria-invalid');
 
             // analytics.js ajoute cs_vid / cs_sid au formulaire (phase de capture).
             var fd = new FormData(form);
@@ -106,6 +119,7 @@
                 email: email,
                 slug: opts.slug,
                 url: opts.url || null,
+                phone: tel || undefined,
                 website: fd.get('website') || '',
                 cs_vid: fd.get('cs_vid') || undefined,
                 cs_sid: fd.get('cs_sid') || undefined
@@ -135,6 +149,7 @@
                         if (typeof window.csTrack === 'function') {
                             window.csTrack('form_submit', { label: 'rapport-outil:' + opts.slug, kind: 'tool_report' });
                         }
+                        if (typeof opts.onSuccess === 'function') opts.onSuccess({ phone: !!tel });
                     } else {
                         say(j.message || csT('L\'envoi a échoué. Réessayez.'), false);
                     }

@@ -379,5 +379,26 @@ window.CS_I18N = Object.assign(window.CS_I18N || {}, {
     "{n} contrôles réussis": "{n} checks passed",
     "{n} contrôle réussi": "{n} check passed",
     "Comment corriger :": "How to fix:",
-    "Audit complet du site": "Full site audit"
+    "Audit complet du site": "Full site audit",
+    // Analyseur : bloc lead sous le score + barre mobile (site-report.js).
+    "Recevoir le rapport complet par e-mail": "Get the full report by email",
+    "Bonjour CodeSommet ! Je viens d'analyser {url} avec votre analyseur : score {score}/100.": "Hi CodeSommet! I just analyzed {url} with your analyzer: score {score}/100.",
+    "Point le plus faible : {cat} ({s}/100).": "Weakest area: {cat} ({s}/100).",
+    "Pouvez-vous corriger les problèmes détectés ?": "Can you fix the issues it found?",
+    "{n} points à améliorer": "{n} things to improve",
+    "{n} point à améliorer": "{n} thing to improve",
+    "Votre score « {cat} » : {score}/100": "Your \"{cat}\" score: {score}/100",
+    "Votre score : {score}/100": "Your score: {score}/100",
+    "{n} points à corriger": "{n} issues to fix",
+    "{n} point à corriger": "{n} issue to fix",
+    "Votre rapport est prêt": "Your report is ready",
+    "Étape suivante": "Next step",
+    "Recevez le rapport complet avec la correction de chaque point, ou confiez les corrections à un expert CodeSommet.": "Get the full report with the fix for every issue, or let a CodeSommet expert handle the fixes.",
+    "Vous préférez qu'on s'en occupe ?": "Rather have us handle it?",
+    "Corriger avec un expert sur WhatsApp": "Fix it with an expert on WhatsApp",
+    "Votre URL et votre score sont déjà dans le message. Devis gratuit, sans engagement.": "Your URL and score are already in the message. Free quote, no commitment.",
+    "Actions sur votre rapport": "Report actions",
+    "Expert WhatsApp": "WhatsApp expert",
+    "Rapport par e-mail": "Email report",
+    "Fermer la barre": "Close the bar"
 });

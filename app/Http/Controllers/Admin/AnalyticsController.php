@@ -156,7 +156,7 @@ class AnalyticsController extends Controller
                 ->latest()->limit(300)->get()
                 ->map(fn ($m) => [
                     'type' => 'tool_report', 'id' => $m->id, 'at' => $m->created_at,
-                    'name' => $m->name, 'email' => $m->email, 'phone' => null, 'company' => null,
+                    'name' => $m->name, 'email' => $m->email, 'phone' => $m->phone, 'company' => null,
                     'detail' => trim(implode(' · ', array_filter([$m->report['tool'] ?? $m->tool_slug, $m->target_url, $m->score !== null ? $m->score . '/100' : null]))),
                     'message' => null, 'status' => $m->emailed_at ? 'envoyé' : 'échec envoi',
                     'session_id' => $m->analytics_session_id, 'visitor_id' => $m->visitor_id, 'ip' => $m->ip_address,
