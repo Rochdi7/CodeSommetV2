@@ -3,7 +3,8 @@
 namespace App\Services\ToolReports;
 
 use App\Models\ToolReportRequest;
-use Barryvdh\DomPDF\Facade\Pdf;
+use Dompdf\Dompdf;
+use Dompdf\Options;
 use Illuminate\Support\Facades\URL;
 use Illuminate\Support\Str;
 
@@ -11,6 +12,10 @@ use Illuminate\Support\Str;
  * Rapport PDF d'un lead « rapport outil » : même contenu que l'e-mail
  * (résumé mis en cache côté serveur), joint à l'e-mail et téléchargeable
  * via un lien signé (7 jours).
+ *
+ * Dompdf est appelé directement (pas la façade barryvdh) : le rendu ne
+ * dépend pas de la découverte des paquets, que deploy.sh a déjà sautée sur
+ * l'hébergement mutualisé (proc_open désactivé).
  */
 final class ToolReportPdf
 {
@@ -18,10 +23,18 @@ final class ToolReportPdf
 
     public static function render(ToolReportRequest $lead): string
     {
-        return Pdf::loadView('pdf.tool-report', ['lead' => $lead])
-            ->setPaper('a4')
-            ->setOption(['defaultFont' => 'DejaVu Sans', 'isRemoteEnabled' => false, 'isFontSubsettingEnabled' => true])
-            ->output();
+        $options = new Options();
+        $options->set('defaultFont', 'DejaVu Sans');
+        $options->set('isRemoteEnabled', false);
+        $options->set('isFontSubsettingEnabled', true);
+        $options->set('tempDir', sys_get_temp_dir());
+
+        $dompdf = new Dompdf($options);
+        $dompdf->loadHtml(view('pdf.tool-report', ['lead' => $lead])->render(), 'UTF-8');
+        $dompdf->setPaper('A4');
+        $dompdf->render();
+
+        return (string) $dompdf->output();
     }
 
     public static function filename(ToolReportRequest $lead): string
