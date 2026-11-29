@@ -20,7 +20,7 @@ final class TrackingIntegrations
     public const DEFAULT_GA4 = 'G-3S8MG2YJ1K';
 
     /** Site GTM container, on by default (an admin edit still overrides it). */
-    public const DEFAULT_GTM = 'GTM-559SHH9V';
+    public const DEFAULT_GTM = 'GTM-W58BSSFR';
 
     /** @var array<string, array{label:string, pattern:string, example:string}> */
     public const IDS = [
