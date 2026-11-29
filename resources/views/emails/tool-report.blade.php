@@ -87,14 +87,14 @@
 
     <div style="margin-top:28px; padding:22px; background:#0d0d0d; border-radius:14px; text-align:center;">
         <p style="margin:0 0 6px; font-size:17px; font-weight:700; color:#ffffff;">{!! __('Vous voulez qu\'on corrige tout ça ?') !!}</p>
-        <p style="margin:0 0 16px; font-size:13px; color:#cbd5e1; line-height:1.6;">{!! __('Lors d\'un appel gratuit, nous vous montrons ce que nous corrigerions en premier, et en combien de temps.') !!}</p>
-        <a href="{{ $calUrl }}" style="display:inline-block; background:#00AEEF; color:#ffffff; font-size:14px; font-weight:600; text-decoration:none; padding:12px 24px; border-radius:999px;">{{ __('Réserver un appel') }}</a>
-        <p style="margin:14px 0 0; font-size:12px;"><a href="{{ $waUrl }}" style="color:#cbd5e1;">{{ __('Vous préférez écrire ? Discutons sur WhatsApp') }}</a></p>
+        <p style="margin:0 0 16px; font-size:13px; color:#cbd5e1; line-height:1.6;">{!! __('Envoyez-nous ce rapport sur WhatsApp : nous vous disons quoi corriger en premier. Devis gratuit sous 24 h, sans engagement.') !!}</p>
+        <a href="{{ $waUrl }}" style="display:inline-block; background:#25A36A; color:#ffffff; font-size:14px; font-weight:600; text-decoration:none; padding:12px 24px; border-radius:999px;">{{ __('Corriger avec un expert sur WhatsApp') }}</a>
+        <p style="margin:14px 0 0; font-size:12px;"><a href="{{ $calUrl }}" style="color:#cbd5e1;">{{ __('Vous préférez un appel ? Réservez un créneau') }}</a></p>
     </div>
 
     <p style="margin:24px 0 0; font-size:12px; color:#94a3b8; line-height:1.6;">
         {!! __('Rapport généré par l\'outil gratuit') !!} <a href="{{ url('/tools/' . $lead->tool_slug) }}" style="color:#00AEEF; text-decoration:none;">{{ $r['tool'] ?? $lead->tool_slug }}</a>.
-        {{ __('Un seul e-mail : pas de newsletter, pas de relance automatique.') }}
+        {{ __('Vous recevez aussi nos conseils SEO (1 e-mail par mois maximum). Pour ne plus les recevoir, répondez simplement « STOP » à cet e-mail.') }}
     </p>
 
 </x-mail-layout>

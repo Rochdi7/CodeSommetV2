@@ -5,12 +5,15 @@ namespace App\Http\Controllers;
 use App\Mail\ToolReportMail;
 use App\Mail\ToolReportReceived;
 use App\Models\AnalyticsSession;
+use App\Models\NewsletterSubscriber;
 use App\Models\ToolReportRequest;
+use App\Services\ToolReports\ToolReportPdf;
 use App\Services\ToolReports\ToolReportStore;
 use App\Services\ToolReports\ToolReportSummary;
 use App\Support\ApiTranslator;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
+use Illuminate\Http\Response;
 use Illuminate\Support\Facades\Log;
 use Illuminate\Support\Facades\Mail;
 use Illuminate\Support\Facades\RateLimiter;
@@ -84,9 +87,14 @@ class ToolReportController extends Controller
             ->where('tool_slug', $v['slug'])
             ->where('target_url', $summary['url'])
             ->where('created_at', '>=', now()->subMinutes(self::DEDUPE_MINUTES))
-            ->exists();
+            ->latest('id')
+            ->first();
         if ($recent) {
-            return response()->json(['success' => true, 'message' => __('Rapport déjà envoyé : vérifiez votre boîte de réception (et les indésirables).')]);
+            return response()->json([
+                'success' => true,
+                'message' => __('Rapport déjà envoyé : vérifiez votre boîte de réception (et les indésirables).'),
+                'pdf_url' => ToolReportPdf::url($recent),
+            ]);
         }
 
         $rateKey = 'tool-report-recipient:' . sha1($email);
@@ -114,13 +122,17 @@ class ToolReportController extends Controller
             Log::warning('Tool report lead #' . $lead->id . ' could not be linked to its analytics session: ' . $e->getMessage());
         }
 
+        $this->subscribe($lead);
+
+        // Le PDF reste téléchargeable même si l'e-mail ne part pas : le lead est
+        // enregistré et l'échec est journalisé pour l'équipe.
+        $mailed = true;
         try {
             Mail::to($lead->email)->locale(app()->getLocale())->send(new ToolReportMail($lead));
             $lead->forceFill(['emailed_at' => now()])->save();
         } catch (\Throwable $e) {
+            $mailed = false;
             Log::error('Tool report lead #' . $lead->id . ' email failed: ' . $e->getMessage());
-
-            return response()->json(['success' => false, 'message' => __('L\'envoi a échoué. Réessayez dans un instant.')], 502);
         }
 
         try {
@@ -129,7 +141,51 @@ class ToolReportController extends Controller
             Log::error('Tool report lead #' . $lead->id . ' admin notification failed: ' . $e->getMessage());
         }
 
-        return response()->json(['success' => true, 'message' => __('C\'est envoyé ! Le rapport arrive dans votre boîte de réception.')]);
+        return response()->json([
+            'success' => true,
+            'mailed' => $mailed,
+            'message' => $mailed
+                ? __('C\'est envoyé ! Le rapport PDF arrive dans votre boîte de réception.')
+                : __('Votre rapport est prêt : téléchargez-le ci-dessous.'),
+            'pdf_url' => ToolReportPdf::url($lead),
+        ]);
+    }
+
+    /** GET /tools/report-pdf/{lead} (lien signé, 7 jours) : le rapport PDF du lead. */
+    public function pdf(Request $request, int $lead): Response
+    {
+        $model = ToolReportRequest::findOrFail($lead);
+        $lang = (string) $request->query('lang', '');
+        if (array_key_exists($lang, (array) config('localization.locales', []))) {
+            app()->setLocale($lang);
+        }
+
+        return response(ToolReportPdf::render($model), 200, [
+            'Content-Type' => 'application/pdf',
+            'Content-Disposition' => 'attachment; filename="' . ToolReportPdf::filename($model) . '"',
+            'X-Robots-Tag' => 'noindex, nofollow',
+            'Cache-Control' => 'private, no-store',
+        ]);
+    }
+
+    /**
+     * Demander le rapport = s'inscrire aux conseils SEO (mention affichée sous
+     * le formulaire). Une adresse déjà inscrite n'est pas modifiée.
+     */
+    private function subscribe(ToolReportRequest $lead): void
+    {
+        try {
+            NewsletterSubscriber::firstOrCreate(['email' => $lead->email], [
+                'source' => 'tool-report:' . $lead->tool_slug,
+                'ip_address' => $lead->ip_address,
+                'visitor_id' => $lead->visitor_id,
+                'analytics_session_id' => $lead->analytics_session_id,
+                'is_confirmed' => true,
+                'subscribed_at' => now(),
+            ]);
+        } catch (\Throwable $e) {
+            Log::warning('Tool report lead #' . $lead->id . ' newsletter subscription failed: ' . $e->getMessage());
+        }
     }
 
     private function phone(?string $phone): ?string

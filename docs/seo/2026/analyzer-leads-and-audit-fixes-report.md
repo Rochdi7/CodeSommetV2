@@ -95,6 +95,13 @@ Legend: **Fixed** (this branch) · **Already fixed** (repo/live clean) · **Owne
 
 ---
 
+## 2b. Follow-up: WhatsApp first + PDF report gate (owner request, 29 Nov)
+
+- **WhatsApp is the primary CTA everywhere a report is shown**: end-of-report button ("Discuter sur WhatsApp", call moved to a secondary link), analyzer lead block (WhatsApp column first, filled green), the report box on every tool page (WhatsApp button on top, prefilled with tool name, analysed URL and score), the `tool-fix-cta` card on all 66 tool pages (call = secondary), the report e-mail and the PDF.
+- **PDF report gated by e-mail**: the box now reads "Téléchargez le rapport complet en PDF". Submitting the e-mail stores the lead, subscribes the address to the SEO tips list (`newsletter_subscribers.source = tool-report:<slug>`, notice shown under the form), **sends the PDF automatically as an attachment**, and shows a "Télécharger le PDF" button (signed link, valid 7 days, in the visitor's language). If SMTP fails the visitor still gets the download button and the lead is kept (failure logged).
+- PDF: `barryvdh/laravel-dompdf` 3.1 (pure PHP, no advisories), view `resources/views/pdf/tool-report.blade.php`, ≈ 45 KB with font subsetting.
+- Tests: `ToolReportEmailTest` 11/11 (attachment present, signed link 200 + `%PDF`, unsigned 403, subscription row, mail-failure fallback); Playwright `analyzer-leads` 4/4 incl. PDF download and the end-of-report WhatsApp button.
+
 ## 3. Commits
 
 1. `feat(analyzer)` — page, lead block, sticky bar, phone column, FAQ schema, mail field-row fix, Playwright spec.
@@ -109,17 +116,19 @@ Tests run:
 - `RenderSnapshotTest` 104/104 after regeneration; `ToolReportEmailTest` + contact/quote suites 68/68 (2 new phone tests).
 - Playwright `analyzer-leads.spec.cjs` desktop + mobile, FR + EN: 4/4 (also on minified JS).
 - Playwright `audit.spec.cjs` (46 tools, desktop, minified JS): **0 uncaught JS errors**. Every test still reports "failed same-origin requests" because the spec counts the `/api/track` analytics beacon that is aborted on page close (the spec predates first-party analytics), plus a pre-existing `/tools` card-inventory mismatch — both unrelated to this branch, left for a separate fix of the spec.
-- Full PHPUnit run without snapshots: see final status in the session summary.
+- Full PHPUnit suite: **655 tests, 0 failures** (after the follow-up below).
 
 ## 4. Deploy notes
 
 PuTTY, in order:
 ```
 cd ~/domains/codesommet.com/app && git pull origin main
-cd .. && bash deploy.sh
+cd .. && bash deploy.sh                      # runs composer install → installs dompdf
 cd app && php artisan migrate --force        # adds tool_report_requests.phone
 php artisan config:clear && php artisan view:clear
+ls vendor/dompdf/dompdf >/dev/null && echo dompdf-ok
 ```
+After deploy, run one analysis on the live analyzer and request the PDF with your own address: check the attachment arrives and the download button works.
 No `composer dump-autoload` on prod (deploy.sh handles it; `asset_v()` lives in an autoloaded file already).
 
 ## 5. Owner checklist
@@ -133,4 +142,6 @@ No `composer dump-autoload` on prod (deploy.sh handles it; `asset_v()` lives in 
 - [ ] **LinkedIn** `linkedin.com/in/codesommet`: confirm it is the right profile (crawlers get 999).
 - [ ] **Proof**: no SEO/speed result numbers exist for any case study. A before/after score (e.g. Lighthouse) for one client would make the offer block much stronger.
 - [ ] Re-run the **Semrush** site audit (or share the project with the API account) and the Ahrefs crawl after deploy.
+- [ ] **Newsletter unsubscribe**: PDF requesters are now added to `newsletter_subscribers`, but the site has no public unsubscribe link yet (the notice says "reply STOP"). Add an unsubscribe link before sending any newsletter campaign, and honour STOP replies by hand meanwhile.
+- [ ] **Composer advisories**: `composer audit` lists 35 advisories in existing packages (laravel/framework, symfony/*, guzzle, league/commonmark, flysystem) — unrelated to this branch; plan a `composer update` pass.
 - [ ] **GSC**: request indexing for `/outils/analyseur-site-web` and `/en/tools/website-analyzer`.

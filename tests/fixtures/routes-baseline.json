@@ -823,6 +823,18 @@
     {
         "domain": null,
         "method": "GET|HEAD",
+        "uri": "tools/report-pdf/{lead}",
+        "name": "tools.report-pdf",
+        "action": "App\\Http\\Controllers\\ToolReportController@pdf",
+        "middleware": [
+            "web",
+            "Illuminate\\Routing\\Middleware\\ValidateSignature",
+            "Illuminate\\Routing\\Middleware\\ThrottleRequests:30,1"
+        ]
+    },
+    {
+        "domain": null,
+        "method": "GET|HEAD",
         "uri": "tools/{slug}",
         "name": "tool",
         "action": "Closure",

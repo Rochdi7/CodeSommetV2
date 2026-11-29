@@ -610,7 +610,7 @@
 .srp-lead-t { margin: 0 0 .375rem; font-size: 1.125rem; line-height: 1.35; font-weight: 700; color: #0a0a0a; letter-spacing: -.01em; }
 .srp-lead-sub { margin: 0 0 1.125rem; font-size: .875rem; line-height: 1.55; color: #4B5563; }
 .srp-lead-grid { display: grid; gap: 1rem; }
-@media (min-width: 900px) { .srp-lead-grid { grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); align-items: start; gap: 1.5rem; } }
+@media (min-width: 900px) { .srp-lead-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr); align-items: start; gap: 1.5rem; } }
 .srp-lead .rcap { margin: 0; padding: 0; border: 0; box-shadow: none; background: transparent; }
 .srp-lead .rcap-t { font-size: .9375rem; margin-bottom: .75rem; }
 .srp-lead .rcap-form { flex-wrap: wrap; }
@@ -618,17 +618,46 @@
     .srp-lead .rcap-form .rcap-input { flex: 1 1 12rem; }
     .srp-lead .rcap-form .rcap-btn { flex: 1 1 100%; }
 }
-.srp-lead-col--wa { display: flex; flex-direction: column; gap: .625rem; padding-top: 1rem; border-top: 1px solid #F1F2F4; }
-@media (min-width: 900px) { .srp-lead-col--wa { padding: 0 0 0 1.5rem; border-top: 0; border-left: 1px solid #F1F2F4; } }
+.srp-lead-col--wa { display: flex; flex-direction: column; gap: .625rem; padding-bottom: 1rem; border-bottom: 1px solid #F1F2F4; }
+@media (min-width: 900px) {
+    .srp-lead-col--wa { padding: 0; border-bottom: 0; }
+    .srp-lead-col--mail { padding-left: 1.5rem; border-left: 1px solid #F1F2F4; }
+}
 .srp-lead-or { margin: 0; font-size: .9375rem; font-weight: 700; color: #0a0a0a; }
 .srp-lead-wa {
     display: inline-flex; align-items: center; justify-content: center; gap: .5rem;
     min-height: 3rem; padding: .7rem 1.25rem; border-radius: 999px; font-weight: 600; font-size: .9375rem;
-    border: 2px solid #25A36A; color: #15803D; background: #fff; text-decoration: none;
+    border: 2px solid #25A36A; color: #fff; background: #25A36A; text-decoration: none;
+    box-shadow: 0 8px 20px rgba(37,163,106,.3); transition: background .2s ease, transform .2s ease;
+}
+.srp-lead-wa .srp-i { color: #fff; }
+.srp-lead-wa:hover { background: #1E8A59; border-color: #1E8A59; color: #fff; transform: translateY(-1px); }
+
+/* WhatsApp = CTA principal (fin du rapport, carte tool-fix-cta, encart rapport). */
+.srp-cta-btn--wa { background: #25A36A; box-shadow: 0 8px 24px rgba(37,163,106,.35); }
+.srp-cta-btn--wa:hover { background: #1E8A59; box-shadow: 0 12px 30px rgba(37,163,106,.4); }
+.tfc-btn--wa-primary { background: #25A36A; color: #fff; box-shadow: 0 8px 22px rgba(37,163,106,.32); }
+.tfc-btn--wa-primary:hover { background: #1E8A59; color: #fff; transform: translateY(-2px); }
+.tfc-btn--ghost { border: 2px solid #E5E7EB; color: #0a0a0a; background: #fff; }
+.tfc-btn--ghost:hover { border-color: #00AEEF; color: #0071BC; }
+.rcap-wa-row { display: flex; flex-direction: column; gap: .625rem; margin-bottom: 1rem; }
+@media (min-width: 640px) { .rcap-wa-row { flex-direction: row; align-items: center; justify-content: space-between; gap: 1rem; } }
+.rcap-wa-t { margin: 0; font-size: 1rem; line-height: 1.4; font-weight: 700; color: #0a0a0a; }
+.rcap-wa {
+    display: inline-flex; align-items: center; justify-content: center; gap: .5rem; flex-shrink: 0;
+    min-height: 3rem; padding: 0 1.5rem; border-radius: 999px; background: #25A36A; color: #fff;
+    font-weight: 600; font-size: .9375rem; text-decoration: none; box-shadow: 0 8px 20px rgba(37,163,106,.3);
     transition: background .2s ease, transform .2s ease;
 }
-.srp-lead-wa .srp-i { color: #25A36A; }
-.srp-lead-wa:hover { background: #F0FDF4; color: #15803D; transform: translateY(-1px); }
+.rcap-wa:hover { background: #1E8A59; color: #fff; transform: translateY(-1px); }
+.rcap-wa:focus-visible { outline: 2px solid #1E8A59; outline-offset: 3px; }
+.rcap-or { display: flex; align-items: center; gap: .75rem; margin: 0 0 .875rem; font-size: .75rem; font-weight: 600; color: #6B7280; text-transform: uppercase; letter-spacing: .06em; }
+.rcap-or::before, .rcap-or::after { content: ""; flex: 1; height: 1px; background: #E5E7EB; }
+.rcap-dl { margin: .75rem 0 0; }
+.rcap-dl[hidden] { display: none; }
+.rcap-btn--dl { text-decoration: none; display: inline-flex; }
+.rcap-btn--dl:hover { color: #fff; }
+@media (prefers-reduced-motion: reduce) { .rcap-wa, .tfc-btn--wa-primary { transition: none; } }
 .srp-lead-wa:focus-visible { outline: 2px solid #25A36A; outline-offset: 3px; }
 .srp-lead-note { margin: 0; font-size: .8125rem; line-height: 1.5; color: #6B7280; }
 

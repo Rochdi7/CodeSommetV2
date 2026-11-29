@@ -49,9 +49,19 @@
 
     function html(id, host, opts) {
         opts = opts || {};
-        var mailIco = '<svg class="rcap-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>';
+        var pdfIco = '<svg class="rcap-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M12 18v-6"/><path d="m9 15 3 3 3-3"/></svg>';
+        // WhatsApp d'abord (meilleure conversion), sauf si la page l'affiche déjà
+        // à côté (bloc lead de l'Analyseur : opts.whatsapp === false).
+        var waBlock = opts.whatsapp === false ? '' :
+            '<div class="rcap-wa-row">' +
+            '<p class="rcap-wa-t">' + csT('Le plus rapide : un expert corrige ces points pour vous.') + '</p>' +
+            '<a class="rcap-wa" href="' + esc(waLink(opts, host)) + '" target="_blank" rel="noopener noreferrer" data-track="Outils : corriger avec un expert (WhatsApp)">' +
+            WA_ICO + '<span>' + csT('Corriger avec un expert sur WhatsApp') + '</span></a>' +
+            '</div>' +
+            '<p class="rcap-or"><span>' + csT('ou recevez le rapport complet en PDF') + '</span></p>';
         return '<section class="rcap" data-rcap aria-labelledby="' + id + '-t">' +
-            '<p class="rcap-t" id="' + id + '-t">' + esc(opts.title || csT('Vous voulez ce rapport par écrit ? Nous vous l\'envoyons par e-mail, avec la correction à faire pour chaque point. Gratuit.')) + '</p>' +
+            waBlock +
+            '<p class="rcap-t" id="' + id + '-t">' + esc(opts.title || csT('Téléchargez le rapport complet en PDF, avec la correction de chaque point. Gratuit.')) + '</p>' +
             '<form class="rcap-form" novalidate>' +
             '<label class="rcap-sr" for="' + id + '-e">' + csT('Votre adresse e-mail') + '</label>' +
             '<input class="rcap-input" id="' + id + '-e" type="email" name="email" required autocomplete="email" inputmode="email" ' +
@@ -60,11 +70,27 @@
                 '<input class="rcap-input rcap-input--phone" id="' + id + '-p" type="tel" name="phone" autocomplete="tel" inputmode="tel" maxlength="32" ' +
                 'placeholder="' + esc(csT('WhatsApp (facultatif)')) + '" />' : '') +
             '<input class="rcap-hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" />' +
-            '<button class="rcap-btn" type="submit" data-track="' + esc(opts.track || 'Outils : rapport par e-mail') + '">' + mailIco + '<span>' + esc(opts.button || csT('Recevoir le rapport')) + '</span></button>' +
+            '<button class="rcap-btn" type="submit" data-track="' + esc(opts.track || 'Outils : rapport PDF par e-mail') + '">' + pdfIco + '<span>' + esc(opts.button || csT('Recevoir le PDF')) + '</span></button>' +
             '</form>' +
-            '<p class="rcap-note">' + csT('Un seul e-mail avec votre rapport. Pas de newsletter, pas de relance automatique.') + '</p>' +
+            '<p class="rcap-note">' + csT('Le PDF arrive par e-mail et se télécharge ici. En le demandant, vous vous inscrivez à nos conseils SEO (1 e-mail par mois maximum, désinscription sur simple réponse).') + '</p>' +
             '<p class="rcap-msg" role="status" aria-live="polite" hidden></p>' +
+            '<p class="rcap-dl" hidden><a class="rcap-btn rcap-btn--dl" href="#" download data-track="Outils : télécharger le rapport PDF">' + pdfIco + '<span>' + csT('Télécharger le PDF') + '</span></a></p>' +
             '</section>';
+    }
+
+    var WA_PHONE = '212632582096';
+    var WA_ICO = '<svg class="rcap-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.79-1.47-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.08 1.75-.72 2-1.41.25-.69.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.5h-.01a9.4 9.4 0 0 1-4.8-1.31l-.34-.2-3.57.93.95-3.48-.22-.36a9.4 9.4 0 0 1-1.44-5.02c0-5.2 4.24-9.43 9.44-9.43 2.52 0 4.89.98 6.67 2.77a9.36 9.36 0 0 1 2.76 6.67c0 5.2-4.24 9.43-9.44 9.43m8.03-17.46A11.3 11.3 0 0 0 12.04.7C5.79.7.69 5.8.69 12.06c0 2 .52 3.95 1.52 5.67L.6 23.3l5.7-1.5a11.3 11.3 0 0 0 5.74 1.47h.01c6.26 0 11.35-5.1 11.35-11.36 0-3.03-1.18-5.89-3.32-8.03"/></svg>';
+
+    /* Message WhatsApp pré-rempli : outil, site analysé et score s'ils sont connus. */
+    function waLink(opts, host) {
+        var tool = (document.querySelector('h1') || {}).textContent || '';
+        var txt = csT('Bonjour CodeSommet ! J\'ai utilisé votre outil « {tool} » sur {site}.', {
+            tool: tool.trim().replace(/\s+/g, ' ').slice(0, 80),
+            site: opts.url || host || csT('mon site')
+        });
+        if (typeof opts.score === 'number' && isFinite(opts.score)) txt += ' ' + csT('Score : {score}/100.', { score: Math.round(opts.score) });
+        txt += ' ' + csT('Pouvez-vous corriger les points relevés ?');
+        return 'https://api.whatsapp.com/send?phone=' + WA_PHONE + '&text=' + encodeURIComponent(txt);
     }
 
     function mount(target, position, opts) {
@@ -146,6 +172,11 @@
                         form.hidden = true;
                         box.querySelector('.rcap-note').hidden = true;
                         say(j.message || csT('C\'est envoyé !'), true);
+                        var dl = box.querySelector('.rcap-dl');
+                        if (dl && j.pdf_url && /^https?:\/\//.test(j.pdf_url)) {
+                            dl.querySelector('a').href = j.pdf_url;
+                            dl.hidden = false;
+                        }
                         if (typeof window.csTrack === 'function') {
                             window.csTrack('form_submit', { label: 'rapport-outil:' + opts.slug, kind: 'tool_report' });
                         }

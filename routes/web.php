@@ -151,6 +151,11 @@ Route::group([], function () {
     Route::post('/tools/report-email', [\App\Http\Controllers\ToolReportController::class, 'send'])
         ->middleware('throttle:tool-report')
         ->name('tools.report-email');
+    // Rapport PDF d'un lead (lien signé, 7 jours) : ToolReportController::pdf.
+    Route::get('/tools/report-pdf/{lead}', [\App\Http\Controllers\ToolReportController::class, 'pdf'])
+        ->middleware(['signed', 'throttle:30,1'])
+        ->whereNumber('lead')
+        ->name('tools.report-pdf');
 
     // ─── Contact (Public) ────────────────────────────────────────────────────
     Route::post('/contact', [ContactController::class, 'store'])

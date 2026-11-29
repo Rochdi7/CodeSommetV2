@@ -332,7 +332,8 @@
                 var scoreEl = el.querySelector('.csr-score');
                 var capTarget = scoreEl ? scoreEl.closest('.csr-card') : el.querySelector('.csr-body');
                 window.CodeSommetReportCapture.mount(capTarget, scoreEl ? 'afterend' : 'afterbegin', {
-                    slug: slug, url: data.analyzedUrl || data.url || (document.querySelector('section.max-w-5xl input[type="url"], section.max-w-5xl input[type="text"]') || {}).value
+                    slug: slug, score: typeof data.score === 'number' ? data.score : undefined,
+                    url: data.analyzedUrl || data.url || (document.querySelector('section.max-w-5xl input[type="url"], section.max-w-5xl input[type="text"]') || {}).value
                 });
             }
             if (el) {

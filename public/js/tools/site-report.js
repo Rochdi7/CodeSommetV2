@@ -350,9 +350,10 @@
                     slug: 'website-analyzer',
                     url: data.analyzedUrl || r.url,
                     phone: true,
-                    title: csT('Recevoir le rapport complet par e-mail'),
-                    button: csT('Recevoir le rapport'),
+                    title: csT('Ou recevez le rapport complet en PDF'),
+                    button: csT('Recevoir le PDF'),
                     track: 'Analyseur : rapport complet par e-mail',
+                    whatsapp: false,
                     onSuccess: function () { leadDone(r); }
                 });
             }
@@ -434,15 +435,17 @@
         return '<section class="srp-lead srp-in" id="srp-lead" aria-labelledby="srp-lead-t">' +
             '<p class="srp-eyebrow">' + csT('Étape suivante') + '</p>' +
             '<p class="srp-lead-t" id="srp-lead-t">' + esc(title) + '</p>' +
-            '<p class="srp-lead-sub">' + csT('Recevez le rapport complet avec la correction de chaque point, ou confiez les corrections à un expert CodeSommet.') + '</p>' +
+            '<p class="srp-lead-sub">' + csT('Un expert CodeSommet corrige ces points pour vous, ou recevez le rapport complet en PDF.') + '</p>' +
             '<div class="srp-lead-grid">' +
-            '<div class="srp-lead-col" data-srp-lead-form></div>' +
+            // WhatsApp en premier : meilleure conversion que l'e-mail.
             '<div class="srp-lead-col srp-lead-col--wa">' +
-            '<p class="srp-lead-or">' + csT('Vous préférez qu\'on s\'en occupe ?') + '</p>' +
+            '<p class="srp-lead-or">' + csT('Le plus rapide : on corrige pour vous') + '</p>' +
             '<a class="srp-lead-wa" href="' + esc(wa) + '" target="_blank" rel="noopener noreferrer" data-track="Analyseur : corriger avec un expert (WhatsApp)">' +
             svg('whatsapp') + '<span>' + csT('Corriger avec un expert sur WhatsApp') + '</span></a>' +
             '<p class="srp-lead-note">' + csT('Votre URL et votre score sont déjà dans le message. Devis gratuit, sans engagement.') + '</p>' +
-            '</div></div></section>';
+            '</div>' +
+            '<div class="srp-lead-col srp-lead-col--mail" data-srp-lead-form></div>' +
+            '</div></section>';
     }
 
     /* E-mail envoyé : le bouton « rapport » de la barre mobile n'a plus d'objet. */
@@ -474,7 +477,7 @@
             '<a class="srp-sticky-wa" href="' + esc(wa) + '" target="_blank" rel="noopener noreferrer" data-track="Analyseur : barre mobile WhatsApp">' +
             svg('whatsapp', 'srp-i-xs') + '<span>' + csT('Expert WhatsApp') + '</span></a>' +
             '<a class="srp-sticky-mail" href="#srp-lead" data-track="Analyseur : barre mobile e-mail">' +
-            svg('mail', 'srp-i-xs') + '<span>' + csT('Rapport par e-mail') + '</span></a>' +
+            svg('mail', 'srp-i-xs') + '<span>' + csT('Rapport PDF') + '</span></a>' +
             '<button type="button" class="srp-sticky-x" aria-label="' + esc(csT('Fermer la barre')) + '" data-track="Analyseur : fermer la barre mobile">' +
             '<svg class="srp-i-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button>' +
             '</div>');
@@ -521,8 +524,8 @@
             : low ? csT('Votre site obtient {score} sur 100. Cela vous coûte des clients chaque semaine.', { score: score })
                 : csT('Votre site obtient {score} sur 100. Allons chercher les derniers points.', { score: score });
         var sub = low
-            ? csT('À ce niveau, corriger un point à la fois change rarement les résultats. Lors d\'un appel gratuit, nous vous montrons ce que nous referions en premier, et en combien de temps.')
-            : csT('Les derniers points sont souvent les plus rentables. Lors d\'un appel gratuit, nous vous montrons quoi corriger en premier.');
+            ? csT('À ce niveau, corriger un point à la fois change rarement les résultats. Écrivez-nous sur WhatsApp : nous vous disons ce que nous referions en premier, et en combien de temps.')
+            : csT('Les derniers points sont souvent les plus rentables. Écrivez-nous sur WhatsApp : nous vous disons quoi corriger en premier.');
         wa = wa || waLink(r, score, null);
 
         var audit = r.data && r.data.audit;
@@ -550,11 +553,13 @@
             '<p class="srp-cta-sub">' + esc(sub) + '</p>' +
             (chips ? '<p class="srp-cta-eyebrow">' + csT('À corriger sur {host}', { host: esc(r.host) }) + '</p><ul class="srp-cta-chips">' + chips + '</ul>' : '') +
             '<p class="srp-cta-q">' + csT('Vous voulez qu\'on corrige tout ça ?') + '</p>' +
-            '<a href="#" class="srp-cta-btn" ' + CAL_ATTRS + ' data-track="Analyseur : réserver un appel">' +
-            svg('call') + '<span>' + csT('Réserver un appel') + '</span>' + svg('arrow', 'srp-i srp-arrow') + '</a>' +
-            '<p class="srp-cta-note">' + csT('Un appel court. Sans engagement.') + '</p>' +
-            '<a class="srp-cta-wa" href="' + esc(wa) + '" target="_blank" rel="noopener noreferrer" data-track="Analyseur : écrire sur WhatsApp (fin du rapport)">' +
-            svg('whatsapp', 'srp-i-xs') + csT('Vous préférez écrire ? Discutons sur WhatsApp') + '</a>' +
+            // WhatsApp = bouton principal (message pré-rempli : URL, score, point faible) ;
+            // l'appel Cal.com reste proposé en lien secondaire.
+            '<a class="srp-cta-btn srp-cta-btn--wa" href="' + esc(wa) + '" target="_blank" rel="noopener noreferrer" data-track="Analyseur : corriger sur WhatsApp (fin du rapport)">' +
+            svg('whatsapp') + '<span>' + csT('Discuter sur WhatsApp') + '</span>' + svg('arrow', 'srp-i srp-arrow') + '</a>' +
+            '<p class="srp-cta-note">' + csT('Votre rapport est déjà dans le message. Réponse rapide, sans engagement.') + '</p>' +
+            '<a href="#" class="srp-cta-wa" ' + CAL_ATTRS + ' data-track="Analyseur : réserver un appel (fin du rapport)">' +
+            svg('call', 'srp-i-xs') + csT('Vous préférez un appel ? Réservez un créneau') + '</a>' +
             '</section>';
     }
 

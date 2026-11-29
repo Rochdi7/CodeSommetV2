@@ -3,6 +3,8 @@
 namespace App\Mail;
 
 use App\Models\ToolReportRequest;
+use App\Services\ToolReports\ToolReportPdf;
+use Illuminate\Mail\Mailables\Attachment;
 use Illuminate\Bus\Queueable;
 use Illuminate\Mail\Mailable;
 use Illuminate\Mail\Mailables\Content;
@@ -32,5 +34,14 @@ class ToolReportMail extends Mailable
     public function content(): Content
     {
         return new Content(view: 'emails.tool-report');
+    }
+
+    /** Le rapport en PDF, envoyé automatiquement avec l'e-mail. */
+    public function attachments(): array
+    {
+        return [
+            Attachment::fromData(fn () => ToolReportPdf::render($this->lead), ToolReportPdf::filename($this->lead))
+                ->withMime('application/pdf'),
+        ];
     }
 }

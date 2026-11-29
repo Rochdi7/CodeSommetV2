@@ -15,7 +15,6 @@
     "nav.mobile_blog": "Blog articles",
     "nav.mobile_contact": "Contact our team",
     "nav.mobile_get_quote": "Get a free quote",
-
     "footer.description": "CodeSommet is a digital agency specializing in custom web development, UI/UX design, branding, SEO and e-commerce solutions. We help businesses grow their online presence with modern, high-performance digital solutions.",
     "footer.locations": "Locations",
     "footer.tangier": "Web agency Tangier",
@@ -46,7 +45,6 @@
     "footer.refund_policy": "Refunds",
     "footer.cookie_policy": "Cookie management",
     "footer.acceptable_use": "Acceptable use",
-
     "layout.org_description": "Digital agency specializing in custom web development, UI/UX design, branding, SEO, e-commerce solutions and digital marketing.",
     "layout.default_title": "CodeSommet - Digital Agency | Web Development, Design & SEO",
     "layout.default_description": "Digital agency specializing in custom web development, UI/UX design, branding, SEO, e-commerce and digital marketing. Get your free quote today.",
@@ -59,7 +57,6 @@
     "sd.locations": "Locations",
     "sd.our_work": "Our Work",
     "sd.knows_about": "Custom web development|SaaS platform development|E-commerce websites|UI/UX design|SEO|Next.js and React development|Dashboards and business applications",
-
     "common.free_consultation": "Book a Free Consultation",
     "common.get_started": "Get Started",
     "common.learn_more": "Learn More",
@@ -122,7 +119,6 @@
     "Requête invalide.": "Invalid request.",
     "Votre demande a été refusée. Merci de la reformuler sans lien ni code.": "Your request was rejected. Please rephrase it without links or code.",
     "Le nom complet est obligatoire.": "Full name is required.",
-
     "Nous avons bien reçu votre message": "We've received your message",
     "Merci, :name !": "Thank you, :name!",
     "Votre message a bien été reçu. Notre équipe vous répondra sous 24 à 48h ouvrées.": "Your message has been received. Our team will get back to you within 24 to 48 business hours.",
@@ -143,5 +139,14 @@
     "Bienvenue !": "Welcome!",
     "Votre inscription à la newsletter CodeSommet est confirmée.": "Your subscription to the CodeSommet newsletter is confirmed.",
     "Vous recevrez désormais nos derniers articles, conseils et actualités autour du développement web, directement dans votre boîte mail.": "From now on, you'll receive our latest articles, tips, and web development news straight to your inbox.",
-    "Découvrir CodeSommet": "Explore CodeSommet"
+    "Découvrir CodeSommet": "Explore CodeSommet",
+    "C'est envoyé ! Le rapport PDF arrive dans votre boîte de réception.": "Sent! The PDF report is on its way to your inbox.",
+    "Votre rapport est prêt : téléchargez-le ci-dessous.": "Your report is ready: download it below.",
+    "Envoyez-nous ce rapport sur WhatsApp : nous vous disons quoi corriger en premier. Devis gratuit sous 24 h, sans engagement.": "Send us this report on WhatsApp: we'll tell you what to fix first. Free quote within 24 hours, no commitment.",
+    "Corriger avec un expert sur WhatsApp": "Fix it with an expert on WhatsApp",
+    "Vous préférez un appel ? Réservez un créneau": "Prefer a call? Book a slot",
+    "Vous recevez aussi nos conseils SEO (1 e-mail par mois maximum). Pour ne plus les recevoir, répondez simplement « STOP » à cet e-mail.": "You'll also receive our SEO tips (one email a month at most). To stop them, just reply \"STOP\" to this email.",
+    "Analyse du :date": "Analysis of :date",
+    "Envoyez-nous ce rapport sur WhatsApp : devis gratuit sous 24 h, sans engagement.": "Send us this report on WhatsApp: free quote within 24 hours, no commitment.",
+    "Rapport généré automatiquement par l'outil gratuit :tool de CodeSommet à partir de la page analysée.": "Report generated automatically by CodeSommet's free :tool tool from the analyzed page."
 }

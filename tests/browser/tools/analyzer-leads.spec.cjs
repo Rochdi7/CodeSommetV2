@@ -123,6 +123,19 @@ for (const [lang, path_] of [['fr', '/outils/analyseur-site-web'], ['en', '/en/t
         expect(body.cs_vid, 'lead linked to visitor').toBeTruthy();
         expect(body.cs_sid, 'lead linked to session').toBeTruthy();
         await expect(lead.locator('.rcap-msg--ok')).toBeVisible();
+
+        // PDF : bouton de téléchargement (lien signé) → vrai PDF.
+        const dl = lead.locator('.rcap-dl a');
+        await expect(dl).toBeVisible();
+        const pdfUrl = await dl.getAttribute('href');
+        expect(pdfUrl).toContain('/tools/report-pdf/');
+        const pdf = await page.request.get(pdfUrl);
+        expect(pdf.status()).toBe(200);
+        expect(pdf.headers()['content-type']).toContain('application/pdf');
+
+        // Fin du rapport : le bouton principal ouvre WhatsApp (message pré-rempli).
+        const endWa = page.locator('.srp-cta-btn--wa');
+        await expect(endWa).toHaveAttribute('href', href);
         fs.appendFileSync(path.join(__dirname, '.results', 'analyzer-leads-emails.txt'), email + '\n');
 
         // Suivi : les clics CTA partent vers /api/track.

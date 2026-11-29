@@ -26,8 +26,8 @@ return [
     'x_stat_info' => 'Not scored',
     'x_fix_title' => 'Want us to fix this for you?',
     'x_fix_text' => 'We build fast, search-optimized websites for businesses in Morocco, and we fix the issues tools like this one uncover.',
-    'x_fix_call' => 'Book a call',
-    'x_fix_whatsapp' => 'Chat on WhatsApp',
-    'x_fix_note' => 'A short call. No commitment.',
+    'x_fix_call' => 'Or book a call',
+    'x_fix_whatsapp' => 'Fix it with an expert on WhatsApp',
+    'x_fix_note' => 'Fast reply on WhatsApp. Free quote, no commitment.',
     'x_fix_work' => 'See our work',
 ];

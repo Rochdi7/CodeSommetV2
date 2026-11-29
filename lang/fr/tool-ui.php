@@ -27,8 +27,8 @@ return [
     'x_fix_title' => 'Vous voulez qu\'on corrige ça pour vous ?',
     'x_fix_text' => 'Nous créons des sites rapides et bien référencés pour les entreprises au Maroc,
                     et nous corrigeons ce que des outils comme celui-ci détectent.',
-    'x_fix_call' => 'Réserver un appel',
-    'x_fix_whatsapp' => 'Discuter sur WhatsApp',
-    'x_fix_note' => 'Un appel court. Sans engagement.',
+    'x_fix_call' => 'Ou réserver un appel',
+    'x_fix_whatsapp' => 'Corriger avec un expert sur WhatsApp',
+    'x_fix_note' => 'Réponse rapide sur WhatsApp. Devis gratuit, sans engagement.',
     'x_fix_work' => 'Voir nos réalisations',
 ];

@@ -105,7 +105,7 @@
     function noteServer(slug, data, payload) {
         var cap = window.CodeSommetReportCapture;
         if (!cap || !cap.isReportable(data)) return;
-        lastServer = { slug: slug, url: (payload && (payload.url || payload.domain)) || data.analyzedUrl || data.url || null };
+        lastServer = { slug: slug, score: (data && typeof data.score === 'number') ? data.score : undefined, url: (payload && (payload.url || payload.domain)) || data.analyzedUrl || data.url || null };
     }
 
     /* ── Exports ──────────────────────────────────────────────────────── */

@@ -286,8 +286,8 @@ window.CS_I18N = Object.assign(window.CS_I18N || {}, {
     "Des points freinent votre site.": "Some issues are holding your site back.",
     "Votre site obtient {score} sur 100. Cela vous coûte des clients chaque semaine.": "Your site scores {score} out of 100. That's costing you customers every week.",
     "Votre site obtient {score} sur 100. Allons chercher les derniers points.": "Your site scores {score} out of 100. Let's go after the last points.",
-    "À ce niveau, corriger un point à la fois change rarement les résultats. Lors d'un appel gratuit, nous vous montrons ce que nous referions en premier, et en combien de temps.": "At this level, fixing one issue at a time rarely moves the needle. On a free call, we'll show you what we'd rebuild first, and how long it would take.",
-    "Les derniers points sont souvent les plus rentables. Lors d'un appel gratuit, nous vous montrons quoi corriger en premier.": "The last points are often the most profitable. On a free call, we'll show you what to fix first.",
+    "À ce niveau, corriger un point à la fois change rarement les résultats. Écrivez-nous sur WhatsApp : nous vous disons ce que nous referions en premier, et en combien de temps.": "At this level, fixing one issue at a time rarely moves the needle. Message us on WhatsApp: we'll tell you what we'd rebuild first, and how long it would take.",
+    "Les derniers points sont souvent les plus rentables. Écrivez-nous sur WhatsApp : nous vous disons quoi corriger en premier.": "The last points are often the most profitable. Message us on WhatsApp: we'll tell you what to fix first.",
     "Bonjour CodeSommet ! Je viens d'analyser {host} (score {score}/100). Pouvez-vous m'aider à corriger les points relevés ?": "Hi CodeSommet! I just analyzed {host} (score {score}/100). Can you help me fix the issues found?",
     "Notre audit a relevé {errors} et {warnings} possibles.": "Our audit found {errors} and {warnings}.",
     "{n} problèmes critiques": "{n} critical issues",
@@ -400,5 +400,12 @@ window.CS_I18N = Object.assign(window.CS_I18N || {}, {
     "Actions sur votre rapport": "Report actions",
     "Expert WhatsApp": "WhatsApp expert",
     "Rapport par e-mail": "Email report",
-    "Fermer la barre": "Close the bar"
+    "Fermer la barre": "Close the bar",
+    "Le plus rapide : on corrige pour vous": "Fastest: we fix it for you",
+    "Ou recevez le rapport complet en PDF": "Or get the full report as a PDF",
+    "Un expert CodeSommet corrige ces points pour vous, ou recevez le rapport complet en PDF.": "A CodeSommet expert fixes these issues for you, or get the full report as a PDF.",
+    "Discuter sur WhatsApp": "Chat on WhatsApp",
+    "Votre rapport est déjà dans le message. Réponse rapide, sans engagement.": "Your report is already in the message. Fast reply, no commitment.",
+    "Vous préférez un appel ? Réservez un créneau": "Prefer a call? Book a slot",
+    "Rapport PDF": "PDF report"
 });

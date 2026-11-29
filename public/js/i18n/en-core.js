@@ -43,5 +43,16 @@ window.CS_I18N = Object.assign(window.CS_I18N || {}, {
     "Aller à la page de témoignages {n}": "Go to testimonials page {n}",
     "Transformation digitale complète avec gestion des réseaux sociaux et stratégie de contenu.": "Complete digital transformation with social media management and content strategy.",
     "Accompagnement SEO complet avec référencement local : Google Business Profile, pages villes, avis et suivi des positions locales.": "Full SEO support with local search: Google Business Profile, city pages, reviews and local rank tracking.",
-    "Parfait pour les entreprises ayant besoin de fonctionnalités IA continues, de tableaux de bord et d'améliorations de site web.": "Perfect for businesses that need ongoing AI features, dashboards and website improvements."
+    "Parfait pour les entreprises ayant besoin de fonctionnalités IA continues, de tableaux de bord et d'améliorations de site web.": "Perfect for businesses that need ongoing AI features, dashboards and website improvements.",
+    "Le plus rapide : un expert corrige ces points pour vous.": "Fastest: an expert fixes these issues for you.",
+    "Corriger avec un expert sur WhatsApp": "Fix it with an expert on WhatsApp",
+    "ou recevez le rapport complet en PDF": "or get the full report as a PDF",
+    "Téléchargez le rapport complet en PDF, avec la correction de chaque point. Gratuit.": "Download the full report as a PDF, with the fix for every issue. Free.",
+    "Recevoir le PDF": "Get the PDF",
+    "Le PDF arrive par e-mail et se télécharge ici. En le demandant, vous vous inscrivez à nos conseils SEO (1 e-mail par mois maximum, désinscription sur simple réponse).": "The PDF arrives by email and downloads here. By requesting it you subscribe to our SEO tips (one email a month at most, unsubscribe by replying).",
+    "Télécharger le PDF": "Download the PDF",
+    "Bonjour CodeSommet ! J'ai utilisé votre outil « {tool} » sur {site}.": "Hi CodeSommet! I used your \"{tool}\" tool on {site}.",
+    "mon site": "my site",
+    "Score : {score}/100.": "Score: {score}/100.",
+    "Pouvez-vous corriger les points relevés ?": "Can you fix the issues it found?"
 });
