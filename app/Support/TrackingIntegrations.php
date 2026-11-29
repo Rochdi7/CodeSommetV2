@@ -17,7 +17,7 @@ final class TrackingIntegrations
      * Before this page existed the GA4 id was hard-coded in the layout; it
      * stays the default so deploying this changes nothing until edited.
      */
-    public const DEFAULT_GA4 = 'G-3S8MG2YJ1K';
+    public const DEFAULT_GA4 = 'G-YV09XQ9YW8';
 
     /** Site GTM container, on by default (an admin edit still overrides it). */
     public const DEFAULT_GTM = 'GTM-W58BSSFR';
