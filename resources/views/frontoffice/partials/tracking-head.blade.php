@@ -6,3 +6,5 @@
 @if($tracking['bing'])
     <meta name="msvalidate.01" content="{{ $tracking['bing'] }}" />
 @endif
+{{-- Vérification de propriété Linkavista (place de marché de liens). --}}
+<meta name="linkavista" content="238ae40ab67e3d4ec03b9c1d3f856ccbd0991591" />
