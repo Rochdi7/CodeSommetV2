@@ -1,0 +1,76 @@
+{
+    "job": {
+        "id": "us-validate-gap-2026-12-02",
+        "report": "phrase_these",
+        "db": "us",
+        "phrases": [
+            "videographer website design",
+            "photographer website design",
+            "videography website design",
+            "website design for photographers",
+            "website design for videographers"
+        ]
+    },
+    "rows": [
+        {
+            "Keyword": "photographer website design",
+            "Search Volume": "30",
+            "CPC": "6.06",
+            "Competition": "0.55",
+            "Number of Results": "130",
+            "Trends": "0.03,0.15,0.26,0.03,0.07,0.00,0.03,0.00,0.07,0.11,0.19,0.34",
+            "Intent": "1",
+            "Keyword Difficulty Index": "38"
+        },
+        {
+            "Keyword": "videographer website design",
+            "Search Volume": "20",
+            "CPC": "0",
+            "Competition": "0",
+            "Number of Results": "0",
+            "Trends": "0.66,0.00,0.66,0.66,0.66,0.66,0.66,0.66,0.66,0.00,0.66,0.33",
+            "Intent": "",
+            "Keyword Difficulty Index": "0"
+        },
+        {
+            "Keyword": "videography website design",
+            "Search Volume": "30",
+            "CPC": "0",
+            "Competition": "0",
+            "Number of Results": "0",
+            "Trends": "0.64,0.11,0.11,0.11,0.11,0.11,0.11,0.11,0.11,0.11,0.11,0.00",
+            "Intent": "",
+            "Keyword Difficulty Index": "0"
+        },
+        {
+            "Keyword": "website design for photographers",
+            "Search Volume": "70",
+            "CPC": "5.89",
+            "Competition": "0.27",
+            "Number of Results": "131",
+            "Trends": "0.52,0.19,0.66,0.23,0.19,0.19,0.42,0.19,0.14,0.52,0.42,0.09",
+            "Intent": "1,0",
+            "Keyword Difficulty Index": "35"
+        }
+    ],
+    "units": 40,
+    "retrieved_at": "2026-12-02T14:52:35+00:00",
+    "cached": false,
+    "data_freshness": "Semrush report retrieved at 2026-12-02 14:52 UTC. The exact update date of the underlying search-volume data was not available.",
+    "report": "phrase_these",
+    "params": {
+        "database": "us",
+        "export_columns": [
+            "keyword",
+            "volume",
+            "cpc",
+            "competitive_density",
+            "results",
+            "trend",
+            "intent",
+            "keyword_difficulty"
+        ],
+        "phrase": "photographer website design;videographer website design;videography website design;website design for photographers;website design for videographers"
+    },
+    "no_data": false
+}
