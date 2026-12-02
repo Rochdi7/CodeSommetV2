@@ -42,7 +42,7 @@
 
     {{-- Toastr (notifications) — auto-hébergé (2.1.4 épinglé), plus de dépendance cdnjs --}}
     <link rel="stylesheet" href="{{ asset_v('vendor/toastr/toastr-2.1.4.min.css') }}" />
-    <link rel="stylesheet" href="{{ asset('css/toastr-theme.css') }}" />
+    <link rel="stylesheet" href="{{ asset_v('css/toastr-theme.css') }}" />
 
     {{-- Données structurées globales (Organization, WebSite) --}}
     @include('frontoffice.partials.structured-data')
@@ -1026,7 +1026,7 @@
     {{-- Toastr (notifications) — jQuery 3.7.1 + toastr 2.1.4 auto-hébergés (épinglés) --}}
     <script src="{{ asset_v('vendor/jquery/jquery-3.7.1.min.js') }}"></script>
     <script src="{{ asset_v('vendor/toastr/toastr-2.1.4.min.js') }}"></script>
-    <script src="{{ asset('js/toastr-init.js') }}"></script>
+    <script src="{{ asset_v('js/toastr-init.js') }}"></script>
 
     {{-- #projectType=… (envoyé par les choix du pop-up d'offre) présélectionne
          le type de projet ; ?projectType=… reste lu pour les anciens liens.
@@ -1047,8 +1047,8 @@
             }
         });
     </script>
-    <script src="{{ asset('js/app.js') }}" defer></script>
-    <script src="{{ asset('js/custom-select.js') }}" defer></script>
+    <script src="{{ asset_v('js/app.js') }}" defer></script>
+    <script src="{{ asset_v('js/custom-select.js') }}" defer></script>
 
     {{-- This page is standalone (no layout), so it must render the stack
          itself — the reCAPTCHA partial pushes its loader here. --}}

@@ -2754,7 +2754,7 @@
                                 stroke-linejoin="round" class="lucide lucide-arrow-right w-4 h-4" aria-hidden="true">
                                 <path d="M5 12h14"></path>
                                 <path d="m12 5 7 7-7 7"></path>
-                            </svg></a><span class="text-[#0F0F0F]/40">or</span><a
+                            </svg></a><span class="text-[#0F0F0F]/40">{{ __('shared.or') }}</span><a
                             class="inline-flex items-center gap-2 text-[#00AEEF] font-semibold hover:underline"
                             href="{{ route('contact') }}">{{ __('services/language-school-website-development-agency.text_92') }}<svg
                                 xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"

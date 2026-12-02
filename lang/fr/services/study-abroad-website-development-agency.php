@@ -435,4 +435,6 @@ visionnaires qui ont choisi l\'excellence',
     'x_analyser_mon_site_gratuitement' => 'Analyser Mon Site Gratuitement',
     'x_analyser_votre_site_web' => 'Analyser
 Votre Site Web',
+    // Phrase d'appel sous la grille des villes (balisage restauré le 2026-12-02).
+    'x_vous_cherchez_etudes_etranger' => 'Vous cherchez études à l\'étranger & conseil en visa',
 ];

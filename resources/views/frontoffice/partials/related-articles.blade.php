@@ -36,7 +36,7 @@
                             <div class="w-full bg-white rounded-3xl shadow-[0_4px_20px_rgba(0,0,0,0.08)] overflow-hidden p-2.5 hover:shadow-[0_8px_30px_rgba(0,0,0,0.12)] transition-shadow duration-300">
                                 <div class="relative aspect-[16/10] overflow-hidden rounded-[14px] bg-[#F3F4F6]">
                                     @if ($article->featured_image)
-                                    <img src="{{ asset('storage/' . $article->featured_image) }}" alt="{{ $article->image_alt ?: $article->title }}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+                                    <img width="1376" height="768" src="{{ asset('storage/' . $article->featured_image) }}" alt="{{ $article->image_alt ?: $article->title }}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
                                     @else
                                     <div class="w-full h-full bg-gradient-to-br from-[#00AEEF]/20 to-[#0071BC]/10"></div>
                                     @endif

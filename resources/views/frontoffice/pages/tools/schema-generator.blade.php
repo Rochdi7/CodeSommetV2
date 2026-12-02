@@ -184,7 +184,7 @@
                             style="padding-left:3.5rem">
                             <p>{{ __('tools/schema-generator.x_install_wp') }}
 
-                                <head>{{ __('tools/schema-generator.ml_534') }}
+                                &lt;head&gt;{{ __('tools/schema-generator.ml_534') }}
                             </p>
                         </div>
                     </div>

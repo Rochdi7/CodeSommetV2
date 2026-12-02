@@ -304,4 +304,6 @@ nous avons transformé des entreprises grâce à des solutions alimentées par l
     'x_hs_start_risk_free' => 'Commencez Sans Risque Aujourd\'hui',
     // Ponctuation : espace avant « ? » en français uniquement.
     'x_qmark' => ' ?',
+    // Séparateur « Voir tous les emplacements ou Contactez-nous » (pages services).
+    'or' => 'ou',
 ];

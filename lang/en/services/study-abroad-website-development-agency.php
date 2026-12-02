@@ -370,4 +370,6 @@ return [
     'x_rejoignez_les_entreprises_visionnaires_q' => 'Join the visionary businesses that chose excellence',
     'x_analyser_mon_site_gratuitement' => 'Analyze My Site for Free',
     'x_analyser_votre_site_web' => 'Analyze Your Website',
+    // Phrase d'appel sous la grille des villes (balisage restauré le 2026-12-02).
+    'x_vous_cherchez_etudes_etranger' => 'Looking for study abroad & visa consulting',
 ];

@@ -246,7 +246,7 @@
                             style="padding-left:3.5rem">
                             <p>{{ __('tools/hreflang-generator.x_balises_html_dans_section') }}
 
-                                <head>{{ __('tools/hreflang-generator.ml_543') }}
+                                &lt;head&gt;{{ __('tools/hreflang-generator.ml_543') }}
                             </p>
                         </div>
                     </div>

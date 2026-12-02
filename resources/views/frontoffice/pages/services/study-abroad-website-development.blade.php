@@ -2640,8 +2640,7 @@
                             </svg>
                         </div>
                     </div></div>
-                <div><a class="lx-card lx-v1 group bg-white rounded-2xl p-4 md:p-5 hover:shadow-xl transition-all duration-300 hover:-translate-y-1 border border-gray-100 block"
-                        href="{{ route('location', 'marrakech') }}">
+                <div><div class="cs-plain group bg-white rounded-2xl p-4 md:p-5 hover:shadow-xl transition-all duration-300 hover:-translate-y-1 border border-gray-100 block card-link">
                         <div class="flex items-center justify-between gap-2">
                             <div class="flex items-center gap-2 md:gap-3 min-w-0">
                                 <div
@@ -2658,13 +2657,27 @@
                                     </svg>
                                 </div>
                                 <div class="min-w-0 flex-1">
-                                    <h3
-                                        class="text-sm md:text-base font-semibold text-[#0F0F0F] group-hover:text-[#00AEEF] transition-colors truncate">
-                                        Marrakech</h3>
+                                    <div class="text-sm md:text-base font-semibold text-[#0F0F0F] group-hover:text-[#00AEEF] transition-colors truncate hd-3"><a href="{{ route('location', 'marrakech') }}" class="stretched-link">
+                                        Marrakech</a></div>
                                     <p class="text-xs md:text-sm text-[#0F0F0F]/60 flex items-center gap-1 truncate">
-                                        <span>{{ __('services/study-abroad-website-development-agency.text_716') }}
+                                        <span>{{ __('services/study-abroad-website-development-agency.text_716') }}</span><span
+                                            class="truncate">{{ __('services/study-abroad-website-development-agency.x_maroc') }}</span>
                                     </p>
-                                    <div class="flex flex-wrap items-center justify-center gap-3 md:gap-4 px-4"><a
+                                </div>
+                            </div><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round"
+                                class="lucide lucide-arrow-right w-4 h-4 md:w-5 md:h-5 text-gray-400 group-hover:text-[#00AEEF] group-hover:translate-x-1 transition-all flex-shrink-0"
+                                aria-hidden="true">
+                                <path d="M5 12h14"></path>
+                                <path d="m12 5 7 7-7 7"></path>
+                            </svg>
+                        </div>
+                    </div></div>
+                </div>
+                <div class="text-center pt-5 md:pt-6 border-t border-[#0F0F0F]/8">
+                    <p class="text-sm md:text-base text-[#0F0F0F]/70 mb-3 md:mb-4 px-4">{{ __('services/study-abroad-website-development-agency.x_vous_cherchez_etudes_etranger') }}<!-- --> {{ __('services/study-abroad-website-development-agency.text_80') }}</p>
+                    <div class="flex flex-wrap items-center justify-center gap-3 md:gap-4 px-4"><a
                                             class="inline-flex items-center gap-2 text-[#00AEEF] font-semibold hover:underline"
                                             href="{{ lurl('/#locations') }}"><svg xmlns="http://www.w3.org/2000/svg" width="24"
                                                 height="24" viewBox="0 0 24 24" fill="none"
@@ -2682,7 +2695,7 @@
                                                 class="lucide lucide-arrow-right w-4 h-4" aria-hidden="true">
                                                 <path d="M5 12h14"></path>
                                                 <path d="m12 5 7 7-7 7"></path>
-                                            </svg></a><span class="text-[#0F0F0F]/40">or</span><a
+                                            </svg></a><span class="text-[#0F0F0F]/40">{{ __('shared.or') }}</span><a
                                             class="inline-flex items-center gap-2 text-[#00AEEF] font-semibold hover:underline"
                                             href="{{ route('contact') }}">{{ __('services/study-abroad-website-development-agency.text_82') }}<svg
                                                 xmlns="http://www.w3.org/2000/svg" width="24" height="24"

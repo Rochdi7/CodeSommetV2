@@ -38,7 +38,7 @@
                                             <div
                                                 class="relative aspect-[16/10] overflow-hidden rounded-[14px] bg-[#F3F4F6]">
                                                 @if ($post->featured_image)
-                                                    <img src="{{ asset('storage/' . $post->featured_image) }}"
+                                                    <img width="1376" height="768" src="{{ asset('storage/' . $post->featured_image) }}"
                                                         alt="{{ $post->image_alt }}" loading="lazy"
                                                         class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
                                                 @else
@@ -80,7 +80,7 @@
                                                     <div class="flex items-center gap-2">
                                                         <div
                                                             class="w-6 h-6 rounded-full bg-white border border-[var(--border-light)] flex items-center justify-center flex-shrink-0 overflow-hidden">
-                                                            <img src="{{ asset('logo.svg') }}" alt="CodeSommet" loading="lazy" class="w-full h-full object-contain scale-[1.3]" />
+                                                            <img width="24" height="24" src="{{ asset('logo.svg') }}" alt="CodeSommet" loading="lazy" class="w-full h-full object-contain scale-[1.3]" />
                                                         </div>
                                                         <span
                                                             class="text-xs font-medium text-[var(--text-secondary)]">{{ $post->author }}</span>

@@ -129,6 +129,10 @@ class BlogTranslationsTest extends TestCase
         $this->assertStringContainsString('<html lang="en"', $enHtml);
         $this->assertStringContainsString('Frequently asked questions', $enHtml);
         $this->assertStringContainsString('"@type":"FAQPage"', $enHtml);
+        // Le FAQPage garde sa clé @context (Blade la compilait comme directive).
+        $this->assertStringContainsString('{"@context":"https://schema.org","@type":"FAQPage"', $enHtml);
+        $this->assertStringContainsString('{"@context":"https://schema.org","@type":"FAQPage"', $frHtml);
+        $this->assertStringNotContainsString('__contextArgs', $enHtml.$frHtml);
 
         // Le sélecteur de langue mène à la traduction.
         $this->assertStringContainsString("href=\"/en/blog/{$en}\" hreflang=\"en\"", $frHtml);

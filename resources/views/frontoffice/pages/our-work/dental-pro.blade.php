@@ -116,15 +116,7 @@
                             </div>
                         </div>
                     </div>
-                    <div class="pt-2 md:pt-4"><a href="https://dentalpro.shop/" target="_blank" rel="noopener noreferrer"
-                            class="block w-full"><button
-                                class="inline-flex items-center justify-center cursor-pointer disabled:pointer-events-none disabled:opacity-50 overflow-hidden transform-gpu focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--focus-ring)] focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--bg-primary)] shadow-[0_8px_20px_rgba(0,174,239,0.3),0_4px_10px_rgba(0,174,239,0.2)] hover:-translate-y-0.5 active:translate-y-0 active:shadow-[0_4px_15px_rgba(0,174,239,0.3)] rounded-full group relative w-full bg-gradient-to-r from-[#00AEEF] to-[#0071BC] text-white hover:shadow-[0_8px_30px_rgba(0,174,239,0.4)] transition-all duration-300 text-base md:text-lg px-6 py-3.5 md:py-4 h-auto font-semibold"
-                                tabindex="0"><span>{{ __('our-work/dental-pro.text_147') }}</span><svg
-                                    class="w-5 h-5 md:w-5 md:h-5 ml-2 group-hover:translate-x-1 transition-transform"
-                                    fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                        d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
-                                </svg></button></a></div>
+                    {{-- Bouton « Visiter le site » retiré : dentalpro.shop n'existe plus (NXDOMAIN, déc. 2026). --}}
                 </div>
                 <div class="relative">
                     <div

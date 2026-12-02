@@ -231,7 +231,7 @@
                             style="padding-left:3.5rem">
                             <p>{{ __('tools/faq-schema-generator.x_copiez_code_html_genere_collez') }}
 
-                                <head> {{ __('tools/faq-schema-generator.text_25') }} </head>
+                                &lt;head&gt; {{ __('tools/faq-schema-generator.text_25') }} &lt;/head&gt;
                                 {{ __('tools/faq-schema-generator.ml_543') }}
                             </p>
                         </div>

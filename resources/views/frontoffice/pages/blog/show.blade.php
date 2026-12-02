@@ -131,13 +131,16 @@
         }
         $faqFlush();
     }
+    // Construit ici (bloc @php) : dans un écho {!! !!}, Blade compilait « '@context' »
+    // comme sa directive @context et la clé disparaissait du JSON-LD.
+    $blogFaqSchema = ['@context' => 'https://schema.org', '@type' => 'FAQPage', 'mainEntity' => $blogFaq];
 @endphp
 <script type="application/ld+json">
 {!! json_encode($blogSchema, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG | JSON_HEX_AMP) !!}
 </script>
 @if($blogFaq !== [])
 <script type="application/ld+json">
-{!! json_encode(['@context' => 'https://schema.org', '@type' => 'FAQPage', 'mainEntity' => $blogFaq], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG | JSON_HEX_AMP) !!}
+{!! json_encode($blogFaqSchema, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG | JSON_HEX_AMP) !!}
 </script>
 @endif
 @endsection
@@ -194,7 +197,7 @@
             <div class="flex flex-wrap items-center justify-center gap-4 md:gap-6 mb-8">
                 <div class="flex items-center gap-2.5">
                     <div class="w-10 h-10 rounded-full bg-white border border-[var(--border-light)] flex items-center justify-center flex-shrink-0 overflow-hidden">
-                        <img src="{{ asset('logo.svg') }}" alt="CodeSommet" loading="lazy" class="w-full h-full object-contain scale-[1.3]" />
+                        <img width="24" height="24" src="{{ asset('logo.svg') }}" alt="CodeSommet" loading="lazy" class="w-full h-full object-contain scale-[1.3]" />
                     </div>
                     <div class="text-left">
                         <div class="text-sm font-semibold text-[var(--text-primary)]">{{ $post->author }}</div>
@@ -307,7 +310,7 @@
         <div class="bg-white rounded-3xl p-8 md:p-10 shadow-[0_4px_20px_rgba(0,0,0,0.06)] border border-gray-100">
             <div class="flex flex-col sm:flex-row items-center sm:items-start gap-5">
                 <div class="w-16 h-16 rounded-2xl bg-white border border-[var(--border-light)] shadow-sm flex items-center justify-center flex-shrink-0 overflow-hidden">
-                    <img src="{{ asset('logo.svg') }}" alt="CodeSommet" loading="lazy" class="w-full h-full object-contain scale-[1.3]" />
+                    <img width="24" height="24" src="{{ asset('logo.svg') }}" alt="CodeSommet" loading="lazy" class="w-full h-full object-contain scale-[1.3]" />
                 </div>
                 <div class="text-center sm:text-left">
                     <div class="text-xs font-semibold text-[#00AEEF] uppercase tracking-wider mb-1">{{ __('blog/show.text_0') }}</div>
@@ -336,7 +339,7 @@
                         <div class="w-full bg-white rounded-3xl shadow-[0_4px_20px_rgba(0,0,0,0.08)] overflow-hidden p-2.5 hover:shadow-[0_8px_30px_rgba(0,0,0,0.12)] transition-shadow duration-300">
                             <div class="relative aspect-[16/10] overflow-hidden rounded-[14px] bg-[#F3F4F6]">
                                 @if($related->featured_image)
-                                <img src="{{ asset('storage/' . $related->featured_image) }}" alt="{{ $related->image_alt }}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+                                <img width="1376" height="768" src="{{ asset('storage/' . $related->featured_image) }}" alt="{{ $related->image_alt }}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
                                 @else
                                 <div class="w-full h-full bg-gradient-to-br from-[#00AEEF]/20 to-[#0071BC]/10 flex items-center justify-center">
                                     <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#00AEEF" stroke-width="1" class="opacity-30">

@@ -300,4 +300,6 @@ return [
     'x_hs_start_risk_free' => 'Start Risk-Free Today',
     // Ponctuation : espace avant « ? » en français uniquement.
     'x_qmark' => '?',
+    // Séparateur « Voir tous les emplacements ou Contactez-nous » (pages services).
+    'or' => 'or',
 ];

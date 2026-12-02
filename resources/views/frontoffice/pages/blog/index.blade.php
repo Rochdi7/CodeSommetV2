@@ -177,7 +177,7 @@
                             <div
                                 class="relative aspect-[16/10] md:aspect-auto overflow-hidden rounded-[14px] bg-[#F3F4F6]">
                                 @if ($featuredPost->featured_image)
-                                    <img src="{{ asset('storage/' . $featuredPost->featured_image) }}"
+                                    <img width="1376" height="768" src="{{ asset('storage/' . $featuredPost->featured_image) }}"
                                         alt="{{ $featuredPost->image_alt }}"
                                         class="w-full h-full min-h-[300px] object-cover group-hover:scale-[1.03] transition-transform duration-500" />
                                 @else
@@ -230,7 +230,7 @@
                                 <div class="flex items-center gap-3">
                                     <div
                                         class="w-8 h-8 rounded-full bg-white border border-[var(--border-light)] flex items-center justify-center flex-shrink-0 overflow-hidden">
-                                        <img src="{{ asset('logo.svg') }}" alt="CodeSommet" loading="lazy" class="w-full h-full object-contain scale-[1.3]" />
+                                        <img width="24" height="24" src="{{ asset('logo.svg') }}" alt="CodeSommet" loading="lazy" class="w-full h-full object-contain scale-[1.3]" />
                                     </div>
                                     <div>
                                         <div class="text-sm font-semibold text-[var(--text-primary)]">
@@ -339,7 +339,7 @@
                                     class="w-full bg-white rounded-3xl shadow-[0_4px_20px_rgba(0,0,0,0.08)] overflow-hidden p-2.5 hover:shadow-[0_8px_30px_rgba(0,0,0,0.12)] transition-shadow duration-300">
                                     <div class="relative aspect-[16/10] overflow-hidden rounded-[14px] bg-[#F3F4F6]">
                                         @if ($post->featured_image)
-                                            <img src="{{ asset('storage/' . $post->featured_image) }}"
+                                            <img width="1376" height="768" src="{{ asset('storage/' . $post->featured_image) }}"
                                                 alt="{{ $post->image_alt }}" loading="lazy"
                                                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
                                         @else
@@ -377,7 +377,7 @@
                                             <div class="flex items-center gap-2">
                                                 <div
                                                     class="w-6 h-6 rounded-full bg-white border border-[var(--border-light)] flex items-center justify-center flex-shrink-0 overflow-hidden">
-                                                    <img src="{{ asset('logo.svg') }}" alt="CodeSommet" loading="lazy" class="w-full h-full object-contain scale-[1.3]" />
+                                                    <img width="24" height="24" src="{{ asset('logo.svg') }}" alt="CodeSommet" loading="lazy" class="w-full h-full object-contain scale-[1.3]" />
                                                 </div>
                                                 <span
                                                     class="text-xs font-medium text-[var(--text-secondary)]">{{ $post->author }}</span>

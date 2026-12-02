@@ -5,8 +5,9 @@
 
     RewriteEngine On
 
-    # Canonical host: redirect www to the apex domain (no-op today since
-    # www.codesommet.com has no DNS record, kept as insurance if that changes).
+    # Canonical host: redirect www to the apex domain. http -> https is done
+    # earlier by the Hostinger CDN (hcdn), so http://www takes two hops; that
+    # first hop cannot be merged here because the origin never sees http.
     RewriteCond %{HTTP_HOST} ^www\.codesommet\.com$ [NC]
     RewriteRule ^(.*)$ https://codesommet.com/$1 [L,R=301]
 
@@ -45,6 +46,8 @@
 <IfModule mod_mime.c>
     AddType font/woff2 .woff2
     AddType font/otf .otf
+    # Standard JS MIME type (the host default was application/x-javascript).
+    AddType text/javascript .js .mjs
 </IfModule>
 <IfModule mod_headers.c>
     <FilesMatch "\.(css|js)$">
@@ -52,5 +55,14 @@
     </FilesMatch>
     <FilesMatch "\.(webp|avif|png|jpe?g|gif|svg|ico|woff2|otf|ttf)$">
         Header set Cache-Control "public, max-age=2592000"
+    </FilesMatch>
+
+    # Static files are served without PHP, so the SecurityHeaders middleware
+    # never runs for them: send the same headers here (same values).
+    <FilesMatch "\.(css|js|mjs|webp|avif|png|jpe?g|gif|svg|ico|woff2|otf|ttf|txt|xml|pdf)$">
+        Header always set X-Content-Type-Options "nosniff"
+        Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains"
+        Header always set Referrer-Policy "strict-origin-when-cross-origin"
+        Header always set X-Frame-Options "SAMEORIGIN"
     </FilesMatch>
 </IfModule>
