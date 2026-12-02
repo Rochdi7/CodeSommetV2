@@ -34,6 +34,8 @@ return [
         ['q' => 'How do I compress an image without visible quality loss?', 'a' => 'Choose the WebP format and a quality around 80%: the difference is rarely visible to the naked eye, while the file size drops sharply. Also resize the image to its actual display size: there is no point sending a 4,000-pixel-wide image for a visual displayed at 1,200. For strictly lossless compression, keep PNG at the cost of a heavier file, then compare the resulting size with the original before downloading.'],
     ],
     'related' => [
+        ['slug' => 'webp-converter', 'title' => 'WebP Converter', 'desc' => 'WebP to JPG or PNG, and JPG or PNG to WebP'],
+        ['slug' => 'svg-to-png', 'title' => 'SVG to PNG Converter', 'desc' => 'Export an SVG as a high-resolution PNG'],
         ['slug' => 'image-compression-analyzer', 'title' => 'Image Compression Analyzer', 'desc' => 'Find the heaviest images on a page'],
         ['slug' => 'image-alt-analyzer', 'title' => 'Alt Text Analyzer', 'desc' => 'Check your images\' alternative text'],
         ['slug' => 'page-speed-analyzer', 'title' => 'Page Speed Analyzer', 'desc' => 'Measure your pages\' real performance'],

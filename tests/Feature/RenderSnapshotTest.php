@@ -23,7 +23,7 @@ use Tests\TestCase;
  * Plus A16 (heading hierarchy), A17 (link counts), A18 (fragment IDs) and
  * A9 (route baseline).
  *
- * Coverage is an EXPLICIT inventory (36 city + 66 tool routes = 102), not a
+ * Coverage is an EXPLICIT inventory (36 city + 72 tool routes = 108), not a
  * discovered list; the inventory is cross-checked against config/pages.php and
  * the tools view directory so silent drift fails loudly.
  *
@@ -58,24 +58,27 @@ class RenderSnapshotTest extends TestCase
         'domain-authority-checker', 'domain-extractor',
         'domain-health-checker', 'duplicate-content-checker',
         'eeat-signals-checker', 'expired-domain-checker',
-        'faq-schema-generator', 'heading-analyzer', 'hreflang-generator',
-        'html-minifier', 'html-to-text', 'image-alt-analyzer',
-        'image-compression-analyzer', 'image-compressor',
-        'internal-link-analyzer', 'invisible-character-cleaner',
-        'json-formatter', 'keyword-density-analyzer',
-        'keyword-modifier-generator', 'landing-page-generator',
-        'llms-txt-generator', 'local-business-schema',
-        'lorem-ipsum-generator', 'meta-extractor', 'meta-refresh-generator',
-        'meta-tag-generator', 'mobile-friendly-test', 'ngram-extractor',
-        'nofollow-link-checker', 'og-preview-generator',
-        'page-speed-analyzer', 'qr-code-generator', 'readability-analyzer',
-        'redirect-checker', 'robots-txt-generator', 'robots-txt-tester',
-        'robots-validator', 'schema-generator', 'security-headers-checker',
-        'serp-snippet-preview', 'sitemap-url-extractor', 'sitemap-validator',
-        'ssl-certificate-checker', 'structured-data-extractor',
-        'text-case-converter', 'text-editor', 'url-editor',
-        'url-slug-generator', 'utm-builder', 'website-analyzer',
-        'website-readiness-checker', 'word-counter', 'xml-sitemap-generator',
+        'faq-schema-generator', 'heading-analyzer', 'hex-to-rgb',
+        'hreflang-generator', 'html-minifier', 'html-to-text',
+        'image-alt-analyzer', 'image-compression-analyzer',
+        'image-compressor', 'internal-link-analyzer',
+        'invisible-character-cleaner', 'json-formatter',
+        'keyword-density-analyzer', 'keyword-modifier-generator',
+        'landing-page-generator', 'llms-txt-generator',
+        'local-business-schema', 'lorem-ipsum-generator', 'meta-extractor',
+        'meta-refresh-generator', 'meta-tag-generator',
+        'mobile-friendly-test', 'ngram-extractor', 'nofollow-link-checker',
+        'og-preview-generator', 'page-speed-analyzer', 'qr-code-generator',
+        'readability-analyzer', 'redirect-checker', 'robots-txt-generator',
+        'robots-txt-tester', 'robots-validator', 'schema-generator',
+        'security-headers-checker', 'serp-snippet-preview',
+        'sitemap-url-extractor', 'sitemap-validator',
+        'ssl-certificate-checker', 'structured-data-extractor', 'svg-to-png',
+        'text-case-converter', 'text-compare', 'text-editor',
+        'timestamp-converter', 'url-editor', 'url-encoder',
+        'url-slug-generator', 'utm-builder', 'webp-converter',
+        'website-analyzer', 'website-readiness-checker', 'word-counter',
+        'xml-sitemap-generator',
     ];
 
     /** Fragment IDs watched by A18. City pages (except worldwide) must carry both. */
@@ -109,11 +112,11 @@ class RenderSnapshotTest extends TestCase
         return $cases;
     }
 
-    public function test_inventory_is_exactly_102_routes_and_matches_repository(): void
+    public function test_inventory_is_exactly_108_routes_and_matches_repository(): void
     {
         $this->assertCount(36, self::CITIES, 'City inventory must be exactly 36 routes');
-        $this->assertCount(66, self::TOOLS, 'Tool inventory must be exactly 66 routes');
-        $this->assertCount(102, self::routeProvider());
+        $this->assertCount(72, self::TOOLS, 'Tool inventory must be exactly 72 routes');
+        $this->assertCount(108, self::routeProvider());
 
         // Cross-check against the sources of truth so drift cannot go unnoticed.
         $configCities = config('pages.cities');

@@ -1,0 +1,64 @@
+{
+    "headings": [
+        [
+            1,
+            "Convertisseur HEX en RGB (et RGB en HEX)"
+        ],
+        [
+            2,
+            "Couleurs converties"
+        ],
+        [
+            2,
+            "Comment Utiliser Cet Outil"
+        ],
+        [
+            2,
+            "Questions Fréquemment Posées"
+        ],
+        [
+            3,
+            "Comment convertir un code HEX en RGB ?"
+        ],
+        [
+            3,
+            "Comment convertir RGB en HEX ?"
+        ],
+        [
+            3,
+            "À quoi sert le code HEX à 8 caractères ?"
+        ],
+        [
+            3,
+            "Quand utiliser HSL plutôt que RGB ?"
+        ],
+        [
+            3,
+            "Le CMJN affiché suffit-il pour l'impression ?"
+        ],
+        [
+            3,
+            "Que signifient les badges AA et AAA ?"
+        ],
+        [
+            2,
+            "Outils Connexes Qui Pourraient Vous Intéresser"
+        ],
+        [
+            2,
+            "Vous voulez qu'on corrige ça pour vous ?"
+        ],
+        [
+            2,
+            "Une Charte Graphique à Appliquer sur Votre Site ?"
+        ]
+    ],
+    "links": {
+        "internal": 65,
+        "external": 6,
+        "fragment": 2,
+        "other": 0
+    },
+    "fragment_ids": [],
+    "parser_errors": []
+}

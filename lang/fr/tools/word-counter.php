@@ -1,11 +1,11 @@
 <?php
 
 return [
-    'h1_seo' => 'Compteur de Mots et de Caractères Gratuit',
-    'title' => 'Compteur de Mots et de Caractères Gratuit | CodeSommet',
-    'meta_description' => 'Comptez mots, caractères, phrases et paragraphes instantanément, avec temps de lecture estimé et fréquence des mots-clés. Gratuit.',
+    'h1_seo' => 'Compteur de Caractères et de Mots Gratuit',
+    'title' => 'Compteur de Caractères et de Mots en Ligne | CodeSommet',
+    'meta_description' => 'Compteur de caractères en ligne : comptez caractères (avec ou sans espaces), mots, phrases et paragraphes, avec temps de lecture. Gratuit, instantané.',
     'meta_keywords' => 'word counter,character counter,text counter,word count tool,character count,text statistics',
-    'og_title' => 'Compteur de Mots \'Compteur de Mots et de Caractères - Instant Text Analysis\' Caractères - Analyse de Texte Instantanée',
+    'og_title' => 'Compteur de Caractères et de Mots - Analyse de Texte Instantanée',
     'og_description' => 'Comptez les mots, les caractères et obtenez des statistiques de texte instantanément',
     'twitter_description' => 'Comptez les mots, les caractères et obtenez des statistiques de texte instantanément',
     'text_0' => 'Compteur de Mots & Caractères',
@@ -48,6 +48,8 @@ l\'URL',
 influence aussi le référencement. Utilisez notre',
     'x_density_link' => 'analyseur de densité de
 mots-clés',
+    'x_compare_1' => 'Pour voir ce qui a changé entre deux versions d\'un texte, utilisez notre outil pour',
+    'x_compare_link' => 'comparer deux textes',
     'x_density_2' => 'pour vérifier que vos termes cibles sont utilisés de façon
 naturelle et équilibrée.',
     'x_faq_a3' => 'Les mots sont des unités de texte séparées par des espaces. Les phrases expriment une idée complète et se terminent par une ponctuation (. ! ?). Les paragraphes sont des groupes de phrases séparés par des retours à la ligne. Comprendre ces indicateurs aide à structurer un contenu lisible : des phrases courtes gagnent en clarté et des paragraphes bien découpés facilitent la lecture en diagonale.',

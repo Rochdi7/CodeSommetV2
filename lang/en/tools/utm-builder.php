@@ -1,11 +1,11 @@
 <?php
 
 return [
-    'h1_seo' => 'Free UTM Builder: Campaign URL Generator',
-    'title' => 'Free UTM Builder – Campaign URL Generator | CodeSommet',
+    'h1_seo' => 'Free UTM Builder & Maker: Create UTM Links',
+    'title' => 'Free UTM Builder & Maker – UTM Link Generator | CodeSommet',
     'meta_description' => 'Free UTM builder: create campaign tracking URLs with utm_source, utm_medium and utm_campaign and track their results in Google Analytics. Build yours now.',
     'meta_keywords' => 'UTM builder,UTM generator,campaign URL,UTM parameters,Google Analytics UTM,tracking URL,utm_source,utm_medium,utm_campaign,marketing analytics,campaign tracking,URL builder,analytics tracking,traffic source tracking',
-    'og_title' => 'Free UTM Builder – Campaign URL Generator',
+    'og_title' => 'Free UTM Builder & Maker – UTM Link Generator',
     'og_description' => 'Create UTM tracking URLs for your marketing campaigns with our free UTM builder, and track their performance in Google Analytics with utm_source, utm_medium and utm_campaign.',
     'twitter_description' => 'Create UTM tracking URLs for marketing campaigns. Track campaign performance in Google Analytics instantly.',
     'text_0' => 'UTM Parameter Builder',

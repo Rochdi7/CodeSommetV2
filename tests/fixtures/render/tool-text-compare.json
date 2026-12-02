@@ -1,0 +1,64 @@
+{
+    "headings": [
+        [
+            1,
+            "Comparer Deux Textes en Ligne"
+        ],
+        [
+            2,
+            "Différences"
+        ],
+        [
+            2,
+            "Comment Utiliser Cet Outil"
+        ],
+        [
+            2,
+            "Questions Fréquemment Posées"
+        ],
+        [
+            3,
+            "Comment comparer deux textes en ligne ?"
+        ],
+        [
+            3,
+            "Quelle différence entre la comparaison ligne par ligne et mot à mot ?"
+        ],
+        [
+            3,
+            "Mes textes sont-ils envoyés sur un serveur ?"
+        ],
+        [
+            3,
+            "Comment est calculé le taux de similarité ?"
+        ],
+        [
+            3,
+            "Peut-on comparer deux documents Word ou PDF ?"
+        ],
+        [
+            3,
+            "Cet outil détecte-t-il le contenu dupliqué en SEO ?"
+        ],
+        [
+            2,
+            "Outils Connexes Qui Pourraient Vous Intéresser"
+        ],
+        [
+            2,
+            "Vous voulez qu'on corrige ça pour vous ?"
+        ],
+        [
+            2,
+            "Des Contenus à Réviser sur Tout le Site ?"
+        ]
+    ],
+    "links": {
+        "internal": 65,
+        "external": 6,
+        "fragment": 2,
+        "other": 0
+    },
+    "fragment_ids": [],
+    "parser_errors": []
+}

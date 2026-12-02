@@ -130,6 +130,25 @@
     }
 
     T.onReady(function () {
+        // Boutons « Copier un caractère invisible » (U+3164, U+2800, U+200B, U+00A0).
+        Array.prototype.forEach.call(document.querySelectorAll('[data-ic-copy]'), function (btn) {
+            btn.addEventListener('click', function () {
+                var ch = String.fromCodePoint(parseInt(btn.getAttribute('data-ic-copy'), 16));
+                var label = btn.querySelector('[data-ic-label]');
+                var original = label.textContent;
+                var done = function () { label.textContent = btn.getAttribute('data-ic-done'); setTimeout(function () { label.textContent = original; }, 1500); };
+                if (navigator.clipboard && navigator.clipboard.writeText) {
+                    navigator.clipboard.writeText(ch).then(done, function () { fallback(ch); done(); });
+                } else { fallback(ch); done(); }
+            });
+        });
+        function fallback(text) {
+            var ta = document.createElement('textarea');
+            ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+            document.body.appendChild(ta); ta.select();
+            try { document.execCommand('copy'); } catch (e) { /* presse-papiers indisponible */ }
+            document.body.removeChild(ta);
+        }
         $('ic-input').addEventListener('input', function () {
             var n = Array.from($('ic-input').value).length;
             $('ic-count').textContent = T.fmt(n) + (n > 1 ? csT(' caractères') : csT(' caractère'));

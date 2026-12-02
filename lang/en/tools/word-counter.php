@@ -45,6 +45,8 @@ return [
     'x_tab_url' => 'Analyze URL',
     'x_density_1' => 'Beyond word count, how your keywords are spread through the text also affects SEO. Use our',
     'x_density_link' => 'keyword density analyzer',
+    'x_compare_1' => 'To see what changed between two versions of a text, use our',
+    'x_compare_link' => 'text compare tool',
     'x_density_2' => 'to check that your target terms are used in a natural, balanced way.',
     'x_faq_a3' => 'Words are units of text separated by spaces. Sentences express a complete idea and end with punctuation (. ! ?). Paragraphs are groups of sentences separated by line breaks. Understanding these metrics helps you structure readable content: short sentences are clearer and well-split paragraphs make skimming easier.',
     'x_rel_html_to_text' => 'HTML to Plain Text Converter',

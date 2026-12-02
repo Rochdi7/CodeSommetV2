@@ -1,15 +1,15 @@
 <?php
 
 return [
-    'title' => 'Nettoyeur de Caractère Invisible Gratuit | CodeSommet',
-    'meta_description' => 'Détectez et supprimez les caractères invisibles d\'un texte : largeur nulle, marques de direction, espaces insécables. Rapport détaillé, 100 % local.',
-    'meta_keywords' => 'caractères invisibles,zero width space,espace insécable,nettoyer texte,caractères cachés,u+200b,texte copié coller',
-    'og_title' => 'Nettoyeur de Caractère Invisible Gratuit | CodeSommet',
+    'title' => 'Caractère Invisible : Copier ou Supprimer | CodeSommet',
+    'meta_description' => 'Copiez un caractère invisible (espace vide, pseudo vide) en un clic, ou détectez et supprimez ceux cachés dans un texte : largeur nulle, insécables.',
+    'meta_keywords' => 'caractère invisible,copier caractère invisible,espace invisible,pseudo vide,caractères invisibles,zero width space,espace insécable,nettoyer texte,caractères cachés,u+200b,texte copié coller',
+    'og_title' => 'Caractère Invisible - Copier, Détecter et Supprimer',
     'og_description' => 'Trouvez et supprimez les caractères invisibles qui perturbent vos titres, balises et contenus copiés-collés.',
     'twitter_description' => 'Détectez et supprimez les caractères invisibles d\'un texte, dans votre navigateur.',
 
     'breadcrumb' => 'Caractères Invisibles',
-    'h1' => 'Nettoyeur de Caractères Invisibles Gratuit',
+    'h1' => 'Caractère Invisible : Copier, Détecter et Supprimer',
     'intro' => 'Un texte copié depuis un traitement de texte, une messagerie ou un outil en ligne peut contenir des caractères invisibles qui cassent les recherches, les balises title ou la mise en page. Repérez-les et nettoyez-les.',
     'usage' => 'textes nettoyés',
 
@@ -27,6 +27,7 @@ return [
     ],
     'faq_intro' => 'Comprendre les caractères invisibles',
     'faq' => [
+        ['q' => 'Comment copier un caractère invisible ?', 'a' => 'Cliquez sur l\'un des boutons « Copier » en haut de l\'outil : le caractère est placé dans votre presse-papiers, prêt à être collé. Le remplissage Hangul (U+3164) est le plus utilisé pour un pseudo ou un message vide, car la plupart des applications ne le suppriment pas comme un simple espace.'],
         ['q' => 'Quels caractères sont toujours supprimés ?', 'a' => 'Les espaces de largeur nulle (U+200B à U+200D, U+2060, U+FEFF), les marques et contrôles de direction (U+200E, U+200F, U+202A à U+202E, U+2066 à U+2069), le trait d\'union conditionnel (U+00AD) et les caractères de balise Unicode (U+E0000 à U+E007F). Ils ne s\'affichent pas mais modifient le texte.'],
         ['q' => 'Pourquoi c\'est un problème pour le SEO ?', 'a' => 'Un caractère invisible dans une balise title, une URL ou un mot-clé crée une chaîne différente de celle attendue : recherches internes qui échouent, doublons apparents, affichage inattendu dans les résultats.'],
         ['q' => 'Les emojis sont-ils conservés ?', 'a' => 'Oui. Le joint de largeur nulle (U+200D) qui compose certains emojis est conservé lorsqu\'il se trouve entre deux emojis, et les sélecteurs de variante ne sont pas touchés.'],
@@ -44,6 +45,14 @@ return [
     ],
     'card_title' => 'Nettoyeur de Caractères Invisibles',
     'card_desc' => 'Repérez et supprimez espaces de largeur nulle, contrôles de direction et espaces insécables',
+    'x_copy_title' => 'Copier un caractère invisible',
+    'x_copy_hint' => 'Pour un pseudo vide, un message vide ou un espace qui ne disparaît pas.',
+    'x_copy_btn' => 'Copier',
+    'x_copied' => 'Copié !',
+    'x_copy_hangul' => 'Remplissage Hangul (U+3164)',
+    'x_copy_braille' => 'Braille vide (U+2800)',
+    'x_copy_zwsp' => 'Espace de largeur nulle (U+200B)',
+    'x_copy_nbsp' => 'Espace insécable (U+00A0)',
     'x_0_caractere' => '0 caractère',
     'x_collez_titre_meta_description_ou' => 'Collez un titre, une méta description ou un article…',
     'x_normalisations_facultatives' => 'Normalisations facultatives',

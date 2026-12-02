@@ -1,0 +1,306 @@
+{
+    "job": {
+        "id": "fr-new-tools-2026-12-02",
+        "report": "phrase_these",
+        "db": "fr",
+        "phrases": [
+            "convertir png en webp",
+            "convertisseur webp",
+            "jpg en webp",
+            "webp en jpg",
+            "webp en png",
+            "redimensionner image",
+            "image en base64",
+            "convertir image en base64",
+            "url encode",
+            "url decode",
+            "encoder url",
+            "générateur de mot de passe",
+            "convertisseur hex rgb",
+            "code couleur hex",
+            "générateur md5",
+            "sha256",
+            "timestamp unix",
+            "convertisseur timestamp",
+            "générateur uuid",
+            "minifier js",
+            "javascript minifier",
+            "csv en json",
+            "générateur favicon",
+            "comparer deux textes",
+            "svg en png"
+        ]
+    },
+    "rows": [
+        {
+            "Keyword": "code couleur hex",
+            "Search Volume": "590",
+            "CPC": "1.1",
+            "Competition": "0.01",
+            "Number of Results": "139",
+            "Trends": "0.45,0.55,0.36,0.36,0.45,0.36,0.67,0.36,0.36,0.45,0.20,0.45",
+            "Intent": "1",
+            "Keyword Difficulty Index": "48"
+        },
+        {
+            "Keyword": "comparer deux textes",
+            "Search Volume": "320",
+            "CPC": "0",
+            "Competition": "0.02",
+            "Number of Results": "116",
+            "Trends": "0.66,0.66,0.66,0.54,0.66,0.35,0.54,0.54,0.44,0.54,0.66,0.28",
+            "Intent": "1",
+            "Keyword Difficulty Index": "19"
+        },
+        {
+            "Keyword": "convertir image en base64",
+            "Search Volume": "40",
+            "CPC": "0",
+            "Competition": "0.33",
+            "Number of Results": "0",
+            "Trends": "0.06,0.06,0.06,0.06,1.00,0.06,0.06,0.06,0.06,0.06,0.06,0.06",
+            "Intent": "",
+            "Keyword Difficulty Index": "0"
+        },
+        {
+            "Keyword": "convertir png en webp",
+            "Search Volume": "720",
+            "CPC": "4.5",
+            "Competition": "0.01",
+            "Number of Results": "116",
+            "Trends": "0.72,1.00,0.72,0.88,0.72,0.72,0.88,0.88,0.72,1.00,0.59,0.59",
+            "Intent": "1",
+            "Keyword Difficulty Index": "22"
+        },
+        {
+            "Keyword": "convertisseur hex rgb",
+            "Search Volume": "10",
+            "CPC": "0",
+            "Competition": "0.33",
+            "Number of Results": "0",
+            "Trends": "0.00,0.00,0.00,0.00,0.09,0.09,0.09,0.00,0.00,0.00,0.00,0.00",
+            "Intent": "",
+            "Keyword Difficulty Index": "0"
+        },
+        {
+            "Keyword": "convertisseur timestamp",
+            "Search Volume": "110",
+            "CPC": "0",
+            "Competition": "0.33",
+            "Number of Results": "79",
+            "Trends": "1.00,0.52,0.42,0.33,0.52,0.42,0.52,0.52,0.23,0.33,0.33,0.23",
+            "Intent": "0",
+            "Keyword Difficulty Index": "15"
+        },
+        {
+            "Keyword": "convertisseur webp",
+            "Search Volume": "480",
+            "CPC": "0",
+            "Competition": "0.01",
+            "Number of Results": "90",
+            "Trends": "0.66,1.00,0.66,0.66,0.81,0.81,0.81,0.81,1.00,0.81,0.54,0.36",
+            "Intent": "0",
+            "Keyword Difficulty Index": "31"
+        },
+        {
+            "Keyword": "csv en json",
+            "Search Volume": "20",
+            "CPC": "0",
+            "Competition": "0.33",
+            "Number of Results": "0",
+            "Trends": "1.00,1.00,1.00,1.00,1.00,1.00,1.00,1.00,1.00,1.00,1.00,1.00",
+            "Intent": "",
+            "Keyword Difficulty Index": "0"
+        },
+        {
+            "Keyword": "encoder url",
+            "Search Volume": "20",
+            "CPC": "0",
+            "Competition": "0.33",
+            "Number of Results": "0",
+            "Trends": "0.05,0.02,0.00,0.00,0.12,0.00,0.00,0.00,0.01,0.00,0.00,0.00",
+            "Intent": "",
+            "Keyword Difficulty Index": "0"
+        },
+        {
+            "Keyword": "générateur de mot de passe",
+            "Search Volume": "22200",
+            "CPC": "0.3",
+            "Competition": "0.02",
+            "Number of Results": "0",
+            "Trends": "1.00,0.81,0.54,0.54,0.67,0.54,0.67,0.67,0.67,0.54,0.54,0.54",
+            "Intent": "0",
+            "Keyword Difficulty Index": "62"
+        },
+        {
+            "Keyword": "générateur favicon",
+            "Search Volume": "90",
+            "CPC": "0",
+            "Competition": "0.02",
+            "Number of Results": "115",
+            "Trends": "0.64,0.41,0.41,0.41,0.64,0.82,0.29,0.29,0.52,0.41,0.29,0.11",
+            "Intent": "1",
+            "Keyword Difficulty Index": "41"
+        },
+        {
+            "Keyword": "générateur md5",
+            "Search Volume": "0",
+            "CPC": "0",
+            "Competition": "0",
+            "Number of Results": "0",
+            "Trends": "0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00",
+            "Intent": "",
+            "Keyword Difficulty Index": "0"
+        },
+        {
+            "Keyword": "générateur uuid",
+            "Search Volume": "30",
+            "CPC": "0",
+            "Competition": "0.33",
+            "Number of Results": "0",
+            "Trends": "0.02,0.04,0.00,0.05,0.04,0.01,0.04,0.02,0.05,0.05,0.04,0.02",
+            "Intent": "",
+            "Keyword Difficulty Index": "0"
+        },
+        {
+            "Keyword": "image en base64",
+            "Search Volume": "20",
+            "CPC": "0",
+            "Competition": "0.33",
+            "Number of Results": "0",
+            "Trends": "0.14,0.14,0.14,0.14,0.14,0.14,0.14,0.14,0.14,0.14,0.21,0.14",
+            "Intent": "",
+            "Keyword Difficulty Index": "0"
+        },
+        {
+            "Keyword": "javascript minifier",
+            "Search Volume": "260",
+            "CPC": "0",
+            "Competition": "0.33",
+            "Number of Results": "59",
+            "Trends": "0.17,0.17,0.59,0.17,0.14,0.14,0.48,0.17,0.17,0.32,0.14,0.14",
+            "Intent": "1",
+            "Keyword Difficulty Index": "67"
+        },
+        {
+            "Keyword": "jpg en webp",
+            "Search Volume": "590",
+            "CPC": "0",
+            "Competition": "0.01",
+            "Number of Results": "110",
+            "Trends": "0.81,1.00,0.81,0.67,0.67,0.81,0.67,0.81,0.44,0.81,0.67,0.44",
+            "Intent": "1",
+            "Keyword Difficulty Index": "23"
+        },
+        {
+            "Keyword": "minifier js",
+            "Search Volume": "480",
+            "CPC": "0",
+            "Competition": "0.33",
+            "Number of Results": "61",
+            "Trends": "0.30,0.45,0.36,0.16,0.24,0.30,0.20,0.24,0.16,0.16,0.16,0.13",
+            "Intent": "1",
+            "Keyword Difficulty Index": "43"
+        },
+        {
+            "Keyword": "redimensionner image",
+            "Search Volume": "14800",
+            "CPC": "0.31",
+            "Competition": "0.06",
+            "Number of Results": "0",
+            "Trends": "0.66,0.81,0.81,0.81,0.81,0.66,0.81,0.66,0.66,0.66,0.66,0.54",
+            "Intent": "1",
+            "Keyword Difficulty Index": "40"
+        },
+        {
+            "Keyword": "sha256",
+            "Search Volume": "1900",
+            "CPC": "1.84",
+            "Competition": "0.01",
+            "Number of Results": "116",
+            "Trends": "0.54,0.54,0.43,0.54,0.43,0.43,0.54,0.43,0.43,0.36,0.36,0.43",
+            "Intent": "1",
+            "Keyword Difficulty Index": "31"
+        },
+        {
+            "Keyword": "svg en png",
+            "Search Volume": "6600",
+            "CPC": "0.68",
+            "Competition": "0.04",
+            "Number of Results": "0",
+            "Trends": "0.54,0.44,0.66,0.54,0.66,0.44,0.66,1.00,0.54,0.81,0.54,0.54",
+            "Intent": "1",
+            "Keyword Difficulty Index": "22"
+        },
+        {
+            "Keyword": "timestamp unix",
+            "Search Volume": "320",
+            "CPC": "0",
+            "Competition": "0.33",
+            "Number of Results": "108",
+            "Trends": "0.20,0.20,0.16,0.24,0.13,0.20,0.20,0.20,0.20,0.62,0.45,0.55",
+            "Intent": "0",
+            "Keyword Difficulty Index": "44"
+        },
+        {
+            "Keyword": "url decode",
+            "Search Volume": "2400",
+            "CPC": "0",
+            "Competition": "0.33",
+            "Number of Results": "84",
+            "Trends": "0.53,0.53,0.44,0.35,0.53,0.44,0.35,0.44,0.29,0.16,0.44,0.29",
+            "Intent": "1",
+            "Keyword Difficulty Index": "73"
+        },
+        {
+            "Keyword": "url encode",
+            "Search Volume": "1900",
+            "CPC": "0",
+            "Competition": "0.33",
+            "Number of Results": "102",
+            "Trends": "0.44,0.35,0.53,0.44,0.44,0.35,0.44,0.35,0.24,0.29,0.00,0.44",
+            "Intent": "1",
+            "Keyword Difficulty Index": "31"
+        },
+        {
+            "Keyword": "webp en jpg",
+            "Search Volume": "2900",
+            "CPC": "0",
+            "Competition": "0.33",
+            "Number of Results": "0",
+            "Trends": "0.53,0.53,0.53,0.44,0.53,0.53,0.53,0.53,0.53,0.53,0.44,0.35",
+            "Intent": "1",
+            "Keyword Difficulty Index": "31"
+        },
+        {
+            "Keyword": "webp en png",
+            "Search Volume": "1900",
+            "CPC": "0",
+            "Competition": "0.01",
+            "Number of Results": "73",
+            "Trends": "0.52,0.66,0.66,0.52,0.66,0.44,0.66,0.66,0.44,0.44,0.44,0.44",
+            "Intent": "1",
+            "Keyword Difficulty Index": "9"
+        }
+    ],
+    "units": 250,
+    "retrieved_at": "2026-12-02T15:19:24+00:00",
+    "cached": false,
+    "data_freshness": "Semrush report retrieved at 2026-12-02 15:19 UTC. The exact update date of the underlying search-volume data was not available.",
+    "report": "phrase_these",
+    "params": {
+        "database": "fr",
+        "export_columns": [
+            "keyword",
+            "volume",
+            "cpc",
+            "competitive_density",
+            "results",
+            "trend",
+            "intent",
+            "keyword_difficulty"
+        ],
+        "phrase": "code couleur hex;comparer deux textes;convertir image en base64;convertir png en webp;convertisseur hex rgb;convertisseur timestamp;convertisseur webp;csv en json;encoder url;générateur de mot de passe;générateur favicon;générateur md5;générateur uuid;image en base64;javascript minifier;jpg en webp;minifier js;redimensionner image;sha256;svg en png;timestamp unix;url decode;url encode;webp en jpg;webp en png"
+    },
+    "no_data": false
+}

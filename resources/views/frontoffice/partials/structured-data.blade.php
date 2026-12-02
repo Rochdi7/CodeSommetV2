@@ -118,9 +118,10 @@
                 in_array($sdSlug, ['base64-encoder', 'json-formatter', 'css-minifier', 'html-minifier', 'html-to-text',
                     'url-slug-generator', 'robots-txt-generator', 'xml-sitemap-generator', 'meta-refresh-generator',
                     'hreflang-generator', 'schema-generator', 'faq-schema-generator', 'local-business-schema',
-                    'chatbot-script-generator'], true) => 'DeveloperApplication',
-                in_array($sdSlug, ['color-palette-generator', 'og-preview-generator'], true) => 'DesignApplication',
-                in_array($sdSlug, ['word-counter', 'text-case-converter', 'lorem-ipsum-generator', 'qr-code-generator'], true) => 'UtilitiesApplication',
+                    'chatbot-script-generator', 'url-encoder', 'timestamp-converter'], true) => 'DeveloperApplication',
+                in_array($sdSlug, ['color-palette-generator', 'og-preview-generator', 'hex-to-rgb', 'svg-to-png'], true) => 'DesignApplication',
+                in_array($sdSlug, ['word-counter', 'text-case-converter', 'lorem-ipsum-generator', 'qr-code-generator',
+                    'text-compare', 'webp-converter', 'image-compressor'], true) => 'UtilitiesApplication',
                 $sdSlug === 'ssl-certificate-checker' => 'SecurityApplication',
                 default => 'BusinessApplication',
             },
@@ -245,6 +246,16 @@
                 'name' => $sdQ,
                 'acceptedAnswer' => ['@type' => 'Answer', 'text' => $sdA],
             ];
+        }
+        // Outils v2 : la FAQ visible lit le tableau `faq` ([q, a]) du fichier de langue.
+        if ($sdFaqItems === [] && $sdRouteName === 'tool' && is_array($sdFaqList = __("{$sdFaqNs}.faq"))) {
+            foreach ($sdFaqList as $sdItem) {
+                $sdQ = trim(preg_replace('/\s+/u', ' ', html_entity_decode(strip_tags((string) ($sdItem['q'] ?? '')), ENT_QUOTES | ENT_HTML5, 'UTF-8')));
+                $sdA = trim(preg_replace('/\s+/u', ' ', html_entity_decode(strip_tags((string) ($sdItem['a'] ?? '')), ENT_QUOTES | ENT_HTML5, 'UTF-8')));
+                if ($sdQ !== '' && $sdA !== '') {
+                    $sdFaqItems[] = ['@type' => 'Question', 'name' => $sdQ, 'acceptedAnswer' => ['@type' => 'Answer', 'text' => $sdA]];
+                }
+            }
         }
         if ($sdFaqItems !== []) {
             $sdSchemas[] = [

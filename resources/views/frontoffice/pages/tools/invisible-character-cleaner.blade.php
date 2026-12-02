@@ -6,6 +6,14 @@
 @php($box = 'h-4 w-4 mt-0.5 rounded border-gray-300 accent-[#00AEEF]')
 
 @section('tool_form')
+    <div class="p-4 rounded-lg bg-[#00AEEF]/10 space-y-3">
+        <div><div class="text-sm font-semibold text-black">{{ $t('x_copy_title') }}</div><p class="text-xs text-gray-600">{{ $t('x_copy_hint') }}</p></div>
+        <div class="grid sm:grid-cols-2 gap-2">
+            @foreach (['3164' => 'x_copy_hangul', '2800' => 'x_copy_braille', '200B' => 'x_copy_zwsp', '00A0' => 'x_copy_nbsp'] as $icCode => $icLabel)
+                <button type="button" data-ic-copy="{{ $icCode }}" data-ic-done="{{ $t('x_copied') }}" class="h-10 px-3 rounded-lg border border-gray-200 bg-white text-sm text-gray-800 hover:border-[#00AEEF] hover:text-[#00AEEF] transition-colors text-left"><span class="font-semibold" data-ic-label>{{ $t('x_copy_btn') }}</span> · {{ $t($icLabel) }}</button>
+            @endforeach
+        </div>
+    </div>
     <div class="space-y-2">
         <div class="flex items-center justify-between gap-2"><label for="ic-input" class="block text-sm font-medium text-black">{{ $t('label_input') }}<span class="text-[#00AEEF] ml-1">*</span></label>
             <span id="ic-count" class="text-xs text-gray-500">{{ $t('x_0_caractere') }}</span></div>

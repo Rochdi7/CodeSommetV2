@@ -109,6 +109,7 @@
                             <p class="mt-3">{{ __('tools/word-counter.x_density_1') }} <a
                                     href="{{ route('tool', 'keyword-density-analyzer') }}"
                                     class="text-[#00AEEF] font-semibold hover:underline">{{ __('tools/word-counter.x_density_link') }}</a> {{ __('tools/word-counter.x_density_2') }}</p>
+                            <p class="mt-3">{{ __('tools/word-counter.x_compare_1') }} <a href="{{ route('tool', 'text-compare') }}" class="text-[#00AEEF] font-semibold hover:underline">{{ __('tools/word-counter.x_compare_link') }}</a>.</p>
                         </div>
                     </div>
                     <div class="border-b border-gray-200 last:border-0"><button

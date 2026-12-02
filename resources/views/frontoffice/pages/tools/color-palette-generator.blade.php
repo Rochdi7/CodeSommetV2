@@ -367,8 +367,8 @@
                                     </svg>
                         </div>
                     </div>
-                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="{{ lurl('/tools/lorem-ipsum-generator') }}" class="stretched-link">{{ __('tools.text_31') }}</a></div>
-                    <p class="text-sm text-gray-600 leading-relaxed mb-4">{{ __('tools.ml_576') }}</p>
+                    <div class="text-lg font-bold text-black mb-2 group-hover:text-[#00AEEF] transition-colors hd-3" style="font-family:var(--font-heading)"><a href="{{ route('tool', 'hex-to-rgb') }}" class="stretched-link">{{ __('tools/hex-to-rgb.card_title') }}</a></div>
+                    <p class="text-sm text-gray-600 leading-relaxed mb-4">{{ __('tools/hex-to-rgb.card_desc') }}</p>
                     <div
                         class="flex items-center gap-2 text-[#00AEEF] font-semibold text-sm group-hover:gap-3 transition-all">
                         <span>{{ __('tools/color-palette-generator.x_essayer_gratuitement') }}</span><svg xmlns="http://www.w3.org/2000/svg" width="24"

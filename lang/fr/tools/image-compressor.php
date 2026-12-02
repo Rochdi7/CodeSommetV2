@@ -1,16 +1,16 @@
 <?php
 
 return [
-    'title' => 'Compresseur d\'Images - Compresser une Image | CodeSommet',
-    'meta_description' => 'Compressez et convertissez jusqu\'à 30 images en WebP, JPEG ou PNG, avec redimensionnement. Traitement dans votre navigateur, aucun envoi.',
-    'meta_keywords' => 'compresser image,convertir webp,réduire poids image,compression jpeg,redimensionner image,optimiser images seo,images légères',
-    'og_title' => 'Compresseur d\'Images - Compresser une Image | CodeSommet',
+    'title' => 'Compresser une Image ou Photo - Compresseur | CodeSommet',
+    'meta_description' => 'Compressez une image ou une photo en ligne et réduisez sa taille en Ko : JPG, PNG ou WebP, jusqu\'à 30 fichiers. Gratuit, sans envoi de fichier.',
+    'meta_keywords' => 'compresser image,compresser photo,réduire taille image,compresseur image,réduire poids photo,convertir webp,réduire poids image,compression jpeg,redimensionner image,optimiser images seo,images légères',
+    'og_title' => 'Compresser une Image ou une Photo en Ligne - Compresseur Gratuit',
     'og_description' => 'Réduisez le poids de vos images et convertissez-les en WebP, sans les envoyer sur un serveur.',
     'twitter_description' => 'Compressez et convertissez vos images en WebP, JPEG ou PNG, dans votre navigateur.',
 
     'breadcrumb' => 'Compresseur d\'Images',
-    'h1' => 'Compresseur d\'Images Gratuit : WebP, JPEG',
-    'intro' => 'Des images trop lourdes ralentissent vos pages et pèsent sur les Core Web Vitals. Compressez-les, convertissez-les en WebP et redimensionnez-les en quelques secondes — sans les envoyer nulle part.',
+    'h1' => 'Compresser une Image en Ligne : Réduire la Taille d\'une Photo',
+    'intro' => 'Ce compresseur d\'images gratuit réduit le poids de vos photos JPG, PNG et WebP en quelques secondes : pour un site plus rapide, un e-mail qui passe ou un formulaire limité en Mo. Compressez, convertissez en WebP et redimensionnez, sans rien envoyer.',
     'usage' => 'lots compressés',
 
     'label_files' => 'Images (JPEG, PNG, WebP — 30 maximum, 25 Mo chacune)',
@@ -26,6 +26,8 @@ return [
     ],
     'faq_intro' => 'Optimiser ses images pour la vitesse et le SEO',
     'faq' => [
+        ['q' => 'Comment compresser une image ou une photo en ligne ?', 'a' => 'Sélectionnez vos photos (JPG, PNG ou WebP), gardez le format WebP et la qualité 80 %, puis cliquez sur « Compresser les images ». Le poids avant et après s\'affiche pour chaque fichier, que vous téléchargez ensuite en un clic.'],
+        ['q' => 'Comment réduire la taille d\'une image en Ko ?', 'a' => 'Deux leviers se combinent : la compression (qualité 60 à 80 %) et les dimensions. Indiquez une largeur maximale, par exemple 1 200 px : une photo de smartphone de 4 Mo descend alors souvent à quelques centaines de Ko. Si un site impose un poids maximal, baissez la qualité jusqu\'à passer sous la limite.'],
         ['q' => 'Mes images sont-elles envoyées sur un serveur ?', 'a' => 'Non. La compression utilise le moteur graphique de votre navigateur : vos fichiers ne quittent jamais votre appareil et rien n\'est conservé après la fermeture de la page. C\'est pratique pour des photos de produits pas encore publiées, des visuels clients ou des documents internes.'],
         ['q' => 'Quel format choisir ?', 'a' => 'WebP offre généralement le meilleur rapport poids/qualité et est lu par tous les navigateurs récents. JPEG reste universel pour les photos ; PNG est sans perte et conserve la transparence, mais il est souvent plus lourd.'],
         ['q' => 'Quelle qualité utiliser ?', 'a' => '80 % est un bon équilibre pour les photos ; descendez à 60 % pour des vignettes. La qualité ne s\'applique pas au PNG, qui est sans perte.'],
@@ -34,8 +36,8 @@ return [
         ['q' => 'Comment compresser une image sans perte de qualité visible ?', 'a' => 'Choisissez le format WebP et une qualité proche de 80 % : la différence est rarement perceptible à l\'œil nu, alors que le poids baisse fortement. Redimensionnez aussi l\'image à sa taille réelle d\'affichage : inutile d\'envoyer 4 000 pixels de large pour un visuel affiché sur 1 200. Pour une compression strictement sans perte, gardez le PNG, au prix d\'un fichier plus lourd, puis comparez le poids obtenu avec l\'original avant de télécharger.'],
     ],
     'related' => [
-        ['slug' => 'image-compression-analyzer', 'title' => 'Analyseur de Compression d\'Images', 'desc' => 'Repérez les images trop lourdes d\'une page'],
-        ['slug' => 'image-alt-analyzer', 'title' => 'Analyseur de Texte Alt', 'desc' => 'Vérifiez les textes alternatifs de vos images'],
+        ['slug' => 'webp-converter', 'title' => 'Convertisseur WebP', 'desc' => 'WebP en JPG ou PNG, et JPG ou PNG en WebP'],
+        ['slug' => 'svg-to-png', 'title' => 'Convertir SVG en PNG', 'desc' => 'Exportez un SVG en PNG haute résolution'],
         ['slug' => 'page-speed-analyzer', 'title' => 'Analyseur de Vitesse', 'desc' => 'Mesurez la performance réelle de vos pages'],
     ],
     'cta' => [

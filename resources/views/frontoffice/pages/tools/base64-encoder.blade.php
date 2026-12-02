@@ -92,6 +92,9 @@
                                 href="{{ route('tool', 'json-formatter') }}"
                                 class="text-[#00AEEF] font-semibold hover:underline">{{ __('tools/base64-encoder.x_formateur_validateur_json') }}</a>
                             {{ __('tools/base64-encoder.x_verifier_structure_ces_payloads') }}</li>
+                        <li><strong>{{ __('tools/base64-encoder.x_url_title') }}</strong> {{ __('tools/base64-encoder.x_url_text') }} <a
+                                href="{{ route('tool', 'url-encoder') }}"
+                                class="text-[#00AEEF] font-semibold hover:underline">{{ __('tools/base64-encoder.x_url_link') }}</a>.</li>
                     </ul>
                     <div class="bg-white rounded-lg p-4 border border-gray-200 mt-4">
                         <p class="text-xs text-gray-600 mb-2"><strong>{{ __('tools/base64-encoder.x_exemple') }}</strong></p>

@@ -1,0 +1,64 @@
+{
+    "headings": [
+        [
+            1,
+            "Convertisseur WebP : WebP en JPG ou PNG, JPG en WebP"
+        ],
+        [
+            2,
+            "Images converties"
+        ],
+        [
+            2,
+            "Comment Utiliser Cet Outil"
+        ],
+        [
+            2,
+            "Questions Fréquemment Posées"
+        ],
+        [
+            3,
+            "Comment convertir une image WebP en JPG ?"
+        ],
+        [
+            3,
+            "Faut-il choisir JPG ou PNG pour convertir un WebP ?"
+        ],
+        [
+            3,
+            "Pourquoi convertir mes images JPG ou PNG en WebP ?"
+        ],
+        [
+            3,
+            "Mes images sont-elles envoyées sur un serveur ?"
+        ],
+        [
+            3,
+            "Que deviennent les zones transparentes en JPG ?"
+        ],
+        [
+            3,
+            "La conversion en WebP fonctionne-t-elle sur tous les navigateurs ?"
+        ],
+        [
+            2,
+            "Outils Connexes Qui Pourraient Vous Intéresser"
+        ],
+        [
+            2,
+            "Vous voulez qu'on corrige ça pour vous ?"
+        ],
+        [
+            2,
+            "Un Site Ralenti par ses Images ?"
+        ]
+    ],
+    "links": {
+        "internal": 65,
+        "external": 6,
+        "fragment": 2,
+        "other": 0
+    },
+    "fragment_ids": [],
+    "parser_errors": []
+}

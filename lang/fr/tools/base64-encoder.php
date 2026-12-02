@@ -64,6 +64,9 @@ return [
     'x_donnees_binaires_dans_api_json' => 'Données binaires dans les API JSON :',
     'x_valeurs_encodees_base64_sont_souvent' => 'les valeurs encodées en Base64 sont
                             souvent intégrées dans des payloads JSON ; utilisez notre',
+    'x_url_title' => 'Paramètres d\'URL :',
+    'x_url_text' => 'une valeur Base64 placée dans une URL doit aussi être encodée (+, / et = y ont un sens), avec notre',
+    'x_url_link' => 'encodeur décodeur URL',
     'x_formateur_validateur_json' => 'formateur et validateur JSON',
     'x_verifier_structure_ces_payloads' => 'pour vérifier la structure de ces payloads.',
     'x_exemple' => 'Exemple :',
