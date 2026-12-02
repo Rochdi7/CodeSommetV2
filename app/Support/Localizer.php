@@ -115,6 +115,18 @@ class Localizer
         return false;
     }
 
+    /**
+     * Version traduite (hors langue par défaut) servie aux visiteurs mais non
+     * indexée : config/localization.php « noindex_translations ».
+     */
+    public static function isNoindexTranslation(string $internal, ?string $locale = null): bool
+    {
+        $locale ??= app()->getLocale();
+
+        return $locale !== self::defaultLocale()
+            && in_array(self::normalize($internal), config('localization.noindex_translations', []), true);
+    }
+
     /** Page qui n'existe qu'en français (blog : contenu en base rédigé en FR). */
     public static function isFrOnly(string $internal): bool
     {
@@ -293,7 +305,9 @@ class Localizer
 
         $out = [];
         foreach (self::locales() as $locale) {
-            if (self::hasLocale($internal, $locale) && ($locale === self::defaultLocale() || ! self::isFrContent($internal))) {
+            if (self::hasLocale($internal, $locale)
+                && ($locale === self::defaultLocale() || ! self::isFrContent($internal))
+                && ! self::isNoindexTranslation($internal, $locale)) {
                 $out[$locale] = self::absolute(self::localizePath($internal, $locale));
             }
         }

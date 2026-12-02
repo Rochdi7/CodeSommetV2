@@ -14,6 +14,10 @@
         $seoCanonical = rtrim(\App\Support\Localizer::canonical(), '/') ?: rtrim(config('app.url'), '/');
         $seoLocale = app()->getLocale();
         $seoAlternates = \App\Support\Localizer::alternates();
+        // Version traduite non indexée (config localization.noindex_translations).
+        $seoRobotsDefault = \App\Support\Localizer::isNoindexTranslation(\App\Support\Localizer::currentInternalPath())
+            ? 'noindex, follow' : 'index, follow';
+        $seoRobots = trim($__env->yieldContent('robots', $seoRobotsDefault));
     @endphp
 
     {{-- SEO par page --}}
@@ -21,8 +25,9 @@
     <meta name="description" content="@yield('meta_description', __('layout.default_description'))" />
     <meta name="author" content="CodeSommet" />
     <meta name="keywords" content="@yield('meta_keywords', __('layout.default_keywords'))" />
-    <meta name="robots" content="@yield('robots', 'index, follow')" />
-    <meta name="googlebot" content="index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1" />
+    <meta name="robots" content="{{ $seoRobots }}" />
+    {{-- googlebot ne doit jamais contredire un noindex de la page. --}}
+    <meta name="googlebot" content="{{ str_contains($seoRobots, 'noindex') ? $seoRobots : 'index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1' }}" />
     @include('frontoffice.partials.tracking-head')
 
     {{-- Open Graph --}}
@@ -30,7 +35,7 @@
     <meta property="og:description" content="@yield('og_description', __('layout.default_og_description'))" />
     <meta property="og:url" content="@yield('og_url', $seoCanonical)" />
     <meta property="og:site_name" content="CodeSommet" />
-    <meta property="og:locale" content="{{ config("localization.locales.{$seoLocale}.og", 'fr_FR') }}" />
+    <meta property="og:locale" content="@yield('og_locale', config("localization.locales.{$seoLocale}.og", 'fr_FR'))" />
     @foreach ($seoAlternates as $seoAltLocale => $seoAltUrl)
         @if ($seoAltLocale !== $seoLocale)
             <meta property="og:locale:alternate" content="{{ config("localization.locales.{$seoAltLocale}.og") }}" />
@@ -56,7 +61,7 @@
 
     {{-- Versions linguistiques (hreflang réciproques ; x-default = FR, langue par défaut).
          Pages FR uniquement (blog) ou noindex : aucune alternative déclarée. --}}
-    @if (count($seoAlternates) > 1 && ! str_contains($__env->yieldContent('robots', 'index'), 'noindex'))
+    @if (count($seoAlternates) > 1 && ! str_contains($seoRobots, 'noindex'))
         @foreach ($seoAlternates as $seoAltLocale => $seoAltUrl)
             <link rel="alternate" hreflang="{{ config("localization.locales.{$seoAltLocale}.hreflang") }}" href="{{ $seoAltUrl }}" />
         @endforeach

@@ -156,7 +156,12 @@ class LocalizationTest extends TestCase
         );
     }
 
-    public function test_blog_index_exists_in_english_with_hreflang(): void
+    /**
+     * /en/blog reste accessible (interface EN) mais n'est pas indexé tant qu'il
+     * liste des articles français (config localization.noindex_translations) :
+     * noindex, follow, aucune hreflang, et /blog ne déclare plus d'alternative EN.
+     */
+    public function test_blog_index_exists_in_english_but_is_not_indexed(): void
     {
         $html = $this->get('/en/blog')->assertOk()->getContent();
 
@@ -164,7 +169,13 @@ class LocalizationTest extends TestCase
         $this->assertStringContainsString('Web Development Blog', $html);
         $this->assertStringNotContainsString('Blog Développement Web,', $html);
         $this->assertSame($this->base().'/en/blog', $this->canonical($html));
-        $this->assertCount(3, $this->hreflangs($html));
+        $this->assertStringContainsString('<meta name="robots" content="noindex, follow"', $html);
+        $this->assertStringContainsString('<meta name="googlebot" content="noindex, follow"', $html);
+        $this->assertSame([], $this->hreflangs($html));
+
+        $fr = $this->get('/blog')->assertOk()->getContent();
+        $this->assertStringContainsString('<meta name="robots" content="index, follow"', $fr);
+        $this->assertSame([], $this->hreflangs($fr));
     }
 
     public function test_blog_article_has_one_canonical_and_no_hreflang_in_both_languages(): void
@@ -288,9 +299,10 @@ class LocalizationTest extends TestCase
             );
         }
 
-        // Blog : index dans les deux langues ; articles uniquement sur leur URL canonique FR.
+        // Blog : index FR seulement (/en/blog en noindex) ; articles uniquement sur leur URL canonique FR.
         $this->assertStringContainsString("<loc>{$base}/blog</loc>", $xml);
-        $this->assertStringContainsString("<loc>{$base}/en/blog</loc>", $xml);
+        $this->assertStringNotContainsString("<loc>{$base}/en/blog</loc>", $xml);
+        $this->assertStringNotContainsString("{$base}/en/blog\"", $xml);
         $this->assertDoesNotMatchRegularExpression('#<loc>[^<]*/en/blog/#', $xml);
 
         // Aucune ancienne URL interne (qui ferait un 301).

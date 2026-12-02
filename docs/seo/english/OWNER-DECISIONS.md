@@ -149,6 +149,8 @@ Only decisions that need you. Nothing here has been acted on. Volumes are per da
 
 ## 11. What do you want from the English blog?
 
+> **Done 2026-12-02:** `/en/blog` is noindex, outside the sitemap and outside hreflang (`config/localization.php` `noindex_translations`). Writing the pricing guide is still open. See `docs/seo/en/05-keyword-validation-2026-12-02.md` §8.3.
+
 **Why it matters:** The page has French cards and English navigation.
 
 **Options:**

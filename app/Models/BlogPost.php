@@ -47,10 +47,13 @@ class BlogPost extends Model
         'meta_description',
         'status',
         'published_at',
+        'language',
+        'has_sponsored_links',
     ];
 
     protected $casts = [
         'published_at' => 'datetime',
+        'has_sponsored_links' => 'boolean',
     ];
 
     public function category(): BelongsTo

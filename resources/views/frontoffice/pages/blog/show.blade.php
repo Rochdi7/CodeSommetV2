@@ -9,7 +9,16 @@
     if (mb_strlen($seoDescription) > 155) {
         $seoDescription = rtrim(\Illuminate\Support\Str::limit($seoDescription, 154, '', true), " ,;:-").'…';
     }
+    // Langue réelle du contenu (réglée dans l'admin) : attribut lang sur le texte
+    // de l'article quand elle diffère de l'interface, og:locale et inLanguage.
+    $postLanguage = in_array($post->language, ['fr', 'en'], true) ? $post->language : 'fr';
+    $postLangAttr = $postLanguage !== app()->getLocale() ? ' lang="'.$postLanguage.'"' : '';
+    $postContent = localize_links($post->content);
+    if ($post->has_sponsored_links) {
+        $postContent = \App\Support\SponsoredLinks::apply($postContent);
+    }
 @endphp
+@section('og_locale', config("localization.locales.{$postLanguage}.og", 'fr_FR'))
 @section('title', $seoTitle)
 @section('meta_description', $seoDescription)
 @section('og_title', $post->meta_title ?: $post->title)
@@ -47,7 +56,7 @@
         'description' => $post->meta_description ?: $post->excerpt,
         'url' => $postUrl,
         'mainEntityOfPage' => ['@type' => 'WebPage', '@id' => $postUrl],
-        'inLanguage' => 'fr',
+        'inLanguage' => $postLanguage,
         'author' => $blogAuthor,
         'publisher' => [
             '@type' => 'Organization',
@@ -175,10 +184,10 @@
                 <span class="text-sm font-semibold text-[#00AEEF]">{{ $post->category?->name ?? 'Général' }}</span>
             </div>
 
-            <h1 class="text-3xl md:text-4xl lg:text-5xl font-bold leading-tight mb-6" style="font-family:var(--font-heading)">{{ $post->title }}</h1>
+            <h1{!! $postLangAttr !!} class="text-3xl md:text-4xl lg:text-5xl font-bold leading-tight mb-6" style="font-family:var(--font-heading)">{{ $post->title }}</h1>
 
             @if($post->excerpt)
-            <p class="text-lg md:text-xl text-[var(--text-secondary)] max-w-2xl mx-auto mb-8">{{ $post->excerpt }}</p>
+            <p{!! $postLangAttr !!} class="text-lg md:text-xl text-[var(--text-secondary)] max-w-2xl mx-auto mb-8">{{ $post->excerpt }}</p>
             @endif
 
             {{-- Meta Info --}}
@@ -258,8 +267,8 @@
 {{-- Article Content --}}
 <section class="py-12 md:py-16 bg-white">
     <div class="w-full mx-auto px-[var(--container-padding)] max-w-[860px]">
-        <div class="blog-content">
-            {!! localize_links($post->content) !!}
+        <div class="blog-content"{!! $postLangAttr !!}>
+            {!! $postContent !!}
         </div>
 
         {{-- Share & Tags (inside the article column: no extra section padding) --}}

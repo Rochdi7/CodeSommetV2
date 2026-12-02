@@ -105,6 +105,8 @@ class BlogPostController extends Controller
             'meta_title'                 => 'nullable|string|max:255',
             'meta_description'           => 'nullable|string|max:500',
             'status'                     => 'required|in:draft,published',
+            'language'                   => 'nullable|in:fr,en',
+            'has_sponsored_links'        => 'nullable|boolean',
         ]);
     }
 
@@ -123,6 +125,9 @@ class BlogPostController extends Controller
             ? BlogPost::uniqueSlug($validated['title'], $ignoreId)
             : BlogPost::uniqueSlug($validated['slug'], $ignoreId);
         $validated['author'] = empty($validated['author']) ? 'CodeSommet' : $validated['author'];
+        $validated['language'] = $validated['language'] ?? 'fr';
+        // Case décochée = champ absent de la requête.
+        $validated['has_sponsored_links'] = $request->boolean('has_sponsored_links');
 
         // Sanitize rich-text content with HTMLPurifier (allowlist-based).
         if (isset($validated['content'])) {

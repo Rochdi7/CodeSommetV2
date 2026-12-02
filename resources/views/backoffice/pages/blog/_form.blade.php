@@ -201,6 +201,19 @@
                     <label class="admin-label">Meta Description</label>
                     <textarea name="meta_description" class="admin-input" rows="3" placeholder="Description SEO (laissez vide pour l'extrait)">{{ old('meta_description', $post->meta_description ?? '') }}</textarea>
                 </div>
+                <div>
+                    <label class="admin-label">Langue du contenu</label>
+                    <select name="language" class="admin-input">
+                        <option value="fr" {{ old('language', $post->language ?? 'fr') === 'fr' ? 'selected' : '' }}>Français</option>
+                        <option value="en" {{ old('language', $post->language ?? 'fr') === 'en' ? 'selected' : '' }}>Anglais</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="inline-flex items-start gap-2 text-sm text-[var(--text-primary)]">
+                        <input type="checkbox" name="has_sponsored_links" value="1" style="margin-top:3px" {{ old('has_sponsored_links', $post->has_sponsored_links ?? false) ? 'checked' : '' }} />
+                        <span>Liens externes rémunérés : ajoute rel="sponsored" à tous les liens sortants (article sponsorisé, client, échange).</span>
+                    </label>
+                </div>
             </div>
         </div>
 

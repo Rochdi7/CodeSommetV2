@@ -38,6 +38,12 @@ return [
     // d'entrée sitemap EN, et la canonique reste l'URL française (pas de doublon).
     'fr_content_prefixes' => ['/blog/'],
 
+    // Pages dont la version traduite (/en) reste accessible aux visiteurs mais
+    // n'est pas indexée : noindex, follow, hors sitemap et hors hreflang.
+    // /blog : l'index EN liste des articles en français. À retirer de cette
+    // liste dès que des articles anglais sont publiés.
+    'noindex_translations' => ['/blog'],
+
     // Chemin interne => slug public FR. Les chemins absents restent identiques en FR.
     'fr_paths' => [
         '/about' => '/a-propos',
