@@ -509,7 +509,7 @@
                         class="jsx-2447671171 flex-shrink-0 relative group transition-transform duration-300 hover:scale-[1.02] hover:z-20">
                         <div
                             class="jsx-2447671171 relative w-full h-full rounded-xl md:rounded-2xl overflow-hidden bg-white shadow-[0_4px_20px_rgba(0,0,0,0.08)] group-hover:shadow-[0_8px_32px_rgba(0,0,0,0.12)] transition-shadow duration-300">
-                            <img alt="{{ __('home.attr_1059') }}" loading="lazy" decoding="async" class="object-cover"
+                            <img width="1280" height="853" alt="{{ __('home.attr_1059') }}" loading="lazy" decoding="async" class="object-cover"
                                 style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;color:transparent"
                                 sizes="480px"
                                 srcset="{{ asset('images/study-abroad-hero2ad8-480w.webp') }} 480w, {{ asset('images/study-abroad-hero2ad8-960w.webp') }} 960w, {{ asset('images/study-abroad-hero2ad8.webp') }} 1280w"
@@ -523,7 +523,7 @@
                         class="jsx-2447671171 flex-shrink-0 relative group transition-transform duration-300 hover:scale-[1.02] hover:z-20">
                         <div
                             class="jsx-2447671171 relative w-full h-full rounded-xl md:rounded-2xl overflow-hidden bg-white shadow-[0_4px_20px_rgba(0,0,0,0.08)] group-hover:shadow-[0_8px_32px_rgba(0,0,0,0.12)] transition-shadow duration-300">
-                            <img alt="{{ __('home.attr_1060') }}" loading="lazy" decoding="async" class="object-cover"
+                            <img width="1280" height="853" alt="{{ __('home.attr_1060') }}" loading="lazy" decoding="async" class="object-cover"
                                 style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;color:transparent"
                                 sizes="480px"
                                 srcset="{{ asset('images/fintech-hero835e-480w.webp') }} 480w, {{ asset('images/fintech-hero835e-960w.webp') }} 960w, {{ asset('images/fintech-hero835e.webp') }} 1280w"
@@ -537,7 +537,7 @@
                         class="jsx-2447671171 flex-shrink-0 relative group transition-transform duration-300 hover:scale-[1.02] hover:z-20">
                         <div
                             class="jsx-2447671171 relative w-full h-full rounded-xl md:rounded-2xl overflow-hidden bg-white shadow-[0_4px_20px_rgba(0,0,0,0.08)] group-hover:shadow-[0_8px_32px_rgba(0,0,0,0.12)] transition-shadow duration-300">
-                            <img alt="{{ __('home.attr_1061') }}" loading="lazy" decoding="async" class="object-cover"
+                            <img width="1280" height="853" alt="{{ __('home.attr_1061') }}" loading="lazy" decoding="async" class="object-cover"
                                 style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;color:transparent"
                                 sizes="480px"
                                 srcset="{{ asset('images/healthcare-provider-hero8f91-480w.webp') }} 480w, {{ asset('images/healthcare-provider-hero8f91-960w.webp') }} 960w, {{ asset('images/healthcare-provider-hero8f91.webp') }} 1280w"
@@ -551,7 +551,7 @@
                         class="jsx-2447671171 flex-shrink-0 relative group transition-transform duration-300 hover:scale-[1.02] hover:z-20">
                         <div
                             class="jsx-2447671171 relative w-full h-full rounded-xl md:rounded-2xl overflow-hidden bg-white shadow-[0_4px_20px_rgba(0,0,0,0.08)] group-hover:shadow-[0_8px_32px_rgba(0,0,0,0.12)] transition-shadow duration-300">
-                            <img alt="{{ __('home.attr_1062') }}" loading="lazy" decoding="async" class="object-cover"
+                            <img width="1280" height="853" alt="{{ __('home.attr_1062') }}" loading="lazy" decoding="async" class="object-cover"
                                 style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;color:transparent"
                                 sizes="480px"
                                 srcset="{{ asset('images/saas-dashboard-hero338c-480w.webp') }} 480w, {{ asset('images/saas-dashboard-hero338c-960w.webp') }} 960w, {{ asset('images/saas-dashboard-hero338c.webp') }} 1280w"
@@ -565,7 +565,7 @@
                         class="jsx-2447671171 flex-shrink-0 relative group transition-transform duration-300 hover:scale-[1.02] hover:z-20">
                         <div
                             class="jsx-2447671171 relative w-full h-full rounded-xl md:rounded-2xl overflow-hidden bg-white shadow-[0_4px_20px_rgba(0,0,0,0.08)] group-hover:shadow-[0_8px_32px_rgba(0,0,0,0.12)] transition-shadow duration-300">
-                            <img alt="{{ __('home.attr_1063') }}" loading="lazy" decoding="async" class="object-cover"
+                            <img width="1280" height="853" alt="{{ __('home.attr_1063') }}" loading="lazy" decoding="async" class="object-cover"
                                 style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;color:transparent"
                                 sizes="480px"
                                 srcset="{{ asset('images/ecommerce-hero7b6e-480w.webp') }} 480w, {{ asset('images/ecommerce-hero7b6e-960w.webp') }} 960w, {{ asset('images/ecommerce-hero7b6e.webp') }} 1280w"
@@ -579,7 +579,7 @@
                         class="jsx-2447671171 flex-shrink-0 relative group transition-transform duration-300 hover:scale-[1.02] hover:z-20">
                         <div
                             class="jsx-2447671171 relative w-full h-full rounded-xl md:rounded-2xl overflow-hidden bg-white shadow-[0_4px_20px_rgba(0,0,0,0.08)] group-hover:shadow-[0_8px_32px_rgba(0,0,0,0.12)] transition-shadow duration-300">
-                            <img alt="{{ __('home.attr_1064') }}" loading="lazy" decoding="async" class="object-cover"
+                            <img width="1280" height="853" alt="{{ __('home.attr_1064') }}" loading="lazy" decoding="async" class="object-cover"
                                 style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;color:transparent"
                                 sizes="480px"
                                 srcset="{{ asset('images/professional-services-hero4f40-480w.webp') }} 480w, {{ asset('images/professional-services-hero4f40-960w.webp') }} 960w, {{ asset('images/professional-services-hero4f40.webp') }} 1280w"
@@ -593,7 +593,7 @@
                         class="jsx-2447671171 flex-shrink-0 relative group transition-transform duration-300 hover:scale-[1.02] hover:z-20">
                         <div
                             class="jsx-2447671171 relative w-full h-full rounded-xl md:rounded-2xl overflow-hidden bg-white shadow-[0_4px_20px_rgba(0,0,0,0.08)] group-hover:shadow-[0_8px_32px_rgba(0,0,0,0.12)] transition-shadow duration-300">
-                            <img alt="{{ __('home.attr_1065') }}" loading="lazy" decoding="async" class="object-cover"
+                            <img width="1280" height="853" alt="{{ __('home.attr_1065') }}" loading="lazy" decoding="async" class="object-cover"
                                 style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;color:transparent"
                                 sizes="480px"
                                 srcset="{{ asset('images/edtech-herodbd9-480w.webp') }} 480w, {{ asset('images/edtech-herodbd9-960w.webp') }} 960w, {{ asset('images/edtech-herodbd9.webp') }} 1280w"
@@ -607,7 +607,7 @@
                         class="jsx-2447671171 flex-shrink-0 relative group transition-transform duration-300 hover:scale-[1.02] hover:z-20">
                         <div
                             class="jsx-2447671171 relative w-full h-full rounded-xl md:rounded-2xl overflow-hidden bg-white shadow-[0_4px_20px_rgba(0,0,0,0.08)] group-hover:shadow-[0_8px_32px_rgba(0,0,0,0.12)] transition-shadow duration-300">
-                            <img alt="{{ __('home.attr_1066') }}" loading="lazy" decoding="async" class="object-cover"
+                            <img width="1280" height="853" alt="{{ __('home.attr_1066') }}" loading="lazy" decoding="async" class="object-cover"
                                 style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;color:transparent"
                                 sizes="480px"
                                 srcset="{{ asset('images/ai-heroc6fe-480w.webp') }} 480w, {{ asset('images/ai-heroc6fe-960w.webp') }} 960w, {{ asset('images/ai-heroc6fe.webp') }} 1280w"
@@ -621,7 +621,7 @@
                         class="jsx-2447671171 flex-shrink-0 relative group transition-transform duration-300 hover:scale-[1.02] hover:z-20">
                         <div
                             class="jsx-2447671171 relative w-full h-full rounded-xl md:rounded-2xl overflow-hidden bg-white shadow-[0_4px_20px_rgba(0,0,0,0.08)] group-hover:shadow-[0_8px_32px_rgba(0,0,0,0.12)] transition-shadow duration-300">
-                            <img alt="{{ __('home.x_saas_alt') }}"
+                            <img width="1280" height="853" alt="{{ __('home.x_saas_alt') }}"
                                 loading="lazy" decoding="async" class="object-cover"
                                 style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;color:transparent"
                                 sizes="480px"
@@ -636,7 +636,7 @@
                         class="jsx-2447671171 flex-shrink-0 relative group transition-transform duration-300 hover:scale-[1.02] hover:z-20">
                         <div
                             class="jsx-2447671171 relative w-full h-full rounded-xl md:rounded-2xl overflow-hidden bg-white shadow-[0_4px_20px_rgba(0,0,0,0.08)] group-hover:shadow-[0_8px_32px_rgba(0,0,0,0.12)] transition-shadow duration-300">
-                            <img alt="{{ __('home.attr_1067') }}" loading="lazy" decoding="async" class="object-cover"
+                            <img width="1280" height="853" alt="{{ __('home.attr_1067') }}" loading="lazy" decoding="async" class="object-cover"
                                 style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;color:transparent"
                                 sizes="480px"
                                 srcset="{{ asset('images/healthcare-heroeb9b-480w.webp') }} 480w, {{ asset('images/healthcare-heroeb9b-960w.webp') }} 960w, {{ asset('images/healthcare-heroeb9b.webp') }} 1280w"
@@ -650,7 +650,7 @@
                         class="jsx-2447671171 flex-shrink-0 relative group transition-transform duration-300 hover:scale-[1.02] hover:z-20">
                         <div
                             class="jsx-2447671171 relative w-full h-full rounded-xl md:rounded-2xl overflow-hidden bg-white shadow-[0_4px_20px_rgba(0,0,0,0.08)] group-hover:shadow-[0_8px_32px_rgba(0,0,0,0.12)] transition-shadow duration-300">
-                            <img alt="{{ __('home.attr_1068') }}" loading="lazy" decoding="async" class="object-cover"
+                            <img width="1280" height="853" alt="{{ __('home.attr_1068') }}" loading="lazy" decoding="async" class="object-cover"
                                 style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;color:transparent"
                                 sizes="480px"
                                 srcset="{{ asset('images/study-abroad-hero2ad8-480w.webp') }} 480w, {{ asset('images/study-abroad-hero2ad8-960w.webp') }} 960w, {{ asset('images/study-abroad-hero2ad8.webp') }} 1280w"
@@ -664,7 +664,7 @@
                         class="jsx-2447671171 flex-shrink-0 relative group transition-transform duration-300 hover:scale-[1.02] hover:z-20">
                         <div
                             class="jsx-2447671171 relative w-full h-full rounded-xl md:rounded-2xl overflow-hidden bg-white shadow-[0_4px_20px_rgba(0,0,0,0.08)] group-hover:shadow-[0_8px_32px_rgba(0,0,0,0.12)] transition-shadow duration-300">
-                            <img alt="{{ __('home.attr_1069') }}" loading="lazy" decoding="async" class="object-cover"
+                            <img width="1280" height="853" alt="{{ __('home.attr_1069') }}" loading="lazy" decoding="async" class="object-cover"
                                 style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;color:transparent"
                                 sizes="480px"
                                 srcset="{{ asset('images/fintech-hero835e-480w.webp') }} 480w, {{ asset('images/fintech-hero835e-960w.webp') }} 960w, {{ asset('images/fintech-hero835e.webp') }} 1280w"
@@ -678,7 +678,7 @@
                         class="jsx-2447671171 flex-shrink-0 relative group transition-transform duration-300 hover:scale-[1.02] hover:z-20">
                         <div
                             class="jsx-2447671171 relative w-full h-full rounded-xl md:rounded-2xl overflow-hidden bg-white shadow-[0_4px_20px_rgba(0,0,0,0.08)] group-hover:shadow-[0_8px_32px_rgba(0,0,0,0.12)] transition-shadow duration-300">
-                            <img alt="{{ __('home.attr_1070') }}" loading="lazy" decoding="async" class="object-cover"
+                            <img width="1280" height="853" alt="{{ __('home.attr_1070') }}" loading="lazy" decoding="async" class="object-cover"
                                 style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;color:transparent"
                                 sizes="480px"
                                 srcset="{{ asset('images/healthcare-provider-hero8f91-480w.webp') }} 480w, {{ asset('images/healthcare-provider-hero8f91-960w.webp') }} 960w, {{ asset('images/healthcare-provider-hero8f91.webp') }} 1280w"
@@ -692,7 +692,7 @@
                         class="jsx-2447671171 flex-shrink-0 relative group transition-transform duration-300 hover:scale-[1.02] hover:z-20">
                         <div
                             class="jsx-2447671171 relative w-full h-full rounded-xl md:rounded-2xl overflow-hidden bg-white shadow-[0_4px_20px_rgba(0,0,0,0.08)] group-hover:shadow-[0_8px_32px_rgba(0,0,0,0.12)] transition-shadow duration-300">
-                            <img alt="{{ __('home.attr_1071') }}" loading="lazy" decoding="async" class="object-cover"
+                            <img width="1280" height="853" alt="{{ __('home.attr_1071') }}" loading="lazy" decoding="async" class="object-cover"
                                 style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;color:transparent"
                                 sizes="480px"
                                 srcset="{{ asset('images/saas-dashboard-hero338c-480w.webp') }} 480w, {{ asset('images/saas-dashboard-hero338c-960w.webp') }} 960w, {{ asset('images/saas-dashboard-hero338c.webp') }} 1280w"
@@ -706,7 +706,7 @@
                         class="jsx-2447671171 flex-shrink-0 relative group transition-transform duration-300 hover:scale-[1.02] hover:z-20">
                         <div
                             class="jsx-2447671171 relative w-full h-full rounded-xl md:rounded-2xl overflow-hidden bg-white shadow-[0_4px_20px_rgba(0,0,0,0.08)] group-hover:shadow-[0_8px_32px_rgba(0,0,0,0.12)] transition-shadow duration-300">
-                            <img alt="{{ __('home.attr_1072') }}" loading="lazy" decoding="async" class="object-cover"
+                            <img width="1280" height="853" alt="{{ __('home.attr_1072') }}" loading="lazy" decoding="async" class="object-cover"
                                 style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;color:transparent"
                                 sizes="480px"
                                 srcset="{{ asset('images/ecommerce-hero7b6e-480w.webp') }} 480w, {{ asset('images/ecommerce-hero7b6e-960w.webp') }} 960w, {{ asset('images/ecommerce-hero7b6e.webp') }} 1280w"
@@ -720,7 +720,7 @@
                         class="jsx-2447671171 flex-shrink-0 relative group transition-transform duration-300 hover:scale-[1.02] hover:z-20">
                         <div
                             class="jsx-2447671171 relative w-full h-full rounded-xl md:rounded-2xl overflow-hidden bg-white shadow-[0_4px_20px_rgba(0,0,0,0.08)] group-hover:shadow-[0_8px_32px_rgba(0,0,0,0.12)] transition-shadow duration-300">
-                            <img alt="{{ __('home.attr_1073') }}" loading="lazy" decoding="async" class="object-cover"
+                            <img width="1280" height="853" alt="{{ __('home.attr_1073') }}" loading="lazy" decoding="async" class="object-cover"
                                 style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;color:transparent"
                                 sizes="480px"
                                 srcset="{{ asset('images/professional-services-hero4f40-480w.webp') }} 480w, {{ asset('images/professional-services-hero4f40-960w.webp') }} 960w, {{ asset('images/professional-services-hero4f40.webp') }} 1280w"
@@ -734,7 +734,7 @@
                         class="jsx-2447671171 flex-shrink-0 relative group transition-transform duration-300 hover:scale-[1.02] hover:z-20">
                         <div
                             class="jsx-2447671171 relative w-full h-full rounded-xl md:rounded-2xl overflow-hidden bg-white shadow-[0_4px_20px_rgba(0,0,0,0.08)] group-hover:shadow-[0_8px_32px_rgba(0,0,0,0.12)] transition-shadow duration-300">
-                            <img alt="{{ __('home.attr_1074') }}" loading="lazy" decoding="async" class="object-cover"
+                            <img width="1280" height="853" alt="{{ __('home.attr_1074') }}" loading="lazy" decoding="async" class="object-cover"
                                 style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;color:transparent"
                                 sizes="480px"
                                 srcset="{{ asset('images/edtech-herodbd9-480w.webp') }} 480w, {{ asset('images/edtech-herodbd9-960w.webp') }} 960w, {{ asset('images/edtech-herodbd9.webp') }} 1280w"
@@ -748,7 +748,7 @@
                         class="jsx-2447671171 flex-shrink-0 relative group transition-transform duration-300 hover:scale-[1.02] hover:z-20">
                         <div
                             class="jsx-2447671171 relative w-full h-full rounded-xl md:rounded-2xl overflow-hidden bg-white shadow-[0_4px_20px_rgba(0,0,0,0.08)] group-hover:shadow-[0_8px_32px_rgba(0,0,0,0.12)] transition-shadow duration-300">
-                            <img alt="{{ __('home.attr_1075') }}" loading="lazy" decoding="async" class="object-cover"
+                            <img width="1280" height="853" alt="{{ __('home.attr_1075') }}" loading="lazy" decoding="async" class="object-cover"
                                 style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;color:transparent"
                                 sizes="480px"
                                 srcset="{{ asset('images/ai-heroc6fe-480w.webp') }} 480w, {{ asset('images/ai-heroc6fe-960w.webp') }} 960w, {{ asset('images/ai-heroc6fe.webp') }} 1280w"
@@ -762,7 +762,7 @@
                         class="jsx-2447671171 flex-shrink-0 relative group transition-transform duration-300 hover:scale-[1.02] hover:z-20">
                         <div
                             class="jsx-2447671171 relative w-full h-full rounded-xl md:rounded-2xl overflow-hidden bg-white shadow-[0_4px_20px_rgba(0,0,0,0.08)] group-hover:shadow-[0_8px_32px_rgba(0,0,0,0.12)] transition-shadow duration-300">
-                            <img alt="{{ __('home.x_saas_alt') }}"
+                            <img width="1280" height="853" alt="{{ __('home.x_saas_alt') }}"
                                 loading="lazy" decoding="async" class="object-cover"
                                 style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;color:transparent"
                                 sizes="480px"
@@ -777,7 +777,7 @@
                         class="jsx-2447671171 flex-shrink-0 relative group transition-transform duration-300 hover:scale-[1.02] hover:z-20">
                         <div
                             class="jsx-2447671171 relative w-full h-full rounded-xl md:rounded-2xl overflow-hidden bg-white shadow-[0_4px_20px_rgba(0,0,0,0.08)] group-hover:shadow-[0_8px_32px_rgba(0,0,0,0.12)] transition-shadow duration-300">
-                            <img alt="{{ __('home.attr_1076') }}" loading="lazy" decoding="async" class="object-cover"
+                            <img width="1280" height="853" alt="{{ __('home.attr_1076') }}" loading="lazy" decoding="async" class="object-cover"
                                 style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;color:transparent"
                                 sizes="480px"
                                 srcset="{{ asset('images/healthcare-heroeb9b-480w.webp') }} 480w, {{ asset('images/healthcare-heroeb9b-960w.webp') }} 960w, {{ asset('images/healthcare-heroeb9b.webp') }} 1280w"
@@ -2197,7 +2197,7 @@
         <div class="w-full mx-auto px-[var(--container-padding)] max-w-[var(--container-max)]">
             <a href="{{ route('get-quote') }}"
                 class="promo-banner promo-banner--wide group relative block w-full overflow-hidden rounded-2xl">
-                <img src="{{ asset('images/new-flyers/maintenance-site-web-securite-support-codesommet.webp') }}"
+                <img width="1915" height="821" src="{{ asset('images/new-flyers/maintenance-site-web-securite-support-codesommet.webp') }}"
                     alt="{{ __('home.x_alt_maintenance') }}"
                     loading="lazy" decoding="async"
                     class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-[1.03]" />

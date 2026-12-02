@@ -665,7 +665,7 @@
                                                 <path d="M22 4h-4"></path>
                                                 <circle cx="4" cy="20" r="2"></circle>
                                             </svg>{{ __('services/telemedicine-platform-development-agency.x_le_plus_populaire') }}
-                                        </div><img
+                                        </div><img width="1200" height="800"
                                             src="{{ asset('images/healthcare/healthcare-telemedicine-platform.webp') }}"
                                             alt="Video Consultation Platform"
                                             class="absolute inset-0 w-full h-full object-contain" />
@@ -732,7 +732,7 @@
                                     </div>
                                     <div
                                         class="flex-1 relative min-h-[280px] md:min-h-[400px] lg:min-h-[500px] overflow-hidden">
-                                        <img src="{{ asset('images/healthcare/healthcare-patient-portal.webp') }}"
+                                        <img width="1200" height="800" src="{{ asset('images/healthcare/healthcare-patient-portal.webp') }}"
                                             alt="{{ __('services/telemedicine-platform-development-agency.x_portail_patient') }}" class="absolute inset-0 w-full h-full object-contain" />
                                     </div>
                                 </div>
@@ -811,7 +811,7 @@
                                                 <path d="M22 4h-4"></path>
                                                 <circle cx="4" cy="20" r="2"></circle>
                                             </svg>{{ __('services/telemedicine-platform-development-agency.ml_1149') }}
-                                        </div><img
+                                        </div><img width="1200" height="800"
                                             src="{{ asset('images/healthcare/healthcare-appointment-booking.webp') }}"
                                             alt="AI Symptom Checker"
                                             class="absolute inset-0 w-full h-full object-contain" />
@@ -866,7 +866,7 @@
                                     </div>
                                     <div
                                         class="flex-1 relative min-h-[280px] md:min-h-[400px] lg:min-h-[500px] overflow-hidden">
-                                        <img src="{{ asset('images/healthcare/healthcare-analytics-dashboard.webp') }}"
+                                        <img width="1200" height="800" src="{{ asset('images/healthcare/healthcare-analytics-dashboard.webp') }}"
                                             alt="Appointment &amp; Analytics Dashboard"
                                             class="absolute inset-0 w-full h-full object-contain" />
                                     </div>
@@ -2016,7 +2016,7 @@
                                         </svg></div>
                                     <blockquote class="text-[#0F0F0F]/80 leading-relaxed mb-6 text-base">
                                         {{ __('services/telemedicine-platform-development-agency.qb_1848') }}</blockquote>
-                                    <div class="flex items-start gap-4 pt-6 border-t border-[#0F0F0F]/5"><img
+                                    <div class="flex items-start gap-4 pt-6 border-t border-[#0F0F0F]/5"><img width="256" height="256"
                                             src="{{ asset('images/testimonials/mohammed-chajia.webp') }}"
                                             alt="Mohammed Chajia"
                                             class="w-12 h-12 rounded-full object-cover flex-shrink-0 border-2 border-[#00AEEF]/20" />
@@ -2084,7 +2084,7 @@
                                         </svg></div>
                                     <blockquote class="text-[#0F0F0F]/80 leading-relaxed mb-6 text-base">
                                         {{ __('services/telemedicine-platform-development-agency.qb_1849') }}</blockquote>
-                                    <div class="flex items-start gap-4 pt-6 border-t border-[#0F0F0F]/5"><img
+                                    <div class="flex items-start gap-4 pt-6 border-t border-[#0F0F0F]/5"><img width="256" height="256"
                                             src="{{ asset('images/testimonials/mounira-kajia.webp') }}"
                                             alt="Mounira Kajia"
                                             class="w-12 h-12 rounded-full object-cover flex-shrink-0 border-2 border-[#00AEEF]/20" />
@@ -2163,7 +2163,7 @@
                                         </svg></div>
                                     <blockquote class="text-[#0F0F0F]/80 leading-relaxed mb-6 text-base">
                                         {{ __('services/telemedicine-platform-development-agency.qb_1850') }}</blockquote>
-                                    <div class="flex items-start gap-4 pt-6 border-t border-[#0F0F0F]/5"><img
+                                    <div class="flex items-start gap-4 pt-6 border-t border-[#0F0F0F]/5"><img width="256" height="256"
                                             src="{{ asset('images/testimonials/dental-pro.webp') }}"
                                             alt="Samir"
                                             class="w-12 h-12 rounded-full object-cover flex-shrink-0 border-2 border-[#00AEEF]/20" />
@@ -2240,7 +2240,7 @@
                                         </svg></div>
                                     <blockquote class="text-[#0F0F0F]/80 leading-relaxed mb-6 text-base">
                                         {{ __('services/telemedicine-platform-development-agency.qb_1851') }}</blockquote>
-                                    <div class="flex items-start gap-4 pt-6 border-t border-[#0F0F0F]/5"><img
+                                    <div class="flex items-start gap-4 pt-6 border-t border-[#0F0F0F]/5"><img width="256" height="256"
                                             src="{{ asset('images/testimonials/gls-ceo.webp') }}"
                                             alt="GLS"
                                             class="w-12 h-12 rounded-full object-cover flex-shrink-0 border-2 border-[#00AEEF]/20" />

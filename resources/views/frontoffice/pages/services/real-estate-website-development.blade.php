@@ -614,7 +614,7 @@
                                     </div>
                                     <div
                                         class="flex-1 relative min-h-[280px] md:min-h-[400px] lg:min-h-[500px] overflow-hidden">
-                                        <img src="{{ asset('images/real-estate/real-estate-property-listings.webp') }}"
+                                        <img width="1200" height="800" src="{{ asset('images/real-estate/real-estate-property-listings.webp') }}"
                                             alt="Advanced Property Search"
                                             class="absolute inset-0 w-full h-full object-contain" />
                                     </div>
@@ -681,7 +681,7 @@
                                     </div>
                                     <div
                                         class="flex-1 relative min-h-[280px] md:min-h-[400px] lg:min-h-[500px] overflow-hidden">
-                                        <img src="{{ asset('images/real-estate/real-estate-virtual-tours.webp') }}"
+                                        <img width="1200" height="800" src="{{ asset('images/real-estate/real-estate-virtual-tours.webp') }}"
                                             alt="360° Virtual Tour Platform"
                                             class="absolute inset-0 w-full h-full object-contain" />
                                     </div>
@@ -748,7 +748,7 @@
                                     </div>
                                     <div
                                         class="flex-1 relative min-h-[280px] md:min-h-[400px] lg:min-h-[500px] overflow-hidden">
-                                        <img src="{{ asset('images/real-estate/real-estate-agent-dashboard.webp') }}"
+                                        <img width="1200" height="800" src="{{ asset('images/real-estate/real-estate-agent-dashboard.webp') }}"
                                             alt="Agent Dashboard &amp; CRM"
                                             class="absolute inset-0 w-full h-full object-contain" />
                                     </div>
@@ -814,7 +814,7 @@
                                     </div>
                                     <div
                                         class="flex-1 relative min-h-[280px] md:min-h-[400px] lg:min-h-[500px] overflow-hidden">
-                                        <img src="{{ asset('images/real-estate/real-estate-agent-dashboard.webp') }}"
+                                        <img width="1200" height="800" src="{{ asset('images/real-estate/real-estate-agent-dashboard.webp') }}"
                                             alt="Market Analytics Dashboard"
                                             class="absolute inset-0 w-full h-full object-contain" />
                                     </div>
@@ -1956,7 +1956,7 @@
                                         </svg></div>
                                     <blockquote class="text-[#0F0F0F]/80 leading-relaxed mb-6 text-base">
                                         {{ __('services/real-estate-website-development-agency.qb_1649') }}</blockquote>
-                                    <div class="flex items-start gap-4 pt-6 border-t border-[#0F0F0F]/5"><img
+                                    <div class="flex items-start gap-4 pt-6 border-t border-[#0F0F0F]/5"><img width="256" height="256"
                                             src="{{ asset('images/testimonials/mohammed-chajia.webp') }}"
                                             alt="Mohammed Chajia"
                                             class="w-12 h-12 rounded-full object-cover flex-shrink-0 border-2 border-[#00AEEF]/20" />
@@ -2033,7 +2033,7 @@
                                         </svg></div>
                                     <blockquote class="text-[#0F0F0F]/80 leading-relaxed mb-6 text-base">
                                         {{ __('services/real-estate-website-development-agency.qb_1650') }}</blockquote>
-                                    <div class="flex items-start gap-4 pt-6 border-t border-[#0F0F0F]/5"><img
+                                    <div class="flex items-start gap-4 pt-6 border-t border-[#0F0F0F]/5"><img width="256" height="256"
                                             src="{{ asset('images/testimonials/mounira-kajia.webp') }}"
                                             alt="Mounira Kajia"
                                             class="w-12 h-12 rounded-full object-cover flex-shrink-0 border-2 border-[#00AEEF]/20" />
@@ -2112,7 +2112,7 @@
                                         </svg></div>
                                     <blockquote class="text-[#0F0F0F]/80 leading-relaxed mb-6 text-base">
                                         {{ __('services/real-estate-website-development-agency.qb_1651') }}</blockquote>
-                                    <div class="flex items-start gap-4 pt-6 border-t border-[#0F0F0F]/5"><img
+                                    <div class="flex items-start gap-4 pt-6 border-t border-[#0F0F0F]/5"><img width="256" height="256"
                                             src="{{ asset('images/testimonials/dental-pro.webp') }}"
                                             alt="Samir"
                                             class="w-12 h-12 rounded-full object-cover flex-shrink-0 border-2 border-[#00AEEF]/20" />
@@ -2189,7 +2189,7 @@
                                         </svg></div>
                                     <blockquote class="text-[#0F0F0F]/80 leading-relaxed mb-6 text-base">
                                         {{ __('services/real-estate-website-development-agency.qb_1652') }}</blockquote>
-                                    <div class="flex items-start gap-4 pt-6 border-t border-[#0F0F0F]/5"><img
+                                    <div class="flex items-start gap-4 pt-6 border-t border-[#0F0F0F]/5"><img width="256" height="256"
                                             src="{{ asset('images/testimonials/gls-ceo.webp') }}"
                                             alt="GLS"
                                             class="w-12 h-12 rounded-full object-cover flex-shrink-0 border-2 border-[#00AEEF]/20" />

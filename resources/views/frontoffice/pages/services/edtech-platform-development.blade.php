@@ -677,7 +677,7 @@
                                                 <path d="M22 4h-4"></path>
                                                 <circle cx="4" cy="20" r="2"></circle>
                                             </svg>{{ __('services/edtech-platform-development-agency.x_plus_populaire') }}
-                                        </div><img src="{{ asset('images/saas/saas-user-dashboard.webp') }}"
+                                        </div><img width="1200" height="800" src="{{ asset('images/saas/saas-user-dashboard.webp') }}"
                                             alt="{{ __('services/edtech-platform-development-agency.attr_1528') }}"
                                             class="absolute inset-0 w-full h-full object-contain" />
                                     </div>
@@ -744,7 +744,7 @@
                                     </div>
                                     <div
                                         class="flex-1 relative min-h-[280px] md:min-h-[400px] lg:min-h-[500px] overflow-hidden">
-                                        <img src="{{ asset('images/education/education-student-dashboard.webp') }}"
+                                        <img width="1200" height="800" src="{{ asset('images/education/education-student-dashboard.webp') }}"
                                             alt="{{ __('services/edtech-platform-development-agency.attr_1529') }}"
                                             class="absolute inset-0 w-full h-full object-contain" />
                                     </div>
@@ -810,7 +810,7 @@
                                     </div>
                                     <div
                                         class="flex-1 relative min-h-[280px] md:min-h-[400px] lg:min-h-[500px] overflow-hidden">
-                                        <img src="{{ asset('images/saas/saas-billing-system.webp') }}"
+                                        <img width="1200" height="800" src="{{ asset('images/saas/saas-billing-system.webp') }}"
                                             alt="{{ __('services/edtech-platform-development-agency.x_marketplace_cours') }}"
                                             class="absolute inset-0 w-full h-full object-contain" />
                                     </div>
@@ -876,7 +876,7 @@
                                     </div>
                                     <div
                                         class="flex-1 relative min-h-[280px] md:min-h-[400px] lg:min-h-[500px] overflow-hidden">
-                                        <img src="{{ asset('images/saas/saas-admin-panel.webp') }}"
+                                        <img width="1200" height="800" src="{{ asset('images/saas/saas-admin-panel.webp') }}"
                                             alt="{{ __('services/edtech-platform-development-agency.x_analytique_instructeurs') }}"
                                             class="absolute inset-0 w-full h-full object-contain" />
                                     </div>
@@ -2019,7 +2019,7 @@
                                         </svg></div>
                                     <blockquote class="text-[#0F0F0F]/80 leading-relaxed mb-6 text-base">
                                         {{ __('services/edtech-platform-development-agency.qb_2129') }}</blockquote>
-                                    <div class="flex items-start gap-4 pt-6 border-t border-[#0F0F0F]/5"><img
+                                    <div class="flex items-start gap-4 pt-6 border-t border-[#0F0F0F]/5"><img width="256" height="256"
                                             src="{{ asset('images/testimonials/mohammed-chajia.webp') }}"
                                             alt="Mohammed Chajia"
                                             class="w-12 h-12 rounded-full object-cover flex-shrink-0 border-2 border-[#00AEEF]/20" />
@@ -2095,7 +2095,7 @@
                                         </svg></div>
                                     <blockquote class="text-[#0F0F0F]/80 leading-relaxed mb-6 text-base">
                                         {{ __('services/edtech-platform-development-agency.qb_2130') }}</blockquote>
-                                    <div class="flex items-start gap-4 pt-6 border-t border-[#0F0F0F]/5"><img
+                                    <div class="flex items-start gap-4 pt-6 border-t border-[#0F0F0F]/5"><img width="256" height="256"
                                             src="{{ asset('images/testimonials/mounira-kajia.webp') }}"
                                             alt="Mounira Kajia"
                                             class="w-12 h-12 rounded-full object-cover flex-shrink-0 border-2 border-[#00AEEF]/20" />
@@ -2174,7 +2174,7 @@
                                         </svg></div>
                                     <blockquote class="text-[#0F0F0F]/80 leading-relaxed mb-6 text-base">
                                         {{ __('services/edtech-platform-development-agency.qb_2131') }}</blockquote>
-                                    <div class="flex items-start gap-4 pt-6 border-t border-[#0F0F0F]/5"><img
+                                    <div class="flex items-start gap-4 pt-6 border-t border-[#0F0F0F]/5"><img width="256" height="256"
                                             src="{{ asset('images/testimonials/dental-pro.webp') }}"
                                             alt="Samir"
                                             class="w-12 h-12 rounded-full object-cover flex-shrink-0 border-2 border-[#00AEEF]/20" />
@@ -2251,7 +2251,7 @@
                                         </svg></div>
                                     <blockquote class="text-[#0F0F0F]/80 leading-relaxed mb-6 text-base">
                                         {{ __('services/edtech-platform-development-agency.qb_2132') }}</blockquote>
-                                    <div class="flex items-start gap-4 pt-6 border-t border-[#0F0F0F]/5"><img
+                                    <div class="flex items-start gap-4 pt-6 border-t border-[#0F0F0F]/5"><img width="256" height="256"
                                             src="{{ asset('images/testimonials/gls-ceo.webp') }}"
                                             alt="GLS"
                                             class="w-12 h-12 rounded-full object-cover flex-shrink-0 border-2 border-[#00AEEF]/20" />

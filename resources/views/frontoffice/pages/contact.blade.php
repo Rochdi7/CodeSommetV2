@@ -159,7 +159,7 @@
                     <div class="hidden lg:flex relative h-[400px] items-center justify-center"
                         style="transform:scale(0.95)">
                         <div class="absolute inset-0 bg-gradient-to-br from-[#00AEEF]/5 to-transparent rounded-3xl"></div>
-                        <img src="{{ asset('images/new-flyers/contact-web-development-agency.webp') }}" alt="{{ __('contact.x_img_alt') }}"
+                        <img width="814" height="693" src="{{ asset('images/new-flyers/contact-web-development-agency.webp') }}" alt="{{ __('contact.x_img_alt') }}"
                             class="relative w-full max-w-md object-contain drop-shadow-2xl" loading="eager" />
                     </div>
                 </div>
@@ -254,7 +254,7 @@
                     style="opacity:0;transform:translateY(30px)" data-delay="1">
                     <div
                         class="bg-[var(--bg-primary)] p-4 relative overflow-hidden group border-none shadow-lg hover:shadow-xl transition-shadow duration-300 rounded-lg aspect-[5/7]">
-                        <img alt="{{ __('contact.attr_1181') }}" loading="lazy" decoding="async"
+                        <img width="1088" height="1360" alt="{{ __('contact.attr_1181') }}" loading="lazy" decoding="async"
                             class="object-cover transition-transform duration-500 group-hover:scale-105 z-0"
                             style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;color:transparent"
                             sizes="(max-width: 640px) 100vw, (max-width: 768px) 50vw, 33vw"

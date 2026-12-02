@@ -768,7 +768,7 @@
                     </div>
                 </div>
                 <div class="relative w-full max-w-5xl mx-auto mb-12">
-                    <div class="relative aspect-[16/9]"><img
+                    <div class="relative aspect-[16/9]"><img width="1280" height="853"
                             alt="{{ __('locations/web-development-company-zurich.attr_1660') }}" decoding="async"
                             class="object-contain"
                             style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;color:transparent"
@@ -1594,7 +1594,7 @@
                                         </svg></div>
                                     <blockquote class="text-[#0F0F0F]/80 leading-relaxed mb-6 text-base">
                                         {{ __('locations/web-development-company-zurich.qb_2260') }}</blockquote>
-                                    <div class="flex items-start gap-4 pt-6 border-t border-[#0F0F0F]/5"><img
+                                    <div class="flex items-start gap-4 pt-6 border-t border-[#0F0F0F]/5"><img width="256" height="256"
                                             src="{{ asset('images/testimonials/mohammed-chajia.webp') }}"
                                             alt="Mohammed Chajia"
                                             class="w-12 h-12 rounded-full object-cover flex-shrink-0 border-2 border-[#00AEEF]/20" />
@@ -1670,7 +1670,7 @@
                                         </svg></div>
                                     <blockquote class="text-[#0F0F0F]/80 leading-relaxed mb-6 text-base">
                                         {{ __('locations/web-development-company-zurich.qb_2261') }}</blockquote>
-                                    <div class="flex items-start gap-4 pt-6 border-t border-[#0F0F0F]/5"><img
+                                    <div class="flex items-start gap-4 pt-6 border-t border-[#0F0F0F]/5"><img width="256" height="256"
                                             src="{{ asset('images/testimonials/mounira-kajia.webp') }}"
                                             alt="Mounira Kajia"
                                             class="w-12 h-12 rounded-full object-cover flex-shrink-0 border-2 border-[#00AEEF]/20" />
@@ -1749,7 +1749,7 @@
                                         </svg></div>
                                     <blockquote class="text-[#0F0F0F]/80 leading-relaxed mb-6 text-base">
                                         {{ __('locations/web-development-company-zurich.text_381') }}</blockquote>
-                                    <div class="flex items-start gap-4 pt-6 border-t border-[#0F0F0F]/5"><img
+                                    <div class="flex items-start gap-4 pt-6 border-t border-[#0F0F0F]/5"><img width="256" height="256"
                                             src="{{ asset('images/testimonials/dental-pro.webp') }}"
                                             alt="Samir"
                                             class="w-12 h-12 rounded-full object-cover flex-shrink-0 border-2 border-[#00AEEF]/20" />
@@ -1826,7 +1826,7 @@
                                         </svg></div>
                                     <blockquote class="text-[#0F0F0F]/80 leading-relaxed mb-6 text-base">
                                         {{ __('locations/web-development-company-zurich.qb_2262') }}</blockquote>
-                                    <div class="flex items-start gap-4 pt-6 border-t border-[#0F0F0F]/5"><img
+                                    <div class="flex items-start gap-4 pt-6 border-t border-[#0F0F0F]/5"><img width="256" height="256"
                                             src="{{ asset('images/testimonials/gls-ceo.webp') }}"
                                             alt="GLS"
                                             class="w-12 h-12 rounded-full object-cover flex-shrink-0 border-2 border-[#00AEEF]/20" />

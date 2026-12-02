@@ -96,7 +96,7 @@
                     </div>
                 </div>
                 <div class="hidden lg:flex relative h-[400px] items-center justify-center" style="transform:scale(0.95)">
-                    <div class="absolute inset-0 bg-gradient-to-br from-[#00AEEF]/5 to-transparent rounded-3xl"></div><img
+                    <div class="absolute inset-0 bg-gradient-to-br from-[#00AEEF]/5 to-transparent rounded-3xl"></div><img width="600" height="480"
                         src="{{ asset('images/new-flyers/web-development-case-studies-presentation.webp') }}" alt="{{ __('our-work.x_showcase_alt') }}"
                         class="relative w-full max-w-md object-contain drop-shadow-2xl" loading="eager" />
                 </div>

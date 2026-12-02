@@ -636,7 +636,7 @@
                                                 <path d="M22 4h-4"></path>
                                                 <circle cx="4" cy="20" r="2"></circle>
                                             </svg>{{ __('services/online-course-platform-development-agency.text_199') }}
-                                        </div><img src="{{ asset('images/saas/saas-user-dashboard.webp') }}"
+                                        </div><img width="1200" height="800" src="{{ asset('images/saas/saas-user-dashboard.webp') }}"
                                             alt="Video Course Player"
                                             class="absolute inset-0 w-full h-full object-contain" />
                                     </div>
@@ -702,7 +702,7 @@
                                     </div>
                                     <div
                                         class="flex-1 relative min-h-[280px] md:min-h-[400px] lg:min-h-[500px] overflow-hidden">
-                                        <img src="{{ asset('images/saas/saas-billing-system.webp') }}"
+                                        <img width="1200" height="800" src="{{ asset('images/saas/saas-billing-system.webp') }}"
                                             alt="Membership &amp; Access Control"
                                             class="absolute inset-0 w-full h-full object-contain" />
                                     </div>
@@ -770,7 +770,7 @@
                                     </div>
                                     <div
                                         class="flex-1 relative min-h-[280px] md:min-h-[400px] lg:min-h-[500px] overflow-hidden">
-                                        <img src="{{ asset('images/education/education-student-dashboard.webp') }}"
+                                        <img width="1200" height="800" src="{{ asset('images/education/education-student-dashboard.webp') }}"
                                             alt="Student Progress Tracking"
                                             class="absolute inset-0 w-full h-full object-contain" />
                                     </div>
@@ -837,7 +837,7 @@
                                     </div>
                                     <div
                                         class="flex-1 relative min-h-[280px] md:min-h-[400px] lg:min-h-[500px] overflow-hidden">
-                                        <img src="{{ asset('images/saas/saas-admin-panel.webp') }}"
+                                        <img width="1200" height="800" src="{{ asset('images/saas/saas-admin-panel.webp') }}"
                                             alt="Community &amp; Discussion"
                                             class="absolute inset-0 w-full h-full object-contain" />
                                     </div>
@@ -1973,7 +1973,7 @@
                                     <blockquote class="text-[#0F0F0F]/80 leading-relaxed mb-6 text-base">
                                         {{ __('services/online-course-platform-development-agency.qb_1643') }}
                                     </blockquote>
-                                    <div class="flex items-start gap-4 pt-6 border-t border-[#0F0F0F]/5"><img
+                                    <div class="flex items-start gap-4 pt-6 border-t border-[#0F0F0F]/5"><img width="256" height="256"
                                             src="{{ asset('images/testimonials/mohammed-chajia.webp') }}"
                                             alt="Mohammed Chajia"
                                             class="w-12 h-12 rounded-full object-cover flex-shrink-0 border-2 border-[#00AEEF]/20" />
@@ -2051,7 +2051,7 @@
                                     <blockquote class="text-[#0F0F0F]/80 leading-relaxed mb-6 text-base">
                                         {{ __('services/online-course-platform-development-agency.qb_1644') }}
                                     </blockquote>
-                                    <div class="flex items-start gap-4 pt-6 border-t border-[#0F0F0F]/5"><img
+                                    <div class="flex items-start gap-4 pt-6 border-t border-[#0F0F0F]/5"><img width="256" height="256"
                                             src="{{ asset('images/testimonials/mounira-kajia.webp') }}"
                                             alt="Mounira Kajia"
                                             class="w-12 h-12 rounded-full object-cover flex-shrink-0 border-2 border-[#00AEEF]/20" />
@@ -2133,7 +2133,7 @@
                                     <blockquote class="text-[#0F0F0F]/80 leading-relaxed mb-6 text-base">
                                         {{ __('services/online-course-platform-development-agency.qb_1645') }}
                                     </blockquote>
-                                    <div class="flex items-start gap-4 pt-6 border-t border-[#0F0F0F]/5"><img
+                                    <div class="flex items-start gap-4 pt-6 border-t border-[#0F0F0F]/5"><img width="256" height="256"
                                             src="{{ asset('images/testimonials/dental-pro.webp') }}"
                                             alt="Samir"
                                             class="w-12 h-12 rounded-full object-cover flex-shrink-0 border-2 border-[#00AEEF]/20" />
@@ -2211,7 +2211,7 @@
                                     <blockquote class="text-[#0F0F0F]/80 leading-relaxed mb-6 text-base">
                                         {{ __('services/online-course-platform-development-agency.qb_1646') }}
                                     </blockquote>
-                                    <div class="flex items-start gap-4 pt-6 border-t border-[#0F0F0F]/5"><img
+                                    <div class="flex items-start gap-4 pt-6 border-t border-[#0F0F0F]/5"><img width="256" height="256"
                                             src="{{ asset('images/testimonials/gls-ceo.webp') }}"
                                             alt="GLS"
                                             class="w-12 h-12 rounded-full object-cover flex-shrink-0 border-2 border-[#00AEEF]/20" />

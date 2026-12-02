@@ -60,7 +60,7 @@
             <div class="max-w-2xl mx-auto px-4 h-14 flex items-center justify-between">
                 <a href="{{ route('home') }}" class="flex items-center gap-2">
                     <div class="w-9 h-9 flex items-center justify-center">
-                        <img src="{{ asset('logo.svg') }}" alt="CodeSommet" class="w-full h-full object-contain" />
+                        <img width="220" height="150" src="{{ asset('logo.svg') }}" alt="CodeSommet" class="w-full h-full object-contain" />
                     </div>
                     <span class="text-[var(--text-primary)] font-bold text-base font-heading">CodeSommet</span>
                 </a>
