@@ -1,14 +1,12 @@
 {{-- Derniers Articles du Blog --}}
 @php
+    // Blog bilingue : derniers articles rédigés dans la langue de la page.
     $homeBlogPosts = \App\Models\BlogPost::published()
+        ->inLocale(app()->getLocale())
         ->with('category')
         ->orderByDesc('published_at')
         ->limit(6)
         ->get();
-    // Blog uniquement en français : pas de carrousel d'articles sur la version anglaise.
-    if (app()->getLocale() !== config('localization.default', 'fr')) {
-        $homeBlogPosts = collect();
-    }
     // Server default = desktop (3 per slide). JS re-paginates per viewport:
     // 1 card on mobile, 2 on tablet, 3 on desktop.
     $homeBlogPages = $homeBlogPosts->chunk(3);

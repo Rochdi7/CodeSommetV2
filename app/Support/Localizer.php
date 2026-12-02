@@ -281,9 +281,33 @@ class Localizer
         return $publicPath === '/' ? $base : $base.$publicPath;
     }
 
+    /**
+     * Versions linguistiques fixées par le contrôleur pour la requête courante
+     * (articles de blog : chaque traduction a son propre slug).
+     *
+     * @param  array<string, string>  $alternates  locale => chemin public
+     */
+    public static function setPageVersions(string $canonicalPath, array $alternates): void
+    {
+        request()->attributes->set('cs_page_versions', [
+            'canonical' => $canonicalPath,
+            'alternates' => $alternates,
+        ]);
+    }
+
+    /** @return array{canonical: string, alternates: array<string, string>}|null */
+    private static function pageVersions(): ?array
+    {
+        return app()->bound('request') ? request()->attributes->get('cs_page_versions') : null;
+    }
+
     /** URL canonique absolue de la page courante dans la langue courante. */
     public static function canonical(): string
     {
+        if ($versions = self::pageVersions()) {
+            return self::absolute($versions['canonical']);
+        }
+
         $internal = self::currentInternalPath();
         $locale = self::isFrContent($internal) ? self::defaultLocale() : null;
         $path = self::isPage($internal) ? self::localizePath($internal, $locale) : $internal;
@@ -297,6 +321,10 @@ class Localizer
      */
     public static function alternates(?string $internal = null): array
     {
+        if ($internal === null && ($versions = self::pageVersions())) {
+            return array_map(fn (string $path) => self::absolute($path), $versions['alternates']);
+        }
+
         $internal = self::normalize($internal ?? self::currentInternalPath());
 
         if (! self::isPage($internal)) {
@@ -318,6 +346,11 @@ class Localizer
     /** Lien du sélecteur de langue : même page dans l'autre langue, sinon son accueil. */
     public static function switchUrl(string $locale): string
     {
+        if ($versions = self::pageVersions()) {
+            // Article sans traduction dans cette langue : index du blog de la langue.
+            return $versions['alternates'][$locale] ?? self::localizePath('/blog', $locale);
+        }
+
         $internal = self::currentInternalPath();
         $target = self::hasLocale($internal, $locale) ? $internal : '/';
 

@@ -4,13 +4,20 @@ namespace App\Http\Controllers;
 
 use App\Models\BlogPost;
 use App\Models\Category;
+use App\Support\Localizer;
 use Illuminate\Http\Request;
 
+/**
+ * Blog bilingue : chaque article est rédigé dans une langue (colonne language)
+ * et servi sous l'URL de cette langue (/blog/… ou /en/blog/…). Les versions
+ * FR et EN d'un même article partagent translation_group (hreflang réciproques).
+ */
 class BlogController extends Controller
 {
     public function index(Request $request)
     {
-        $query = BlogPost::published()->with(['category', 'tags'])->orderByDesc('published_at');
+        $locale = app()->getLocale();
+        $query = BlogPost::published()->inLocale($locale)->with(['category', 'tags'])->orderByDesc('published_at');
 
         if ($request->filled('category') && $request->category !== 'all') {
             $query->whereHas('category', fn ($q) => $q->where('slug', $request->category));
@@ -33,21 +40,43 @@ class BlogController extends Controller
         // url() : liens de pagination dans la langue courante (/blog ou /en/blog).
         $posts = $query->paginate(9)->withQueryString()->withPath(url('/blog'));
 
-        // Only categories that actually have a published post.
-        $categories = Category::whereHas('posts', fn ($q) => $q->published())
+        // Only categories that actually have a published post in this language.
+        $categories = Category::whereHas('posts', fn ($q) => $q->published()->inLocale($locale))
             ->orderBy('name')
             ->get();
 
-        $featuredPost = BlogPost::published()->with('category')->orderByDesc('published_at')->first();
+        $featuredPost = BlogPost::published()->inLocale($locale)->with('category')->orderByDesc('published_at')->first();
 
         return view('frontoffice.pages.blog.index', compact('posts', 'categories', 'featuredPost'));
     }
 
     public function show(string $slug)
     {
+        $locale = app()->getLocale();
         $post = BlogPost::published()->with(['category', 'tags'])->where('slug', $slug)->firstOrFail();
+        $translations = $post->publishedTranslations();
+
+        // Article demandé dans l'autre langue : redirection permanente vers sa bonne URL.
+        // - /en/blog/<article FR> : sa traduction anglaise si elle existe, sinon l'article FR ;
+        // - /blog/<article EN>    : l'article lui-même sous /en (même contenu, liens conservés).
+        if ($post->locale !== $locale) {
+            $target = $locale !== Localizer::defaultLocale() ? ($translations->get($locale) ?? $post) : $post;
+
+            return redirect()->to(Localizer::absolute($target->path()), 301);
+        }
+
+        // Ordre des langues de la config (fr puis en), quelle que soit la langue de l'original.
+        $versions = [];
+        foreach (array_keys(config('localization.locales')) as $versionLocale) {
+            $version = $versionLocale === $post->locale ? $post : $translations->get($versionLocale);
+            if ($version) {
+                $versions[$versionLocale] = $version->path();
+            }
+        }
+        Localizer::setPageVersions($post->path(), $versions);
 
         $relatedPosts = BlogPost::published()
+            ->inLocale($locale)
             ->with('category')
             ->where('id', '!=', $post->id)
             ->where('category_id', $post->category_id)
@@ -58,6 +87,7 @@ class BlogController extends Controller
         if ($relatedPosts->count() < 3) {
             $remaining = 3 - $relatedPosts->count();
             $morePosts = BlogPost::published()
+                ->inLocale($locale)
                 ->with('category')
                 ->where('id', '!=', $post->id)
                 ->whereNotIn('id', $relatedPosts->pluck('id'))

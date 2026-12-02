@@ -48,6 +48,7 @@ class BlogPost extends Model
         'status',
         'published_at',
         'language',
+        'translation_group',
         'has_sponsored_links',
     ];
 
@@ -71,7 +72,49 @@ class BlogPost extends Model
      */
     public function getCategoryNameAttribute(): string
     {
-        return $this->category?->name ?? 'Général';
+        return $this->category?->display_name ?? __('blog/categories.general');
+    }
+
+    /** Langue réelle du contenu (fr par défaut pour les anciens articles). */
+    public function getLocaleAttribute(): string
+    {
+        return in_array($this->language, ['fr', 'en'], true) ? $this->language : 'fr';
+    }
+
+    /** Articles rédigés dans une langue donnée (null = ancien article français). */
+    public function scopeInLocale($query, string $locale)
+    {
+        return $query->where(function ($q) use ($locale) {
+            $q->where('language', $locale);
+            if ($locale === 'fr') {
+                $q->orWhereNull('language');
+            }
+        });
+    }
+
+    /** Chemin public de l'article dans sa propre langue (/blog/… ou /en/blog/…). */
+    public function path(): string
+    {
+        return \App\Support\Localizer::localizePath('/blog/'.$this->slug, $this->locale);
+    }
+
+    /**
+     * Versions publiées du même article dans les autres langues, indexées par langue.
+     *
+     * @return \Illuminate\Support\Collection<string, self>
+     */
+    public function publishedTranslations(): \Illuminate\Support\Collection
+    {
+        if (! $this->translation_group) {
+            return collect();
+        }
+
+        return static::published()
+            ->where('translation_group', $this->translation_group)
+            ->where('id', '!=', $this->id)
+            ->get()
+            ->filter(fn (self $p) => $p->locale !== $this->locale)
+            ->keyBy(fn (self $p) => $p->locale);
     }
 
     /**

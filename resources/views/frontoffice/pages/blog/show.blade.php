@@ -68,7 +68,7 @@
         'dateModified' => $post->updated_at->toIso8601String(),
     ];
     if ($post->category) {
-        $blogSchema['articleSection'] = $post->category->name;
+        $blogSchema['articleSection'] = $post->category->display_name;
     }
     if ($post->tags->isNotEmpty()) {
         $blogSchema['keywords'] = $post->tags->pluck('name')->implode(', ');
@@ -91,7 +91,7 @@
     // FAQPage : questions (h3) et réponses (p / listes) de la section « Questions
     // fréquentes » du contenu, pour que le schéma reflète exactement le texte affiché.
     $blogFaq = [];
-    if (is_string($post->content) && preg_match('#<h2[^>]*>\s*Questions fréquentes#iu', $post->content)) {
+    if (is_string($post->content) && preg_match('#<h2[^>]*>\s*(?:Questions fréquentes|Frequently asked questions)#iu', $post->content)) {
         $faqDom = new \DOMDocument();
         $prevLibxml = libxml_use_internal_errors(true);
         $faqDom->loadHTML('<?xml encoding="UTF-8"><div>' . $post->content . '</div>', LIBXML_HTML_NOIMPLIED | LIBXML_HTML_NODEFDTD);
@@ -121,7 +121,7 @@
             $faqText = trim(preg_replace('/\s+/u', ' ', $faqNode->textContent));
             if ($faqTag === 'h2') {
                 $faqFlush();
-                $faqInSection = (bool) preg_match('/^Questions fréquentes/iu', $faqText);
+                $faqInSection = (bool) preg_match('/^(?:Questions fréquentes|Frequently asked questions)/iu', $faqText);
             } elseif ($faqInSection && $faqTag === 'h3') {
                 $faqFlush();
                 $faqQuestion = $faqText;
@@ -181,7 +181,7 @@
             {{-- Category Badge --}}
             <div class="inline-flex items-center gap-2 px-4 py-2.5 bg-gradient-to-r from-[#00AEEF]/10 to-[#0071BC]/10 rounded-full border border-[#00AEEF]/20 mb-6" style="transform:scale(0.9)">
                 <div class="w-2 h-2 rounded-full bg-[#00AEEF] animate-pulse"></div>
-                <span class="text-sm font-semibold text-[#00AEEF]">{{ $post->category?->name ?? 'Général' }}</span>
+                <span class="text-sm font-semibold text-[#00AEEF]">{{ $post->category_name }}</span>
             </div>
 
             <h1{!! $postLangAttr !!} class="text-3xl md:text-4xl lg:text-5xl font-bold leading-tight mb-6" style="font-family:var(--font-heading)">{{ $post->title }}</h1>
@@ -346,7 +346,7 @@
                                 </div>
                                 @endif
                                 <div class="absolute top-4 right-4 px-3 py-1.5 bg-white/20 backdrop-blur-md rounded-full border border-white/30">
-                                    <span class="text-xs font-bold text-white tracking-wide uppercase">{{ $related->category?->name ?? 'Général' }}</span>
+                                    <span class="text-xs font-bold text-white tracking-wide uppercase">{{ $related->category_name }}</span>
                                 </div>
                             </div>
                             <div class="px-5 py-4">

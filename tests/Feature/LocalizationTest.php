@@ -15,7 +15,8 @@ use Tests\TestCase;
  *   - FR (défaut) à la racine avec slugs français, EN sous /en (slugs anglais
  *     = chemins internes historiques) ;
  *   - anciennes URL internes sans préfixe → 301 vers le slug FR (query conservée) ;
- *   - blog : interface EN sous /en/blog, articles gérés dans l'admin (canonique FR), admin sans version EN ;
+ *   - blog bilingue : chaque article est servi sous l'URL de sa langue, traductions
+ *     reliées par translation_group (voir BlogTranslationsTest) ; admin sans version EN ;
  *   - canonical + hreflang réciproques, sélecteur de langue, sitemap bilingue.
  *
  * Aucune requête HTTP externe.
@@ -157,11 +158,10 @@ class LocalizationTest extends TestCase
     }
 
     /**
-     * /en/blog reste accessible (interface EN) mais n'est pas indexé tant qu'il
-     * liste des articles français (config localization.noindex_translations) :
-     * noindex, follow, aucune hreflang, et /blog ne déclare plus d'alternative EN.
+     * Blog bilingue (décembre 2026) : /en/blog liste les articles anglais et est
+     * indexé, avec hreflang réciproques vers /blog.
      */
-    public function test_blog_index_exists_in_english_but_is_not_indexed(): void
+    public function test_blog_index_is_indexed_in_both_languages_with_hreflang(): void
     {
         $html = $this->get('/en/blog')->assertOk()->getContent();
 
@@ -169,44 +169,46 @@ class LocalizationTest extends TestCase
         $this->assertStringContainsString('Web Development Blog', $html);
         $this->assertStringNotContainsString('Blog Développement Web,', $html);
         $this->assertSame($this->base().'/en/blog', $this->canonical($html));
-        $this->assertStringContainsString('<meta name="robots" content="noindex, follow"', $html);
-        $this->assertStringContainsString('<meta name="googlebot" content="noindex, follow"', $html);
-        $this->assertSame([], $this->hreflangs($html));
+        $this->assertStringContainsString('<meta name="robots" content="index, follow"', $html);
+        $expected = ['fr' => $this->base().'/blog', 'en' => $this->base().'/en/blog', 'x-default' => $this->base().'/blog'];
+        $this->assertSame($expected, $this->hreflangs($html));
 
         $fr = $this->get('/blog')->assertOk()->getContent();
         $this->assertStringContainsString('<meta name="robots" content="index, follow"', $fr);
-        $this->assertSame([], $this->hreflangs($fr));
+        $this->assertSame($expected, $this->hreflangs($fr));
     }
 
-    public function test_blog_article_has_one_canonical_and_no_hreflang_in_both_languages(): void
+    /** Article sans traduction : une seule URL (sa langue), aucune hreflang ; l'autre langue redirige. */
+    public function test_untranslated_blog_article_has_one_canonical_and_no_hreflang(): void
     {
         $category = \App\Models\Category::create(['name' => 'Test', 'slug' => 'test']);
         $post = \App\Models\BlogPost::create(['title' => 'Article', 'slug' => 'un-article', 'excerpt' => 'Résumé', 'content' => '<p>Contenu</p>', 'category_id' => $category->id, 'status' => 'published', 'published_at' => now()->subDay()]);
 
-        foreach (["/blog/{$post->slug}", "/en/blog/{$post->slug}"] as $url) {
-            $html = $this->get($url)->assertOk()->getContent();
-            $this->assertSame([], $this->hreflangs($html), $url);
-            $this->assertSame($this->base()."/blog/{$post->slug}", $this->canonical($html), $url);
-        }
+        $html = $this->get("/blog/{$post->slug}")->assertOk()->getContent();
+        $this->assertSame([], $this->hreflangs($html));
+        $this->assertSame($this->base()."/blog/{$post->slug}", $this->canonical($html));
+
+        $this->get("/en/blog/{$post->slug}")->assertStatus(301)->assertRedirect($this->base()."/blog/{$post->slug}");
     }
 
     /**
-     * Régression prod (Ahrefs 24/11 : 8 « OG URL ≠ canonique », 8 « absente du
-     * sitemap ») : localize_links() réécrivait <link rel="canonical"> des
-     * articles /en/blog/* vers /en/… — uniquement sous le domaine codesommet.com.
+     * Régression prod (Ahrefs 24/11 : « OG URL ≠ canonique ») : sous le domaine
+     * codesommet.com, canonique et og:url d'un article doivent rester identiques.
      */
-    public function test_en_blog_article_keeps_fr_canonical_under_production_domain(): void
+    public function test_blog_article_og_url_equals_canonical_under_production_domain(): void
     {
         config(['app.url' => 'https://codesommet.com']);
         \Illuminate\Support\Facades\URL::forceRootUrl('https://codesommet.com');
         $category = \App\Models\Category::create(['name' => 'Test', 'slug' => 'test']);
         \App\Models\BlogPost::create(['title' => 'Article', 'slug' => 'un-article', 'excerpt' => 'Résumé', 'content' => '<p>Contenu</p>', 'category_id' => $category->id, 'status' => 'published', 'published_at' => now()->subDay()]);
+        \App\Models\BlogPost::create(['title' => 'An article', 'slug' => 'an-article', 'language' => 'en', 'excerpt' => 'Summary', 'content' => '<p>Content</p>', 'category_id' => $category->id, 'status' => 'published', 'published_at' => now()->subDay()]);
 
-        $html = $this->get('/en/blog/un-article')->assertOk()->getContent();
-        preg_match('#<meta property="og:url" content="([^"]+)"#', $html, $og);
-
-        $this->assertSame('https://codesommet.com/blog/un-article', $this->canonical($html));
-        $this->assertSame($this->canonical($html), $og[1] ?? null, 'og:url must equal the canonical');
+        foreach (['/blog/un-article' => 'https://codesommet.com/blog/un-article', '/en/blog/an-article' => 'https://codesommet.com/en/blog/an-article'] as $url => $canonical) {
+            $html = $this->get($url)->assertOk()->getContent();
+            preg_match('#<meta property="og:url" content="([^"]+)"#', $html, $og);
+            $this->assertSame($canonical, $this->canonical($html), $url);
+            $this->assertSame($canonical, $og[1] ?? null, "{$url}: og:url must equal the canonical");
+        }
     }
 
     // ─── Language switcher ─────────────────────────────────────────────────
@@ -299,11 +301,10 @@ class LocalizationTest extends TestCase
             );
         }
 
-        // Blog : index FR seulement (/en/blog en noindex) ; articles uniquement sur leur URL canonique FR.
+        // Blog : index dans les deux langues, avec alternates réciproques.
         $this->assertStringContainsString("<loc>{$base}/blog</loc>", $xml);
-        $this->assertStringNotContainsString("<loc>{$base}/en/blog</loc>", $xml);
-        $this->assertStringNotContainsString("{$base}/en/blog\"", $xml);
-        $this->assertDoesNotMatchRegularExpression('#<loc>[^<]*/en/blog/#', $xml);
+        $this->assertStringContainsString("<loc>{$base}/en/blog</loc>", $xml);
+        $this->assertStringContainsString('hreflang="en" href="'.$base.'/en/blog"', $xml);
 
         // Aucune ancienne URL interne (qui ferait un 301).
         preg_match_all('#<loc>([^<]+)</loc>#', $xml, $locs);

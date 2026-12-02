@@ -18,7 +18,8 @@ use Spatie\Sitemap\Tags\Url;
  *
  * Chaque page existe en FR (racine, slugs français) et en EN (/en) : les deux
  * URL sont listées, avec les alternatives hreflang réciproques (fr, en,
- * x-default = FR). Le blog n'existe qu'en français.
+ * x-default = FR). Articles de blog : chacun sous l'URL de sa langue, avec
+ * les hreflang de ses traductions (même translation_group).
  */
 class SitemapController extends Controller
 {
@@ -60,11 +61,22 @@ class SitemapController extends Controller
         }
 
         // Articles publiés — lastmod réel (date de dernière modification).
-        foreach (BlogPost::published()->orderByDesc('published_at')->get(['slug', 'updated_at']) as $post) {
-            $sitemap->add(
-                Url::create($base.'/blog/'.$post->slug)
-                    ->setLastModificationDate($post->updated_at ?? now())
-            );
+        $posts = BlogPost::published()->orderByDesc('published_at')
+            ->get(['id', 'slug', 'language', 'translation_group', 'updated_at']);
+        foreach ($posts as $post) {
+            $tag = Url::create(Localizer::absolute($post->path()))
+                ->setLastModificationDate($post->updated_at ?? now());
+
+            $versions = $post->translation_group
+                ? $posts->where('translation_group', $post->translation_group)->keyBy(fn (BlogPost $p) => $p->locale)
+                : collect();
+            if ($versions->count() > 1) {
+                foreach ($versions as $versionLocale => $version) {
+                    $tag->addAlternate(Localizer::absolute($version->path()), config("localization.locales.{$versionLocale}.hreflang", $versionLocale));
+                }
+                $tag->addAlternate(Localizer::absolute(($versions->get(Localizer::defaultLocale()) ?? $post)->path()), 'x-default');
+            }
+            $sitemap->add($tag);
         }
 
         return response($sitemap->render(), 200, ['Content-Type' => 'application/xml; charset=UTF-8']);

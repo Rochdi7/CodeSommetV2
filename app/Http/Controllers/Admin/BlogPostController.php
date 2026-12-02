@@ -7,6 +7,7 @@ use App\Models\BlogPost;
 use App\Models\Category;
 use App\Models\Tag;
 use Illuminate\Http\Request;
+use Illuminate\Validation\Rule;
 
 class BlogPostController extends Controller
 {
@@ -35,8 +36,9 @@ class BlogPostController extends Controller
     public function create()
     {
         return view('backoffice.pages.blog.create', [
-            'categories' => Category::orderBy('name')->get(),
-            'tags'       => Tag::orderBy('name')->get(),
+            'categories'         => Category::orderBy('name')->get(),
+            'tags'               => Tag::orderBy('name')->get(),
+            'translationOptions' => $this->translationOptions(),
         ]);
     }
 
@@ -46,6 +48,7 @@ class BlogPostController extends Controller
 
         $post = BlogPost::create($this->prepare($validated, $request));
         $post->tags()->sync($validated['tag_ids'] ?? []);
+        $this->linkTranslation($post, $validated['translation_of'] ?? null);
 
         return redirect()->route('admin.blog.index')
             ->with('success', 'Article créé avec succès.');
@@ -56,9 +59,13 @@ class BlogPostController extends Controller
         $blog->load('tags');
 
         return view('backoffice.pages.blog.edit', [
-            'post'       => $blog,
-            'categories' => Category::orderBy('name')->get(),
-            'tags'       => Tag::orderBy('name')->get(),
+            'post'               => $blog,
+            'categories'         => Category::orderBy('name')->get(),
+            'tags'               => Tag::orderBy('name')->get(),
+            'translationOptions' => $this->translationOptions($blog),
+            'linkedTranslation'  => $blog->translation_group
+                ? BlogPost::where('translation_group', $blog->translation_group)->where('id', '!=', $blog->id)->value('id')
+                : null,
         ]);
     }
 
@@ -68,6 +75,10 @@ class BlogPostController extends Controller
 
         $blog->update($this->prepare($validated, $request, $blog));
         $blog->tags()->sync($validated['tag_ids'] ?? []);
+        // Champ absent (autre formulaire, API) : le lien de traduction existant est conservé.
+        if ($request->has('translation_of')) {
+            $this->linkTranslation($blog, $validated['translation_of'] ?? null);
+        }
 
         return redirect()->route('admin.blog.index')
             ->with('success', 'Article mis à jour avec succès.');
@@ -107,7 +118,41 @@ class BlogPostController extends Controller
             'status'                     => 'required|in:draft,published',
             'language'                   => 'nullable|in:fr,en',
             'has_sponsored_links'        => 'nullable|boolean',
+            'translation_of'             => ['nullable', 'integer', 'exists:blog_posts,id', Rule::notIn(array_filter([$post?->id]))],
         ]);
+    }
+
+    /** Articles proposés comme traduction (tous sauf l'article édité). */
+    private function translationOptions(?BlogPost $post = null)
+    {
+        return BlogPost::query()
+            ->when($post, fn ($q) => $q->where('id', '!=', $post->id))
+            ->orderByDesc('published_at')
+            ->get(['id', 'title', 'language', 'status']);
+    }
+
+    /**
+     * Relie l'article à sa traduction (même translation_group) ou le détache.
+     * Le groupe existant de l'un ou l'autre article est réutilisé.
+     */
+    private function linkTranslation(BlogPost $post, $targetId): void
+    {
+        if (! $targetId) {
+            if ($post->translation_group) {
+                $post->forceFill(['translation_group' => null])->saveQuietly();
+            }
+
+            return;
+        }
+
+        $target = BlogPost::find($targetId);
+        if (! $target || $target->id === $post->id) {
+            return;
+        }
+
+        $group = $target->translation_group ?: ($post->translation_group ?: 'post-'.$target->id);
+        $post->forceFill(['translation_group' => $group])->saveQuietly();
+        $target->forceFill(['translation_group' => $group])->saveQuietly();
     }
 
     /**
@@ -115,7 +160,7 @@ class BlogPostController extends Controller
      */
     private function prepare(array $validated, Request $request, ?BlogPost $post = null): array
     {
-        unset($validated['tag_ids']);
+        unset($validated['tag_ids'], $validated['translation_of']);
 
         // Optional fields are absent from $validated when left blank. Always
         // resolve to a collision-free slug (auto from title, or de-duplicated

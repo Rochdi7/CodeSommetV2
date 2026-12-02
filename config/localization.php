@@ -33,16 +33,15 @@ return [
     // Chemins internes qui n'existent qu'en français (pas d'URL /en).
     'fr_only_prefixes' => ['/blog/preview'],
 
-    // Articles de blog : l'URL /en existe (interface traduite, contenu géré dans
-    // l'admin) mais il n'y a qu'un seul contenu par article. Pas de hreflang ni
-    // d'entrée sitemap EN, et la canonique reste l'URL française (pas de doublon).
+    // Articles de blog : chaque article est rédigé dans une langue (colonne
+    // language) et servi sous l'URL de cette langue ; BlogController fixe la
+    // canonique et les hreflang (traductions = même translation_group).
     'fr_content_prefixes' => ['/blog/'],
 
     // Pages dont la version traduite (/en) reste accessible aux visiteurs mais
     // n'est pas indexée : noindex, follow, hors sitemap et hors hreflang.
-    // /blog : l'index EN liste des articles en français. À retirer de cette
-    // liste dès que des articles anglais sont publiés.
-    'noindex_translations' => ['/blog'],
+    // (/blog retiré le 3 décembre 2026 : l'index EN liste désormais des articles anglais.)
+    'noindex_translations' => [],
 
     // Chemin interne => slug public FR. Les chemins absents restent identiques en FR.
     'fr_paths' => [

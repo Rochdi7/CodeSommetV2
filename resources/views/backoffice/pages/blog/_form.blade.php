@@ -209,6 +209,17 @@
                     </select>
                 </div>
                 <div>
+                    <label class="admin-label">Traduction liée (autre langue)</label>
+                    @php($formLinked = old('translation_of', $linkedTranslation ?? null))
+                    <select name="translation_of" class="admin-input">
+                        <option value="">Aucune</option>
+                        @foreach ($translationOptions ?? [] as $option)
+                            <option value="{{ $option->id }}" {{ (string) $formLinked === (string) $option->id ? 'selected' : '' }}>[{{ strtoupper($option->language ?: 'fr') }}] {{ \Illuminate\Support\Str::limit($option->title, 70) }}{{ $option->status !== 'published' ? ' (brouillon)' : '' }}</option>
+                        @endforeach
+                    </select>
+                    <p class="text-xs text-[var(--text-muted)] mt-1">Choisissez la version de cet article dans l'autre langue : les deux pages seront reliées (hreflang, sélecteur de langue).</p>
+                </div>
+                <div>
                     <label class="inline-flex items-start gap-2 text-sm text-[var(--text-primary)]">
                         <input type="checkbox" name="has_sponsored_links" value="1" style="margin-top:3px" {{ old('has_sponsored_links', $post->has_sponsored_links ?? false) ? 'checked' : '' }} />
                         <span>Liens externes rémunérés : ajoute rel="sponsored" à tous les liens sortants (article sponsorisé, client, échange).</span>

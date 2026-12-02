@@ -273,7 +273,7 @@
                         class="px-6 py-2.5 rounded-full font-medium transition-all duration-300 {{ $activeCategory === 'all' ? 'bg-[#00AEEF] text-white shadow-[0_4px_16px_rgba(0,174,239,0.25)]' : 'bg-white border border-gray-200 text-[var(--text-secondary)] hover:border-[#00AEEF]/30 hover:text-[#00AEEF]' }}">{{ __('blog/index.x_all') }}</a>
                     @foreach ($categories as $category)
                         <button type="submit" name="category" value="{{ $category->slug }}"
-                            class="px-6 py-2.5 rounded-full font-medium transition-all duration-300 cursor-pointer {{ $activeCategory === $category->slug ? 'bg-[#00AEEF] text-white shadow-[0_4px_16px_rgba(0,174,239,0.25)]' : 'bg-white border border-gray-200 text-[var(--text-secondary)] hover:border-[#00AEEF]/30 hover:text-[#00AEEF]' }}">{{ $category->name }}</button>
+                            class="px-6 py-2.5 rounded-full font-medium transition-all duration-300 cursor-pointer {{ $activeCategory === $category->slug ? 'bg-[#00AEEF] text-white shadow-[0_4px_16px_rgba(0,174,239,0.25)]' : 'bg-white border border-gray-200 text-[var(--text-secondary)] hover:border-[#00AEEF]/30 hover:text-[#00AEEF]' }}">{{ $category->display_name }}</button>
                     @endforeach
                 </form>
             </div>

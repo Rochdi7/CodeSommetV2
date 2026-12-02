@@ -40,6 +40,17 @@ class Category extends Model
         return $slug;
     }
 
+    /** Nom affiché : traduction lang/{locale}/blog/categories.php si elle existe, sinon le nom de l'admin. */
+    public function getDisplayNameAttribute(): string
+    {
+        $key = 'blog/categories.'.$this->slug;
+        if (app()->getLocale() !== 'fr' && \Illuminate\Support\Facades\Lang::has($key)) {
+            return __($key);
+        }
+
+        return (string) $this->name;
+    }
+
     public function posts(): HasMany
     {
         return $this->hasMany(BlogPost::class);

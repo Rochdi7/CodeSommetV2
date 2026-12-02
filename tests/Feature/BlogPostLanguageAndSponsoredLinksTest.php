@@ -44,20 +44,18 @@ class BlogPostLanguageAndSponsoredLinksTest extends TestCase
         $this->assertStringNotContainsString('sponsored', $html);
     }
 
-    public function test_english_post_is_marked_english_on_the_french_page(): void
+    public function test_english_post_is_served_under_en_only(): void
     {
         $this->makePost(['language' => 'en']);
 
-        $html = $this->get('/blog/english-post')->assertOk()->getContent();
-        $this->assertStringContainsString('<html lang="fr"', $html);
-        $this->assertStringContainsString('<div class="blog-content" lang="en">', $html);
-        $this->assertMatchesRegularExpression('#<h1 lang="en"[^>]*>How to vet tour companies</h1>#', $html);
-        $this->assertStringContainsString('"inLanguage":"en"', $html);
-        $this->assertStringContainsString('property="og:locale" content="en_US"', $html);
+        // Blog bilingue : l'ancienne URL FR redirige en 301 vers l'URL anglaise.
+        $this->get('/blog/english-post')->assertStatus(301)->assertRedirect(rtrim(config('app.url'), '/').'/en/blog/english-post');
 
-        // Sous /en, l'interface est déjà anglaise : pas d'attribut redondant.
         $en = $this->get('/en/blog/english-post')->assertOk()->getContent();
+        $this->assertStringContainsString('<html lang="en"', $en);
         $this->assertStringContainsString('<div class="blog-content">', $en);
+        $this->assertStringContainsString('"inLanguage":"en"', $en);
+        $this->assertStringContainsString('property="og:locale" content="en_US"', $en);
     }
 
     public function test_sponsored_post_marks_only_external_links(): void

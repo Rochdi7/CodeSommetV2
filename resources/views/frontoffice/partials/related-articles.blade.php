@@ -7,9 +7,10 @@
 --}}
 @php
     $relatedArticles = collect();
-    // Blog uniquement en français : aucun article proposé sur la version anglaise.
-    if (!empty($serviceSlug) && app()->getLocale() === config('localization.default', 'fr')) {
+    // Blog bilingue : seuls les articles rédigés dans la langue de la page sont proposés.
+    if (!empty($serviceSlug)) {
         $relatedArticles = \App\Models\BlogPost::published()
+            ->inLocale(app()->getLocale())
             ->with('category')
             ->where('content', 'like', '%/services/' . $serviceSlug . '%')
             ->orderByDesc('published_at')
@@ -40,7 +41,7 @@
                                     <div class="w-full h-full bg-gradient-to-br from-[#00AEEF]/20 to-[#0071BC]/10"></div>
                                     @endif
                                     <div class="absolute top-4 right-4 px-3 py-1.5 bg-white/20 backdrop-blur-md rounded-full border border-white/30">
-                                        <span class="text-xs font-bold text-white tracking-wide uppercase">{{ $article->category?->name ?? 'Général' }}</span>
+                                        <span class="text-xs font-bold text-white tracking-wide uppercase">{{ $article->category_name }}</span>
                                     </div>
                                 </div>
                                 <div class="px-5 py-4">
