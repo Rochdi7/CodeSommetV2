@@ -7,10 +7,13 @@ Only items that need the owner or infrastructure access are listed here. Everyth
 | Item | Status |
 |---|---|
 | Release ready | Yes: `seo/autonomous-2026-12`, tested (see `RELEASE_CHECKLIST.md` §A) |
-| SSH from the development PC | **Not reachable.** `u587379925@92.113.24.57` times out on ports 65002 and 22. There is no Hostinger entry in `~/.ssh/config`; a known-hosts entry exists for :65002 only. The domain now resolves to Hostinger CDN IPs, so the SSH host or IP may have changed, or SSH access may be restricted. |
-| Backup and rollback | Cannot be set up or verified from here. The steps are written in `RELEASE_CHECKLIST.md` §B and §D. |
-| Decision | **Not deployed.** The brief forbids deploying without verified access, backup and rollback. |
-| Owner action | Merge into `main`, then run `RELEASE_CHECKLIST.md` §B and §C (about 10 minutes). To let a future session deploy, add the working Hostinger SSH host and port to `~/.ssh/config` (key-based access, no password in files). |
+| Remote branch | `origin/seo/autonomous-2026-12` matches the local branch. `origin/main` is unchanged at 8204af5. The merge is clean and can be a fast-forward. |
+| SSH from the development PC | **Reachable, but not authorized.** Earlier on 13 Dec, port 65002 timed out. On the re-check, `92.113.24.57:65002` accepts connections, but the server refuses all three local keys (`id_ed25519`, `id_ed25519_codesommet`, `id_rsa`) with "Permission denied (publickey,password)". It offers password login; that was not used, because a password must not be stored or typed by an agent. |
+| Backup and rollback | Written, not executed: `RELEASE_CHECKLIST.md` §B step 2 (record the server commit) and §D. Both need a shell on the server. |
+| Live verification | `scripts/verify-release.sh` is ready. Today on production: 15 failures, all of them changes in this release (the new pages give 404, sitemap = 330, old claims still present). Locally on the branch: 0 failures. |
+| Decision | **Not deployed and not merged.** Deploying needs verified access and a recorded rollback point, and neither exists from this PC. Merging into `main` is an owner step. |
+| Owner action (about 10 min) | 1. Merge (`RELEASE_CHECKLIST.md` §A: PR or `merge --ff-only`). 2. Deploy (§B). 3. Run `bash scripts/verify-release.sh`. |
+| To let a future session deploy | In hPanel → Advanced → SSH Access → add the content of `~/.ssh/id_ed25519_codesommet.pub` from this PC as an SSH key. Then add a `Host codesommet` entry (HostName 92.113.24.57, Port 65002, User u587379925, IdentityFile that key) to `~/.ssh/config`. No password in any file. |
 
 ## 2. Google Search Console access (measurement)
 

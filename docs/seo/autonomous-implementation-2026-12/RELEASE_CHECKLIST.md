@@ -12,15 +12,25 @@
 - [x] Full PHPUnit: 578 passed. The 102 RenderSnapshot failures are the same set as on `main` before the branch.
 - [x] Local crawl: 330 URLs, all 200, self-canonical, no broken internal links, valid JSON-LD.
 - [x] `vite build` passes. No file in `public/` changed, so no asset rebuild is needed on the server.
-- [ ] **Owner:** review and merge `seo/autonomous-2026-12` into `main` on GitHub. Use a merge commit or fast-forward; no force-push.
+- [x] Remote check (13 Dec 2026): `origin/seo/autonomous-2026-12` matches the local branch, `origin/main` is still 8204af5, and `git merge-tree` reports no conflict. The merge can be a fast-forward.
+- [x] `scripts/verify-release.sh` (the §C checks, read-only) passes with 0 failures against the branch served locally. Against production today it reports 15 failures, which are exactly the changes this release brings.
+- [ ] **Owner:** review and merge `seo/autonomous-2026-12` into `main`. Either open the PR (https://github.com/Rochdi7/CodeSommetV2/pull/new/seo/autonomous-2026-12) or fast-forward from the PC:
+
+```bash
+git fetch origin
+git checkout main
+git merge --ff-only origin/seo/autonomous-2026-12   # refuses if main moved; then use the PR instead
+git push origin main                                # plain push, never --force
+```
 
 ## B. Deploy (owner, on the server)
 
 The server layout below is from the deploy notes of 2026-10-28: Laravel in `~/domains/codesommet.com/app`, web root in `~/domains/codesommet.com/public_html`, and `deploy.sh` one level above `app/`.
 
 ```bash
-# 1. Connect (PuTTY or a terminal you already use for Hostinger). The SSH port was NOT reachable from the
-#    development PC on 13 Dec 2026; use the access method that works for you (hPanel > SSH Access shows host/port).
+# 1. Connect: ssh -p 65002 u587379925@92.113.24.57 (hPanel > SSH Access confirms host/port).
+#    13 Dec 2026, later check: port 65002 is reachable from the development PC, but the server refuses every
+#    local key (publickey). Use the login that works for you, or add a key in hPanel > SSH Access first.
 
 # 2. Backup point (rollback target): note the current commit
 cd ~/domains/codesommet.com/app
@@ -40,6 +50,23 @@ cd ~/domains/codesommet.com
 - **`EN_DRAFT_PAGES`:** leave it unset or false. The two published pages don't depend on it; it only controls the maintenance draft.
 
 ## C. Live verification (from any PC)
+
+Run the script from the repo root. It only sends GET requests. It prints OK or FAIL per check, and its exit code is the number of failures. Expected after deploy: `ALL CHECKS PASSED`.
+
+```bash
+bash scripts/verify-release.sh                 # defaults: https://codesommet.com, 332 sitemap URLs
+```
+
+It covers:
+- status codes for 16 key URLs
+- 404s for the FR versions of the EN-only pages and for the maintenance draft
+- the sitemap count, with each new page listed once
+- indexable + self-canonical + FAQPage on the new pages
+- FAQPage on `/` and `/en`
+- removal of the "Billion", "Series B" and "10M Players" claims and of the Toronto client attribution
+- the EN footer link
+
+Same checks by hand:
 
 ```bash
 B=https://codesommet.com
@@ -70,7 +97,7 @@ git checkout main && git reset --hard "$(cat ~/codesommet-before-seo-2026-12.txt
 cd .. && ./deploy.sh
 ```
 
-On the server, prefer `git revert -m 1 <merge-commit>` on `main` (from the PC, then push) over a reset. The reset above is only the emergency path, and it must be followed by fixing `main` on GitHub so the next pull doesn't re-apply the release.
+Prefer a revert on `main` (from the PC, then a plain push, then pull + `deploy.sh` on the server) over a reset. After a fast-forward merge, run `git revert --no-edit 8204af5..<release tip>`. After a merge commit, run `git revert -m 1 <merge-commit>`. The reset above is only the emergency path, and it must be followed by fixing `main` on GitHub so the next pull doesn't re-apply the release.
 
 ## E. After deploy
 

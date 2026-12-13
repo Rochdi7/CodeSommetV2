@@ -18,7 +18,7 @@ This file is written from project A. For B and C, the authoritative record is th
 
 > **Update, second pass (13 Dec 2026):**
 > - What changed: internal links to the new EN pages; invented case studies and figures removed from 6 city pages; city attribution of testimonials removed on all 35 city pages; wrong case-study cards fixed; remaining HIPAA/BAA/PCI claims reworded.
-> - Status: release-ready, **not deployed** (SSH unreachable).
+> - Status: release-ready, **not merged or deployed**. SSH port 65002 is reachable, but no local key is authorized. Run `scripts/verify-release.sh` after the deploy (see `REMAINING_BLOCKERS.md` §1).
 > - Details: `FINAL_IMPLEMENTATION_REPORT.md`, `RELEASE_CHECKLIST.md`, `REMAINING_BLOCKERS.md`, `SEO_NEXT_90_DAYS.md`.
 
 **Work completed** (details in `IMPLEMENTATION_REPORT.md`):
