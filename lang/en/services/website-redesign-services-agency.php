@@ -91,7 +91,7 @@ return [
     'related_intro' => 'What often goes alongside a redesign.',
     'related' => [
         ['route' => 'service', 'param' => 'ecommerce-website-development', 'name' => 'Ecommerce Website Development', 'text' => 'Custom online stores with secure payments and inventory management.'],
-        ['route' => 'service', 'param' => 'website-maintenance-services', 'name' => 'Website Maintenance Services', 'text' => 'Keep the new site secure, updated and performing after launch.'],
+        ['route' => 'service', 'param' => 'custom-software-development', 'name' => 'Custom Software Development', 'text' => 'Internal tools, CRM and web applications built around how your team works.'],
         ['route' => 'tool', 'param' => 'website-analyzer', 'name' => 'Free Website Analyzer', 'text' => 'Check your current site and see where it falls short.'],
     ],
 

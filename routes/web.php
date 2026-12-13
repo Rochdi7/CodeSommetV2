@@ -78,7 +78,11 @@ Route::group([], function () {
     // ─── Service / Industry Pages (SEO Landing Pages) ───────────────────────
     // Whitelist partagée avec le sitemap : voir config/pages.php
     $servicePages = config('pages.services');
-    $enDraftServices = config('pages.en_draft_enabled') ? config('pages.en_draft_services', []) : [];
+    // Pages EN seulement : publiées (en_only_services) + brouillons si EN_DRAFT_PAGES=true.
+    $enDraftServices = array_merge(
+        config('pages.en_only_services', []),
+        config('pages.en_draft_enabled') ? config('pages.en_draft_services', []) : []
+    );
 
     Route::get('/services/{slug}', function (string $slug) use ($servicePages, $enDraftServices) {
         $isEnDraft = in_array($slug, $enDraftServices, true) && app()->getLocale() === 'en';

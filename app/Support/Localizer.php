@@ -87,12 +87,12 @@ class Localizer
         return self::isFrOnly($internal) || self::isFrContent($internal) || self::isEnOnly($internal);
     }
 
-    /** Landing page qui n'existe qu'en anglais (config/pages.php : en_draft_services). */
+    /** Landing page qui n'existe qu'en anglais (config/pages.php : en_only_services + en_draft_services). */
     public static function isEnOnly(string $internal): bool
     {
         $internal = self::normalize($internal);
 
-        foreach (config('pages.en_draft_services', []) as $slug) {
+        foreach (array_merge(config('pages.en_only_services', []), config('pages.en_draft_services', [])) as $slug) {
             if ($internal === '/services/'.$slug) {
                 return true;
             }

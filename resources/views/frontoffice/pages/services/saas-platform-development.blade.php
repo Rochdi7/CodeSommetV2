@@ -352,8 +352,7 @@
                 <div class="text-center">
                     <h2 class="font-heading font-semibold tracking-tight text-[var(--text-3xl)] md:text-[var(--text-4xl)] lg:text-[var(--text-5xl)] mb-8"
                         style="font-family:var(--font-heading)">
-                        {{ __('services/saas-platform-development-agency.text_4') }} <!-- -->{!! __('services/saas-platform-development-agency.x_saas_amp_logiciels_b2b_l3') !!}<!-- -->
-                        {{ __('services/saas-platform-development-agency.x_entreprises') }}</h2>
+                        {{ __('services/saas-platform-development-agency.seo_fix_trusted') }}</h2>
                     <div
                         class="flex flex-wrap items-center justify-center gap-3 md:gap-6 lg:gap-8 text-sm md:text-base lg:text-lg mb-6">
                         <div class="flex items-center gap-2">
@@ -391,7 +390,7 @@
                     </div>
                     <h2 class="font-heading font-semibold tracking-tight text-[var(--text-3xl)] md:text-[var(--text-4xl)] lg:text-[var(--text-5xl)] mb-4"
                         style="font-family:var(--font-heading)">
-                        {{ __('services/saas-platform-development-agency.text_11') }}<!-- -->: <!-- -->{!! __('services/saas-platform-development-agency.x_saas_amp_logiciels_b2b_l3') !!}<!-- -->{{ __('services/saas-platform-development-agency.ml_915') }}</h2>
+                        {{ __('services/saas-platform-development-agency.seo_fix_challenge') }}</h2>
                     <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">
                         {{ __('services/saas-platform-development-agency.ml_916') }}</p>
                 </div>
@@ -560,8 +559,7 @@
                     </div>
                     <h2 class="font-heading font-semibold tracking-tight text-[var(--text-3xl)] md:text-[var(--text-4xl)] lg:text-[var(--text-5xl)] mb-4"
                         style="font-family:var(--font-heading)">
-                        {{ __('services/saas-platform-development-agency.text_18') }}<!-- -->
-                        {{ __('services/saas-platform-development-agency.text_177') }} <!-- -->{!! __('services/saas-platform-development-agency.x_saas_amp_logiciels_b2b_l4') !!}<!-- --> {{ __('services/saas-platform-development-agency.x_sites_web') }}</h2>
+                        {{ __('services/saas-platform-development-agency.seo_fix_features') }}</h2>
                     <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">{!! __('services/saas-platform-development-agency.x_tout_ce_dont_votre_entreprise') !!}</p>
                 </div>
                 <div class="space-y-12">
@@ -934,8 +932,7 @@
                     </div>
                     <h2 class="font-heading font-semibold tracking-tight text-[var(--text-3xl)] md:text-[var(--text-4xl)] lg:text-[var(--text-5xl)] mb-4"
                         style="font-family:var(--font-heading)">
-                        {{ __('services/saas-platform-development-agency.text_24') }}<!-- -->
-                        {{ __('services/saas-platform-development-agency.text_181') }} <!-- -->{!! __('services/saas-platform-development-agency.x_saas_amp_logiciels_b2b_l4') !!}</h2>
+                        {{ __('services/saas-platform-development-agency.seo_fix_process') }}</h2>
                     <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">
                         {{ __('services/saas-platform-development-agency.ml_943') }}</p>
                 </div>

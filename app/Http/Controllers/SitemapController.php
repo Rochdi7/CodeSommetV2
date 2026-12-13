@@ -127,6 +127,11 @@ class SitemapController extends Controller
             $paths[] = "/services/{$slug}";
         }
 
+        // Landing pages publiées en anglais seulement (pas de version FR).
+        foreach (config('pages.en_only_services', []) as $slug) {
+            $paths[] = "/services/{$slug}";
+        }
+
         foreach (config('pages.cities', []) as $city) {
             $paths[] = "/web-development-company/{$city}";
         }

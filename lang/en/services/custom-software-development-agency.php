@@ -3,7 +3,7 @@
 return [
     'title' => 'Custom Software Development Services | CodeSommet',
     'meta_description' => 'Custom software development services for growing businesses: internal tools, CRM, SaaS and web applications built around how your team works.',
-    'meta_keywords' => 'custom software development services,custom software development company,custom business software,custom web application development,custom CRM development',
+    'meta_keywords' => 'custom software development services,custom software development company,custom business software,custom web application development,custom CRM development,laravel development services',
     'og_title' => 'Custom Software Development Services | CodeSommet',
     'og_description' => 'Internal tools, CRM, SaaS and web applications designed around how your team actually works, delivered by an agency based in Morocco.',
     'twitter_description' => 'Internal tools, CRM, SaaS and web applications designed around how your team actually works.',
@@ -57,6 +57,7 @@ return [
         ['h' => 'Start with the honest question', 'p' => 'If a well-known product already covers around 90% of what you need and your process is standard, buy it. Accounting, email and basic team chat rarely justify a custom build. Custom software earns its cost when the workflow is specific to your business, when several tools have to be stitched together by hand, or when the software is the product you intend to sell.'],
         ['h' => 'What drives the cost of custom software', 'p' => 'The main variables are the number of user roles, the complexity of your business rules, how many external systems must be integrated, whether existing data has to be migrated, and how polished the interface needs to be. A small internal tool and a multi-tenant SaaS are very different projects, which is why we quote each one on its actual scope rather than publishing a single price.'],
         ['h' => 'SaaS versus custom software', 'p' => 'Buying SaaS means renting a product built for many customers: quick to start, but you adapt to it and pay for as long as you use it. Custom software is built for you: slower to start, but it matches your process and can evolve as you do. Many companies combine both, keeping standard SaaS for generic jobs and building only the part that makes them different.'],
+        ['h' => 'Laravel development services', 'p' => 'Most of the business software we deliver is built with Laravel, the PHP framework behind many SaaS products and back-office systems. Hssabek, our multi-tenant invoicing platform, runs on Laravel 12, and Mon Asso is a modular Laravel platform for nonprofits. Laravel gives you a mature, well-documented codebase that another developer can pick up later, with authentication, queues, permissions and testing tools built in, so the budget goes into your business rules rather than plumbing.'],
     ],
 
     'proof_badge' => 'Real Projects',
@@ -87,12 +88,14 @@ return [
     'faq_a7' => 'Often, yes, when the tool offers an API or a reliable import and export route. We review each integration during discovery and tell you plainly if one will be limited or impractical.',
     'faq_q8' => 'What happens after launch?',
     'faq_a8' => 'We stay available for fixes and further development. Maintenance and support are scoped separately, so you only commit to what your software actually needs, and the terms are written into your quote.',
+    'faq_q9' => 'Do you offer Laravel development services?',
+    'faq_a9' => 'Yes. Laravel is the framework we use for most custom software, including the multi-tenant SaaS Hssabek and the nonprofit platform Mon Asso. If you already have a Laravel application and need developers to extend or fix it, we review the codebase first and then quote the work, so you know what you are paying for before anything starts.',
 
     'related_title' => 'Related Services',
     'related_intro' => 'Other ways we can help, depending on what you are building.',
     'related' => [
         ['route' => 'service', 'param' => 'saas-platform-development', 'name' => 'SaaS Platform Development', 'text' => 'B2B platforms with subscriptions, tenants and user dashboards.'],
-        ['route' => 'service', 'param' => 'website-maintenance-services', 'name' => 'Website Maintenance Services', 'text' => 'Keep your site or application secure, updated and running well.'],
+        ['route' => 'service', 'param' => 'website-redesign-services', 'name' => 'Website Redesign Services', 'text' => 'Rebuild an outdated site on a modern stack without losing its search traffic.'],
         ['route' => 'location', 'param' => 'worldwide', 'name' => 'Offshore Web Development', 'text' => 'Work with our team remotely from anywhere in the world.'],
     ],
 

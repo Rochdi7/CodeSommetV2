@@ -260,7 +260,7 @@ return [
     'faq_q9' => 'Combien coûte le développement d\'une plateforme SaaS ?',
     'faq_a9' => 'Tout dépend du périmètre de la première version : un MVP centré sur une fonctionnalité clé, avec authentification, abonnement et tableau de bord, ne représente pas le même effort qu\'un produit multi-tenant complet avec rôles, intégrations et API publique. Il faut aussi prévoir les coûts récurrents (hébergement, services tiers, maintenance et évolutions). Nous recommandons de lancer un MVP, de le confronter à de vrais utilisateurs, puis d\'itérer. Notre article <a href="/blog/creer-une-plateforme-saas-mvp-multi-tenant-facturation-par-ou-commencer" class="underline">créer une plateforme SaaS : par où commencer</a> détaille la démarche, et chaque projet est chiffré sur devis.',
     'faq_q10' => 'Développez-vous aussi des applications web sur mesure qui ne sont pas des SaaS ?',
-    'faq_a10' => 'Oui. Une partie de nos projets sont des applications web sur mesure à usage interne ou réservé à vos clients : portail client, back-office de gestion, outil de devis, CRM adapté à votre processus ou tableau de bord de pilotage. Le développement suit la même méthode que pour un SaaS (cadrage, maquettes, livraisons par étapes), sans la couche d\'abonnement et de multi-tenant si elle n\'est pas nécessaire.',
+    'faq_a10' => 'Oui. Une partie de nos projets sont des applications web sur mesure à usage interne ou réservé à vos clients : portail client, back-office de gestion, outil de devis, CRM adapté à votre processus ou tableau de bord de pilotage. Le développement suit la même méthode que pour un SaaS (cadrage, maquettes, livraisons par étapes), sans la couche d\'abonnement et de multi-tenant si elle n\'est pas nécessaire. Nous développons ces applications avec Laravel, comme <a href="/our-work/hssabek" class="underline">Hssabek</a> (Laravel 12) et <a href="/our-work/mon-asso" class="underline">Mon Asso</a>.',
     'seo_fix_bdc6dd02' => 'Vous avez des questions ? Nous avons les réponses. Voici les questions les plus courantes des éditeurs SaaS et B2B.',
     'x_accueil' => 'Accueil',
     'x_saas_amp_logiciels_b2b' => 'SaaS &amp;
@@ -378,4 +378,8 @@ visionnaires qui ont choisi l\'excellence',
     'x_analyser_mon_site_gratuitement' => 'Analyser Mon Site Gratuitement',
     'x_analyser_votre_site_web' => 'Analyser
 Votre Site Web',
+    'seo_fix_trusted' => 'Adopté par les éditeurs SaaS et de logiciels B2B',
+    'seo_fix_challenge' => 'Le Défi : les éditeurs SaaS et B2B font face à des défis web uniques',
+    'seo_fix_features' => 'Fonctionnalités essentielles d\'une plateforme SaaS sur mesure',
+    'seo_fix_process' => 'Notre processus pour faire développer votre plateforme SaaS',
 ];

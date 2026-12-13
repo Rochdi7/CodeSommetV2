@@ -357,8 +357,7 @@
             <div class="w-full mx-auto px-[var(--container-padding)] max-w-[var(--container-max)]">
                 <div class="text-center">
                     <h2 class="font-heading font-semibold tracking-tight text-[var(--text-3xl)] md:text-[var(--text-4xl)] lg:text-[var(--text-5xl)] mb-8"
-                        style="font-family:var(--font-heading)">{{ __('locations/web-development-company-rabat.text_4') }}
-                        <!-- -->Rabat<!-- -->
+                        style="font-family:var(--font-heading)">{{ __('locations/web-development-company-rabat.att_trusted_h2') }}
                     </h2>
                     <div
                         class="flex flex-wrap items-center justify-center gap-3 md:gap-6 lg:gap-8 text-sm md:text-base lg:text-lg mb-6">
@@ -377,7 +376,7 @@
                                 class="font-semibold text-[#0F0F0F] whitespace-nowrap">{{ __('locations/web-development-company-rabat.x_clients_many_countries') }}</span>
                         </div>
                     </div>
-                    <p class="text-xs md:text-sm text-[#0F0F0F]/60 max-w-xl mx-auto px-4">{{ __('locations/web-development-company-rabat.seo_fix_676c1287') }}</p>
+                    <p class="text-xs md:text-sm text-[#0F0F0F]/60 max-w-xl mx-auto px-4">{{ __('locations/web-development-company-rabat.att_trusted_sub') }}</p>
                 </div>
             </div>
         </section>
@@ -635,9 +634,8 @@
                     </div>
                     <h2 class="font-heading font-semibold tracking-tight text-[var(--text-3xl)] md:text-[var(--text-4xl)] lg:text-[var(--text-5xl)] mb-4"
                         style="font-family:var(--font-heading)">
-                        {{ __('locations/web-development-company-rabat.text_12') }} <!-- -->Rabat</h2>
-                    <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">{{ __('locations/web-development-company-rabat.x_real_projects_intro') }}
-                        <!-- -->Rabat<!-- -->{{ __('locations/web-development-company-rabat.ml_1096') }}
+                        {{ __('locations/web-development-company-rabat.att_stories_h2') }}</h2>
+                    <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">{{ __('locations/web-development-company-rabat.att_stories_intro') }}
                     </p>
                 </div>
                 <div class="grid md:grid-cols-2 gap-8 lg:gap-10 mb-10">
@@ -1536,9 +1534,9 @@
                     </div>
                     <h2 class="font-heading font-semibold tracking-tight text-[var(--text-3xl)] md:text-[var(--text-4xl)] lg:text-[var(--text-5xl)] mb-4"
                         style="font-family:var(--font-heading)">
-                        {{ __('locations/web-development-company-rabat.text_44') }} <!-- -->Rabat<!-- --> {{ __('locations/web-development-company-rabat.x_say_about_us') }}
+                        {{ __('locations/web-development-company-rabat.att_testi_h2') }}
                     </h2>
-                    <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">{{ __('locations/web-development-company-rabat.x_dont_take_our_word') }} <!-- -->Rabat<!-- --> {{ __('locations/web-development-company-rabat.text_45') }}
+                    <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">{{ __('locations/web-development-company-rabat.att_testi_intro') }}
                     </p>
                 </div>
                 <div class="relative max-w-5xl mx-auto"><button

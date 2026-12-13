@@ -226,6 +226,8 @@
         'location' => isset($sdCity) ? "locations/web-development-company-{$sdCity}" : null,
         // Pages outils dont la FAQ visible lit faq_q1..N (website-analyzer, crawl-visualizer).
         'tool' => isset($sdSlug) ? "tools/{$sdSlug}" : null,
+        // Accueil : home-faq.blade.php affiche home.faq_q1..N.
+        'home' => 'home',
         default => null,
     };
     if ($sdFaqNs) {

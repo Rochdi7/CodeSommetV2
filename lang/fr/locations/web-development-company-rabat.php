@@ -306,4 +306,10 @@ return [
     'x_analyze_my_site_free' => 'Analyser Mon Site Gratuitement',
     'x_analyze_your_website' => 'Analyser
                                         Votre Site Web',
+    'att_trusted_h2' => 'Approuvé par nos clients',
+    'att_trusted_sub' => 'De vrais résultats obtenus pour nos clients',
+    'att_stories_h2' => 'Études de cas et réalisations',
+    'att_stories_intro' => 'De vrais projets, de vrais résultats. Découvrez comment nous avons aidé nos clients à atteindre leurs objectifs numériques.',
+    'att_testi_h2' => 'Ce que nos clients disent de nous',
+    'att_testi_intro' => 'Ne nous croyez pas sur parole. Écoutez nos clients, qui ont obtenu des résultats remarquables avec CodeSommet.',
 ];

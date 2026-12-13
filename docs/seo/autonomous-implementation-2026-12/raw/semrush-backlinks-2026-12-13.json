@@ -1,0 +1,21 @@
+{
+  "retrieved": "2026-12-13",
+  "source": "Semrush API via MCP semrush-api (live, not cached)",
+  "note": "The exact update date of the underlying backlink index was not available.",
+  "calls": [
+    {
+      "report": "backlinks_overview",
+      "params": {"target": "codesommet.com", "target_type": "root_domain"},
+      "api_units": 40,
+      "data_csv": "ascore;total;domains_num;follows_num;nofollows_num;ips_num\n8;5691;1710;5111;580;1805\n"
+    },
+    {
+      "report": "backlinks_refdomains",
+      "params": {"target": "codesommet.com", "target_type": "root_domain", "display_limit": 15, "display_sort": "domain_authority_score_desc"},
+      "api_units": 600,
+      "data_csv": "domain;domain_ascore;backlinks_num;country;first_seen\nexample3.com;25;1;;1777841496\nbest-seo-domains.com;14;1;;1789097094\nlabarbaweb.com;13;1;fr;1796708829\nseo-revealed.club;13;1;;1790145906\ndannykronstrom.com;12;494;ca;1796012954\nscreenshots.wiki;12;2;md;1782860721\nspherescout.io;12;1;;1789829417\nagence-immobilier-marrakech.com;8;42;dk;1771929573\nlocal-morocco-tours.com;7;91;us;1777134772\n8pw.ru;6;1;ru;1796607943\nanchorurl.cloud;6;1;md;1783445649\nbye.fyi;6;2;md;1776882420\nchordmp3.net;6;5;;1786558501\ndapacheckerfree.space;6;1;;1793220127\ndomaindexer.com;6;1;;1761032062\n"
+    }
+  ],
+  "api_units_total": 640,
+  "api_units_left_after": 27740
+}

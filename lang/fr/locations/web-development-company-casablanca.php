@@ -301,4 +301,10 @@ return [
                                         Votre Site Web',
     'x_lets_discuss_ai' => 'Discutons de comment l\'IA et le design moderne
                             peuvent propulser votre entreprise',
+    'att_trusted_h2' => 'Approuvé par nos clients',
+    'att_trusted_sub' => 'De vrais résultats obtenus pour nos clients',
+    'att_stories_h2' => 'Études de cas et réalisations',
+    'att_stories_intro' => 'De vrais projets, de vrais résultats. Découvrez comment nous avons aidé nos clients à atteindre leurs objectifs numériques.',
+    'att_testi_h2' => 'Ce que nos clients disent de nous',
+    'att_testi_intro' => 'Ne nous croyez pas sur parole. Écoutez nos clients, qui ont obtenu des résultats remarquables avec CodeSommet.',
 ];

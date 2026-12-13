@@ -132,7 +132,7 @@ return [
     'ml_919' => 'Plateformes FinTech optimisées pour le traitement à haut volume et la faible latence. L\'architecture est conçue pour traiter des volumes importants avec une haute disponibilité et des temps de réponse rapides.',
     'ml_920' => 'Support multi-devises avec des taux de change en temps réel. Rails de paiement transfrontaliers, intégration SWIFT et conversion de devises automatisée avec des spreads compétitifs.',
     'ml_921' => 'Conformité Réglementaire Rapide',
-    'ml_922' => 'Lancez des plateformes FinTech conformes en 2-5 jours avec AML/KYC, PCI-DSS et conformité RGPD intégrés. Pistes d\'audit automatisées et rapports réglementaires.',
+    'ml_922' => 'Des plateformes FinTech conçues autour des exigences AML/KYC, PCI-DSS et RGPD, avec pistes d\'audit automatisées et rapports réglementaires.',
     'ml_923' => 'avec lesquelles nous avons collaboré',
     'ml_924' => 'Défis Courants',
     'ml_925' => 'Les développeurs web généralistes ne comprennent pas ces problématiques spécifiques à la fintech et aux services financiers',

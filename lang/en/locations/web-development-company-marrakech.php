@@ -276,4 +276,10 @@ return [
     'x_join_visionary' => 'Join the forward-thinking businesses that chose excellence',
     'x_analyze_my_site_free' => 'Analyze My Site for Free',
     'x_analyze_your_website' => 'Analyze Your Website',
+    'att_trusted_h2' => 'Trusted by Our Clients',
+    'att_trusted_sub' => 'Real Results Delivered for Our Clients',
+    'att_stories_h2' => 'Case Studies & Success Stories',
+    'att_stories_intro' => 'Real projects, real results. See how we helped our clients achieve their digital goals.',
+    'att_testi_h2' => 'What Our Clients Say About Us',
+    'att_testi_intro' => 'Don\'t just take our word for it. Hear from clients who achieved remarkable results with CodeSommet.',
 ];

@@ -33,7 +33,7 @@ return [
     'text_22' => 'Our Development Process',
     'text_23' => 'Discovery and Store Design',
     'text_24' => 'Ready to start your',
-    'text_25' => 'Custom Solutions, Transparent Pricing',
+    'text_25' => 'Custom Ecommerce Development, Transparent Pricing',
     'text_26' => 'Website Development',
     'text_27' => 'Professional content and copywriting',
     'text_28' => 'Advanced SEO and performance optimization',

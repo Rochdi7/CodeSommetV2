@@ -135,8 +135,8 @@ return [
     'ml_922' => 'Expertise approfondie dans les portails patients, les plateformes de télémédecine, les systèmes de rendez-vous et les dossiers de santé électroniques. Nous comprenons la conformité HIPAA, les flux de travail patient et les réglementations de santé.',
     'ml_923' => 'Engagement Patient Alimenté par l\'IA',
     'ml_924' => 'Chatbots IA personnalisés pour la vérification des symptômes, la planification de rendez-vous et les demandes des patients 24h/24. Les rappels automatisés aident à limiter les rendez-vous manqués.',
-    'ml_925' => 'Conformité HIPAA Intégrée',
-    'ml_926' => 'Gestion sécurisée des données patients, communications chiffrées, journaux d\'audit et contrôles d\'accès. Toutes les plateformes sont conformes HIPAA dès le premier jour.',
+    'ml_925' => 'Sécurité et Conformité dès la Conception',
+    'ml_926' => 'Gestion sécurisée des données patients, communications chiffrées, journaux d\'audit et contrôles d\'accès, conçus selon les exigences HIPAA et RGPD dès le premier jour.',
     'ml_927' => 'Sites web de santé optimisés pour le SEO local et Google My Business. L\'objectif : être visible lorsque les patients de votre zone recherchent un praticien et transformer ces recherches en demandes de rendez-vous.',
     'ml_928' => 'Réduire les Rendez-vous Manqués',
     'ml_929' => 'Rappels de rendez-vous automatisés par SMS et email, reprogrammation facile et gestion des listes d\'attente. Économisez des milliers en revenus perdus.',
@@ -310,7 +310,7 @@ exacts pour des entreprises du secteur',
     'x_automatisation_liste_attente' => 'Automatisation de liste
 d\'attente',
     'x_plus_populaire' => 'LE PLUS POPULAIRE',
-    'x_conforme_hipaa' => 'CONFORME HIPAA',
+    'x_conforme_hipaa' => 'CONÇU POUR HIPAA',
     'x_portail_patient' => 'Portail Patient',
     'x_demander_renouvellement_ordonnances' => 'Demander le renouvellement
 d\'ordonnances',
@@ -326,8 +326,8 @@ comment nous avons aidé les entreprises en',
     'x_audit_flux_travail_cabinet' => 'Audit du flux de travail du
 cabinet et cartographie du parcours patient',
     'x_etape_2' => 'Étape 2',
-    'x_portail_patient_conforme_hipaa' => 'Portail patient conforme HIPAA
-avec chiffrement',
+    'x_portail_patient_conforme_hipaa' => 'Portail patient chiffré
+conçu pour HIPAA',
     'x_etape_3' => 'Étape 3',
     'x_etape_4' => 'Étape 4',
     'x_projet_site_web' => 'projet de site web ?',

@@ -1,0 +1,99 @@
+{
+    "job": {
+        "id": "fr-laravel-2026-12-13",
+        "report": "phrase_these",
+        "db": "fr",
+        "phrases": [
+            "développeur laravel",
+            "agence laravel",
+            "développement laravel",
+            "développeur laravel freelance",
+            "freelance laravel",
+            "développeur full stack freelance",
+            "application laravel sur mesure",
+            "société de développement laravel"
+        ]
+    },
+    "rows": [
+        {
+            "Keyword": "agence laravel",
+            "Search Volume": "720",
+            "CPC": "11.77",
+            "Competition": "0.09",
+            "Number of Results": "90",
+            "Trends": "1.00,1.00,0.81,0.81,0.81,1.00,1.00,0.15,0.15,0.15,0.15,0.15",
+            "Intent": "1",
+            "Keyword Difficulty Index": "24"
+        },
+        {
+            "Keyword": "développement laravel",
+            "Search Volume": "140",
+            "CPC": "6.49",
+            "Competition": "0.49",
+            "Number of Results": "0",
+            "Trends": "0.53,0.80,1.00,0.80,0.80,0.53,0.65,0.42,0.42,0.80,0.42,0.42",
+            "Intent": "1",
+            "Keyword Difficulty Index": "10"
+        },
+        {
+            "Keyword": "développeur full stack freelance",
+            "Search Volume": "90",
+            "CPC": "2.23",
+            "Competition": "0.45",
+            "Number of Results": "164",
+            "Trends": "0.33,0.42,0.52,0.42,0.52,0.42,0.42,0.33,0.33,0.33,0.52,0.52",
+            "Intent": "1",
+            "Keyword Difficulty Index": "13"
+        },
+        {
+            "Keyword": "développeur laravel",
+            "Search Volume": "70",
+            "CPC": "1.88",
+            "Competition": "0.39",
+            "Number of Results": "144",
+            "Trends": "0.14,0.14,0.14,0.21,0.78,0.78,0.64,0.64,0.78,0.78,0.78,0.28",
+            "Intent": "1",
+            "Keyword Difficulty Index": "16"
+        },
+        {
+            "Keyword": "développeur laravel freelance",
+            "Search Volume": "10",
+            "CPC": "1.37",
+            "Competition": "0.38",
+            "Number of Results": "0",
+            "Trends": "0.00,0.33,0.33,0.00,0.00,0.00,0.00,0.00,0.00,0.33,0.66,1.00",
+            "Intent": "",
+            "Keyword Difficulty Index": "0"
+        },
+        {
+            "Keyword": "freelance laravel",
+            "Search Volume": "30",
+            "CPC": "6.05",
+            "Competition": "0.57",
+            "Number of Results": "0",
+            "Trends": "0.27,0.18,0.27,0.18,0.18,0.63,0.18,0.18,0.18,0.18,0.45,0.18",
+            "Intent": "",
+            "Keyword Difficulty Index": "0"
+        }
+    ],
+    "units": 60,
+    "retrieved_at": "2026-12-13T12:47:43+00:00",
+    "cached": false,
+    "data_freshness": "Semrush report retrieved at 2026-12-13 12:47 UTC. The exact update date of the underlying search-volume data was not available.",
+    "report": "phrase_these",
+    "params": {
+        "database": "fr",
+        "export_columns": [
+            "keyword",
+            "volume",
+            "cpc",
+            "competitive_density",
+            "results",
+            "trend",
+            "intent",
+            "keyword_difficulty"
+        ],
+        "phrase": "agence laravel;application laravel sur mesure;développement laravel;développeur full stack freelance;développeur laravel;développeur laravel freelance;freelance laravel;société de développement laravel"
+    },
+    "no_data": false
+}

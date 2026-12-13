@@ -1,0 +1,62 @@
+{
+    "job": {
+        "id": "ma-rankings-codesommet-2026-12-13",
+        "report": "resource_organic",
+        "db": "ma",
+        "target": "codesommet.com",
+        "limit": 50
+    },
+    "rows": [
+        {
+            "Keyword": "domain extractor",
+            "Position": "31",
+            "Previous Position": "31",
+            "Search Volume": "480",
+            "CPC": "0.00",
+            "Url": "https://codesommet.com/en/tools/domain-extractor",
+            "Traffic": "0",
+            "Keyword Difficulty": "41.00",
+            "Intents": "1",
+            "SERP Features by Keyword": "9,36,52",
+            "Trends": "0.81,0.81,1.00,0.66,0.81,1.00,0.66,0.66,0.66,0.66,0.81,0.81"
+        },
+        {
+            "Keyword": "da checker",
+            "Position": "59",
+            "Previous Position": "59",
+            "Search Volume": "1000",
+            "CPC": "0.94",
+            "Url": "https://codesommet.com/tools/domain-authority-checker",
+            "Traffic": "0",
+            "Keyword Difficulty": "47.00",
+            "Intents": "1",
+            "SERP Features by Keyword": "7,36,52",
+            "Trends": "0.77,1.00,1.00,0.68,0.77,0.77,0.77,1.00,0.77,0.77,0.77,0.77"
+        }
+    ],
+    "units": 20,
+    "retrieved_at": "2026-12-13T12:47:41+00:00",
+    "cached": false,
+    "data_freshness": "Semrush report retrieved at 2026-12-13 12:47 UTC. The exact update date of the underlying search-volume data was not available.",
+    "report": "resource_organic",
+    "params": {
+        "database": "ma",
+        "display_limit": 50,
+        "display_sort": "position_asc",
+        "export_columns": [
+            "keyword",
+            "position",
+            "previous_position",
+            "volume",
+            "cpc",
+            "url",
+            "traffic",
+            "keyword_difficulty",
+            "intent",
+            "triggered_serp_features",
+            "trend"
+        ],
+        "target": "codesommet.com"
+    },
+    "no_data": false
+}

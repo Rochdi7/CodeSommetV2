@@ -496,7 +496,42 @@
                                         <path d="m12 5 7 7-7 7"></path>
                                     </svg>
                                 </div>
-                            </div></div>
+                            </div>
+                            {{-- Landing pages EN seulement (config/pages.php : en_only_services) : pas de version FR. --}}
+                            @if (app()->getLocale() === 'en')
+                                @foreach (['custom-software-development' => 'Custom Software Development', 'website-redesign-services' => 'Website Redesign Services'] as $enSlug => $enName)
+                            <div class="lx-card lx-v6 group bg-white rounded-2xl p-5 hover:shadow-xl transition-all duration-300 hover:-translate-y-1 border border-gray-100 card-link">
+                                <div class="flex items-center justify-between">
+                                    <div class="flex items-center gap-3">
+                                        <div
+                                            class="flex-shrink-0 w-10 h-10 rounded-full bg-[#00AEEF]/10 flex items-center justify-center group-hover:bg-[#00AEEF] transition-colors">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                                viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                                class="lucide lucide-laptop w-5 h-5 text-[#00AEEF] group-hover:text-white transition-colors"
+                                                aria-hidden="true">
+                                                <path
+                                                    d="M18 5a2 2 0 0 1 2 2v8.526a2 2 0 0 0 .212.897l1.068 2.127a1 1 0 0 1-.9 1.45H3.62a1 1 0 0 1-.9-1.45l1.068-2.127A2 2 0 0 0 4 15.526V7a2 2 0 0 1 2-2z">
+                                                </path>
+                                                <path d="M20.054 15.987H3.946"></path>
+                                            </svg></div>
+                                        <div>
+                                            <div class="text-base font-semibold text-[#0F0F0F] group-hover:text-[#00AEEF] transition-colors hd-3"><a href="{{ route('service', $enSlug) }}" class="stretched-link">
+                                                {{ $enName }}</a></div>
+                                        </div>
+                                    </div><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round"
+                                        class="lucide lucide-arrow-right w-5 h-5 text-gray-400 group-hover:text-[#00AEEF] group-hover:translate-x-1 transition-all flex-shrink-0"
+                                        aria-hidden="true">
+                                        <path d="M5 12h14"></path>
+                                        <path d="m12 5 7 7-7 7"></path>
+                                    </svg>
+                                </div>
+                            </div>
+                                @endforeach
+                            @endif
+                            </div>
                     </div>
                     <div>
                         <h2 class="text-2xl md:text-3xl font-semibold text-[#0F0F0F] mb-6"

@@ -252,6 +252,11 @@
                 ['name' => __('locations/web-development-company-worldwide.ind_realestate'), 'desc' => __('locations/web-development-company-worldwide.ind_realestate_desc'), 'icon' => '<path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
                 <path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"></path>', 'slug' => 'real-estate-website-development'],
                 ];
+                // Landing pages EN seulement (config/pages.php : en_only_services).
+                if (app()->getLocale() === 'en') {
+                    $industries[] = ['name' => 'Custom Software', 'desc' => 'Internal tools, CRM and Laravel web applications built around how your team works.', 'icon' => '<polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline>', 'slug' => 'custom-software-development'];
+                    $industries[] = ['name' => 'Website Redesign', 'desc' => 'Rebuild an outdated site on a modern stack while protecting its search traffic.', 'icon' => '<path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"></path><path d="M3 3v5h5"></path><path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"></path><path d="M16 16h5v5"></path>', 'slug' => 'website-redesign-services'];
+                }
                 @endphp
                 @foreach($industries as $industry)
                 <div class="group bg-white rounded-2xl p-8 border border-[#E8E8E8] hover:border-[#00AEEF]/30 hover:shadow-lg transition-all duration-300 card-link relative">
@@ -358,6 +363,7 @@
                 ['q' => __('locations/web-development-company-worldwide.faq_q6'), 'a' => __('locations/web-development-company-worldwide.faq_a6')],
                 ['q' => __('locations/web-development-company-worldwide.faq_q7'), 'a' => __('locations/web-development-company-worldwide.faq_a7')],
                 ['q' => __('locations/web-development-company-worldwide.faq_q8'), 'a' => __('locations/web-development-company-worldwide.faq_a8')],
+                ['q' => __('locations/web-development-company-worldwide.faq_q9'), 'a' => __('locations/web-development-company-worldwide.faq_a9')],
                 ];
                 @endphp
                 @foreach($faqs as $faq)

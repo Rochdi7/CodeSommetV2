@@ -1,0 +1,107 @@
+{
+    "job": {
+        "id": "ma-gap-seeds-2026-12-13",
+        "report": "phrase_these",
+        "db": "ma",
+        "phrases": [
+            "développeur laravel maroc",
+            "laravel maroc",
+            "agence laravel maroc",
+            "développeur full stack maroc",
+            "entreprise développement web maroc",
+            "société développement web maroc",
+            "agence référencement naturel maroc",
+            "agence web el jadida",
+            "développement site web maroc",
+            "agence création site web maroc",
+            "création application web maroc",
+            "développeur web freelance maroc",
+            "création site web professionnel maroc",
+            "agence seo tanger",
+            "agence seo agadir",
+            "référencement google maroc"
+        ]
+    },
+    "rows": [
+        {
+            "Keyword": "agence création site web maroc",
+            "Search Volume": "10",
+            "CPC": "0.5",
+            "Competition": "0.26",
+            "Number of Results": "0",
+            "Trends": "0.33,0.33,0.33,0.33,0.33,0.33,0.33,0.33,0.33,1.00,0.33,1.00",
+            "Intent": "",
+            "Keyword Difficulty Index": "0"
+        },
+        {
+            "Keyword": "agence seo agadir",
+            "Search Volume": "20",
+            "CPC": "0",
+            "Competition": "0.02",
+            "Number of Results": "0",
+            "Trends": "0.60,0.60,0.80,0.20,0.20,0.20,0.40,1.00,0.20,0.20,0.20,0.20",
+            "Intent": "",
+            "Keyword Difficulty Index": "0"
+        },
+        {
+            "Keyword": "développement site web maroc",
+            "Search Volume": "20",
+            "CPC": "0",
+            "Competition": "0.86",
+            "Number of Results": "0",
+            "Trends": "1.00,0.43,0.14,0.71,0.14,0.14,0.14,0.14,0.14,0.14,0.14,0.57",
+            "Intent": "",
+            "Keyword Difficulty Index": "0"
+        },
+        {
+            "Keyword": "développeur laravel maroc",
+            "Search Volume": "0",
+            "CPC": "0",
+            "Competition": "0",
+            "Number of Results": "0",
+            "Trends": "0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00",
+            "Intent": "",
+            "Keyword Difficulty Index": "0"
+        },
+        {
+            "Keyword": "développeur web freelance maroc",
+            "Search Volume": "210",
+            "CPC": "0",
+            "Competition": "0.02",
+            "Number of Results": "0",
+            "Trends": "0.53,1.00,0.53,1.00,0.53,0.53,0.53,1.00,0.53,0.53,1.00,0.53",
+            "Intent": "",
+            "Keyword Difficulty Index": "0"
+        },
+        {
+            "Keyword": "laravel maroc",
+            "Search Volume": "0",
+            "CPC": "0",
+            "Competition": "0",
+            "Number of Results": "0",
+            "Trends": "0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00",
+            "Intent": "",
+            "Keyword Difficulty Index": "0"
+        }
+    ],
+    "units": 60,
+    "retrieved_at": "2026-12-13T12:47:42+00:00",
+    "cached": false,
+    "data_freshness": "Semrush report retrieved at 2026-12-13 12:47 UTC. The exact update date of the underlying search-volume data was not available.",
+    "report": "phrase_these",
+    "params": {
+        "database": "ma",
+        "export_columns": [
+            "keyword",
+            "volume",
+            "cpc",
+            "competitive_density",
+            "results",
+            "trend",
+            "intent",
+            "keyword_difficulty"
+        ],
+        "phrase": "agence création site web maroc;agence laravel maroc;agence référencement naturel maroc;agence seo agadir;agence seo tanger;agence web el jadida;création application web maroc;création site web professionnel maroc;développement site web maroc;développeur full stack maroc;développeur laravel maroc;développeur web freelance maroc;entreprise développement web maroc;laravel maroc;référencement google maroc;société développement web maroc"
+    },
+    "no_data": false
+}

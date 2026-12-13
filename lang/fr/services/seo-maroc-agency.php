@@ -197,7 +197,7 @@ return [
     'ml_984' => 'Travaillez-vous le SEO local pour une ville précise ?',
     'ml_985' => 'Faut-il refaire le site pour être bien référencé ?',
     'ml_986' => 'Présence au Maroc',
-    'ml_987' => 'Nous référençons des entreprises dans les principales villes du Maroc et accompagnons aussi des clients à l\'international. Le référencement local est intégré à chaque mission.',
+    'ml_987' => 'Nous référençons des entreprises dans les principales villes du Maroc et accompagnons aussi des clients à l\'international. Le référencement local est intégré à chaque mission : fiche Google Business Profile, pages « service + ville » et données structurées. À Marrakech, il vise surtout le tourisme, l\'hôtellerie et les services aux visiteurs étrangers, souvent en plusieurs langues ; à Casablanca, des requêtes B2B plus concurrentielles demandent davantage de contenu et de netlinking.',
     'ml_988' => 'Casablanca',
     'ml_989' => 'un référencement local dans une ville précise ?',
     'ml_990' => 'Le SEO s\'appuie sur un site solide : découvrez nos services de création et de développement web',

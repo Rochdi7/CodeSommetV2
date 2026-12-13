@@ -356,7 +356,7 @@
             <div class="w-full mx-auto px-[var(--container-padding)] max-w-[var(--container-max)]">
                 <div class="text-center">
                     <h2 class="font-heading font-semibold tracking-tight text-[var(--text-3xl)] md:text-[var(--text-4xl)] lg:text-[var(--text-5xl)] mb-8"
-                        style="font-family:var(--font-heading)">{{ __('locations/web-development-company-tangier.seo_fix_2ed8e156') }}</h2>
+                        style="font-family:var(--font-heading)">{{ __('locations/web-development-company-tangier.att_trusted_h2') }}</h2>
                     <div
                         class="flex flex-wrap items-center justify-center gap-3 md:gap-6 lg:gap-8 text-sm md:text-base lg:text-lg mb-6">
                         <div class="flex items-center gap-2">
@@ -621,9 +621,8 @@
                     </div>
                     <h2 class="font-heading font-semibold tracking-tight text-[var(--text-3xl)] md:text-[var(--text-4xl)] lg:text-[var(--text-5xl)] mb-4"
                         style="font-family:var(--font-heading)">
-                        {{ __('locations/web-development-company-tangier.text_14') }} <!-- -->{{ __('locations/web-development-company-tangier.x_tangier') }}</h2>
-                    <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">{{ __('locations/web-development-company-tangier.x_real_projects_intro') }}
-                        <!-- -->{{ __('locations/web-development-company-tangier.x_tangier') }}<!-- -->{{ __('locations/web-development-company-tangier.ml_1106') }}
+                        {{ __('locations/web-development-company-tangier.att_stories_h2') }}</h2>
+                    <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">{{ __('locations/web-development-company-tangier.att_stories_intro') }}
                     </p>
                 </div>
                 <div class="grid md:grid-cols-2 gap-8 lg:gap-10 mb-10">
@@ -1525,9 +1524,8 @@
                     </div>
                     <h2 class="font-heading font-semibold tracking-tight text-[var(--text-3xl)] md:text-[var(--text-4xl)] lg:text-[var(--text-5xl)] mb-4"
                         style="font-family:var(--font-heading)">
-                        {{ __('locations/web-development-company-tangier.text_46') }} <!-- -->{{ __('locations/web-development-company-tangier.x_tangier') }}<!-- --> {{ __('locations/web-development-company-tangier.x_say_about_us') }}</h2>
-                    <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">{{ __('locations/web-development-company-tangier.x_dont_take_our_word') }}
-                        <!-- -->{{ __('locations/web-development-company-tangier.x_tangier') }}<!-- -->{{ __('locations/web-development-company-tangier.ml_1142') }}
+                        {{ __('locations/web-development-company-tangier.att_testi_h2') }}</h2>
+                    <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">{{ __('locations/web-development-company-tangier.att_testi_intro') }}
                     </p>
                 </div>
                 <div class="relative max-w-5xl mx-auto"><button

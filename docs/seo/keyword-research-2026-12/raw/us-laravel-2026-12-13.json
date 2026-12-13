@@ -1,0 +1,97 @@
+{
+    "job": {
+        "id": "us-laravel-2026-12-13",
+        "report": "phrase_these",
+        "db": "us",
+        "phrases": [
+            "laravel development company",
+            "laravel development services",
+            "hire laravel developer",
+            "laravel developers",
+            "outsource laravel development",
+            "laravel agency"
+        ]
+    },
+    "rows": [
+        {
+            "Keyword": "hire laravel developer",
+            "Search Volume": "880",
+            "CPC": "38.13",
+            "Competition": "0.18",
+            "Number of Results": "112",
+            "Trends": "1.00,0.81,0.62,0.45,0.45,0.45,0.45,0.45,0.45,0.55,0.36,0.36",
+            "Intent": "1",
+            "Keyword Difficulty Index": "15"
+        },
+        {
+            "Keyword": "laravel agency",
+            "Search Volume": "110",
+            "CPC": "0",
+            "Competition": "0.29",
+            "Number of Results": "150",
+            "Trends": "0.21,0.34,0.43,0.34,0.15,0.21,0.53,0.34,0.28,0.28,0.28,0.28",
+            "Intent": "0",
+            "Keyword Difficulty Index": "13"
+        },
+        {
+            "Keyword": "laravel developers",
+            "Search Volume": "170",
+            "CPC": "48.96",
+            "Competition": "0.13",
+            "Number of Results": "107",
+            "Trends": "0.18,0.15,0.15,0.18,0.23,0.23,0.44,0.35,0.54,0.18,0.18,0.18",
+            "Intent": "0",
+            "Keyword Difficulty Index": "49"
+        },
+        {
+            "Keyword": "laravel development company",
+            "Search Volume": "1300",
+            "CPC": "29.16",
+            "Competition": "0.24",
+            "Number of Results": "3060000000",
+            "Trends": "0.84,0.68,0.84,0.68,0.68,0.68,0.68,0.52,0.52,0.07,0.05,0.05",
+            "Intent": "1,0",
+            "Keyword Difficulty Index": "31"
+        },
+        {
+            "Keyword": "laravel development services",
+            "Search Volume": "1000",
+            "CPC": "35",
+            "Competition": "0.23",
+            "Number of Results": "63",
+            "Trends": "0.62,0.81,0.81,0.62,0.36,0.62,0.62,0.08,0.62,0.06,0.06,0.06",
+            "Intent": "",
+            "Keyword Difficulty Index": "20"
+        },
+        {
+            "Keyword": "outsource laravel development",
+            "Search Volume": "140",
+            "CPC": "0",
+            "Competition": "0.07",
+            "Number of Results": "0",
+            "Trends": "0.26,0.65,0.80,0.65,0.53,0.80,0.65,0.42,0.42,0.42,0.42,0.42",
+            "Intent": "1",
+            "Keyword Difficulty Index": "5"
+        }
+    ],
+    "units": 60,
+    "retrieved_at": "2026-12-13T12:47:44+00:00",
+    "cached": false,
+    "data_freshness": "Semrush report retrieved at 2026-12-13 12:47 UTC. The exact update date of the underlying search-volume data was not available.",
+    "report": "phrase_these",
+    "params": {
+        "database": "us",
+        "export_columns": [
+            "keyword",
+            "volume",
+            "cpc",
+            "competitive_density",
+            "results",
+            "trend",
+            "intent",
+            "keyword_difficulty"
+        ],
+        "phrase": "hire laravel developer;laravel agency;laravel developers;laravel development company;laravel development services;outsource laravel development"
+    },
+    "no_data": false
+}

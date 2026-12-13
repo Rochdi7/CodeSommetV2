@@ -1,0 +1,7 @@
+[
+{"id":"ma-rankings-codesommet-2026-12-13","report":"resource_organic","db":"ma","target":"codesommet.com","limit":50},
+{"id":"fr-rankings-codesommet-nontools-2026-12-13","report":"resource_organic","db":"fr","target":"codesommet.com","limit":50,"filter":[{"sign":"-","field":"url","operation":"contains","value":"outils"},{"sign":"-","field":"url","operation":"contains","value":"/tools/"}]},
+{"id":"ma-gap-seeds-2026-12-13","report":"phrase_these","db":"ma","phrases":["développeur laravel maroc","laravel maroc","agence laravel maroc","développeur full stack maroc","entreprise développement web maroc","société développement web maroc","agence référencement naturel maroc","agence web el jadida","développement site web maroc","agence création site web maroc","création application web maroc","développeur web freelance maroc","création site web professionnel maroc","agence seo tanger","agence seo agadir","référencement google maroc"]},
+{"id":"fr-laravel-2026-12-13","report":"phrase_these","db":"fr","phrases":["développeur laravel","agence laravel","développement laravel","développeur laravel freelance","freelance laravel","développeur full stack freelance","application laravel sur mesure","société de développement laravel"]},
+{"id":"us-laravel-2026-12-13","report":"phrase_these","db":"us","phrases":["laravel development company","laravel development services","hire laravel developer","laravel developers","outsource laravel development","laravel agency"]}
+]

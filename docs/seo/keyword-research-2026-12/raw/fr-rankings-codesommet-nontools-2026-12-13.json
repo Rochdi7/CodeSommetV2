@@ -1,0 +1,311 @@
+{
+    "job": {
+        "id": "fr-rankings-codesommet-nontools-2026-12-13",
+        "report": "resource_organic",
+        "db": "fr",
+        "target": "codesommet.com",
+        "limit": 50,
+        "filter": [
+            {
+                "sign": "-",
+                "field": "url",
+                "operation": "contains",
+                "value": "outils"
+            },
+            {
+                "sign": "-",
+                "field": "url",
+                "operation": "contains",
+                "value": "/tools/"
+            }
+        ]
+    },
+    "rows": [
+        {
+            "Keyword": "ia seo gratuit",
+            "Position": "18",
+            "Previous Position": "18",
+            "Search Volume": "50",
+            "CPC": "3.59",
+            "Url": "https://codesommet.com/tools",
+            "Traffic": "0",
+            "Keyword Difficulty": "36.00",
+            "Intents": "0,1",
+            "SERP Features by Keyword": "6,7,9,21,36,52",
+            "Trends": "0.11,0.11,0.11,0.11,0.23,0.11,0.52,1.00,0.41,0.23,0.17,0.11"
+        },
+        {
+            "Keyword": "seo en ligne",
+            "Position": "22",
+            "Previous Position": "22",
+            "Search Volume": "110",
+            "CPC": "1.99",
+            "Url": "https://codesommet.com/tools",
+            "Traffic": "0",
+            "Keyword Difficulty": "39.00",
+            "Intents": "0",
+            "SERP Features by Keyword": "7,9,21,36,52",
+            "Trends": "0.09,1.00,1.00,0.66,0.66,0.66,0.42,0.23,0.23,0.19,0.33,0.33"
+        },
+        {
+            "Keyword": "e commerce sur mesure",
+            "Position": "24",
+            "Previous Position": "24",
+            "Search Volume": "70",
+            "CPC": "0.00",
+            "Url": "https://codesommet.com/services/ecommerce-website-development",
+            "Traffic": "0",
+            "Keyword Difficulty": "9.00",
+            "Intents": "1",
+            "SERP Features by Keyword": "7,9,21,52",
+            "Trends": "0.21,0.35,0.35,0.35,0.28,1.00,1.00,0.21,0.35,0.50,0.35,0.50"
+        },
+        {
+            "Keyword": "mvp saas",
+            "Position": "30",
+            "Previous Position": "30",
+            "Search Volume": "90",
+            "CPC": "1.60",
+            "Url": "https://codesommet.com/blog/creer-une-plateforme-saas-mvp-multi-tenant-facturation-par-ou-commencer",
+            "Traffic": "0",
+            "Keyword Difficulty": "6.00",
+            "Intents": "1",
+            "SERP Features by Keyword": "7,9,13,21,52",
+            "Trends": "0.09,0.06,0.28,0.34,0.28,0.28,0.21,0.53,0.43,0.28,0.28,0.28"
+        },
+        {
+            "Keyword": "lms saas",
+            "Position": "31",
+            "Previous Position": "31",
+            "Search Volume": "70",
+            "CPC": "7.58",
+            "Url": "https://codesommet.com/blog/lms-sur-mesure-ou-produit-edtech-quelle-plateforme-e-learning",
+            "Traffic": "0",
+            "Keyword Difficulty": "20.00",
+            "Intents": "1",
+            "SERP Features by Keyword": "7,9,21,36,52",
+            "Trends": "0.28,0.35,0.35,0.50,0.50,0.50,0.78,0.35,0.50,0.64,1.00,0.78"
+        },
+        {
+            "Keyword": "site e-commerce sur mesure",
+            "Position": "33",
+            "Previous Position": "33",
+            "Search Volume": "140",
+            "CPC": "0.00",
+            "Url": "https://codesommet.com/services/ecommerce-website-development",
+            "Traffic": "0",
+            "Keyword Difficulty": "7.00",
+            "Intents": "1",
+            "SERP Features by Keyword": "7,9,21,52",
+            "Trends": "0.42,0.42,0.66,0.66,0.66,0.66,1.00,0.52,0.52,0.52,1.00,0.80"
+        },
+        {
+            "Keyword": "saas lms",
+            "Position": "36",
+            "Previous Position": "36",
+            "Search Volume": "50",
+            "CPC": "3.79",
+            "Url": "https://codesommet.com/blog/lms-sur-mesure-ou-produit-edtech-quelle-plateforme-e-learning",
+            "Traffic": "0",
+            "Keyword Difficulty": "19.00",
+            "Intents": "1",
+            "SERP Features by Keyword": "7,9,21,36,52",
+            "Trends": "0.44,0.55,0.77,0.77,0.77,0.55,0.44,0.55,0.55,0.77,1.00,0.77"
+        },
+        {
+            "Keyword": "consultation web",
+            "Position": "39",
+            "Previous Position": "39",
+            "Search Volume": "70",
+            "CPC": "1.52",
+            "Url": "https://codesommet.com/blog/site-web-telemedecine-cabinet-clinique-que-doit-il-contenir",
+            "Traffic": "0",
+            "Keyword Difficulty": "72.00",
+            "Intents": "1",
+            "SERP Features by Keyword": "7,9,21,36,52",
+            "Trends": "0.05,0.82,0.82,0.17,0.23,0.41,0.64,1.00,0.41,0.52,0.52,0.17"
+        },
+        {
+            "Keyword": "e learning sur mesure",
+            "Position": "40",
+            "Previous Position": "40",
+            "Search Volume": "70",
+            "CPC": "0.00",
+            "Url": "https://codesommet.com/blog/lms-sur-mesure-ou-produit-edtech-quelle-plateforme-e-learning",
+            "Traffic": "0",
+            "Keyword Difficulty": "6.00",
+            "Intents": "1",
+            "SERP Features by Keyword": "7,52",
+            "Trends": "0.64,0.35,0.35,0.35,1.00,0.14,0.28,0.35,0.35,0.50,0.64,0.35"
+        },
+        {
+            "Keyword": "audit gratuit site",
+            "Position": "43",
+            "Previous Position": "43",
+            "Search Volume": "50",
+            "CPC": "2.79",
+            "Url": "https://codesommet.com/tools",
+            "Traffic": "0",
+            "Keyword Difficulty": "33.00",
+            "Intents": "0",
+            "SERP Features by Keyword": "7,9,21,36,52",
+            "Trends": "0.05,1.00,0.12,0.17,0.10,0.10,0.10,0.05,0.05,0.05,0.05,0.05"
+        },
+        {
+            "Keyword": "plateforme lms en mode saas",
+            "Position": "45",
+            "Previous Position": "45",
+            "Search Volume": "70",
+            "CPC": "0.00",
+            "Url": "https://codesommet.com/blog/lms-sur-mesure-ou-produit-edtech-quelle-plateforme-e-learning",
+            "Traffic": "0",
+            "Keyword Difficulty": "18.00",
+            "Intents": "1",
+            "SERP Features by Keyword": "7,9,15,21,36,52",
+            "Trends": "0.63,0.63,1.00,0.63,0.63,0.63,0.81,0.81,0.63,0.81,0.81,0.63"
+        },
+        {
+            "Keyword": "mon asso facile",
+            "Position": "52",
+            "Previous Position": "52",
+            "Search Volume": "260",
+            "CPC": "0.92",
+            "Url": "https://codesommet.com/realisations/mon-asso",
+            "Traffic": "0",
+            "Keyword Difficulty": "10.00",
+            "Intents": "2",
+            "SERP Features by Keyword": "5,7,9,20,36,52",
+            "Trends": "0.66,0.54,0.54,0.54,0.35,0.54,0.29,0.35,0.81,0.43,0.29,0.35"
+        },
+        {
+            "Keyword": "faire développer une plateforme saas",
+            "Position": "53",
+            "Previous Position": "53",
+            "Search Volume": "70",
+            "CPC": "0.00",
+            "Url": "https://codesommet.com/services/saas-platform-development",
+            "Traffic": "0",
+            "Keyword Difficulty": "14.00",
+            "Intents": "1",
+            "SERP Features by Keyword": "6,7,9,21,36,52",
+            "Trends": "0.33,0.55,0.55,0.77,0.77,1.00,1.00"
+        },
+        {
+            "Keyword": "analyse de site gratuit",
+            "Position": "58",
+            "Previous Position": "58",
+            "Search Volume": "260",
+            "CPC": "1.94",
+            "Url": "https://codesommet.com/tools",
+            "Traffic": "0",
+            "Keyword Difficulty": "40.00",
+            "Intents": "1",
+            "SERP Features by Keyword": "9,21,36,52",
+            "Trends": "0.02,0.43,0.54,0.43,0.54,0.54,0.43,0.66,0.54,0.66,1.00,0.81"
+        },
+        {
+            "Keyword": "analyse site gratuit",
+            "Position": "59",
+            "Previous Position": "59",
+            "Search Volume": "170",
+            "CPC": "2.51",
+            "Url": "https://codesommet.com/tools",
+            "Traffic": "0",
+            "Keyword Difficulty": "38.00",
+            "Intents": "0",
+            "SERP Features by Keyword": "7,9,21,36,52",
+            "Trends": "0.07,0.65,0.65,0.53,0.65,0.80,0.65,0.80,0.80,0.80,0.53,1.00"
+        },
+        {
+            "Keyword": "saas education platform",
+            "Position": "68",
+            "Previous Position": "68",
+            "Search Volume": "90",
+            "CPC": "0.00",
+            "Url": "https://codesommet.com/blog/lms-sur-mesure-ou-produit-edtech-quelle-plateforme-e-learning",
+            "Traffic": "0",
+            "Keyword Difficulty": "17.00",
+            "Intents": "0,1",
+            "SERP Features by Keyword": "6,7,9,14,15,21,52",
+            "Trends": "0.21,0.14,0.64,0.50,0.64,0.78,0.21,0.64,0.64,0.78,0.78,1.00"
+        },
+        {
+            "Keyword": "analyse de site internet gratuit",
+            "Position": "71",
+            "Previous Position": "71",
+            "Search Volume": "390",
+            "CPC": "0.00",
+            "Url": "https://codesommet.com/tools",
+            "Traffic": "0",
+            "Keyword Difficulty": "41.00",
+            "Intents": "1",
+            "SERP Features by Keyword": "7,9,15,21,36,52",
+            "Trends": "0.81,0.66,0.66,0.66,0.81,0.66,1.00,1.00,1.00,0.23,0.18,0.18"
+        },
+        {
+            "Keyword": "audit gratuit site internet",
+            "Position": "81",
+            "Previous Position": "81",
+            "Search Volume": "210",
+            "CPC": "2.78",
+            "Url": "https://codesommet.com/tools",
+            "Traffic": "0",
+            "Keyword Difficulty": "34.00",
+            "Intents": "1",
+            "SERP Features by Keyword": "7,9,21,36,52",
+            "Trends": "1.00,0.35,0.29,0.35,0.35,0.29,0.29,0.43,0.54,0.35,0.22,0.43"
+        },
+        {
+            "Keyword": "saas education platform",
+            "Position": "97",
+            "Previous Position": "97",
+            "Search Volume": "90",
+            "CPC": "0.00",
+            "Url": "https://codesommet.com/blog/lms-sur-mesure-ou-produit-edtech-quelle-plateforme-e-learning",
+            "Traffic": "0",
+            "Keyword Difficulty": "17.00",
+            "Intents": "0,1",
+            "SERP Features by Keyword": "6,7,9,14,15,21,52",
+            "Trends": "0.21,0.14,0.64,0.50,0.64,0.78,0.21,0.64,0.64,0.78,0.78,1.00"
+        }
+    ],
+    "units": 190,
+    "retrieved_at": "2026-12-13T12:47:41+00:00",
+    "cached": false,
+    "data_freshness": "Semrush report retrieved at 2026-12-13 12:47 UTC. The exact update date of the underlying search-volume data was not available.",
+    "report": "resource_organic",
+    "params": {
+        "database": "fr",
+        "display_filter": [
+            {
+                "sign": "-",
+                "field": "url",
+                "operation": "contains",
+                "value": "outils"
+            },
+            {
+                "sign": "-",
+                "field": "url",
+                "operation": "contains",
+                "value": "/tools/"
+            }
+        ],
+        "display_limit": 50,
+        "display_sort": "position_asc",
+        "export_columns": [
+            "keyword",
+            "position",
+            "previous_position",
+            "volume",
+            "cpc",
+            "url",
+            "traffic",
+            "keyword_difficulty",
+            "intent",
+            "triggered_serp_features",
+            "trend"
+        ],
+        "target": "codesommet.com"
+    },
+    "no_data": false
+}

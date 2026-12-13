@@ -197,7 +197,7 @@ return [
     'ml_984' => 'Do you handle local SEO for a specific city?',
     'ml_985' => 'Do I need to rebuild my website to rank well?',
     'ml_986' => 'Presence in Morocco',
-    'ml_987' => 'We do SEO for businesses in Morocco\'s main cities and also support international clients. Local SEO is built into every engagement.',
+    'ml_987' => 'We do SEO for businesses in Morocco\'s main cities and also support international clients. Local SEO is built into every engagement: Google Business Profile, service-and-city pages and local structured data. In Marrakech it mostly serves tourism, hospitality and services for foreign visitors, often in several languages; in Casablanca, more competitive B2B queries call for more content and link building.',
     'ml_988' => 'Casablanca',
     'ml_989' => 'local SEO in a specific city?',
     'ml_990' => 'SEO relies on a solid website: explore our web design and development services',
