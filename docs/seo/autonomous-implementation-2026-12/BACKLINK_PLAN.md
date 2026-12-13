@@ -37,14 +37,14 @@ Revisit only if Search Console ever shows a manual action.
 
 Delivered sites already listed as case studies, with their live domains:
 
-| Client site | Current credit link to codesommet.com | Ask |
+| Client site | Credit link to codesommet.com (homepage checked 13 Dec 2026) | Ask |
 |---|---|---|
-| local-morocco-tours.com | Yes (91 links) | None. Keep. |
-| morocco-quest.com | Check | Footer "Site réalisé par CodeSommet" → link to `/realisations/morocco-quest` or home |
-| authenticmoroccoadventures.com | Check | Same |
-| akoubri.com | Check | Same |
-| mednoukhal.com | Check | Same |
-| gls-sprachzentrum.ma | Check | Same (`.ma` domain: valuable for the Moroccan market) |
+| local-morocco-tours.com | Yes, followed ("CodeSommet · Digital Solutions"); Semrush counts 91 links | None. Keep. |
+| morocco-quest.com | Yes, followed ("CodeSommet Studio") | None. Keep. |
+| authenticmoroccoadventures.com | Yes, followed | None. Keep. |
+| akoubri.com | **No credit found** | Footer "Site réalisé par CodeSommet" → link to home or `/realisations/akoubri` (draft message below) |
+| mednoukhal.com | Yes, followed | None. Keep. |
+| gls-sprachzentrum.ma | Yes, but `rel="nofollow"` | Optional: ask whether the credit can be a normal link (`.ma` domain, relevant for Morocco). Not required. |
 | Hssabek, Mon Asso, Dental Pro, Glamworlds | Check if they have public sites | Same, where the client agrees |
 
 **Rules:**

@@ -16,6 +16,11 @@ This file is written from project A. For B and C, the authoritative record is th
 
 ## A. CodeSommet
 
+> **Update, second pass (13 Dec 2026):**
+> - What changed: internal links to the new EN pages; invented case studies and figures removed from 6 city pages; city attribution of testimonials removed on all 35 city pages; wrong case-study cards fixed; remaining HIPAA/BAA/PCI claims reworded.
+> - Status: release-ready, **not deployed** (SSH unreachable).
+> - Details: `FINAL_IMPLEMENTATION_REPORT.md`, `RELEASE_CHECKLIST.md`, `REMAINING_BLOCKERS.md`, `SEO_NEXT_90_DAYS.md`.
+
 **Work completed** (details in `IMPLEMENTATION_REPORT.md`):
 - Published 2 EN commercial pages that had been held back as drafts:
   - custom software development, with a Laravel section (us 5,400 / KD 9; Laravel 1,000 + 880)
