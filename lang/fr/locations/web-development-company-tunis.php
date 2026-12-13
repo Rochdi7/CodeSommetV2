@@ -72,7 +72,7 @@ return [
     'text_159' => 'Immobilier',
     'text_160' => 'Réservation de circuits en ligne',
     'text_161' => 'Immobilier & PropTech',
-    'text_162' => '4 mois',
+    'text_162' => 'Délai adapté à la portée du projet',
     'text_163' => 'Revue de design',
     'text_164' => 'Cliquez ici',
     'text_364' => 'Créez des chatbots intelligents, des flux d\'automatisation, des recherches propulsées par l\'IA et des moteurs de recommandation adaptés au public technophile de Tunis.',
@@ -119,7 +119,7 @@ return [
     'ml_1104' => 'Annonces immobilières',
     'ml_1105' => 'Applications SaaS complètes avec authentification, facturation et fonctionnalités en temps réel',
     'ml_1106' => 'à atteindre leurs objectifs numériques.',
-    'ml_1107' => 'Étude de cas',
+    'ml_1107' => 'Notre approche',
     'ml_1108' => 'Comment Nous Concevons des Plateformes Immobilières Sur Mesure pour les Entreprises de Tunis',
     'ml_1109' => 'Entreprises de gestion immobilière et agences du secteur',
     'ml_1110' => 'Le Défi',
@@ -306,4 +306,9 @@ return [
     'x_analyze_my_site_free' => 'Analyser Mon Site Gratuitement',
     'x_analyze_your_website' => 'Analyser
                                         Votre Site Web',
+    'att_stories_h2' => 'Études de cas et réalisations',
+    'att_stories_intro' => 'De vrais projets, de vrais résultats. Découvrez comment nous avons aidé nos clients à atteindre leurs objectifs numériques.',
+    'att_why_intro' => 'Découvrez pourquoi nos clients choisissent CodeSommet plutôt que des agences locales ou internationales.',
+    'att_testi_h2' => 'Ce que nos clients disent de nous',
+    'att_testi_intro' => 'Ne nous croyez pas sur parole. Écoutez nos clients, qui ont obtenu des résultats remarquables avec CodeSommet.',
 ];

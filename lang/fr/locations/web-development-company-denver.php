@@ -116,7 +116,7 @@ return [
     'ml_901' => 'Annonces immobilières',
     'ml_902' => 'Applications SaaS complètes avec authentification, facturation et fonctionnalités en temps réel',
     'ml_903' => 'atteindre leurs objectifs numériques.',
-    'ml_904' => 'Histoire de Succès',
+    'ml_904' => 'Notre approche',
     'ml_905' => 'Comment Nous Concevons des Plateformes SaaS et des Tableaux de Bord pour les Équipes à Distance',
     'ml_906' => 'Le Besoin',
     'ml_907' => 'Les startups et équipes remote-first de Denver ont souvent besoin d\'une plateforme fiable pour collaborer, gérer des projets et suivre leur activité en temps réel. Cela implique des échanges structurés avec support vidéo/audio, une gestion de tâches claire, une prise en compte des fuseaux horaires pour des équipes réparties, des intégrations avec les outils déjà utilisés comme Google Workspace ou GitHub, ainsi qu\'une expérience fluide sur mobile comme sur desktop.',
@@ -252,7 +252,7 @@ return [
     'x_discover_our' => 'Découvrez nos',
     'x_saas_link' => 'plateformes SaaS pour équipes distribuées',
     'x_germany' => 'Allemagne',
-    'x_india' => 'Inde',
+    'x_india' => 'E-commerce',
     'x_morocco' => 'Maroc',
     'x_case_subtitle' => 'SaaS de
                                 collaboration asynchrone et de gestion de projet',
@@ -302,4 +302,9 @@ return [
                                         Votre Site Web',
     'x_cta_lets_discuss' => 'Discutons de comment l\'IA et le design moderne
                             peuvent propulser votre entreprise',
+    'att_stories_h2' => 'Études de cas et réalisations',
+    'att_stories_intro' => 'De vrais projets, de vrais résultats. Découvrez comment nous avons aidé nos clients à atteindre leurs objectifs numériques.',
+    'att_why_intro' => 'Découvrez pourquoi nos clients choisissent CodeSommet plutôt que des agences locales ou internationales.',
+    'att_testi_h2' => 'Ce que nos clients disent de nous',
+    'att_testi_intro' => 'Ne nous croyez pas sur parole. Écoutez nos clients, qui ont obtenu des résultats remarquables avec CodeSommet.',
 ];

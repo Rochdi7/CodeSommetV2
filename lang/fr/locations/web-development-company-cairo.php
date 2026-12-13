@@ -116,7 +116,7 @@ return [
     'ml_902' => 'Annonces immobilières',
     'ml_903' => 'Applications SaaS complètes avec authentification, facturation et fonctionnalités en temps réel',
     'ml_904' => 'atteindre leurs objectifs numériques.',
-    'ml_905' => 'Histoire de Succès',
+    'ml_905' => 'Notre approche',
     'ml_906' => 'Ce Que Nous Construisons pour les Plateformes Immobilières et de Gestion de Prospects au Caire',
     'ml_907' => 'Entreprises immobilières et de services en croissance',
     'ml_908' => 'Le Défi',
@@ -304,4 +304,9 @@ return [
                                         Votre Site Web',
     'x_lets_discuss_ai' => 'Discutons de comment l\'IA et le design moderne
                             peuvent propulser votre entreprise',
+    'att_stories_h2' => 'Études de cas et réalisations',
+    'att_stories_intro' => 'De vrais projets, de vrais résultats. Découvrez comment nous avons aidé nos clients à atteindre leurs objectifs numériques.',
+    'att_why_intro' => 'Découvrez pourquoi nos clients choisissent CodeSommet plutôt que des agences locales ou internationales.',
+    'att_testi_h2' => 'Ce que nos clients disent de nous',
+    'att_testi_intro' => 'Ne nous croyez pas sur parole. Écoutez nos clients, qui ont obtenu des résultats remarquables avec CodeSommet.',
 ];

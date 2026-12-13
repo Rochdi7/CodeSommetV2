@@ -228,7 +228,7 @@ return [
     'x_facturation_par_abonnement' => 'Subscription billing',
     'x_des_projets_reels_livres' => 'Real projects, delivered remotely. See what we can build for your business in',
     'x_allemagne' => 'Germany',
-    'x_inde' => 'India',
+    'x_inde' => 'E-commerce',
     'x_maroc' => 'Morocco',
     'x_nous_concevons_aussi_des' => 'We also build',
     'x_plateformes_regtech_et_conformite' => 'custom RegTech and compliance platforms',
@@ -277,4 +277,7 @@ return [
     'x_suivant_testimonials' => 'Next testimonials',
     'x_aller_au_groupe_de' => 'Go to testimonial group 1',
     'x_aller_au_groupe_de_2' => 'Go to testimonial group 2',
+    'att_why_intro' => 'See why clients choose CodeSommet over local and international agencies.',
+    'att_testi_h2' => 'What Our Clients Say About Us',
+    'att_testi_intro' => 'Don\'t just take our word for it. Hear from clients who achieved remarkable results with CodeSommet.',
 ];

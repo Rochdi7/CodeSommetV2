@@ -92,6 +92,15 @@
 <li><a class="text-sm text-[#A0A0A0] hover:text-white transition-colors duration-200 inline-block"
                                     href="{{ route('service', 'seo-maroc') }}">{{ __('footer.seo') }}</a>
                             </li>
+                            {{-- Pages de service publiées en anglais uniquement (config pages.en_only_services) --}}
+                            @if (app()->getLocale() === 'en')
+                            <li><a class="text-sm text-[#A0A0A0] hover:text-white transition-colors duration-200 inline-block"
+                                    href="{{ route('service', 'custom-software-development') }}">Custom Software</a>
+                            </li>
+                            <li><a class="text-sm text-[#A0A0A0] hover:text-white transition-colors duration-200 inline-block"
+                                    href="{{ route('service', 'website-redesign-services') }}">Website Redesign</a>
+                            </li>
+                            @endif
                             <li><a class="text-sm text-[#A0A0A0] hover:text-white transition-colors duration-200 inline-block"
                                     href="{{ route('industries') }}">{{ __('footer.all_industries') }} →</a></li>
                         </ul>

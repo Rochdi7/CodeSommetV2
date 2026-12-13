@@ -75,7 +75,7 @@ return [
     'text_161' => 'Immobilier',
     'text_162' => 'Site de clinique dentaire avec prise de rendez-vous en ligne',
     'text_163' => 'Site de voyages sur mesure avec demandes de devis en ligne',
-    'text_164' => '6 mois',
+    'text_164' => 'Délai adapté à la portée du projet',
     'text_166' => 'Revue de design',
     'text_167' => 'Contactez-Nous',
     'text_168' => 'Cliquez ici',
@@ -119,7 +119,7 @@ return [
     'ml_1104' => 'Annonces immobilières',
     'ml_1105' => 'Applications SaaS complètes avec authentification, facturation et fonctionnalités en temps réel',
     'ml_1106' => ', en collaboration à distance.',
-    'ml_1107' => 'Étude de cas',
+    'ml_1107' => 'Notre approche',
     'ml_1108' => 'Comment Nous Accompagnons les Startups SaaS de San Francisco dans leur Croissance',
     'ml_1109' => 'Plateformes SaaS B2B et tableaux de bord produits',
     'ml_1110' => 'Notre Approche',
@@ -259,7 +259,7 @@ return [
     'x_portfolio_intro' => 'Des projets réels, livrés à distance.
                         Découvrez ce que nous pouvons construire pour votre entreprise à',
     'x_germany' => 'Allemagne',
-    'x_india' => 'Inde',
+    'x_india' => 'E-commerce',
     'x_morocco' => 'Maroc',
     'x_our_solution' => 'Notre
                                 Solution',
@@ -303,4 +303,7 @@ return [
     'x_analyze_my_site_free' => 'Analyser Mon Site Gratuitement',
     'x_analyze_your_website' => 'Analyser
                                         Votre Site Web',
+    'att_why_intro' => 'Découvrez pourquoi nos clients choisissent CodeSommet plutôt que des agences locales ou internationales.',
+    'att_testi_h2' => 'Ce que nos clients disent de nous',
+    'att_testi_intro' => 'Ne nous croyez pas sur parole. Écoutez nos clients, qui ont obtenu des résultats remarquables avec CodeSommet.',
 ];

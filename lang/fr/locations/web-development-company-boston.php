@@ -115,7 +115,7 @@ return [
     'ml_902' => 'Annonces immobilières',
     'ml_903' => 'Applications SaaS complètes avec authentification, facturation et fonctionnalités en temps réel',
     'ml_904' => 'atteindre leurs objectifs numériques.',
-    'ml_905' => 'Histoire de Succès',
+    'ml_905' => 'Notre approche',
     'ml_906' => 'Portails patients et systèmes de santé',
     'ml_907' => 'Le Défi',
     'ml_908' => 'Les réseaux de santé de Boston composent souvent avec des portails patients vieillissants qui peinent à répondre aux exigences modernes de conformité HIPAA. L\'expérience mobile est fréquemment insuffisante, les équipes médicales manquent d\'un accès fiable aux dossiers à distance, la prise de rendez-vous reste limitée au téléphone et la télémédecine est absente - autant de freins qui pèsent sur la satisfaction des patients face à des concurrents mieux équipés numériquement.',
@@ -257,8 +257,8 @@ return [
                                                 par abonnement',
     'x_morocco' => 'Maroc',
     'x_germany' => 'Allemagne',
-    'x_india' => 'Inde',
-    'x_case_title' => 'Comment Nous Avons Construit un Portail Patient Conforme HIPAA avec Prise de Rendez-vous en Ligne',
+    'x_india' => 'E-commerce',
+    'x_case_title' => 'Notre approche pour un portail patient avec prise de rendez-vous en ligne',
     'x_our_solution' => 'Notre
                                 Solution',
     'x_measurable_impact' => 'Impact Mesurable',
@@ -303,4 +303,9 @@ return [
                                         Votre Site Web',
     'x_cta_lets_discuss' => 'Discutons de comment l\'IA et le design moderne
                             peuvent propulser votre entreprise',
+    'att_stories_h2' => 'Études de cas et réalisations',
+    'att_stories_intro' => 'De vrais projets, de vrais résultats. Découvrez comment nous avons aidé nos clients à atteindre leurs objectifs numériques.',
+    'att_why_intro' => 'Découvrez pourquoi nos clients choisissent CodeSommet plutôt que des agences locales ou internationales.',
+    'att_testi_h2' => 'Ce que nos clients disent de nous',
+    'att_testi_intro' => 'Ne nous croyez pas sur parole. Écoutez nos clients, qui ont obtenu des résultats remarquables avec CodeSommet.',
 ];

@@ -72,7 +72,7 @@ return [
     'text_160' => 'Immobilier',
     'text_161' => 'Site de voyages sur mesure avec demandes de devis en ligne',
     'text_162' => 'Immobilier & PropTech',
-    'text_163' => '4 mois',
+    'text_163' => 'Délai adapté à la portée du projet',
     'text_164' => 'Revue de design',
     'text_165' => 'Cliquez ici',
     'text_365' => 'Créez des chatbots intelligents, des flux d\'automatisation, des recherches propulsées par l\'IA et des moteurs de recommandation adaptés au public technophile de Rome.',
@@ -119,7 +119,7 @@ return [
     'ml_1105' => 'Annonces immobilières',
     'ml_1106' => 'Applications SaaS complètes avec authentification, facturation et fonctionnalités en temps réel',
     'ml_1107' => ', en collaboration à distance.',
-    'ml_1108' => 'Étude de cas',
+    'ml_1108' => 'Notre approche',
     'ml_1109' => 'Comment Nous Concevons des Plateformes Immobilières Sur Mesure pour les Entreprises de Rome',
     'ml_1110' => 'Entreprises de gestion et de promotion immobilière',
     'ml_1111' => 'Le Défi',
@@ -306,4 +306,7 @@ return [
     'x_analyze_my_site_free' => 'Analyser Mon Site Gratuitement',
     'x_analyze_your_website' => 'Analyser
                                         Votre Site Web',
+    'att_why_intro' => 'Découvrez pourquoi nos clients choisissent CodeSommet plutôt que des agences locales ou internationales.',
+    'att_testi_h2' => 'Ce que nos clients disent de nous',
+    'att_testi_intro' => 'Ne nous croyez pas sur parole. Écoutez nos clients, qui ont obtenu des résultats remarquables avec CodeSommet.',
 ];

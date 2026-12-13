@@ -377,7 +377,7 @@
                                 class="font-semibold text-[#0F0F0F] whitespace-nowrap">{{ __('locations/web-development-company-lagos.x_clients_supported') }}</span>
                         </div>
                     </div>
-                    <p class="text-xs md:text-sm text-[#0F0F0F]/60 max-w-xl mx-auto px-4">{{ __('locations/web-development-company-lagos.seo_fix_43de0777') }}</p>
+                    <p class="text-xs md:text-sm text-[#0F0F0F]/60 max-w-xl mx-auto px-4">{{ __('locations/web-development-company-lagos.att_trusted_sub') }}</p>
                 </div>
             </div>
         </section>
@@ -634,11 +634,8 @@
                         </svg>{{ __('locations/web-development-company-lagos.text_11') }} <!-- -->Lagos
                     </div>
                     <h2 class="font-heading font-semibold tracking-tight text-[var(--text-3xl)] md:text-[var(--text-4xl)] lg:text-[var(--text-5xl)] mb-4"
-                        style="font-family:var(--font-heading)">
-                        {{ __('locations/web-development-company-lagos.text_12') }} <!-- -->Lagos</h2>
-                    <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">{{ __('locations/web-development-company-lagos.x_real_projects_intro') }}
-                        <!-- -->Lagos<!-- -->{{ __('locations/web-development-company-lagos.ml_1096') }}
-                    </p>
+                        style="font-family:var(--font-heading)">{{ __('locations/web-development-company-lagos.att_stories_h2') }}</h2>
+                    <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">{{ __('locations/web-development-company-lagos.att_stories_intro') }}</p>
                 </div>
                 <div class="grid md:grid-cols-2 gap-8 lg:gap-10 mb-10">
                     <div><div class="block card-link relative">
@@ -1277,7 +1274,7 @@
                     <h2 class="font-heading font-semibold tracking-tight text-[var(--text-3xl)] md:text-[var(--text-4xl)] lg:text-[var(--text-5xl)] mb-4"
                         style="font-family:var(--font-heading)">CodeSommet <!-- -->Lagos<!-- -->
                         {{ __('locations/web-development-company-lagos.text_38') }}</h2>
-                    <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">{{ __('locations/web-development-company-lagos.seo_fix_95492262') }}</p>
+                    <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">{{ __('locations/web-development-company-lagos.att_why_intro') }}</p>
                 </div>
                 <div class="max-w-5xl mx-auto">
                     <div class="overflow-x-auto -mx-4 md:mx-0 px-4 md:px-0">
@@ -1536,11 +1533,8 @@
                         </svg>{{ __('locations/web-development-company-lagos.ml_1136') }}
                     </div>
                     <h2 class="font-heading font-semibold tracking-tight text-[var(--text-3xl)] md:text-[var(--text-4xl)] lg:text-[var(--text-5xl)] mb-4"
-                        style="font-family:var(--font-heading)">
-                        {{ __('locations/web-development-company-lagos.text_44') }} <!-- -->Lagos<!-- --> {{ __('locations/web-development-company-lagos.x_say_about_us') }}
-                    </h2>
-                    <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">{{ __('locations/web-development-company-lagos.x_dont_take_our_word') }} <!-- -->Lagos<!-- --> {{ __('locations/web-development-company-lagos.text_45') }}
-                    </p>
+                        style="font-family:var(--font-heading)">{{ __('locations/web-development-company-lagos.att_testi_h2') }}</h2>
+                    <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">{{ __('locations/web-development-company-lagos.att_testi_intro') }}</p>
                 </div>
                 <div class="relative max-w-5xl mx-auto"><button
                         class="absolute left-0 top-1/2 -translate-y-1/2 -translate-x-4 lg:-translate-x-12 z-10 w-12 h-12 bg-white rounded-full shadow-lg hover:shadow-xl border border-[#0F0F0F]/10 hover:border-[#00AEEF]/30 flex items-center justify-center transition-all duration-300 hover:scale-110"

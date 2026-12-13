@@ -156,7 +156,7 @@ return [
     'ml_943' => 'Everything your healthcare and medical organization needs on a single platform',
     'ml_944' => 'Online booking with real-time availability, automated reminders and waitlist management.',
     'ml_945' => 'Automated SMS/email reminders',
-    'ml_946' => 'HIPAA-compliant video consultations with prescription management and billing integration.',
+    'ml_946' => 'Video consultations designed for HIPAA, with prescription management and billing integration.',
     'ml_947' => 'E-prescription system',
     'ml_948' => 'Secure access to medical records, test results, prescriptions and appointment history.',
     'ml_949' => 'Download test results',

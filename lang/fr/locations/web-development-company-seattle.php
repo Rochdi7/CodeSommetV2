@@ -75,7 +75,7 @@ return [
     'text_162' => 'Immobilier',
     'text_163' => 'Prise de rendez-vous en ligne',
     'text_164' => 'Réservation de circuits en ligne',
-    'text_165' => '2-5 jours',
+    'text_165' => 'Délai adapté à la portée du projet',
     'text_167' => 'Revue de design',
     'text_168' => 'Contactez-Nous',
     'text_169' => 'Cliquez ici',
@@ -120,7 +120,7 @@ return [
     'ml_1105' => 'Annonces immobilières',
     'ml_1106' => 'Applications SaaS complètes avec authentification, facturation et fonctionnalités en temps réel',
     'ml_1107' => 'à atteindre leurs objectifs numériques.',
-    'ml_1108' => 'Étude de cas',
+    'ml_1108' => 'Notre approche',
     'ml_1109' => 'Le Défi',
     'ml_1110' => 'Architecture pensée pour monter en charge avec votre base d\'utilisateurs',
     'ml_1111' => 'Mises à jour en temps réel pour une expérience utilisateur fluide',
@@ -257,9 +257,9 @@ return [
     'x_portfolio_intro' => 'Des projets réels, des résultats concrets.
                         Découvrez comment nous avons aidé des entreprises basées à',
     'x_germany' => 'Allemagne',
-    'x_india' => 'Inde',
+    'x_india' => 'E-commerce',
     'x_morocco' => 'Maroc',
-    'x_case_title' => 'Comment Nous Avons Construit un Tableau de Bord Entreprise Conçu pour un Usage Quotidien à Grande Échelle',
+    'x_case_title' => 'Notre approche pour des tableaux de bord d\'entreprise utilisés au quotidien',
     'x_our_solution' => 'Notre
                                 Solution',
     'x_case_link_before' => 'Ce savoir-faire nourrit directement notre service de',
@@ -302,4 +302,9 @@ return [
     'x_analyze_my_site_free' => 'Analyser Mon Site Gratuitement',
     'x_analyze_your_website' => 'Analyser
                                         Votre Site Web',
+    'att_stories_h2' => 'Études de cas et réalisations',
+    'att_stories_intro' => 'De vrais projets, de vrais résultats. Découvrez comment nous avons aidé nos clients à atteindre leurs objectifs numériques.',
+    'att_why_intro' => 'Découvrez pourquoi nos clients choisissent CodeSommet plutôt que des agences locales ou internationales.',
+    'att_testi_h2' => 'Ce que nos clients disent de nous',
+    'att_testi_intro' => 'Ne nous croyez pas sur parole. Écoutez nos clients, qui ont obtenu des résultats remarquables avec CodeSommet.',
 ];

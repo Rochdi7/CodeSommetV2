@@ -698,7 +698,7 @@
     </section>
     <section class="pt-12 md:pt-16 lg:pt-20 pb-3 md:pb-4 bg-[#F5F5F5] border-t border-gray-200">
         <div class="w-full mx-auto px-[var(--container-padding)] max-w-[var(--container-max)]">
-            <p class="text-sm text-center text-gray-600 mb-4 max-w-2xl mx-auto">{{ __('our-work/hssabek.x_related_text') }} <a href="{{ route('case-study', 'mon-asso') }}" class="text-[#00AEEF] font-semibold hover:underline">{{ __('our-work/hssabek.x_related_link') }}</a>.</p>
+            <p class="text-sm text-center text-gray-600 mb-4 max-w-2xl mx-auto">{{ __('our-work/hssabek.x_related_text') }} <a href="{{ route('case-study', 'mon-asso') }}" class="text-[#00AEEF] font-semibold hover:underline">{{ __('our-work/hssabek.x_related_link') }}</a>.@if (app()->getLocale() === 'en') Planning your own platform? See our <a href="{{ route('service', 'custom-software-development') }}" class="text-[#00AEEF] font-semibold hover:underline">custom software and Laravel development services</a>.@endif</p>
             <div class="grid grid-cols-3 md:grid-cols-3 gap-3 md:gap-4 max-w-4xl mx-auto"><a class="group"
                     href="{{ lurl('/our-work/mon-asso') }}">
                     <div

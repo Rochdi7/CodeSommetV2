@@ -277,7 +277,7 @@ return [
     'x_flat_pricing' => 'Tarification
                                     Forfaitaire',
     'x_businesses_in' => 'les entreprises d\'Agadir',
-    'x_moroccan_clients_say' => 'Ce que Nos Clients Marocains Disent de Nous',
+    'x_moroccan_clients_say' => 'Ce que nos clients disent de nous',
     'x_next_testimonials' => 'Suivant testimonials',
     'x_go_testimonial_group_1' => 'Aller au groupe de témoignages 1',
     'x_go_testimonial_group_2' => 'Aller au groupe de témoignages 2',
@@ -298,4 +298,6 @@ return [
                                         Votre Site Web',
     'x_lets_discuss_ai' => 'Discutons de comment l\'IA et le design moderne
                             peuvent propulser votre entreprise',
+    'att_why_intro' => 'Découvrez pourquoi nos clients choisissent CodeSommet plutôt que des agences locales ou internationales.',
+    'att_testi_intro' => 'Ne nous croyez pas sur parole. Écoutez nos clients, qui ont obtenu des résultats remarquables avec CodeSommet.',
 ];

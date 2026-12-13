@@ -237,7 +237,7 @@ return [
     'x_subscription_billing' => 'Subscription billing',
     'x_portfolio_intro' => 'Real projects, delivered remotely. See what we can build for your business in',
     'x_germany' => 'Germany',
-    'x_india' => 'India',
+    'x_india' => 'E-commerce',
     'x_morocco' => 'Morocco',
     'x_our_solution' => 'Our Solution',
     'x_measurable_impact' => 'Measurable Impact',
@@ -269,4 +269,7 @@ return [
     'x_cta_join' => 'Join the forward-thinking businesses that chose excellence',
     'x_analyze_my_site_free' => 'Analyze My Site for Free',
     'x_analyze_your_website' => 'Analyze Your Website',
+    'att_why_intro' => 'See why clients choose CodeSommet over local and international agencies.',
+    'att_testi_h2' => 'What Our Clients Say About Us',
+    'att_testi_intro' => 'Don\'t just take our word for it. Hear from clients who achieved remarkable results with CodeSommet.',
 ];

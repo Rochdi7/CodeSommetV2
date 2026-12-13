@@ -116,7 +116,7 @@ return [
     'ml_902' => 'Property listings',
     'ml_903' => 'Complete SaaS applications with authentication, billing and real-time features',
     'ml_904' => ' achieve their digital goals.',
-    'ml_905' => 'Success Story',
+    'ml_905' => 'Our Approach',
     'ml_906' => 'What We Build for Real Estate and Lead Management Platforms in Cairo',
     'ml_907' => 'Growing real estate and service businesses',
     'ml_908' => 'The Challenge',
@@ -271,4 +271,9 @@ return [
     'x_analyze_my_site_free' => 'Analyze My Site for Free',
     'x_analyze_your_website' => 'Analyze Your Website',
     'x_lets_discuss_ai' => 'Let\'s discuss how AI and modern design can power your business',
+    'att_stories_h2' => 'Case Studies & Success Stories',
+    'att_stories_intro' => 'Real projects, real results. See how we helped our clients achieve their digital goals.',
+    'att_why_intro' => 'See why clients choose CodeSommet over local and international agencies.',
+    'att_testi_h2' => 'What Our Clients Say About Us',
+    'att_testi_intro' => 'Don\'t just take our word for it. Hear from clients who achieved remarkable results with CodeSommet.',
 ];

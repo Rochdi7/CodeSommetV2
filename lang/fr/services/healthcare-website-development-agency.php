@@ -156,7 +156,7 @@ return [
     'ml_943' => 'Tout ce dont votre entreprise de santé et médicale a besoin sur une seule plateforme',
     'ml_944' => 'Réservation en ligne avec disponibilité en temps réel, rappels automatisés et gestion des listes d\'attente.',
     'ml_945' => 'Rappels SMS/email automatisés',
-    'ml_946' => 'Consultations vidéo conformes HIPAA avec gestion des ordonnances et intégration de facturation.',
+    'ml_946' => 'Consultations vidéo conçues pour HIPAA, avec gestion des ordonnances et intégration de facturation.',
     'ml_947' => 'Système de prescription électronique',
     'ml_948' => 'Accès sécurisé aux dossiers médicaux, résultats d\'examens, ordonnances et historique de rendez-vous.',
     'ml_949' => 'Télécharger les résultats d\'examens',

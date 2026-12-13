@@ -114,7 +114,7 @@ return [
     'ml_900' => 'Annonces immobilières',
     'ml_901' => 'Applications SaaS complètes avec authentification, facturation et fonctionnalités en temps réel',
     'ml_902' => 'atteindre leurs objectifs numériques.',
-    'ml_903' => 'Histoire de Succès',
+    'ml_903' => 'Notre approche',
     'ml_904' => 'Comment Nous Accompagnons les Startups d\'Austin dans le Lancement Rapide de leur MVP',
     'ml_905' => 'Le Défi',
     'ml_906' => 'Les équipes fondatrices basées à Austin doivent souvent livrer un produit fonctionnel avant une date limite serrée - présentation aux investisseurs, lancement bêta ou événement SXSW - sans disposer d\'un cofondateur technique en interne. Elles ont besoin d\'un logiciel prêt pour la production avec authentification, traitement des paiements et un flux utilisateur fonctionnel, le tout dans les contraintes budgétaires typiques d\'une startup en phase d\'amorçage.',
@@ -252,11 +252,11 @@ return [
     'x_subscription_billing' => 'Facturation
                                                 par abonnement',
     'x_germany' => 'Allemagne',
-    'x_india' => 'Inde',
+    'x_india' => 'E-commerce',
     'x_morocco' => 'Maroc',
     'x_case_subtitle' => 'Plateforme
                                 d\'automatisation de workflows B2B',
-    'x_5_days' => '5 jours',
+    'x_5_days' => 'Délai adapté à la portée du projet',
     'x_our_solution' => 'Notre
                                 Solution',
     'x_case_link_before' => 'Découvrez notre service dédié au',
@@ -301,4 +301,9 @@ return [
                                         Votre Site Web',
     'x_cta_lets_discuss' => 'Discutons de comment l\'IA et le design moderne
                             peuvent propulser votre entreprise',
+    'att_stories_h2' => 'Études de cas et réalisations',
+    'att_stories_intro' => 'De vrais projets, de vrais résultats. Découvrez comment nous avons aidé nos clients à atteindre leurs objectifs numériques.',
+    'att_why_intro' => 'Découvrez pourquoi nos clients choisissent CodeSommet plutôt que des agences locales ou internationales.',
+    'att_testi_h2' => 'Ce que nos clients disent de nous',
+    'att_testi_intro' => 'Ne nous croyez pas sur parole. Écoutez nos clients, qui ont obtenu des résultats remarquables avec CodeSommet.',
 ];

@@ -252,11 +252,10 @@ return [
     'x_subscription_billing' => 'Facturation
                                                 par abonnement',
     'x_germany' => 'Allemagne',
-    'x_india' => 'Inde',
+    'x_india' => 'E-commerce',
     'x_morocco' => 'Maroc',
-    'x_case_title' => 'Comment Nous Avons Construit un Tableau de Bord de Trading
-                        Traitant 2 Milliards $ de Volume Quotidien',
-    'x_case_title_2' => 'Comment Nous Avons Construit un Tableau de Bord de Trading Traitant 2 Milliards $ de Volume Quotidien',
+    'x_case_title' => 'Notre approche pour les tableaux de bord de trading en temps réel',
+    'x_case_title_2' => 'Notre approche pour les tableaux de bord de trading en temps réel',
     'x_our_solution' => 'Notre
                                 Solution',
     'x_measurable_impact' => 'Impact Mesurable',
@@ -305,4 +304,9 @@ return [
                                         Votre Site Web',
     'x_cta_lets_discuss' => 'Discutons de comment l\'IA et le design moderne
                             peuvent propulser votre entreprise',
+    'att_stories_h2' => 'Études de cas et réalisations',
+    'att_stories_intro' => 'De vrais projets, de vrais résultats. Découvrez comment nous avons aidé nos clients à atteindre leurs objectifs numériques.',
+    'att_why_intro' => 'Découvrez pourquoi nos clients choisissent CodeSommet plutôt que des agences locales ou internationales.',
+    'att_testi_h2' => 'Ce que nos clients disent de nous',
+    'att_testi_intro' => 'Ne nous croyez pas sur parole. Écoutez nos clients, qui ont obtenu des résultats remarquables avec CodeSommet.',
 ];

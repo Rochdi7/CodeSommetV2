@@ -357,8 +357,7 @@
             <div class="w-full mx-auto px-[var(--container-padding)] max-w-[var(--container-max)]">
                 <div class="text-center">
                     <h2 class="font-heading font-semibold tracking-tight text-[var(--text-3xl)] md:text-[var(--text-4xl)] lg:text-[var(--text-5xl)] mb-8"
-                        style="font-family:var(--font-heading)">
-                        {{ __('locations/web-development-company-london.text_5') }} <!-- -->{{ __('locations/web-development-company-london.x_londres') }}<!-- --></h2>
+                        style="font-family:var(--font-heading)">{{ __('locations/web-development-company-london.att_trusted_h2') }}</h2>
                     <div
                         class="flex flex-wrap items-center justify-center gap-3 md:gap-6 lg:gap-8 text-sm md:text-base lg:text-lg mb-6">
                         <div class="flex items-center gap-2">
@@ -633,11 +632,8 @@
                         </svg>{{ __('locations/web-development-company-london.text_12') }} <!-- -->{{ __('locations/web-development-company-london.x_londres') }}
                     </div>
                     <h2 class="font-heading font-semibold tracking-tight text-[var(--text-3xl)] md:text-[var(--text-4xl)] lg:text-[var(--text-5xl)] mb-4"
-                        style="font-family:var(--font-heading)">
-                        {{ __('locations/web-development-company-london.text_13') }} <!-- -->{{ __('locations/web-development-company-london.x_londres') }}</h2>
-                    <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">{{ __('locations/web-development-company-london.x_des_projets_reels_des') }}
-                        <!-- -->{{ __('locations/web-development-company-london.x_londres') }}<!-- -->{{ __('locations/web-development-company-london.ml_1096') }}
-                    </p>
+                        style="font-family:var(--font-heading)">{{ __('locations/web-development-company-london.att_stories_h2') }}</h2>
+                    <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">{{ __('locations/web-development-company-london.att_stories_intro') }}</p>
                 </div>
                 <div class="grid md:grid-cols-2 gap-8 lg:gap-10 mb-10">
 <div><div class="block card-link relative">
@@ -1270,7 +1266,7 @@
                     <h2 class="font-heading font-semibold tracking-tight text-[var(--text-3xl)] md:text-[var(--text-4xl)] lg:text-[var(--text-5xl)] mb-4"
                         style="font-family:var(--font-heading)">CodeSommet <!-- -->{{ __('locations/web-development-company-london.x_londres') }}<!-- -->
                         {{ __('locations/web-development-company-london.text_40') }}</h2>
-                    <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">{{ __('locations/web-development-company-london.seo_fix_85b3dd4e') }}</p>
+                    <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">{{ __('locations/web-development-company-london.att_why_intro') }}</p>
                 </div>
                 <div class="max-w-5xl mx-auto">
                     <div class="overflow-x-auto -mx-4 md:mx-0 px-4 md:px-0">
@@ -1531,10 +1527,8 @@
                         </svg>{{ __('locations/web-development-company-london.ml_1135') }}
                     </div>
                     <h2 class="font-heading font-semibold tracking-tight text-[var(--text-3xl)] md:text-[var(--text-4xl)] lg:text-[var(--text-5xl)] mb-4"
-                        style="font-family:var(--font-heading)">
-                        {{ __('locations/web-development-company-london.text_45') }} <!-- -->{{ __('locations/web-development-company-london.x_londres') }}<!-- --> {{ __('locations/web-development-company-london.x_disent_de_nous') }}</h2>
-                    <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">{{ __('locations/web-development-company-london.x_ne_nous_croyez_pas') }} <!-- -->{{ __('locations/web-development-company-london.x_londres') }}<!-- --> {{ __('locations/web-development-company-london.text_46') }}
-                    </p>
+                        style="font-family:var(--font-heading)">{{ __('locations/web-development-company-london.att_testi_h2') }}</h2>
+                    <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">{{ __('locations/web-development-company-london.att_testi_intro') }}</p>
                 </div>
                 <div class="relative max-w-5xl mx-auto"><button
                         class="absolute left-0 top-1/2 -translate-y-1/2 -translate-x-4 lg:-translate-x-12 z-10 w-12 h-12 bg-white rounded-full shadow-lg hover:shadow-xl border border-[#0F0F0F]/10 hover:border-[#00AEEF]/30 flex items-center justify-center transition-all duration-300 hover:scale-110"

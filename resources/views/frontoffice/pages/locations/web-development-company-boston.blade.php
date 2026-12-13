@@ -638,9 +638,8 @@
                         </svg>{{ __('locations/web-development-company-boston.text_13') }} <!-- -->Boston
                     </div>
                     <h2 class="font-heading font-semibold tracking-tight text-[var(--text-3xl)] md:text-[var(--text-4xl)] lg:text-[var(--text-5xl)] mb-4"
-                        style="font-family:var(--font-heading)">
-                        {{ __('locations/web-development-company-boston.text_14') }} <!-- -->Boston</h2>
-                    <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">{{ __('locations/web-development-company-boston.seo_fix_ae009798') }}</p>
+                        style="font-family:var(--font-heading)">{{ __('locations/web-development-company-boston.att_stories_h2') }}</h2>
+                    <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">{{ __('locations/web-development-company-boston.att_stories_intro') }}</p>
                 </div>
                 <div class="grid md:grid-cols-2 gap-8 lg:gap-10 mb-10">
                     <div><div class="block card-link relative">
@@ -781,7 +780,7 @@
                                 class="lucide lucide-clock w-4 h-4 text-[#00AEEF]" aria-hidden="true">
                                 <path d="M12 6v6l4 2"></path>
                                 <circle cx="12" cy="12" r="10"></circle>
-                            </svg><span>5 months</span></div>
+                            </svg><span>{{ __('shared.x_timeline_scope') }}</span></div>
                     </div>
                 </div>
                 <div class="relative w-full max-w-5xl mx-auto mb-12">
@@ -1276,7 +1275,7 @@
                     <h2 class="font-heading font-semibold tracking-tight text-[var(--text-3xl)] md:text-[var(--text-4xl)] lg:text-[var(--text-5xl)] mb-4"
                         style="font-family:var(--font-heading)">CodeSommet <!-- -->Boston<!-- -->
                         {{ __('locations/web-development-company-boston.text_48') }}</h2>
-                    <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">{{ __('locations/web-development-company-boston.seo_fix_02b0d172') }}</p>
+                    <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">{{ __('locations/web-development-company-boston.att_why_intro') }}</p>
                 </div>
                 <div class="max-w-5xl mx-auto">
                     <div class="overflow-x-auto -mx-4 md:mx-0 px-4 md:px-0">
@@ -1538,10 +1537,8 @@
                         </svg>{{ __('locations/web-development-company-boston.ml_941') }}
                     </div>
                     <h2 class="font-heading font-semibold tracking-tight text-[var(--text-3xl)] md:text-[var(--text-4xl)] lg:text-[var(--text-5xl)] mb-4"
-                        style="font-family:var(--font-heading)">{{ __('locations/web-development-company-boston.seo_fix_72069b21') }}</h2>
-                    <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">{{ __('locations/web-development-company-boston.x_testimonials_intro') }}
-                        <!-- -->Boston<!-- -->{{ __('locations/web-development-company-boston.ml_942') }}
-                    </p>
+                        style="font-family:var(--font-heading)">{{ __('locations/web-development-company-boston.att_testi_h2') }}</h2>
+                    <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">{{ __('locations/web-development-company-boston.att_testi_intro') }}</p>
                 </div>
                 <div class="relative max-w-5xl mx-auto"><button
                         class="absolute left-0 top-1/2 -translate-y-1/2 -translate-x-4 lg:-translate-x-12 z-10 w-12 h-12 bg-white rounded-full shadow-lg hover:shadow-xl border border-[#0F0F0F]/10 hover:border-[#00AEEF]/30 flex items-center justify-center transition-all duration-300 hover:scale-110"

@@ -274,4 +274,5 @@ return [
     'att_stories_intro' => 'Real projects, real results. See how we helped our clients achieve their digital goals.',
     'att_testi_h2' => 'What Our Clients Say About Us',
     'att_testi_intro' => 'Don\'t just take our word for it. Hear from clients who achieved remarkable results with CodeSommet.',
+    'att_why_intro' => 'See why clients choose CodeSommet over local and international agencies.',
 ];

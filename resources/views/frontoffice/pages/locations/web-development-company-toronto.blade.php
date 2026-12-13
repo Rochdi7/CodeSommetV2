@@ -620,11 +620,8 @@
                         </svg>{{ __('locations/web-development-company-toronto.text_14') }} <!-- -->Toronto
                     </div>
                     <h2 class="font-heading font-semibold tracking-tight text-[var(--text-3xl)] md:text-[var(--text-4xl)] lg:text-[var(--text-5xl)] mb-4"
-                        style="font-family:var(--font-heading)">
-                        {{ __('locations/web-development-company-toronto.text_15') }} <!-- -->Toronto</h2>
-                    <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">{{ __('locations/web-development-company-toronto.x_portfolio_intro') }}
-                        <!-- -->Toronto<!-- -->{{ __('locations/web-development-company-toronto.ml_1107') }}
-                    </p>
+                        style="font-family:var(--font-heading)">{{ __('locations/web-development-company-toronto.att_stories_h2') }}</h2>
+                    <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">{{ __('locations/web-development-company-toronto.att_stories_intro') }}</p>
                 </div>
                 <div class="grid md:grid-cols-2 gap-8 lg:gap-10 mb-10">
 <div><div class="block card-link relative">
@@ -1259,7 +1256,7 @@
                     </div>
                     <h2 class="font-heading font-semibold tracking-tight text-[var(--text-3xl)] md:text-[var(--text-4xl)] lg:text-[var(--text-5xl)] mb-4"
                         style="font-family:var(--font-heading)">{{ __('locations/web-development-company-toronto.seo_fix_2920c1ca') }}</h2>
-                    <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">{{ __('locations/web-development-company-toronto.seo_fix_8c04a19f') }}</p>
+                    <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">{{ __('locations/web-development-company-toronto.att_why_intro') }}</p>
                 </div>
                 <div class="max-w-5xl mx-auto">
                     <div class="overflow-x-auto -mx-4 md:mx-0 px-4 md:px-0">
@@ -1520,11 +1517,8 @@
                         </svg>{{ __('locations/web-development-company-toronto.ml_1135') }}
                     </div>
                     <h2 class="font-heading font-semibold tracking-tight text-[var(--text-3xl)] md:text-[var(--text-4xl)] lg:text-[var(--text-5xl)] mb-4"
-                        style="font-family:var(--font-heading)">
-                        {{ __('locations/web-development-company-toronto.text_49') }} <!-- -->Toronto<!-- --> {{ __('locations/web-development-company-toronto.x_say_about_us') }}</h2>
-                    <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">{{ __('locations/web-development-company-toronto.x_testimonials_intro') }}
-                        <!-- -->Toronto<!-- -->{{ __('locations/web-development-company-toronto.ml_1136') }}
-                    </p>
+                        style="font-family:var(--font-heading)">{{ __('locations/web-development-company-toronto.att_testi_h2') }}</h2>
+                    <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">{{ __('locations/web-development-company-toronto.att_testi_intro') }}</p>
                 </div>
                 <div class="relative max-w-5xl mx-auto"><button
                         class="absolute left-0 top-1/2 -translate-y-1/2 -translate-x-4 lg:-translate-x-12 z-10 w-12 h-12 bg-white rounded-full shadow-lg hover:shadow-xl border border-[#0F0F0F]/10 hover:border-[#00AEEF]/30 flex items-center justify-center transition-all duration-300 hover:scale-110"

@@ -257,7 +257,7 @@ return [
     'x_modern_stack_2' => 'Modern Tech Stack',
     'x_flat_pricing' => 'Flat-Rate Pricing',
     'x_businesses_in' => 'businesses in Agadir',
-    'x_moroccan_clients_say' => 'What Our Moroccan Clients Say About Us',
+    'x_moroccan_clients_say' => 'What Our Clients Say About Us',
     'x_next_testimonials' => 'Next testimonials',
     'x_go_testimonial_group_1' => 'Go to testimonial group 1',
     'x_go_testimonial_group_2' => 'Go to testimonial group 2',
@@ -272,4 +272,6 @@ return [
     'x_analyze_my_site_free' => 'Analyze My Site for Free',
     'x_analyze_your_website' => 'Analyze Your Website',
     'x_lets_discuss_ai' => 'Let\'s discuss how AI and modern design can power your business',
+    'att_why_intro' => 'See why clients choose CodeSommet over local and international agencies.',
+    'att_testi_intro' => 'Don\'t just take our word for it. Hear from clients who achieved remarkable results with CodeSommet.',
 ];

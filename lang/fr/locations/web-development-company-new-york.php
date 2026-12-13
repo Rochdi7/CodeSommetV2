@@ -112,7 +112,7 @@ return [
     'ml_1097' => 'Annonces immobilières',
     'ml_1098' => 'Applications SaaS complètes avec authentification, facturation et fonctionnalités en temps réel',
     'ml_1099' => ', en collaboration à distance.',
-    'ml_1100' => 'Histoire de Réussite',
+    'ml_1100' => 'Notre approche',
     'ml_1101' => 'Comment Nous Concevons des Plateformes Fintech Prêtes pour la Production à New York',
     'ml_1102' => 'Le Défi',
     'ml_1103' => 'Les startups fintech de New York doivent souvent faire évoluer un MVP fonctionnel vers une plateforme robuste : un parcours d\'intégration fluide pour réduire l\'abandon, un tableau de bord capable de traiter les données de transactions en temps réel, une documentation de conformité fiable, et des analyses claires pour les clients B2B. Une infrastructure solide est essentielle avant toute levée de fonds sérieuse.',
@@ -255,10 +255,11 @@ return [
                         Découvrez ce que nous pouvons construire pour votre entreprise à',
     'x_morocco' => 'Maroc',
     'x_germany' => 'Allemagne',
-    'x_india' => 'Inde',
+    'x_india' => 'E-commerce',
     'x_case_subtitle' => 'Plateforme de
                                 traitement de paiements B2B',
-    'x_financial_technology' => 'Financial Technologie',
+    'x_financial_technology' => 'Technologie financière',
+    'x_case_subtitle' => 'Plateforme de traitement des paiements B2B',
     'x_our_solution' => 'Notre
                                 Solution',
     'x_measurable_impact' => 'Impact Mesurable',
@@ -306,4 +307,7 @@ return [
     'x_analyze_my_site_free' => 'Analyser Mon Site Gratuitement',
     'x_analyze_your_website' => 'Analyser
                                         Votre Site Web',
+    'att_why_intro' => 'Découvrez pourquoi nos clients choisissent CodeSommet plutôt que des agences locales ou internationales.',
+    'att_testi_h2' => 'Ce que nos clients disent de nous',
+    'att_testi_intro' => 'Ne nous croyez pas sur parole. Écoutez nos clients, qui ont obtenu des résultats remarquables avec CodeSommet.',
 ];

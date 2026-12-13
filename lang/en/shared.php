@@ -302,4 +302,6 @@ return [
     'x_qmark' => '?',
     // Séparateur « Voir tous les emplacements ou Contactez-nous » (pages services).
     'or' => 'or',
+    // Durée affichée sur les sections « Notre approche » des pages villes (pas un projet réel).
+    'x_timeline_scope' => 'Timeline matched to project scope',
 ];

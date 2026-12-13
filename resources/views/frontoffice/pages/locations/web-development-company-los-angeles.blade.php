@@ -787,12 +787,12 @@
                                 class="lucide lucide-clock w-4 h-4 text-[#00AEEF]" aria-hidden="true">
                                 <path d="M12 6v6l4 2"></path>
                                 <circle cx="12" cy="12" r="10"></circle>
-                            </svg><span>6 months</span></div>
+                            </svg><span>{{ __('shared.x_timeline_scope') }}</span></div>
                     </div>
                 </div>
                 <div class="relative w-full max-w-5xl mx-auto mb-12">
                     <div class="relative aspect-[16/9]"><img width="1280" height="853"
-                            alt="How We Built a Creator Platform Serving 50,000+ Influencers" decoding="async"
+                            alt="{{ __('locations/web-development-company-los-angeles.ml_1102') }}" decoding="async"
                             class="object-contain"
                             style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;color:transparent"
                             sizes="100vw" src="{{ asset('images/success-story-professional-servicesc58f.webp') }}" />
@@ -1283,7 +1283,7 @@
                     <h2 class="font-heading font-semibold tracking-tight text-[var(--text-3xl)] md:text-[var(--text-4xl)] lg:text-[var(--text-5xl)] mb-4"
                         style="font-family:var(--font-heading)">CodeSommet <!-- -->Los Angeles<!-- -->
                         {{ __('locations/web-development-company-los-angeles.text_44') }}</h2>
-                    <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">{{ __('locations/web-development-company-los-angeles.seo_fix_af1d153e') }}</p>
+                    <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">{{ __('locations/web-development-company-los-angeles.att_why_intro') }}</p>
                 </div>
                 <div class="max-w-5xl mx-auto">
                     <div class="overflow-x-auto -mx-4 md:mx-0 px-4 md:px-0">
@@ -1547,11 +1547,8 @@
                         </svg>{{ __('locations/web-development-company-los-angeles.ml_1139') }}
                     </div>
                     <h2 class="font-heading font-semibold tracking-tight text-[var(--text-3xl)] md:text-[var(--text-4xl)] lg:text-[var(--text-5xl)] mb-4"
-                        style="font-family:var(--font-heading)">
-                        {{ __('locations/web-development-company-los-angeles.text_49') }} <!-- -->Los Angeles<!-- -->
-                        {{ __('locations/web-development-company-los-angeles.x_say_about_us') }}</h2>
-                    <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">{{ __('locations/web-development-company-los-angeles.x_testimonials_intro') }} <!-- -->Los
-                        Angeles<!-- -->{{ __('locations/web-development-company-los-angeles.ml_1140') }}</p>
+                        style="font-family:var(--font-heading)">{{ __('locations/web-development-company-los-angeles.att_testi_h2') }}</h2>
+                    <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">{{ __('locations/web-development-company-los-angeles.att_testi_intro') }}</p>
                 </div>
                 <div class="relative max-w-5xl mx-auto"><button
                         class="absolute left-0 top-1/2 -translate-y-1/2 -translate-x-4 lg:-translate-x-12 z-10 w-12 h-12 bg-white rounded-full shadow-lg hover:shadow-xl border border-[#0F0F0F]/10 hover:border-[#00AEEF]/30 flex items-center justify-center transition-all duration-300 hover:scale-110"

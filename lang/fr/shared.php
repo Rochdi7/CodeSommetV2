@@ -306,4 +306,6 @@ nous avons transformé des entreprises grâce à des solutions alimentées par l
     'x_qmark' => ' ?',
     // Séparateur « Voir tous les emplacements ou Contactez-nous » (pages services).
     'or' => 'ou',
+    // Durée affichée sur les sections « Notre approche » des pages villes (pas un projet réel).
+    'x_timeline_scope' => 'Délai adapté à la portée du projet',
 ];

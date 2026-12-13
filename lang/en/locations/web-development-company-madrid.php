@@ -72,7 +72,7 @@ return [
     'text_159' => 'Real Estate',
     'text_160' => 'Custom travel website with online quote requests',
     'text_161' => 'Real Estate & PropTech',
-    'text_162' => '4 months',
+    'text_162' => 'Timeline matched to project scope',
     'text_164' => 'Design review',
     'text_165' => 'CEO of GlamWorlds',
     'text_166' => 'Click here',
@@ -267,4 +267,7 @@ return [
     'x_aller_au_groupe_de' => 'Go to testimonial group 1',
     'x_aller_au_groupe_de_2' => 'Go to testimonial group 2',
     'x_city_question' => 'Madrid?',
+    'att_why_intro' => 'See why clients choose CodeSommet over local and international agencies.',
+    'att_testi_h2' => 'What Our Clients Say About Us',
+    'att_testi_intro' => 'Don\'t just take our word for it. Hear from clients who achieved remarkable results with CodeSommet.',
 ];

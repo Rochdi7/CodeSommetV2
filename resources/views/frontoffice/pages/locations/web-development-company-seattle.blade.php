@@ -621,11 +621,8 @@
                         </svg>{{ __('locations/web-development-company-seattle.text_15') }} <!-- -->Seattle
                     </div>
                     <h2 class="font-heading font-semibold tracking-tight text-[var(--text-3xl)] md:text-[var(--text-4xl)] lg:text-[var(--text-5xl)] mb-4"
-                        style="font-family:var(--font-heading)">
-                        {{ __('locations/web-development-company-seattle.text_16') }} <!-- -->Seattle</h2>
-                    <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">{{ __('locations/web-development-company-seattle.x_portfolio_intro') }}
-                        <!-- -->Seattle<!-- -->{{ __('locations/web-development-company-seattle.ml_1107') }}
-                    </p>
+                        style="font-family:var(--font-heading)">{{ __('locations/web-development-company-seattle.att_stories_h2') }}</h2>
+                    <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">{{ __('locations/web-development-company-seattle.att_stories_intro') }}</p>
                 </div>
                 <div class="grid md:grid-cols-2 gap-8 lg:gap-10 mb-10">
 <div><div class="block card-link relative">
@@ -1264,7 +1261,7 @@
                     </div>
                     <h2 class="font-heading font-semibold tracking-tight text-[var(--text-3xl)] md:text-[var(--text-4xl)] lg:text-[var(--text-5xl)] mb-4"
                         style="font-family:var(--font-heading)">{{ __('locations/web-development-company-seattle.seo_fix_f1cacc2e') }}</h2>
-                    <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">{{ __('locations/web-development-company-seattle.seo_fix_09d888e5') }}</p>
+                    <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">{{ __('locations/web-development-company-seattle.att_why_intro') }}</p>
                 </div>
                 <div class="max-w-5xl mx-auto">
                     <div class="overflow-x-auto -mx-4 md:mx-0 px-4 md:px-0">
@@ -1525,11 +1522,8 @@
                         </svg>{{ __('locations/web-development-company-seattle.ml_1138') }}
                     </div>
                     <h2 class="font-heading font-semibold tracking-tight text-[var(--text-3xl)] md:text-[var(--text-4xl)] lg:text-[var(--text-5xl)] mb-4"
-                        style="font-family:var(--font-heading)">
-                        {{ __('locations/web-development-company-seattle.text_49') }} <!-- -->Seattle<!-- --> {{ __('locations/web-development-company-seattle.x_say_about_us') }}</h2>
-                    <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">{{ __('locations/web-development-company-seattle.x_testimonials_intro') }}
-                        <!-- -->Seattle<!-- -->{{ __('locations/web-development-company-seattle.ml_1139') }}
-                    </p>
+                        style="font-family:var(--font-heading)">{{ __('locations/web-development-company-seattle.att_testi_h2') }}</h2>
+                    <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">{{ __('locations/web-development-company-seattle.att_testi_intro') }}</p>
                 </div>
                 <div class="relative max-w-5xl mx-auto"><button
                         class="absolute left-0 top-1/2 -translate-y-1/2 -translate-x-4 lg:-translate-x-12 z-10 w-12 h-12 bg-white rounded-full shadow-lg hover:shadow-xl border border-[#0F0F0F]/10 hover:border-[#00AEEF]/30 flex items-center justify-center transition-all duration-300 hover:scale-110"

@@ -61,7 +61,7 @@ return [
     'text_50' => 'vs Others',
     'text_51' => 'Discover why',
     'text_52' => 'FinTech Specialization',
-    'text_53' => 'PCI-DSS compliant architecture',
+    'text_53' => 'Architecture designed for PCI-DSS',
     'text_54' => 'Real-time ML models',
     'text_55' => 'Starting Price',
     'text_56' => 'Get Your Free Quote',

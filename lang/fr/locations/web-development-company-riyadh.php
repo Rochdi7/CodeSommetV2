@@ -119,7 +119,7 @@ return [
     'ml_1104' => 'Annonces immobilières',
     'ml_1105' => 'Applications SaaS complètes avec authentification, facturation et fonctionnalités en temps réel',
     'ml_1106' => 'à atteindre leurs objectifs numériques.',
-    'ml_1107' => 'Étude de cas',
+    'ml_1107' => 'Notre approche',
     'ml_1108' => 'Comment Nous Concevons des Plateformes Immobilières Pensées pour Générer des Prospects Qualifiés à Riyad',
     'ml_1109' => 'Entreprises de gestion immobilière et agences du secteur',
     'ml_1110' => 'Le Défi',
@@ -307,4 +307,10 @@ return [
     'x_analyze_my_site_free' => 'Analyser Mon Site Gratuitement',
     'x_analyze_your_website' => 'Analyser
                                         Votre Site Web',
+    'att_trusted_h2' => 'Approuvé par nos clients',
+    'att_stories_h2' => 'Études de cas et réalisations',
+    'att_stories_intro' => 'De vrais projets, de vrais résultats. Découvrez comment nous avons aidé nos clients à atteindre leurs objectifs numériques.',
+    'att_why_intro' => 'Découvrez pourquoi nos clients choisissent CodeSommet plutôt que des agences locales ou internationales.',
+    'att_testi_h2' => 'Ce que nos clients disent de nous',
+    'att_testi_intro' => 'Ne nous croyez pas sur parole. Écoutez nos clients, qui ont obtenu des résultats remarquables avec CodeSommet.',
 ];

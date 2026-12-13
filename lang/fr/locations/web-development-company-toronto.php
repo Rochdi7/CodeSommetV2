@@ -29,9 +29,9 @@ return [
     'text_18' => 'Santé',
     'text_19' => 'Tourisme',
     'text_20' => 'Réservation de circuits en ligne',
-    'text_21' => '500M CAD de volume annuel brut influencé',
-    'text_22' => 'Revenus des campagnes email augmentés de 2,8x',
-    'text_23' => 'Financement Série B (45M CAD) obtenu',
+    'text_21' => 'Recommandations produits en temps réel sur chaque page',
+    'text_22' => 'Campagnes e-mail personnalisées selon le comportement de navigation',
+    'text_23' => 'Architecture conçue pour absorber les pics de trafic',
     'text_24' => 'Technologies Utilisées',
     'text_25' => 'Solutions sur mesure, tarification transparente',
     'text_26' => 'Développement Web',
@@ -75,7 +75,7 @@ return [
     'text_161' => 'Experts en IA',
     'text_162' => 'Immobilier',
     'text_163' => 'Prise de rendez-vous en ligne',
-    'text_164' => '12 mois',
+    'text_164' => 'Délai adapté à la portée du projet',
     'text_166' => 'Revue de design',
     'text_167' => 'Contactez-Nous',
     'text_168' => 'Cliquez ici',
@@ -120,7 +120,7 @@ return [
     'ml_1105' => 'Annonces immobilières',
     'ml_1106' => 'Applications SaaS complètes avec authentification, facturation et fonctionnalités en temps réel',
     'ml_1107' => 'à atteindre leurs objectifs numériques.',
-    'ml_1108' => 'Étude de cas',
+    'ml_1108' => 'Notre approche',
     'ml_1109' => 'Le Défi',
     'ml_1110' => 'Réservez un appel découverte pour discuter de vos besoins spécifiques et obtenir un devis personnalisé',
     'ml_1111' => 'Recommandé',
@@ -253,13 +253,11 @@ return [
     'x_portfolio_intro' => 'Des projets réels, des résultats concrets.
                         Découvrez comment nous avons aidé des entreprises basées à',
     'x_germany' => 'Allemagne',
-    'x_india' => 'Inde',
+    'x_india' => 'E-commerce',
     'x_morocco' => 'Maroc',
-    'x_case_title' => 'Comment Nous Avons Construit une Plateforme de Shopping IA
-                        Traitant 500M CAD
-                        de Volume Brut Annuel',
+    'x_case_title' => 'Notre approche pour des plateformes e-commerce propulsées par l\'IA',
     'x_ecommerce_ai' => 'E-Commerce / IA',
-    'x_case_title_2' => 'Comment Nous Avons Construit une Plateforme de Shopping IA Traitant 500M CAD de Volume Brut Annuel',
+    'x_case_title_2' => 'Notre approche pour des plateformes e-commerce propulsées par l\'IA',
     'x_our_solution' => 'Notre
                                 Solution',
     'x_measurable_impact' => 'Impact Mesurable',
@@ -307,4 +305,9 @@ return [
     'x_analyze_my_site_free' => 'Analyser Mon Site Gratuitement',
     'x_analyze_your_website' => 'Analyser
                                         Votre Site Web',
+    'att_stories_h2' => 'Études de cas et réalisations',
+    'att_stories_intro' => 'De vrais projets, de vrais résultats. Découvrez comment nous avons aidé nos clients à atteindre leurs objectifs numériques.',
+    'att_why_intro' => 'Découvrez pourquoi nos clients choisissent CodeSommet plutôt que des agences locales ou internationales.',
+    'att_testi_h2' => 'Ce que nos clients disent de nous',
+    'att_testi_intro' => 'Ne nous croyez pas sur parole. Écoutez nos clients, qui ont obtenu des résultats remarquables avec CodeSommet.',
 ];

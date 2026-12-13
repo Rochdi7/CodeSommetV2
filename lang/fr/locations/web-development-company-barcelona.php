@@ -305,4 +305,7 @@ peuvent propulser votre entreprise',
     'x_suivant_testimonials' => 'Suivant testimonials',
     'x_aller_au_groupe_de' => 'Aller au groupe de témoignages 1',
     'x_aller_au_groupe_de_2' => 'Aller au groupe de témoignages 2',
+    'att_why_intro' => 'Découvrez pourquoi nos clients choisissent CodeSommet plutôt que des agences locales ou internationales.',
+    'att_testi_h2' => 'Ce que nos clients disent de nous',
+    'att_testi_intro' => 'Ne nous croyez pas sur parole. Écoutez nos clients, qui ont obtenu des résultats remarquables avec CodeSommet.',
 ];

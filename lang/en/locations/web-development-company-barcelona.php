@@ -270,4 +270,7 @@ return [
     'x_suivant_testimonials' => 'Next testimonials',
     'x_aller_au_groupe_de' => 'Go to testimonial group 1',
     'x_aller_au_groupe_de_2' => 'Go to testimonial group 2',
+    'att_why_intro' => 'See why clients choose CodeSommet over local and international agencies.',
+    'att_testi_h2' => 'What Our Clients Say About Us',
+    'att_testi_intro' => 'Don\'t just take our word for it. Hear from clients who achieved remarkable results with CodeSommet.',
 ];

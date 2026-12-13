@@ -61,7 +61,7 @@ return [
     'text_50' => 'vs Autres',
     'text_51' => 'Découvrez pourquoi',
     'text_52' => 'Spécialisation FinTech',
-    'text_53' => 'Architecture conforme PCI-DSS',
+    'text_53' => 'Architecture conçue pour PCI-DSS',
     'text_54' => 'Modèles ML en temps réel',
     'text_55' => 'Prix de Départ',
     'text_56' => 'Obtenir Votre Devis Gratuit',
