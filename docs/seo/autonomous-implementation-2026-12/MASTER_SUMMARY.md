@@ -60,7 +60,7 @@ This file is written from project A. For B and C, the authoritative record is th
 
 - **Branch:** `feature/spanish-language`. The latest commit on 13 Dec is `24dc66b`: "retarget 17 Spanish hubs to measured Spanish search demand; remove unverified licence claim from DMC JSON-LD".
 - **Uncommitted files:** 3 when read.
-- **Reports:** under that repository's `docs/seo/keyword-research-bilingual-2026-12/` and related folders.
+- **Reports:** that repository's `docs/seo/autonomous-implementation-2026-12/README.md` and `docs/seo/keyword-research-bilingual-2026-12/`.
 - **Semrush units:** that session reported about 950 units for its research.
 - **Production status:** see that session's report; not verified from here.
 
