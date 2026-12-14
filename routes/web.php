@@ -112,7 +112,8 @@ Route::group([], function () {
     })->where('city', '[a-z\-]+')->name('location');
 
     // ─── Tools Pages ────────────────────────────────────────────────────────
-    Route::redirect('/tools/backlink-checker', '/tools/domain-health-checker', 301);
+    // Cible FR finale directement (avant : /tools/domain-health-checker, soit 2 redirections).
+    Route::redirect('/tools/backlink-checker', '/outils/sante-domaine-dns-ssl', 301);
 
     Route::get('/tools/{slug}', function (string $slug) {
         $view = "frontoffice.pages.tools.{$slug}";
