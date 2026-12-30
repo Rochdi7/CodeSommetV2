@@ -40,6 +40,20 @@ return [
         'shown' => 'The video moves through the site’s presentation mockups: the homepage on laptop, tablet and phone, the films section on a film strip, the popup film player, every page in perspective, and the five mobile pages.',
         'about' => 'Med Noukhal Visuals is a cinematic portfolio for a videographer and photographer in Marrakech: films, photo albums, client reviews, three languages including Arabic, and a custom publishing dashboard.',
     ],
+    'koora-daily' => [
+        'title' => 'Koora Daily Video – Football Scores Site | CodeSommet',
+        'name' => 'Koora Daily: video showcase of the football scores website',
+        'description' => 'Showcase video of Koora Daily, an Arabic football scores website built by CodeSommet, displayed on desktop and mobile.',
+        'shown' => 'The video shows the today\'s matches page on a laptop and a smartphone: featured match, live, upcoming and finished counters, and the Arabic menu, on a red backdrop matching the site\'s colors.',
+        'about' => 'Koora Daily brings the day\'s football matches together in Arabic: scores refreshed every minute, standings for 15 competitions, favorite teams and a version you can install on your phone.',
+    ],
+    'ausbildungo' => [
+        'title' => 'Ausbildungo Video – Ausbildung Guide | CodeSommet',
+        'name' => 'Ausbildungo: video showcase of the guide to Ausbildung in Germany',
+        'description' => 'Showcase video of Ausbildungo, a trilingual guide to Ausbildung in Germany built by CodeSommet, displayed on desktop and mobile.',
+        'shown' => 'The video shows the Arabic homepage on a laptop and a smartphone: headline highlighted in yellow, search box, popular professions and listing cards, on a yellow backdrop matching the site\'s colors.',
+        'about' => 'Ausbildungo presents 800+ apprenticeship listings to explore, with salaries, professions and visa rules for Germany, in Arabic, French and German.',
+    ],
     'authentic-morocco-adventures' => [
         'title' => 'Authentic Morocco Adventures Video – Travel | CodeSommet',
         'name' => 'Authentic Morocco Adventures: video showcase of the private tours website',

@@ -39,6 +39,22 @@ return [
         'width' => 1280,
         'height' => 720,
     ],
+    'koora-daily' => [
+        'file' => 'videos/koora-daily-football-scores-showcase.mp4',
+        'thumbnail' => 'videos/thumbs/koora-daily-football-scores-showcase.jpg',
+        'upload_date' => '2026-12-31T00:10:00+01:00',
+        'duration' => 'PT10S',
+        'width' => 1280,
+        'height' => 720,
+    ],
+    'ausbildungo' => [
+        'file' => 'videos/ausbildungo-apprenticeship-guide-showcase.mp4',
+        'thumbnail' => 'videos/thumbs/ausbildungo-apprenticeship-guide-showcase.jpg',
+        'upload_date' => '2026-12-31T00:10:00+01:00',
+        'duration' => 'PT10S',
+        'width' => 1280,
+        'height' => 720,
+    ],
     'authentic-morocco-adventures' => [
         'file' => 'videos/authentic-morocco-adventures-travel-website-showcase.mp4',
         'thumbnail' => 'videos/thumbs/authentic-morocco-adventures-travel-website-showcase.jpg',

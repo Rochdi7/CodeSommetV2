@@ -65,6 +65,12 @@ return [
     // Project cards (case-study grid) — short hook + services
     'gls_card' => 'From online enrollment to student CRM, in a single application',
     'gls_chips' => ['Bilingual website', 'CRM and automation', 'Dashboard'],
+    'koora_tag' => 'Sports',
+    'koora_card' => 'Today\'s matches in Arabic, with scores refreshed every minute',
+    'koora_chips' => ['Live scores', 'PWA', 'Arabic (RTL)'],
+    'ausbildungo_tag' => 'Education',
+    'ausbildungo_card' => 'Ausbildung in Germany explained in three languages, salaries included',
+    'ausbildungo_chips' => ['Trilingual guide', 'Search engine', 'SEO'],
     'akoubri_card' => 'An architecture firm presented project by project',
     'akoubri_chips' => ['Showcase website', 'Project gallery', 'SEO'],
     'mednoukhal_card' => 'A Marrakech videographer, presented like a film title sequence',

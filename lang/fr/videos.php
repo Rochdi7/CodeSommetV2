@@ -40,6 +40,20 @@ return [
         'shown' => "La vidéo parcourt les visuels de présentation du site : la page d'accueil sur ordinateur, tablette et téléphone, la section films sur une pellicule, le lecteur de films en popup, toutes les pages en perspective et les cinq pages mobiles.",
         'about' => "Med Noukhal Visuals est un portfolio cinématographique pour un vidéaste et photographe à Marrakech : films, albums photo, avis clients, trois langues dont l'arabe, et un tableau de bord de publication sur mesure.",
     ],
+    'koora-daily' => [
+        'title' => 'Vidéo Koora Daily - Scores de Football | CodeSommet',
+        'name' => 'Koora Daily : présentation vidéo du site de scores de football',
+        'description' => 'Vidéo de présentation de Koora Daily, site arabe de scores de football conçu par CodeSommet, affiché sur ordinateur et sur mobile.',
+        'shown' => 'La vidéo montre la page des matchs du jour sur ordinateur portable et sur smartphone : match à la une, compteurs en direct, à venir et terminés, et menu en arabe, sur un fond rouge aux couleurs du site.',
+        'about' => 'Koora Daily réunit les matchs de football du jour en arabe : scores actualisés chaque minute, classements de 15 compétitions, équipes favorites et version installable sur téléphone.',
+    ],
+    'ausbildungo' => [
+        'title' => 'Vidéo Ausbildungo - Guide de l\'Ausbildung | CodeSommet',
+        'name' => 'Ausbildungo : présentation vidéo du guide de l\'Ausbildung en Allemagne',
+        'description' => 'Vidéo de présentation d\'Ausbildungo, guide trilingue de l\'Ausbildung en Allemagne conçu par CodeSommet, sur ordinateur et sur mobile.',
+        'shown' => 'La vidéo montre la page d\'accueil en arabe sur ordinateur portable et sur smartphone : titre surligné en jaune, moteur de recherche, métiers fréquents et cartes d\'offres, sur un fond jaune aux couleurs du site.',
+        'about' => 'Ausbildungo présente plus de 800 offres d\'apprentissage à consulter, les salaires, les métiers et le visa pour l\'Allemagne, en arabe, en français et en allemand.',
+    ],
     'authentic-morocco-adventures' => [
         'title' => 'Vidéo Authentic Morocco Adventures - Voyages | CodeSommet',
         'name' => 'Authentic Morocco Adventures : présentation vidéo du site de circuits privés',

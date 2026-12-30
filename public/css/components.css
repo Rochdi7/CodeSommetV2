@@ -2757,6 +2757,28 @@ body.has-promo-bar .fab-stack {
     box-shadow: inset 0 0 0 1px rgba(0, 174, 239, .28);
 }
 
+/* ── On dark sections (case-study "impact" band) ─────────────────────────
+   The default surface is translucent and made for white sections: on a
+   black band the background and its grid lines showed through and the dark
+   copy became unreadable. Opaque surface + light copy, in both themes. */
+.analyzer-cta.analyzer-cta--on-dark {
+    background:
+        radial-gradient(80% 120% at 50% 0%, rgba(0, 174, 239, .20) 0%, rgba(0, 174, 239, 0) 65%),
+        #10171D;
+    border-color: rgba(0, 174, 239, .32);
+    box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, .06),
+        0 24px 48px -24px rgba(0, 0, 0, .8);
+}
+.analyzer-cta.analyzer-cta--on-dark::before { content: none; }
+.analyzer-cta.analyzer-cta--on-dark:hover { border-color: rgba(0, 174, 239, .55); }
+.analyzer-cta--on-dark .analyzer-cta__title { color: #FFFFFF; }
+.analyzer-cta--on-dark .analyzer-cta__text { color: #C3CDD6; }
+.analyzer-cta--on-dark .analyzer-cta__icon {
+    background: rgba(0, 174, 239, .16);
+    box-shadow: inset 0 0 0 1px rgba(0, 174, 239, .32);
+}
+
 /* ── Motion / a11y ───────────────────────────────────────────────────── */
 @media (prefers-reduced-motion: reduce) {
     .analyzer-cta,

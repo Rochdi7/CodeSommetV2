@@ -65,6 +65,12 @@ return [
     // Cartes projets (grille style « études de cas ») — accroche courte + services
     'gls_card' => 'Des inscriptions en ligne au CRM étudiant, sur une seule application',
     'gls_chips' => ['Site bilingue', 'CRM et automatisation', 'Tableau de bord'],
+    'koora_tag' => 'Sport',
+    'koora_card' => 'Les matchs du jour en arabe, avec des scores actualisés chaque minute',
+    'koora_chips' => ['Scores en direct', 'PWA', 'Arabe (RTL)'],
+    'ausbildungo_tag' => 'Éducation',
+    'ausbildungo_card' => 'L\'Ausbildung en Allemagne expliquée en trois langues, salaires compris',
+    'ausbildungo_chips' => ['Guide trilingue', 'Moteur de recherche', 'SEO'],
     'akoubri_card' => 'Un cabinet d\'architecture présenté projet par projet',
     'akoubri_chips' => ['Site vitrine', 'Galerie de projets', 'SEO'],
     'mednoukhal_card' => 'Un vidéaste à Marrakech, présenté comme un générique de film',

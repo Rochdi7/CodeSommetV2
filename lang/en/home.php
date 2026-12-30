@@ -129,6 +129,8 @@ return [
     'x_full_service' => 'Full Service: From Design to Launch',
     'x_satisfaction' => 'Satisfaction Guaranteed',
     'x_logo_akoubri' => 'Logo of Akoubri, an architecture firm in Marrakech, a CodeSommet client',
+    'x_logo_koora' => 'Logo of Koora Daily, an Arabic football scores website built by CodeSommet',
+    'x_logo_ausbildungo' => 'Logo of Ausbildungo, a guide to Ausbildung in Germany built by CodeSommet',
     'x_logo_mednoukhal' => 'MN Visual logo of Med Noukhal, a videographer and photographer in Marrakech, a CodeSommet client',
     'x_logo_ama' => 'Logo of Authentic Morocco Adventures, a private tour guide in Marrakech, a CodeSommet client',
     'x_logo_gls' => 'Logo of GLS Sprachenzentrum, a CodeSommet client',

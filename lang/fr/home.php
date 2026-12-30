@@ -136,6 +136,8 @@ Du Design au Lancement',
     'x_satisfaction' => 'Satisfaction
 Garantie',
     'x_logo_akoubri' => 'Logo d\'Akoubri, cabinet d\'architecture à Marrakech, client de CodeSommet',
+    'x_logo_koora' => 'Logo de Koora Daily, site de scores de football en arabe créé par CodeSommet',
+    'x_logo_ausbildungo' => 'Logo d\'Ausbildungo, guide de l\'Ausbildung en Allemagne créé par CodeSommet',
     'x_logo_mednoukhal' => 'Logo MN Visual de Med Noukhal, vidéaste et photographe à Marrakech, client de CodeSommet',
     'x_logo_ama' => 'Logo d\'Authentic Morocco Adventures, guide de circuits privés à Marrakech, client de CodeSommet',
     'x_logo_gls' => 'Logo de GLS Sprachenzentrum, client de CodeSommet',

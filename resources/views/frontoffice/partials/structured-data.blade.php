@@ -155,6 +155,8 @@
             'gls-sprachenzentrum' => 'mockups/gls-top.webp',
             'morocco-quest' => 'mockups/morocco-quest-top.webp',
             'mednoukhal' => 'mockups/mednoukhal-top.webp',
+            'koora-daily' => 'videos/thumbs/koora-daily-football-scores-showcase.jpg',
+            'ausbildungo' => 'videos/thumbs/ausbildungo-apprenticeship-guide-showcase.jpg',
             'mon-asso' => 'images/partners/monasso-hd.webp',
         ][$sdSlug] ?? null;
         $sdCaseTitle = trim(\Illuminate\Support\Str::before(__("our-work/{$sdSlug}.title"), '|'));

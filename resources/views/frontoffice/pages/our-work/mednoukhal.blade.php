@@ -643,7 +643,7 @@
                 </div>
                 <div class="max-w-4xl mx-auto mt-16 mb-12">
                     <div
-                        class="analyzer-cta rounded-3xl p-8 md:p-10 text-center">
+                        class="analyzer-cta analyzer-cta--on-dark rounded-3xl p-8 md:p-10 text-center">
                         <div class="analyzer-cta__icon inline-flex items-center justify-center w-14 h-14 rounded-2xl mb-5">
                             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
                                 fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
@@ -730,7 +730,7 @@
                         <p class="text-sm font-semibold text-white hidden md:block">{{ __('our-work/mednoukhal.text_38') }}
                         </p>
                     </div>
-                </a><a class="group" href="{{ lurl('/our-work/glamworlds') }}">
+                </a><a class="group" href="{{ lurl('/our-work/koora-daily') }}">
                     <div
                         class="bg-white rounded-2xl p-4 md:p-6 text-center hover:shadow-md transition-all duration-200 border border-gray-100">
                         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"

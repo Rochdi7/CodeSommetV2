@@ -106,6 +106,8 @@
     @php
         $workProjects = [
             ['slug' => 'gls-sprachenzentrum', 'name' => 'GLS Sprachenzentrum', 'category' => 'education', 'label' => 'text_14', 'key' => 'gls', 'video' => 'gls-sprachenzentrum-language-school-showcase.mp4'],
+            ['slug' => 'koora-daily', 'name' => 'Koora Daily', 'category' => 'technology', 'label' => 'koora_tag', 'key' => 'koora', 'video' => 'koora-daily-football-scores-showcase.mp4'],
+            ['slug' => 'ausbildungo', 'name' => 'Ausbildungo', 'category' => 'education', 'label' => 'ausbildungo_tag', 'key' => 'ausbildungo', 'video' => 'ausbildungo-apprenticeship-guide-showcase.mp4'],
             ['slug' => 'akoubri', 'name' => 'Akoubri', 'category' => 'technology', 'label' => 'akoubri_tag', 'key' => 'akoubri', 'video' => 'akoubri-architecture-website-showcase.mp4'],
             ['slug' => 'mednoukhal', 'name' => 'Med Noukhal', 'category' => 'technology', 'label' => 'mednoukhal_tag', 'key' => 'mednoukhal', 'video' => 'mednoukhal-videographer-portfolio-showcase.mp4'],
             ['slug' => 'authentic-morocco-adventures', 'name' => 'Authentic Morocco Adventures', 'category' => 'technology', 'label' => 'ama_tag', 'key' => 'ama', 'video' => 'authentic-morocco-adventures-travel-website-showcase.mp4'],

@@ -263,6 +263,18 @@
                         </div>
                         <div style="height:45px;width:auto"
                             class="jsx-fbe667a4dcceba66 flex-shrink-0 relative transition-transform duration-200 hover:scale-105">
+                            <img src="{{ asset('images/partners/koora-daily.webp') }}" alt="{{ __('home.x_logo_koora') }}" loading="lazy" width="411" height="135"
+                                style="filter:grayscale(100%);height:45px;width:auto;opacity:0.8"
+                                class="jsx-fbe667a4dcceba66 object-contain transition-all duration-300" />
+                        </div>
+                        <div style="height:45px;width:auto"
+                            class="jsx-fbe667a4dcceba66 flex-shrink-0 relative transition-transform duration-200 hover:scale-105">
+                            <img src="{{ asset('images/partners/ausbildungo.webp') }}" alt="{{ __('home.x_logo_ausbildungo') }}" loading="lazy" width="691" height="135"
+                                style="filter:grayscale(100%);height:45px;width:auto;opacity:0.8"
+                                class="jsx-fbe667a4dcceba66 object-contain transition-all duration-300" />
+                        </div>
+                        <div style="height:45px;width:auto"
+                            class="jsx-fbe667a4dcceba66 flex-shrink-0 relative transition-transform duration-200 hover:scale-105">
                             <img src="{{ asset('images/partners/mednoukhal.webp') }}" alt="{{ __('home.x_logo_mednoukhal') }}" loading="lazy" width="199" height="45"
                                 style="filter:grayscale(100%);height:45px;width:auto;opacity:0.8"
                                 class="jsx-fbe667a4dcceba66 object-contain transition-all duration-300" />
@@ -343,6 +355,18 @@
                         <div style="height:45px;width:auto"
                             class="jsx-fbe667a4dcceba66 flex-shrink-0 relative transition-transform duration-200 hover:scale-105">
                             <img src="{{ asset('images/partners/akoubri.webp') }}" alt="{{ __('home.x_logo_akoubri') }}" loading="lazy" width="176" height="45"
+                                style="filter:grayscale(100%);height:45px;width:auto;opacity:0.8"
+                                class="jsx-fbe667a4dcceba66 object-contain transition-all duration-300" />
+                        </div>
+                        <div style="height:45px;width:auto"
+                            class="jsx-fbe667a4dcceba66 flex-shrink-0 relative transition-transform duration-200 hover:scale-105">
+                            <img src="{{ asset('images/partners/koora-daily.webp') }}" alt="{{ __('home.x_logo_koora') }}" loading="lazy" width="411" height="135"
+                                style="filter:grayscale(100%);height:45px;width:auto;opacity:0.8"
+                                class="jsx-fbe667a4dcceba66 object-contain transition-all duration-300" />
+                        </div>
+                        <div style="height:45px;width:auto"
+                            class="jsx-fbe667a4dcceba66 flex-shrink-0 relative transition-transform duration-200 hover:scale-105">
+                            <img src="{{ asset('images/partners/ausbildungo.webp') }}" alt="{{ __('home.x_logo_ausbildungo') }}" loading="lazy" width="691" height="135"
                                 style="filter:grayscale(100%);height:45px;width:auto;opacity:0.8"
                                 class="jsx-fbe667a4dcceba66 object-contain transition-all duration-300" />
                         </div>
