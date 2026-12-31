@@ -171,6 +171,271 @@
                 </div>
                 <div class="bg-gradient-to-br from-white to-gray-50 border border-gray-200 rounded-lg p-6 md:p-8">
                     <div class="mb-8">
+                        <h2 class="text-2xl md:text-3xl font-bold text-black mb-3">
+                            {{ __('tools/website-analyzer.text_14') }}</h2>
+                        <p class="text-base text-gray-600">{{ __('tools/website-analyzer.text_15') }}</p>
+                    </div>
+                    <div class="space-y-3" data-accordion-group>
+                        <div class="bg-white rounded-xl border border-gray-200 overflow-hidden" data-accordion-item><button type="button"
+                                data-accordion-trigger aria-expanded="false" aria-controls="wa-checks-seo"
+                                class="w-full p-5 sm:p-6 flex items-center gap-4 hover:bg-gray-50 transition-colors duration-200">
+                                <div
+                                    class="w-12 h-12 rounded-lg bg-orange-50 flex items-center justify-center flex-shrink-0">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round"
+                                        class="lucide lucide-trending-up w-6 h-6 text-[#00AEEF]" aria-hidden="true">
+                                        <path d="M16 7h6v6"></path>
+                                        <path d="m22 7-8.5 8.5-5-5L2 17"></path>
+                                    </svg>
+                                </div>
+                                <div class="flex-1 text-left min-w-0">
+                                    <h3 class="text-lg sm:text-xl font-bold text-black mb-1">{{ __('tools/website-analyzer.x_seo_analysis') }}</h3>
+                                    <p class="text-sm text-gray-600">10<!-- --> {{ __('tools/website-analyzer.text_16') }}
+                                    </p>
+                                </div>
+                                <div class="flex-shrink-0" data-accordion-chevron><svg xmlns="http://www.w3.org/2000/svg" width="24"
+                                        height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                        class="lucide lucide-chevron-down w-5 h-5 text-gray-400" aria-hidden="true">
+                                        <path d="m6 9 6 6 6-6"></path>
+                                    </svg></div>
+                            </button>
+                            <div id="wa-checks-seo" class="overflow-hidden" data-accordion-panel hidden style="height:0;opacity:0">
+                                <div class="px-5 sm:px-6 pb-6 pt-2 border-t border-gray-100">
+                                    <div class="space-y-3">
+                                        @foreach (range(1, 10) as $i)
+                                            <div class="flex items-start gap-3 p-3 bg-gray-50 rounded-lg"><svg
+                                                    xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                                    stroke-linecap="round" stroke-linejoin="round"
+                                                    class="lucide lucide-circle-check w-5 h-5 text-[#00AEEF] flex-shrink-0 mt-0.5"
+                                                    aria-hidden="true">
+                                                    <circle cx="12" cy="12" r="10"></circle>
+                                                    <path d="m9 12 2 2 4-4"></path>
+                                                </svg>
+                                                <div class="flex-1 min-w-0">
+                                                    <h4 class="text-sm font-semibold text-black mb-1">
+                                                        {{ __('tools/website-analyzer.check_seo_' . $i . '_name') }}</h4>
+                                                    <p class="text-xs text-gray-600 leading-relaxed">
+                                                        {{ __('tools/website-analyzer.check_seo_' . $i . '_desc') }}</p>
+                                                </div>
+                                            </div>
+                                        @endforeach
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="bg-white rounded-xl border border-gray-200 overflow-hidden" data-accordion-item><button type="button"
+                                data-accordion-trigger aria-expanded="false" aria-controls="wa-checks-perf"
+                                class="w-full p-5 sm:p-6 flex items-center gap-4 hover:bg-gray-50 transition-colors duration-200">
+                                <div
+                                    class="w-12 h-12 rounded-lg bg-green-50 flex items-center justify-center flex-shrink-0">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round"
+                                        class="lucide lucide-zap w-6 h-6 text-green-600" aria-hidden="true">
+                                        <path
+                                            d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z">
+                                        </path>
+                                    </svg>
+                                </div>
+                                <div class="flex-1 text-left min-w-0">
+                                    <h3 class="text-lg sm:text-xl font-bold text-black mb-1">
+                                        {{ __('tools/website-analyzer.text_17') }}</h3>
+                                    <p class="text-sm text-gray-600">8<!-- --> {{ __('tools/website-analyzer.text_18') }}
+                                    </p>
+                                </div>
+                                <div class="flex-shrink-0" data-accordion-chevron><svg xmlns="http://www.w3.org/2000/svg" width="24"
+                                        height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                        class="lucide lucide-chevron-down w-5 h-5 text-gray-400" aria-hidden="true">
+                                        <path d="m6 9 6 6 6-6"></path>
+                                    </svg></div>
+                            </button>
+                            <div id="wa-checks-perf" class="overflow-hidden" data-accordion-panel hidden style="height:0;opacity:0">
+                                <div class="px-5 sm:px-6 pb-6 pt-2 border-t border-gray-100">
+                                    <div class="space-y-3">
+                                        @foreach (range(1, 8) as $i)
+                                            <div class="flex items-start gap-3 p-3 bg-gray-50 rounded-lg"><svg
+                                                    xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                                    stroke-linecap="round" stroke-linejoin="round"
+                                                    class="lucide lucide-circle-check w-5 h-5 text-green-600 flex-shrink-0 mt-0.5"
+                                                    aria-hidden="true">
+                                                    <circle cx="12" cy="12" r="10"></circle>
+                                                    <path d="m9 12 2 2 4-4"></path>
+                                                </svg>
+                                                <div class="flex-1 min-w-0">
+                                                    <h4 class="text-sm font-semibold text-black mb-1">
+                                                        {{ __('tools/website-analyzer.check_perf_' . $i . '_name') }}</h4>
+                                                    <p class="text-xs text-gray-600 leading-relaxed">
+                                                        {{ __('tools/website-analyzer.check_perf_' . $i . '_desc') }}</p>
+                                                </div>
+                                            </div>
+                                        @endforeach
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="bg-white rounded-xl border border-gray-200 overflow-hidden" data-accordion-item><button type="button"
+                                data-accordion-trigger aria-expanded="false" aria-controls="wa-checks-design"
+                                class="w-full p-5 sm:p-6 flex items-center gap-4 hover:bg-gray-50 transition-colors duration-200">
+                                <div
+                                    class="w-12 h-12 rounded-lg bg-purple-50 flex items-center justify-center flex-shrink-0">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round"
+                                        class="lucide lucide-palette w-6 h-6 text-purple-600" aria-hidden="true">
+                                        <path
+                                            d="M12 22a1 1 0 0 1 0-20 10 9 0 0 1 10 9 5 5 0 0 1-5 5h-2.25a1.75 1.75 0 0 0-1.4 2.8l.3.4a1.75 1.75 0 0 1-1.4 2.8z">
+                                        </path>
+                                        <circle cx="13.5" cy="6.5" r=".5" fill="currentColor"></circle>
+                                        <circle cx="17.5" cy="10.5" r=".5" fill="currentColor"></circle>
+                                        <circle cx="6.5" cy="12.5" r=".5" fill="currentColor"></circle>
+                                        <circle cx="8.5" cy="7.5" r=".5" fill="currentColor"></circle>
+                                    </svg>
+                                </div>
+                                <div class="flex-1 text-left min-w-0">
+                                    <h3 class="text-lg sm:text-xl font-bold text-black mb-1">
+                                        {{ __('tools/website-analyzer.text_19') }}</h3>
+                                    <p class="text-sm text-gray-600">7<!-- --> {{ __('tools/website-analyzer.text_20') }}
+                                    </p>
+                                </div>
+                                <div class="flex-shrink-0" data-accordion-chevron><svg xmlns="http://www.w3.org/2000/svg" width="24"
+                                        height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                        class="lucide lucide-chevron-down w-5 h-5 text-gray-400" aria-hidden="true">
+                                        <path d="m6 9 6 6 6-6"></path>
+                                    </svg></div>
+                            </button>
+                            <div id="wa-checks-design" class="overflow-hidden" data-accordion-panel hidden style="height:0;opacity:0">
+                                <div class="px-5 sm:px-6 pb-6 pt-2 border-t border-gray-100">
+                                    <div class="space-y-3">
+                                        @foreach (range(1, 7) as $i)
+                                            <div class="flex items-start gap-3 p-3 bg-gray-50 rounded-lg"><svg
+                                                    xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                                    stroke-linecap="round" stroke-linejoin="round"
+                                                    class="lucide lucide-circle-check w-5 h-5 text-purple-600 flex-shrink-0 mt-0.5"
+                                                    aria-hidden="true">
+                                                    <circle cx="12" cy="12" r="10"></circle>
+                                                    <path d="m9 12 2 2 4-4"></path>
+                                                </svg>
+                                                <div class="flex-1 min-w-0">
+                                                    <h4 class="text-sm font-semibold text-black mb-1">
+                                                        {{ __('tools/website-analyzer.check_design_' . $i . '_name') }}</h4>
+                                                    <p class="text-xs text-gray-600 leading-relaxed">
+                                                        {{ __('tools/website-analyzer.check_design_' . $i . '_desc') }}</p>
+                                                </div>
+                                            </div>
+                                        @endforeach
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="bg-white rounded-xl border border-gray-200 overflow-hidden" data-accordion-item><button type="button"
+                                data-accordion-trigger aria-expanded="false" aria-controls="wa-checks-sec"
+                                class="w-full p-5 sm:p-6 flex items-center gap-4 hover:bg-gray-50 transition-colors duration-200">
+                                <div
+                                    class="w-12 h-12 rounded-lg bg-blue-50 flex items-center justify-center flex-shrink-0">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round"
+                                        class="lucide lucide-shield w-6 h-6 text-blue-600" aria-hidden="true">
+                                        <path
+                                            d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z">
+                                        </path>
+                                    </svg>
+                                </div>
+                                <div class="flex-1 text-left min-w-0">
+                                    <h3 class="text-lg sm:text-xl font-bold text-black mb-1">
+                                        {{ __('tools/website-analyzer.text_21') }}</h3>
+                                    <p class="text-sm text-gray-600">7<!-- --> {{ __('tools/website-analyzer.text_22') }}
+                                    </p>
+                                </div>
+                                <div class="flex-shrink-0" data-accordion-chevron><svg xmlns="http://www.w3.org/2000/svg" width="24"
+                                        height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                        class="lucide lucide-chevron-down w-5 h-5 text-gray-400" aria-hidden="true">
+                                        <path d="m6 9 6 6 6-6"></path>
+                                    </svg></div>
+                            </button>
+                            <div id="wa-checks-sec" class="overflow-hidden" data-accordion-panel hidden style="height:0;opacity:0">
+                                <div class="px-5 sm:px-6 pb-6 pt-2 border-t border-gray-100">
+                                    <div class="space-y-3">
+                                        @foreach (range(1, 7) as $i)
+                                            <div class="flex items-start gap-3 p-3 bg-gray-50 rounded-lg"><svg
+                                                    xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                                    stroke-linecap="round" stroke-linejoin="round"
+                                                    class="lucide lucide-circle-check w-5 h-5 text-blue-600 flex-shrink-0 mt-0.5"
+                                                    aria-hidden="true">
+                                                    <circle cx="12" cy="12" r="10"></circle>
+                                                    <path d="m9 12 2 2 4-4"></path>
+                                                </svg>
+                                                <div class="flex-1 min-w-0">
+                                                    <h4 class="text-sm font-semibold text-black mb-1">
+                                                        {{ __('tools/website-analyzer.check_sec_' . $i . '_name') }}</h4>
+                                                    <p class="text-xs text-gray-600 leading-relaxed">
+                                                        {{ __('tools/website-analyzer.check_sec_' . $i . '_desc') }}</p>
+                                                </div>
+                                            </div>
+                                        @endforeach
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="bg-white rounded-xl border border-gray-200 overflow-hidden" data-accordion-item><button type="button"
+                                data-accordion-trigger aria-expanded="false" aria-controls="wa-checks-tech"
+                                class="w-full p-5 sm:p-6 flex items-center gap-4 hover:bg-gray-50 transition-colors duration-200">
+                                <div
+                                    class="w-12 h-12 rounded-lg bg-teal-50 flex items-center justify-center flex-shrink-0">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round"
+                                        class="lucide lucide-circle-check w-6 h-6 text-teal-600" aria-hidden="true">
+                                        <circle cx="12" cy="12" r="10"></circle>
+                                        <path d="m9 12 2 2 4-4"></path>
+                                    </svg>
+                                </div>
+                                <div class="flex-1 text-left min-w-0">
+                                    <h3 class="text-lg sm:text-xl font-bold text-black mb-1">
+                                        {{ __('tools/website-analyzer.text_23') }}</h3>
+                                    <p class="text-sm text-gray-600">8<!-- --> {{ __('tools/website-analyzer.text_24') }}
+                                    </p>
+                                </div>
+                                <div class="flex-shrink-0" data-accordion-chevron><svg xmlns="http://www.w3.org/2000/svg" width="24"
+                                        height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                        class="lucide lucide-chevron-down w-5 h-5 text-gray-400" aria-hidden="true">
+                                        <path d="m6 9 6 6 6-6"></path>
+                                    </svg></div>
+                            </button>
+                            <div id="wa-checks-tech" class="overflow-hidden" data-accordion-panel hidden style="height:0;opacity:0">
+                                <div class="px-5 sm:px-6 pb-6 pt-2 border-t border-gray-100">
+                                    <div class="space-y-3">
+                                        @foreach (range(1, 8) as $i)
+                                            <div class="flex items-start gap-3 p-3 bg-gray-50 rounded-lg"><svg
+                                                    xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                                    stroke-linecap="round" stroke-linejoin="round"
+                                                    class="lucide lucide-circle-check w-5 h-5 text-teal-600 flex-shrink-0 mt-0.5"
+                                                    aria-hidden="true">
+                                                    <circle cx="12" cy="12" r="10"></circle>
+                                                    <path d="m9 12 2 2 4-4"></path>
+                                                </svg>
+                                                <div class="flex-1 min-w-0">
+                                                    <h4 class="text-sm font-semibold text-black mb-1">
+                                                        {{ __('tools/website-analyzer.check_tech_' . $i . '_name') }}</h4>
+                                                    <p class="text-xs text-gray-600 leading-relaxed">
+                                                        {{ __('tools/website-analyzer.check_tech_' . $i . '_desc') }}</p>
+                                                </div>
+                                            </div>
+                                        @endforeach
+                                    </div>
+                <div class="bg-gradient-to-br from-white to-gray-50 border border-gray-200 rounded-lg p-6 md:p-8">
+                    <div class="mb-8">
                         <h2 class="text-2xl md:text-3xl font-bold text-black mb-3">{{ __('tools/website-analyzer.offer_title') }}</h2>
                         <p class="text-base text-gray-600">{{ __('tools/website-analyzer.offer_intro') }}</p>
                     </div>
