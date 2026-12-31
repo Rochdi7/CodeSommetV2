@@ -6,7 +6,7 @@ return [
     //    docs/seo/2026/analyzer-leads-and-audit-fixes-report.md.
     'h1_seo' => 'Analyseur de Site Web : Audit SEO Gratuit',
     'title' => 'Analyseur de Site Web - Audit SEO Gratuit | CodeSommet',
-    'meta_description' => 'Auditez votre site gratuitement : plus de 40 vérifications SEO, performance, sécurité et accessibilité, avec un score global et des conseils concrets.',
+    'meta_description' => 'Audit de site web gratuit en ligne : 40+ points SEO, vitesse, sécurité et mobile analysés en 30 secondes. Score sur 100 et corrections, sans inscription.',
     'meta_keywords' => 'analyseur de site web,outil audit site web,vérificateur SEO,analyseur performance,test vitesse site web,analyse automatisée site web,audit SEO gratuit,vérificateur vitesse page,bilan santé site web,Core Web Vitals,analyse design,audit sécurité',
     'og_title' => 'Analyseur de Site Web - Audit SEO Gratuit | CodeSommet',
     'og_description' => 'Audit complet et gratuit de site web. Vérifiez le SEO, la performance, le design et la sécurité en 30 secondes et recevez un plan d\'action.',
@@ -110,6 +110,8 @@ return [
     'faq_a6' => 'L\'analyseur vérifie en 30 secondes les points techniques mesurables sur la page analysée. Un audit manuel ajoute ce qu\'un outil ne peut pas juger : choix des mots-clés, concurrence, qualité des contenus, parcours d\'achat. Les deux se complètent : l\'outil pour repérer, un expert pour prioriser et corriger.',
     'faq_q7' => 'Pouvez-vous corriger les problèmes détectés ? Combien ça coûte ?',
     'faq_a7' => 'Oui. Notre équipe corrige les points relevés (SEO, vitesse, sécurité) ou refait le site si c\'est plus rentable. Le prix dépend du nombre de pages et des corrections à faire : envoyez-nous votre rapport sur WhatsApp ou demandez un devis. Il est gratuit, sans engagement, et vous le recevez sous 24 h.',
+    'faq_q8' => 'Comment faire un audit de site web gratuit en ligne ?',
+    'faq_a8' => 'Collez l\'adresse de votre page dans le champ en haut, puis lancez l\'analyse. En 30 secondes environ, l\'audit s\'affiche avec un score sur 100 et une correction pour chaque problème. L\'outil examine une page à la fois : pour auditer un site internet, commencez par l\'accueil, puis passez à vos pages de services ou à vos fiches produits les plus importantes.',
 
     // ── Bandeau final (différent de la carte tool-fix-cta : devis, pas appel)
     'text_69' => 'Un nouveau site ou une refonte ?',
@@ -118,8 +120,8 @@ return [
     'text_72' => 'Devis gratuit sous 24 h • Sans engagement',
 
     // ── Détail des 40+ points de contrôle (restauré : contenu retiré le 29 nov., avant la chute de position)
-    'text_14' => 'Ce que Nous Analysons : 40+ Points de Contrôle',
-    'text_15' => 'Notre analyse complète couvre chaque aspect critique de votre site web à travers 5 grandes catégories. Cliquez sur chaque catégorie pour voir le détail des vérifications effectuées.',
+    'text_14' => 'Audit de site web : les 40+ points de contrôle',
+    'text_15' => 'L\'audit de votre site internet couvre 5 grandes catégories. Cliquez sur une catégorie pour voir le détail des vérifications effectuées.',
     'text_16' => 'vérifications complètes',
     'text_17' => 'Métriques de Performance',
     'text_18' => 'vérifications complètes',

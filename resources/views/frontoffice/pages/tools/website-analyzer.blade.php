@@ -545,7 +545,7 @@
                     <p class="text-sm md:text-base text-gray-600">{{ __('tools/website-analyzer.text_51') }}</p>
                 </div>
                 <div class="bg-white rounded-lg border border-gray-200 p-4 md:p-6">
-                    @foreach (range(1, 7) as $n)
+                    @foreach (range(1, 8) as $n)
                         <div class="border-b border-gray-200 last:border-0"><button
                                 class="w-full py-6 flex items-start gap-4 text-left hover:bg-gray-50 -mx-4 px-4 rounded-lg transition-colors duration-200">
                                 <div

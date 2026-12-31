@@ -4,7 +4,7 @@ return [
     // ── SEO: keep as is (EN keeps its own title / H1).
     'h1_seo' => 'Free Website Analyzer: Instant SEO Audit',
     'title' => 'Free Website Analyzer – SEO Audit Tool | CodeSommet',
-    'meta_description' => 'Audit your website for free: 40+ SEO, performance, security and accessibility checks with an overall score and clear fixes. Run your audit now.',
+    'meta_description' => 'Free website audit online: 40+ SEO, speed, security and mobile checks in 30 seconds. Get a score out of 100 and a fix for every issue, no sign-up.',
     'meta_keywords' => 'website analyzer,website audit tool,SEO checker,website performance analyzer,website speed test,automated website analysis,free SEO audit,page speed checker,website health check,Core Web Vitals,design analysis,security audit',
     'og_title' => 'Free Website Analyzer – SEO Audit Tool | CodeSommet',
     'og_description' => 'A complete, free website audit. Check SEO, performance, design and security in 30 seconds and get an action plan.',
@@ -108,6 +108,8 @@ return [
     'faq_a6' => 'The analyzer checks the measurable technical points of the analyzed page in 30 seconds. A manual audit adds what a tool cannot judge: keyword choices, competition, content quality, the buying journey. The two work together: the tool to spot issues, an expert to prioritize and fix them.',
     'faq_q7' => 'Can you fix the issues you found? How much does it cost?',
     'faq_a7' => 'Yes. Our team fixes the reported issues (SEO, speed, security) or rebuilds the site when that pays off better. The price depends on the number of pages and fixes: send us your report on WhatsApp or request a quote. It is free, with no commitment, and you get it within 24 hours.',
+    'faq_q8' => 'How do I audit a website online for free?',
+    'faq_a8' => 'Paste your page address into the field at the top, then start the analysis. In about 30 seconds the audit shows a score out of 100 and a fix for every issue. The tool checks one page at a time: to audit a whole site, start with the homepage, then move on to your most important service or product pages.',
 
     // ── Final band
     'text_69' => 'Need a new website or a redesign?',
@@ -116,8 +118,8 @@ return [
     'text_72' => 'Free quote within 24 hours • No commitment',
 
     // ── Détail des 40+ points de contrôle (restauré : contenu retiré le 29 nov., avant la chute de position)
-    'text_14' => 'What We Analyze: 40+ Checkpoints',
-    'text_15' => 'Our complete analysis covers every critical aspect of your website across 5 main categories. Click a category to see the checks it includes.',
+    'text_14' => 'Website audit: the 40+ checkpoints',
+    'text_15' => 'The site audit covers 5 main categories. Click a category to see the checks it includes.',
     'text_16' => 'in-depth checks',
     'text_17' => 'Performance Metrics',
     'text_18' => 'in-depth checks',
