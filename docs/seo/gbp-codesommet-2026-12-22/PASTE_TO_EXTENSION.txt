@@ -1,0 +1,170 @@
+﻿Here is the full text of LISTING_TEXT.md. Copy the French text exactly. The images are the 13 you already have.
+Continue with the remaining steps without asking me again, unless Google shows a warning or something differs from these instructions.
+
+DO NOT TOUCH: name, address, hours, opening date (leave it empty), categories, service area, phone, chat, social links. Do not click "OK" on the address notice. Do not delete anything. Do not upload more photos today.
+
+=== A. LINKS ===
+Website: https://codesommet.com/creation-site-web-marrakech?utm_source=google&utm_medium=organic&utm_campaign=fiche
+Appointment link: https://codesommet.com/devis-site-web?utm_source=google&utm_medium=organic&utm_campaign=fiche-devis
+
+=== B. DESCRIPTION (replace the current one) ===
+CodeSommet est une agence web à Marrakech, active depuis 2018. Nous faisons la création de sites web au Maroc : site vitrine, site e-commerce, boutique Shopify, application web et plateforme SaaS sur mesure. Notre agence SEO travaille le référencement naturel de votre site et votre fiche Google, pour les recherches faites à Marrakech, Casablanca, Rabat, Tanger ou Agadir. Parmi nos réalisations : un cabinet d'architecture, des agences de voyage, une école de langues et une boutique de matériel dentaire. Un site vitrine est livré en 2 à 5 jours après validation du périmètre. Devis gratuit sous 24 heures, en français, arabe ou anglais.
+
+=== C. SERVICES ===
+Edit 3 existing services with the new name and text:
+- "Conception de sites web" becomes service 01
+- "Référencement SEO" becomes service 03
+- "Refonte de sites web" becomes service 07
+Add the other 10. If a name cannot be edited, keep the old name and only add the description. Leave the other 5 existing services as they are. No prices.
+
+01. Création de site web à Marrakech
+Création de site web à Marrakech pour entreprises, commerces et indépendants. Design, développement, version mobile et SEO de base inclus. Site vitrine livré en 2 à 5 jours après validation du périmètre.
+
+02. Création de site e-commerce au Maroc
+Site e-commerce sur mesure au Maroc : catalogue, variantes, stock, commandes et livraison. Paiement par carte marocaine via le CMI (contrat avec votre banque), Stripe ou PayPal.
+
+03. Agence SEO à Marrakech : référencement naturel
+Référencement naturel sur Google : audit technique, mots-clés, contenu et liens. Vous voyez chaque mois ce qui a été fait et ce que cela a produit.
+
+04. Création de site vitrine
+Site vitrine pour présenter votre activité, vos services et vos coordonnées, et recevoir des appels et des demandes de devis. Livré en 2 à 5 jours, ou en 2 jours avec la formule express.
+
+05. Boutique Shopify
+Création de boutique Shopify au Maroc : thème, fiches produits, collections et SEO technique. Nous vous montrons comment gérer vos produits et vos commandes.
+
+06. Développement d'application web et SaaS
+Application web sur mesure : tableau de bord, portail client, CRM, outil de devis ou plateforme SaaS avec abonnements. Nous avons conçu Hssabek (facturation) et Mon Asso (associations).
+
+07. Refonte de site web
+Refonte de votre site actuel : nouveau design, version mobile et vitesse. Un plan de redirection protège les pages déjà bien classées sur Google.
+
+08. Site web pour agence de voyage
+Site web pour agence de voyage, guide ou tour-opérateur au Maroc : circuits, activités, demandes de réservation, WhatsApp et plusieurs langues.
+
+09. Site internet pour école et centre de formation
+Site internet pour école, centre de langues ou de formation : programmes, inscriptions en ligne, espace étudiant et tableau de bord de gestion.
+
+10. Création de site immobilier
+Site immobilier pour agences et promoteurs : recherche de biens, annonces, espace agents et suivi des demandes.
+
+11. Site web pour cabinet médical et clinique
+Site web pour cabinet, clinique ou centre médical : présentation des soins, horaires et prise de rendez-vous en ligne.
+
+12. Fiche Google Business Profile et SEO local
+Optimisation de votre fiche Google : catégories, services, description, photos et posts, avec des informations identiques sur votre site. Travail sur les recherches « service + ville ».
+
+13. Audit SEO de site web
+Audit SEO de votre site : balises, vitesse, sécurité et données structurées. L'analyse automatique est gratuite sur notre site ; l'audit complet est livré sous 5 jours.
+
+=== D. PRODUCTS (add 13, no price, button "En savoir plus" / "Learn more") ===
+
+1. Création de site web à Marrakech
+Image: 01-creation-site-web-marrakech.jpg
+Link: https://codesommet.com/creation-site-web-marrakech?utm_source=google&utm_medium=organic&utm_campaign=fiche-produit
+Description: Création de site web à Marrakech pour entreprises, commerces et indépendants. Design, développement, version mobile et SEO de base inclus. Site vitrine livré en 2 à 5 jours après validation du périmètre.
+
+2. Création de site e-commerce au Maroc
+Image: 02-site-ecommerce-maroc.jpg
+Link: https://codesommet.com/services/creation-site-ecommerce-maroc?utm_source=google&utm_medium=organic&utm_campaign=fiche-produit
+Description: Site e-commerce sur mesure au Maroc : catalogue, variantes, stock, commandes et livraison. Paiement par carte marocaine via le CMI (contrat avec votre banque), Stripe ou PayPal.
+
+3. Agence SEO à Marrakech : référencement naturel
+Image: 03-agence-seo-marrakech.jpg
+Link: https://codesommet.com/services/agence-seo-maroc?utm_source=google&utm_medium=organic&utm_campaign=fiche-produit
+Description: Référencement naturel sur Google : audit technique, mots-clés, contenu et liens. Vous voyez chaque mois ce qui a été fait et ce que cela a produit.
+
+4. Création de site vitrine
+Image: 04-site-vitrine.jpg
+Link: https://codesommet.com/creation-site-web-marrakech?utm_source=google&utm_medium=organic&utm_campaign=fiche-produit
+Description: Site vitrine pour présenter votre activité, vos services et vos coordonnées, et recevoir des appels et des demandes de devis. Livré en 2 à 5 jours, ou en 2 jours avec la formule express.
+
+5. Boutique Shopify
+Image: 05-boutique-shopify.jpg
+Link: https://codesommet.com/services/creation-site-ecommerce-maroc?utm_source=google&utm_medium=organic&utm_campaign=fiche-produit
+Description: Création de boutique Shopify au Maroc : thème, fiches produits, collections et SEO technique. Nous vous montrons comment gérer vos produits et vos commandes.
+
+6. Développement d'application web et SaaS
+Image: 06-application-web-saas.jpg
+Link: https://codesommet.com/services/developpement-saas?utm_source=google&utm_medium=organic&utm_campaign=fiche-produit
+Description: Application web sur mesure : tableau de bord, portail client, CRM, outil de devis ou plateforme SaaS avec abonnements. Nous avons conçu Hssabek (facturation) et Mon Asso (associations).
+
+7. Refonte de site web
+Image: 07-refonte-site-web.jpg
+Link: https://codesommet.com/devis-site-web?utm_source=google&utm_medium=organic&utm_campaign=fiche-produit
+Description: Refonte de votre site actuel : nouveau design, version mobile et vitesse. Un plan de redirection protège les pages déjà bien classées sur Google.
+
+8. Site web pour agence de voyage
+Image: 08-site-web-tourisme.jpg
+Link: https://codesommet.com/realisations/morocco-quest?utm_source=google&utm_medium=organic&utm_campaign=fiche-produit
+Description: Site web pour agence de voyage, guide ou tour-opérateur au Maroc : circuits, activités, demandes de réservation, WhatsApp et plusieurs langues.
+
+9. Site internet pour école et centre de formation
+Image: 09-site-web-ecole.jpg
+Link: https://codesommet.com/services/creation-site-internet-ecole?utm_source=google&utm_medium=organic&utm_campaign=fiche-produit
+Description: Site internet pour école, centre de langues ou de formation : programmes, inscriptions en ligne, espace étudiant et tableau de bord de gestion.
+
+10. Création de site immobilier
+Image: 10-site-immobilier.jpg
+Link: https://codesommet.com/services/creation-site-immobilier?utm_source=google&utm_medium=organic&utm_campaign=fiche-produit
+Description: Site immobilier pour agences et promoteurs : recherche de biens, annonces, espace agents et suivi des demandes.
+
+11. Site web pour cabinet médical et clinique
+Image: 11-site-web-sante.jpg
+Link: https://codesommet.com/services/agence-web-sante?utm_source=google&utm_medium=organic&utm_campaign=fiche-produit
+Description: Site web pour cabinet, clinique ou centre médical : présentation des soins, horaires et prise de rendez-vous en ligne.
+
+12. Fiche Google Business Profile et SEO local
+Image: 12-fiche-google-seo-local.jpg
+Link: https://codesommet.com/services/agence-seo-maroc?utm_source=google&utm_medium=organic&utm_campaign=fiche-produit
+Description: Optimisation de votre fiche Google : catégories, services, description, photos et posts, avec des informations identiques sur votre site. Travail sur les recherches « service + ville ».
+
+13. Audit SEO de site web
+Image: 13-audit-seo-gratuit.jpg
+Link: https://codesommet.com/outils/analyseur-site-web?utm_source=google&utm_medium=organic&utm_campaign=fiche-produit
+Description: Audit SEO de votre site : balises, vitesse, sécurité et données structurées. L'analyse automatique est gratuite sur notre site ; l'audit complet est livré sous 5 jours.
+
+=== E. POSTS (schedule 8, button "En savoir plus" / "Learn more") ===
+December dates are 2026, January dates are 2027. Morning, 10:00 Morocco time. If scheduling is not available, publish only the post due today, if there is one, and list the rest.
+
+1. mer. 23 déc.
+Image: 01-creation-site-web-marrakech.jpg
+Link: https://codesommet.com/creation-site-web-marrakech?utm_source=google&utm_medium=organic&utm_campaign=fiche-post
+Text: Un site vitrine à Marrakech en 2 à 5 jours, c'est possible quand le périmètre est clair. Préparez votre logo, la liste de vos services et quelques photos. Nous nous occupons du design, du développement, de la version mobile et du SEO de base. Devis gratuit sous 24 heures.
+
+2. sam. 26 déc.
+Image: 13-audit-seo-gratuit.jpg
+Link: https://codesommet.com/outils/analyseur-site-web?utm_source=google&utm_medium=organic&utm_campaign=fiche-post
+Text: Votre site est-il prêt pour 2027 ? Notre analyseur vérifie le SEO, la vitesse et la sécurité en 30 secondes environ, puis explique comment corriger chaque point. C'est gratuit et sans inscription.
+
+3. mer. 30 déc.
+Image: 02-site-ecommerce-maroc.jpg
+Link: https://codesommet.com/services/creation-site-ecommerce-maroc?utm_source=google&utm_medium=organic&utm_campaign=fiche-post
+Text: Vous voulez encaisser par carte marocaine sur votre boutique en ligne ? Il faut d'abord un contrat de vente à distance avec votre banque, puis des conditions de vente, une politique de retour et des mentions légales sur le site. Ensuite, nous connectons le paiement CMI.
+
+4. sam. 2 janv.
+Image: 12-fiche-google-seo-local.jpg
+Link: https://codesommet.com/services/agence-seo-maroc?utm_source=google&utm_medium=organic&utm_campaign=fiche-post
+Text: Quand un client cherche un service près de lui, Google montre d'abord des fiches. Vérifiez trois choses sur la vôtre : la catégorie principale, des horaires à jour et des photos récentes. Nous optimisons votre fiche Google et la relions à votre site.
+
+5. mer. 6 janv.
+Image: 08-site-web-tourisme.jpg
+Link: https://codesommet.com/realisations/morocco-quest?utm_source=google&utm_medium=organic&utm_campaign=fiche-post
+Text: Morocco Quest et Authentic Morocco Adventures vendent des circuits à des voyageurs du monde entier. Leurs sites montrent les circuits, les activités et une demande de réservation simple. Voir le projet Morocco Quest.
+
+6. sam. 9 janv.
+Image: 03-agence-seo-marrakech.jpg
+Link: https://codesommet.com/services/agence-seo-maroc?utm_source=google&utm_medium=organic&utm_campaign=fiche-post
+Text: Aucune agence sérieuse ne garantit la première place sur Google. Nous nous engageons sur une méthode : audit technique, mots-clés vérifiés pour le Maroc, pages améliorées et un suivi clair. Les premiers mouvements apparaissent souvent entre le deuxième et le quatrième mois.
+
+7. mer. 13 janv.
+Image: 06-application-web-saas.jpg
+Link: https://codesommet.com/services/developpement-saas?utm_source=google&utm_medium=organic&utm_campaign=fiche-post
+Text: Quand un tableur ne suffit plus, une application web prend le relais. Hssabek gère les devis, factures et stocks des TPE et PME. Mon Asso gère les membres et cotisations d'une association. Nous avons conçu et développé les deux.
+
+8. sam. 16 janv.
+Image: 09-site-web-ecole.jpg
+Link: https://codesommet.com/realisations/gls-sprachenzentrum?utm_source=google&utm_medium=organic&utm_campaign=fiche-post
+Text: GLS Sprachenzentrum enseigne l'allemand au Maroc. Nous avons réalisé son site et son tableau de bord de gestion, avec vérification des certificats par QR code.
+
+=== F. REPORT ===
+Give me a table with each item, what you did, and its status (published, scheduled, pending, refused, skipped) with the reason.
