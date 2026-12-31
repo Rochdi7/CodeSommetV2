@@ -14,6 +14,7 @@ use App\Services\SeoApiClient;
 use App\Services\SeoRecommendations;
 use App\Services\TitleScorer;
 use App\Services\Tools\AnalysisMeta;
+use App\Services\Tools\SeoFoundationsTool;
 use App\Services\Tools\WebsiteAnalyzerTool;
 use App\Services\UnsafeUrlException;
 use Illuminate\Http\JsonResponse;
@@ -44,6 +45,7 @@ class ToolsApiController extends Controller
         private TitleScorer $titleScorer,
         private AnalysisPipeline $pipeline,
         private WebsiteAnalyzerTool $websiteAnalyzer,
+        private SeoFoundationsTool $seoFoundations,
     ) {
     }
 
@@ -1095,67 +1097,28 @@ class ToolsApiController extends Controller
     }
 
     /**
-     * Domain Authority Checker
+     * Score de fondations SEO techniques (slug historique).
+     *
+     * La page promet un diagnostic technique en 6 contrôles, sans backlinks :
+     * aucune API tierce n'est nécessaire.
      */
     public function handleDomainAuthorityChecker(Request $request): JsonResponse
     {
         $domain = $this->requireHost($request, 'url', 'domain');
-
-        // L'autorité de domaine se calcule à partir d'un graphe de liens à
-        // l'échelle du web : elle est *impossible* à déduire du HTML d'une page.
-        // Sans fournisseur configuré, on lève MissingApiCredentialsException
-        // (→ 503) au lieu de renvoyer un score on-page déguisé en DA, ce que
-        // faisait l'ancienne implémentation.
-        $data = $this->seoApi->domainAuthority($domain);
-
-        $isTenPointScale = $data['scale'] === '0-10';
-        $normalized = $isTenPointScale
-            ? (int) round($data['authority'] * 10)
-            : (int) round($data['authority']);
-
-        // Chaque fournisseur garde le nom de SA métrique : Open PageRank n'est
-        // pas le Domain Authority de Moz et ne doit jamais être affiché comme tel.
-        $isMoz = ($data['provider'] ?? null) === 'moz';
-        $metricName = $isMoz ? 'Domain Authority (Moz)' : 'Open PageRank';
-        $metricKey = $isMoz ? 'domainAuthority' : 'openPageRank';
-
-        $issues = [];
-        if ($normalized < 20) {
-            $issues[] = ['type' => 'warning', 'message' => 'Autorité faible — profil de liens encore peu développé.'];
-        }
-        if (($spam = $data['metrics']['spamScore'] ?? null) !== null && $spam >= 30) {
-            $issues[] = ['type' => 'error', 'message' => "Spam Score élevé ({$spam}%) — audit du profil de liens recommandé."];
-        }
+        $result = $this->seoFoundations->run($domain);
 
         return response()->json([
-            'score' => $normalized,
-            'grade' => $this->scoreToGrade($normalized),
-            'passed' => $normalized >= 30,
+            'score' => $result['score'],
+            'grade' => $this->scoreToGrade($result['score']),
+            'passed' => $result['score'] >= 60,
             'stats' => array_filter([
                 'domain' => $domain,
-                $metricKey => $isTenPointScale
-                    ? $data['authority'] . '/10'
-                    : $normalized . '/100',
-                'pageAuthority' => isset($data['metrics']['pageAuthority'])
-                    ? $data['metrics']['pageAuthority'] . '/100' : null,
-                'linkingDomains' => $data['metrics']['linkingDomains'] ?? null,
-                'totalBacklinks' => $data['metrics']['totalBacklinks'] ?? null,
-                'spamScore' => isset($data['metrics']['spamScore'])
-                    ? $data['metrics']['spamScore'] . '%' : null,
-            ], fn ($v) => $v !== null),
-            'issues' => $issues,
-            'recommendations' => [
-                'L\'autorité de domaine progresse en obtenant des liens éditoriaux depuis des sites reconnus de votre secteur.',
-                'Privilégiez la qualité et la pertinence thématique des domaines référents plutôt que leur nombre.',
-            ],
-            'dataSource' => $data['source'],
-            'fetchedAt' => $data['fetchedAt'],
-            'authorityMetric' => $metricName,
-            'authorityProvider' => $data['provider'] ?? null,
-            'authorityScale' => $data['scale'],
-            'scoringMethod' => $isTenPointScale
-                ? "{$metricName} {$data['authority']}/10, ramené sur 100 pour l'affichage. Métrique propre à ce fournisseur : ce n'est pas le Domain Authority de Moz."
-                : "{$metricName}, échelle 0-100, fournie par {$data['source']}.",
+                'issuer' => $result['certificate']['issuer'] ?? null,
+                'validTo' => $result['certificate']['validTo'] ?? null,
+            ]),
+            'checks' => $result['checks'],
+            'recommendations' => $this->generateRecommendations($result['checks']),
+            'scoringMethod' => SeoFoundationsTool::SCORING,
         ]);
     }
 

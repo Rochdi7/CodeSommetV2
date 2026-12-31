@@ -192,15 +192,12 @@ class ToolsApiRobustnessTest extends TestCase
      */
     public function test_provider_backed_tools_return_503_without_credentials(): void
     {
-        config([
-            'services.moz.access_id' => null,
-            'services.moz.secret_key' => null,
-            'services.openpagerank.key' => null,
-        ]);
+        config(['services.pagespeed.key' => null]);
 
-        Http::fake();
+        // Sans clé, Google refuse la requête une fois le quota gratuit épuisé.
+        Http::fake(['www.googleapis.com/*' => Http::response([], 429)]);
 
-        foreach (['domain-authority-checker'] as $slug) {
+        foreach (['core-web-vitals-checker'] as $slug) {
             RateLimiter::clear('tools-api');
             RateLimiter::clear('tools-api-heavy');
 

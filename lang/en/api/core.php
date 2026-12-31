@@ -140,6 +140,38 @@ return (static function (): array {
     }
 
     $exact = [
+        // ── SEO foundations score (SeoFoundationsTool) ───────────────────
+        'Barème sur 100 : accessibilité 30, HTTPS 25, certificat SSL 20, sitemap 10, robots.txt 10, redirection WWW 5. Ce score ne mesure pas les backlinks.' => 'Out of 100: accessibility 30, HTTPS 25, SSL certificate 20, sitemap 10, robots.txt 10, WWW redirect 5. This score does not measure backlinks.',
+        'Accessibilité du domaine' => 'Domain accessibility',
+        'Certificat SSL' => 'SSL certificate',
+        'Redirection WWW' => 'WWW redirect',
+        'Le serveur est joignable mais ne renvoie aucune page exploitable' => 'The server is reachable but returns no usable page',
+        'Le domaine ne répond pas' => 'The domain does not respond',
+        "HTTPS n'est pas disponible sur ce domaine" => 'HTTPS is not available on this domain',
+        'HTTPS est actif, mais la version HTTP reste accessible sans redirection' => 'HTTPS is active, but the HTTP version is still reachable without a redirect',
+        'HTTPS est actif et le HTTP y redirige' => 'HTTPS is active and HTTP redirects to it',
+        'HTTPS est actif' => 'HTTPS is active',
+        "HTTPS n'a pas répondu à temps : relancez l'analyse" => 'HTTPS did not respond in time: run the analysis again',
+        "Certificat SSL non vérifiable : le serveur n'a pas répondu à temps" => 'SSL certificate could not be checked: the server did not respond in time',
+        'robots.txt inaccessible : le site ne se charge pas correctement' => 'robots.txt unreachable: the site does not load correctly',
+        'Sitemap inaccessible : le site ne se charge pas correctement' => 'Sitemap unreachable: the site does not load correctly',
+        "Renouvelez ou réinstallez le certificat chez votre hébergeur (Let's Encrypt est gratuit) et activez le renouvellement automatique." => "Renew or reinstall the certificate with your host (Let's Encrypt is free) and turn on automatic renewal.",
+        'Certificat SSL valide' => 'Valid SSL certificate',
+        'Aucun certificat SSL détecté' => 'No SSL certificate detected',
+        'Le certificat SSL ne correspond pas à ce domaine' => 'The SSL certificate does not match this domain',
+        "Certificat SSL présent, mais la page n'a pas répondu à temps pour le vérifier" => 'SSL certificate present, but the page did not respond in time to verify it',
+        "Le certificat SSL n'est pas reconnu (autosigné ou chaîne incomplète)" => 'The SSL certificate is not trusted (self-signed or incomplete chain)',
+        'sitemap.xml trouvé' => 'sitemap.xml found',
+        'Sitemap trouvé via robots.txt' => 'Sitemap found through robots.txt',
+        'Aucun sitemap XML trouvé' => 'No XML sitemap found',
+        'robots.txt trouvé' => 'robots.txt found',
+        'Aucun robots.txt valide trouvé' => 'No valid robots.txt found',
+        'Choisissez une seule version (avec ou sans www) et redirigez l\'autre vers elle en 301.' => 'Pick one version (with or without www) and 301-redirect the other to it.',
+        'Redirection WWW non vérifiable : le domaine ne répond pas' => 'WWW redirect could not be checked: the domain does not respond',
+        'Une seule version du domaine existe (avec ou sans www)' => 'Only one version of the domain exists (with or without www)',
+        'Les versions avec et sans www mènent à une seule adresse' => 'The www and non-www versions lead to a single address',
+        'Les versions avec et sans www répondent toutes les deux, sans redirection' => 'The www and non-www versions both respond, with no redirect',
+
         // ── ToolsApiController: envelope ─────────────────────────────────
         "Cet outil nécessite des identifiants d'API qui ne sont pas configurés." => 'This tool requires API credentials that are not configured.',
         "Aucune donnée estimée n'est renvoyée : ces métriques ne peuvent pas être calculées à partir du HTML de la page." => "No estimated data is returned: these metrics cannot be calculated from the page's HTML.",
@@ -361,6 +393,16 @@ return (static function (): array {
     ];
 
     $patterns = [
+        // ── SEO foundations score (SeoFoundationsTool) ───────────────────
+        'Le serveur répond par une erreur (HTTP {code})' => 'The server responds with an error (HTTP {code})',
+        'Le domaine répond, mais refuse notre robot (HTTP {code})' => 'The domain responds but refuses our bot (HTTP {code})',
+        "La page d'accueil renvoie une erreur (HTTP {code})" => 'The homepage returns an error (HTTP {code})',
+        'Le domaine répond (HTTP {code})' => 'The domain responds (HTTP {code})',
+        'Le certificat SSL expire dans {n} jours' => 'The SSL certificate expires in {n} days',
+        "Certificat SSL valide jusqu'au {date}" => 'SSL certificate valid until {date}',
+        'Le certificat SSL a expiré le {date}' => 'The SSL certificate expired on {date}',
+        'La version {host} existe mais ne fonctionne pas en HTTPS' => 'The {host} version exists but does not work over HTTPS',
+
         // ── Heading analyzer ─────────────────────────────────────────────
         'Plusieurs H1 détectés ({n}). Un seul H1 par page.' => 'Multiple H1s detected ({n}). Use only one H1 per page.',
         'Rupture de hiérarchie : H{from} → H{to} (niveau H{skipped} sauté) avant « {text} »' => 'Hierarchy break: H{from} → H{to} (level H{skipped} skipped) before "{text}"',
