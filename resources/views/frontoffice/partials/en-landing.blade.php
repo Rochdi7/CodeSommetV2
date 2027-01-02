@@ -37,7 +37,7 @@
                 <p class="text-sm sm:text-base lg:text-lg text-[var(--text-secondary)] leading-relaxed max-w-3xl mx-auto">{{ __($ns.'.intro') }}</p>
             </div>
             <div class="flex flex-col sm:flex-row justify-center gap-3 sm:gap-4">
-                <a target="_blank" rel="noopener noreferrer" class="group relative inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full overflow-hidden w-full sm:w-auto bg-black hover:bg-black/90 transition-colors" style="border-radius:118px" href="https://app.eu.cal.com/code-sommet/new-client-meeting"><span class="relative text-[15px] font-semibold text-white z-10">{{ __($ns.'.cta_primary') }}</span></a>
+                <a data-cal-link="code-sommet/new-client-meeting" data-cal-namespace="new-client-meeting" data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}' class="group relative inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full overflow-hidden w-full sm:w-auto bg-black hover:bg-black/90 transition-colors" style="border-radius:118px" href="https://app.eu.cal.com/code-sommet/new-client-meeting"><span class="relative text-[15px] font-semibold text-white z-10">{{ __($ns.'.cta_primary') }}</span></a>
                 <a class="group relative inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full border-2 border-[#0F0F0F]/20 hover:border-[#00AEEF] hover:bg-[#00AEEF]/5 transition-all w-full sm:w-auto" href="{{ route('get-quote') }}"><span class="text-[15px] font-semibold text-[#0F0F0F]">{{ __($ns.'.cta_secondary') }}</span></a>
             </div>
             <div class="flex flex-wrap items-center justify-center gap-6 md:gap-8 text-sm md:text-base pt-4">
@@ -194,7 +194,7 @@
                 <h2 class="mx-auto max-w-4xl px-2 text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold tracking-tight text-white" style="font-family:var(--font-display)">{{ __($ns.'.cta_title') }}</h2>
                 <p class="cta-elite__sub">{{ __($ns.'.cta_sub') }}</p>
                 <div class="cta-elite__actions flex flex-col sm:flex-row justify-center items-center gap-4">
-                    <a class="group relative inline-flex items-center gap-3 px-8 py-4 rounded-full overflow-hidden bg-white" style="border-radius:118px" href="{{ route('get-quote') }}"><span class="relative z-10 text-base md:text-lg font-medium tracking-tight text-black">{{ __($ns.'.cta_primary_bottom') }}</span></a>
+                    <a class="group relative inline-flex items-center gap-3 px-8 py-4 rounded-full overflow-hidden bg-white" style="border-radius:118px" data-cal-link="code-sommet/new-client-meeting" data-cal-namespace="new-client-meeting" data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}' href="https://app.eu.cal.com/code-sommet/new-client-meeting"><span class="relative z-10 text-base md:text-lg font-medium tracking-tight text-black">{{ __($ns.'.cta_primary_bottom') }}</span></a>
                     <a class="group relative inline-flex items-center gap-3 px-8 py-4 rounded-full overflow-hidden border-2 border-white/30 bg-transparent hover:bg-white/10 transition-colors" style="border-radius:118px" href="{{ route('tool', 'website-analyzer') }}"><span class="relative z-10 text-base md:text-lg font-medium tracking-tight text-white">{{ __($ns.'.cta_tool') }}</span></a>
                 </div>
                 <p class="cta-elite__note">{{ __($ns.'.cta_note') }}</p>

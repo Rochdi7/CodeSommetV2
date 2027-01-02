@@ -1,15 +1,36 @@
 {{-- Cal.com Element-Click Embed (new-client-meeting) — chargé à la première
      interaction (scroll/pointeur/clavier) ou au survol d'un bouton de
      réservation, au lieu de chaque pageview : l'embed (~24 KB + sous-ressources)
-     sort de la trace Lighthouse et du chemin critique. Un filet de sécurité en
-     phase capture rejoue le clic si l'utilisateur clique avant que l'embed ait
-     fini de charger, donc la réservation fonctionne dès le tout premier clic. --}}
+     sort de la trace Lighthouse et du chemin critique.
+
+     Ce script est le seul à ouvrir la fenêtre : un clic sur [data-cal-link]
+     annule toujours la navigation du lien (href="#", nouvel onglet) puis ouvre
+     une seule fenêtre, tout de suite si l'embed est prêt, sinon dès qu'il l'est.
+     L'écouteur de clic de Cal est neutralisé (voir guard), sinon il en ouvrirait
+     une deuxième. Si l'embed ne charge pas, le clic mène à la page de réservation.
+
+     Langue : Cal choisit la langue du calendrier d'après celle du navigateur
+     (Accept-Language). Aucun paramètre d'URL ni option de l'embed ne la change ;
+     seul le réglage « Interface language » du type d'événement, dans Cal, peut
+     la fixer. $calLinks permet donc un type d'événement par langue du site. --}}
+@php
+    $calLinks = [
+        'fr' => 'code-sommet/new-client-meeting',
+        'en' => 'code-sommet/new-client-meeting',
+    ];
+    $calLink = $calLinks[app()->getLocale()] ?? $calLinks['fr'];
+@endphp
 <script type="text/javascript">
     (function() {
-        var SRC = "https://app.cal.eu/embed/embed.js";
+        var ORIGIN = "https://app.cal.eu";
+        var SRC = ORIGIN + "/embed/embed.js";
+        var NS = "new-client-meeting";
+        var LINK = @json($calLink);
         var started = false;
         var ready = false;
-        var pendingClick = null;
+        var failed = false;
+        var pending = null; // bouton cliqué avant que l'embed soit prêt
+        var calApi = null;
 
         function loadCal() {
             if (started) return;
@@ -45,30 +66,56 @@
                     p(cal, ar);
                 };
             })(window, SRC, "init");
-            Cal("init", "new-client-meeting", {
-                origin: "https://app.cal.eu"
+            Cal("init", NS, {
+                origin: ORIGIN
             });
-            Cal.ns["new-client-meeting"]("ui", {
+            calApi = Cal.ns[NS];
+            calApi("ui", {
                 "hideEventTypeDetails": false,
                 "layout": "month_view"
             });
 
+            // L'écouteur de clic de Cal passe par Cal.ns[NS]('modal') : on ignore
+            // cet appel-là, openModal() utilise calApi directement.
+            var guard = function() {
+                if (arguments[0] !== "modal") calApi.apply(null, arguments);
+            };
+            guard.q = calApi.q;
+            Cal.ns[NS] = guard;
+
             var s = document.head.querySelector('script[src="' + SRC + '"]');
-            if (s) {
-                s.addEventListener('load', function() {
-                    ready = true;
-                    if (pendingClick) {
-                        var btn = pendingClick;
-                        pendingClick = null;
-                        // Laisse l'embed scanner les data-cal-link, puis rejoue le clic.
-                        setTimeout(function() {
-                            btn.click();
-                        }, 80);
-                    }
-                });
-            } else {
+            s.addEventListener('load', function() {
                 ready = true;
+                if (pending) openModal(pending);
+                pending = null;
+            });
+            s.addEventListener('error', function() {
+                failed = true;
+                if (pending) goToBookingPage();
+            });
+        }
+
+        // Embed bloqué ou indisponible : page de réservation, même onglet.
+        function goToBookingPage() {
+            window.location.assign(ORIGIN + "/" + LINK);
+        }
+
+        function openModal(btn) {
+            // Double clic : une fenêtre est déjà ouverte. Une fenêtre fermée reste
+            // dans la page, masquée : on la retire avant d'en ouvrir une autre.
+            var boxes = document.querySelectorAll('cal-modal-box');
+            for (var i = 0; i < boxes.length; i++) {
+                if (window.getComputedStyle(boxes[i]).visibility !== 'hidden') return;
+                boxes[i].remove();
             }
+            var config = {};
+            try {
+                config = JSON.parse(btn.getAttribute('data-cal-config')) || {};
+            } catch (e) { /* configuration absente ou invalide */ }
+            calApi("modal", {
+                calLink: LINK,
+                config: config
+            });
         }
 
         function warm() {
@@ -86,15 +133,23 @@
             if (e.target && e.target.closest && e.target.closest('[data-cal-link]')) loadCal();
         }, { passive: true });
 
-        // Filet de sécurité : clic avant que l'embed soit prêt → on retient le
-        // bouton et on rejoue le clic une fois embed.js chargé.
+        function calButton(e) {
+            return e.target && e.target.closest ? e.target.closest('[data-cal-link]') : null;
+        }
+
         document.addEventListener('click', function(e) {
-            var btn = e.target && e.target.closest && e.target.closest('[data-cal-link]');
-            if (!btn || ready) return;
+            var btn = calButton(e);
+            if (!btn) return;
             e.preventDefault();
-            e.stopPropagation();
-            pendingClick = btn;
+            if (ready) return openModal(btn);
+            if (failed) return goToBookingPage();
+            pending = btn;
             loadCal();
+        }, true);
+
+        // Clic molette : sans cela, href="#" ouvre une copie de la page.
+        document.addEventListener('auxclick', function(e) {
+            if (e.button === 1 && calButton(e)) e.preventDefault();
         }, true);
     })();
 </script>
