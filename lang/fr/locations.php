@@ -11,7 +11,7 @@ return [
     'text_0' => 'Réalisations',
     'text_1' => '+ Villes dans le Monde',
     'text_2' => 'Nous Créons des Sites Web Pour les Entreprises',
-    'text_3' => 'Des sites web alimentés par l\'IA aux tableaux de bord intelligents, nous livrons des solutions web de pointe adaptées à votre marché local sur 4 continents.',
+    'text_3' => 'Des sites web alimentés par l\'IA aux tableaux de bord intelligents, nous travaillons depuis Marrakech, à distance, avec des entreprises sur 4 continents.',
     'text_4' => 'Démarrer Votre Projet',
     'text_5' => 'Égypte',
     'text_6' => 'Nigéria',
@@ -93,4 +93,6 @@ return [
     'x_by_sector' => 'Vous cherchez une expertise par secteur plutôt que
 par ville&nbsp;?',
     'x_see_sectors' => 'voir nos spécialisations sectorielles',
+    'x_city_dubai' => 'Dubaï',
+    'x_city_cairo' => 'Le Caire',
 ];

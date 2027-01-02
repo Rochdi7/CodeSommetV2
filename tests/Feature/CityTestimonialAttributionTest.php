@@ -22,6 +22,8 @@ class CityTestimonialAttributionTest extends TestCase
         '/helped (businesses (based )?in [A-Z]|(?!Moroccan )[A-Z][a-z]+( [A-Z][a-z]+)? businesses)/',
         '/See why (businesses in [A-Z]|[A-Z][a-z]+( [A-Z][a-z]+)? ?businesses) choose CodeSommet/',
         '/Trusted by (businesses in [A-Z]|(?!Moroccan )[A-Z][a-z]+( [A-Z][a-z]+)? businesses)/',
+        '/Real results (from|delivered (for|with)) (businesses in )?(?!Moroccan )[A-Z]/',
+        '/Contact our (?!team)[A-Z][a-z]+( [A-Z][a-z]+)? team/',
     ];
 
     private const FR_PATTERNS = [
@@ -30,6 +32,8 @@ class CityTestimonialAttributionTest extends TestCase
         '/aidé des entreprises/u',
         '/Histoires de (succès|réussite) (de|à|d\')/iu',
         '/Approuvé par les entreprises (de|d\')/iu',
+        '/résultats (obtenus avec des entreprises|réels) (de |d\')/iu',
+        '/Contactez notre équipe (de |d\')[A-Z]/u',
     ];
 
     private function cityPaths(): array

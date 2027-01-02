@@ -11,7 +11,7 @@ return [
     'text_0' => 'Our Work',
     'text_1' => '+ Cities Worldwide',
     'text_2' => 'We Build Websites for Businesses',
-    'text_3' => 'From AI-powered websites to smart dashboards, we deliver cutting-edge web solutions tailored to your local market across 4 continents.',
+    'text_3' => 'From AI-powered websites to smart dashboards, we work remotely from Marrakech with businesses across 4 continents.',
     'text_4' => 'Start Your Project',
     'text_5' => 'Egypt',
     'text_6' => 'Nigeria',
@@ -92,4 +92,6 @@ return [
     'x_country_switzerland' => 'Switzerland',
     'x_by_sector' => 'Looking for industry expertise rather than a city?',
     'x_see_sectors' => 'see our industry specializations',
+    'x_city_dubai' => 'Dubai',
+    'x_city_cairo' => 'Cairo',
 ];

@@ -160,7 +160,7 @@
                     </div>
                     <h2 class="font-heading font-semibold tracking-tight text-[var(--text-3xl)] md:text-[var(--text-4xl)] lg:text-[var(--text-5xl)] mb-4"
                         style="font-family:var(--font-heading)">
-                        {{ __('locations/web-development-company-barcelona.text_3') }} <!-- -->{{ __('locations/web-development-company-barcelona.x_barcelone') }}<!-- -->?
+                        {{ __('locations/web-development-company-barcelona.text_3') }} <!-- -->{{ __('locations/web-development-company-barcelona.x_barcelone') }}<!-- -->{{ __('shared.x_qmark') }}
                     </h2>
                     <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">
                         {{ __('locations/web-development-company-barcelona.sw_2862') }}</p>
@@ -375,9 +375,7 @@
                                 class="font-semibold text-[#0F0F0F] whitespace-nowrap">{{ __('locations/web-development-company-barcelona.x_accompagnement_continu') }}</span>
                         </div>
                     </div>
-                    <p class="text-xs md:text-sm text-[#0F0F0F]/60 max-w-xl mx-auto px-4">{{ __('locations/web-development-company-barcelona.x_une_approche_pensee_pour') }}
-                        <!-- -->{{ __('locations/web-development-company-barcelona.x_barcelone') }}<!-- -->{{ __('locations/web-development-company-barcelona.ml_889') }}
-                    </p>
+                    <p class="text-xs md:text-sm text-[#0F0F0F]/60 max-w-xl mx-auto px-4">{{ __('locations/web-development-company-barcelona.att_trusted_sub') }}</p>
                 </div>
             </div>
         </section>
@@ -430,7 +428,7 @@
                                         <li class="flex items-start text-xs text-[var(--text-secondary)]"><span
                                                 class="mr-2" style="color: rgb(255, 101, 0);">•</span><span>{{ __('locations/web-development-company-barcelona.x_applications_wallet') }}</span></li>
                                     </ul><a class="inline-flex items-center text-sm font-medium hover:underline mt-auto"
-                                        href="{{ lurl('/our-work/glamworlds') }}"
+                                        href="{{ lurl('/our-work/hssabek') }}"
                                         style="color: rgb(255, 101, 0);">{{ __('locations/web-development-company-barcelona.text_7') }}<svg
                                             class="w-4 h-4 ml-1" fill="none" viewBox="0 0 24 24"
                                             stroke="currentColor">
@@ -630,7 +628,7 @@
                             stroke-linejoin="round" class="lucide lucide-briefcase w-4 h-4 mr-2" aria-hidden="true">
                             <path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
                             <rect width="20" height="14" x="2" y="6" rx="2"></rect>
-                        </svg>{{ __('locations/web-development-company-barcelona.text_11') }} <!-- -->{{ __('locations/web-development-company-barcelona.x_barcelone') }}
+                        </svg>{{ __('locations/web-development-company-barcelona.pf_label') }}
                     </div>
                     <h2 class="font-heading font-semibold tracking-tight text-[var(--text-3xl)] md:text-[var(--text-4xl)] lg:text-[var(--text-5xl)] mb-4"
                         style="font-family:var(--font-heading)">
@@ -791,7 +789,7 @@
                             alt="{{ __('locations/web-development-company-barcelona.attr_1459') }}" decoding="async"
                             class="object-contain"
                             style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;color:transparent"
-                            loading="lazy" src="{{ asset('images/new-flyers/proptech-real-estate-platform-development.webp') }}" /></div>
+                            loading="lazy" src="{{ asset('videos/thumbs/morocco-quest-travel-website-showcase.jpg') }}" /></div>
                 </div>
                 <div class="grid lg:grid-cols-2 gap-8 mb-12">
                     <div
@@ -832,8 +830,9 @@
                             <div class="text-xl font-bold text-[#0F0F0F] hd-3" style="font-family:var(--font-heading)">{{ __('locations/web-development-company-barcelona.x_notre_solution') }}</div>
                         </div>
                         <p class="text-[#0F0F0F]/70 leading-relaxed">
-                            {{ __('locations/web-development-company-barcelona.ml_908') }}<!-- --> {{ __('locations/web-development-company-barcelona.x_decouvrez_notre_expertise_en') }} <a href="{{ route('service', 'real-estate-website-development') }}"
-                                class="text-[#00AEEF] font-semibold hover:underline">{{ __('locations/web-development-company-barcelona.x_developpement_de_plateformes_immobilieres') }}</a>.</p>
+                            {{ __('locations/web-development-company-barcelona.ml_908') }} <a
+                                    class="text-[#00AEEF] font-semibold hover:underline"
+                                    href="{{ route('case-study', 'morocco-quest') }}">{{ __('locations/web-development-company-barcelona.ap_link') }}</a>.</p>
                     </div>
                 </div>
                 <div class="bg-gradient-to-br from-[#00AEEF] to-[#0071BC] rounded-3xl p-8 md:p-10 text-white mb-12">
@@ -890,11 +889,9 @@
                             class="px-4 py-2 bg-[#F8F8F8] border border-[#0F0F0F]/10 rounded-full text-sm font-medium text-[#0F0F0F] hover:border-[#00AEEF]/30 hover:bg-[#00AEEF]/5 transition-all">React</span><span
                             class="px-4 py-2 bg-[#F8F8F8] border border-[#0F0F0F]/10 rounded-full text-sm font-medium text-[#0F0F0F] hover:border-[#00AEEF]/30 hover:bg-[#00AEEF]/5 transition-all">Supabase</span><span
                             class="px-4 py-2 bg-[#F8F8F8] border border-[#0F0F0F]/10 rounded-full text-sm font-medium text-[#0F0F0F] hover:border-[#00AEEF]/30 hover:bg-[#00AEEF]/5 transition-all">{{ __('locations/web-development-company-barcelona.x_api_whatsapp_business') }}</span><span
-                            class="px-4 py-2 bg-[#F8F8F8] border border-[#0F0F0F]/10 rounded-full text-sm font-medium text-[#0F0F0F] hover:border-[#00AEEF]/30 hover:bg-[#00AEEF]/5 transition-all">Network
-                            International</span><span
-                            class="px-4 py-2 bg-[#F8F8F8] border border-[#0F0F0F]/10 rounded-full text-sm font-medium text-[#0F0F0F] hover:border-[#00AEEF]/30 hover:bg-[#00AEEF]/5 transition-all">Google
-                            Maps API</span><span
-                            class="px-4 py-2 bg-[#F8F8F8] border border-[#0F0F0F]/10 rounded-full text-sm font-medium text-[#0F0F0F] hover:border-[#00AEEF]/30 hover:bg-[#00AEEF]/5 transition-all">{{ __('locations/web-development-company-barcelona.x_recherche_ia') }}</span></div>
+                            class="px-4 py-2 bg-[#F8F8F8] border border-[#0F0F0F]/10 rounded-full text-sm font-medium text-[#0F0F0F] hover:border-[#00AEEF]/30 hover:bg-[#00AEEF]/5 transition-all">Laravel</span><span
+                            class="px-4 py-2 bg-[#F8F8F8] border border-[#0F0F0F]/10 rounded-full text-sm font-medium text-[#0F0F0F] hover:border-[#00AEEF]/30 hover:bg-[#00AEEF]/5 transition-all">Google Maps API</span><span
+                            class="px-4 py-2 bg-[#F8F8F8] border border-[#0F0F0F]/10 rounded-full text-sm font-medium text-[#0F0F0F] hover:border-[#00AEEF]/30 hover:bg-[#00AEEF]/5 transition-all">Schema.org</span></div>
                 </div>
             </div>
         </section>
@@ -1035,8 +1032,7 @@
                                 <div class="flex flex-col"><span
                                         class="text-lg md:text-xl font-medium text-white/70 mb-1">{{ __('locations/web-development-company-barcelona.text_26') }}</span>
                                     <div class="flex items-end gap-2"><span
-                                            class="text-5xl md:text-6xl font-bold">{{ __('locations/web-development-company-barcelona.text_27') }}</span><span
-                                            class="text-white/50 text-xl mb-2">{{ __('locations/web-development-company-barcelona.text_28') }}</span>
+                                            class="text-3xl md:text-4xl font-bold">{{ __('locations/web-development-company-barcelona.text_27') }}</span>
                                     </div>
                                     <p class="text-white/60 text-sm mt-2">
                                         {{ __('locations/web-development-company-barcelona.ml_920') }}</p>
@@ -1192,8 +1188,8 @@
                                         class="text-lg md:text-xl font-medium text-black/60 mb-1">{{ __('locations/web-development-company-barcelona.text_38') }}</span>
                                     <div class="flex items-end gap-2">
                                         <div class="relative overflow-hidden" style="height:fit-content"><span
-                                                class="text-5xl md:text-6xl font-bold block transition-all duration-500 ease-in-out translate-y-full opacity-0 absolute top-0 left-0">{{ __('locations/web-development-company-barcelona.text_39') }}</span><span
-                                                class="text-5xl md:text-6xl font-bold block transition-all duration-500 ease-in-out translate-y-0 opacity-100">{{ __('locations/web-development-company-barcelona.text_40') }}</span>
+                                                class="text-3xl md:text-4xl font-bold block transition-all duration-500 ease-in-out translate-y-full opacity-0 absolute top-0 left-0">{{ __('locations/web-development-company-barcelona.price_on_request') }}</span><span
+                                                class="text-3xl md:text-4xl font-bold block transition-all duration-500 ease-in-out translate-y-0 opacity-100">{{ __('locations/web-development-company-barcelona.price_on_request') }}</span>
                                         </div>
                                     </div>
                                     <p class="text-black/60 text-sm mt-2">
@@ -1277,8 +1273,7 @@
                         </svg>{{ __('locations/web-development-company-barcelona.x_pourquoi_nous_choisir') }}
                     </div>
                     <h2 class="font-heading font-semibold tracking-tight text-[var(--text-3xl)] md:text-[var(--text-4xl)] lg:text-[var(--text-5xl)] mb-4"
-                        style="font-family:var(--font-heading)">CodeSommet <!-- -->{{ __('locations/web-development-company-barcelona.x_barcelone') }}<!-- -->
-                        {{ __('locations/web-development-company-barcelona.text_43') }}</h2>
+                        style="font-family:var(--font-heading)">{{ __('locations/web-development-company-barcelona.text_43') }}</h2>
                     <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">{{ __('locations/web-development-company-barcelona.att_why_intro') }}</p>
                 </div>
                 <div class="max-w-5xl mx-auto">
@@ -1292,8 +1287,7 @@
                                     <div
                                         class="inline-flex items-center justify-center gap-1 md:gap-2 px-2 md:px-3 py-1 md:py-1.5 bg-[#00AEEF]/10 rounded-full max-w-full">
                                         <div class="w-1.5 h-1.5 md:w-2 md:h-2 rounded-full bg-[#00AEEF] flex-shrink-0"></div><span
-                                            class="font-bold text-xs md:text-sm text-[#00AEEF] text-center leading-tight break-words">CodeSommet
-                                            <!-- -->{{ __('locations/web-development-company-barcelona.x_barcelone') }}</span>
+                                            class="font-bold text-xs md:text-sm text-[#00AEEF] text-center leading-tight break-words">CodeSommet</span>
                                     </div>
                                 </div>
                                 <div class="p-3 md:p-4 text-center font-semibold text-[#0F0F0F]/60 text-xs md:text-sm break-words leading-tight">
@@ -1413,13 +1407,13 @@
                                 <div class="p-3 md:p-4 font-medium text-xs md:text-sm text-[#0F0F0F]">
                                     {{ __('locations/web-development-company-barcelona.text_46') }}</div>
                                 <div class="p-3 md:p-4 text-center bg-[#00AEEF]/5"><span
-                                        class="text-sm font-bold text-[#0F0F0F]">{{ __('locations/web-development-company-barcelona.text_47') }}</span>
+                                        class="text-sm font-bold text-[#0F0F0F]">{{ __('locations/web-development-company-barcelona.price_on_request') }}</span>
                                 </div>
                                 <div class="p-3 md:p-4 text-center"><span
-                                        class="text-sm text-[#0F0F0F]/60">{{ __('locations/web-development-company-barcelona.text_48') }}</span>
+                                        class="text-sm text-[#0F0F0F]/60">{{ __('locations/web-development-company-barcelona.cmp_varies') }}</span>
                                 </div>
                                 <div class="p-3 md:p-4 text-center"><span
-                                        class="text-sm text-[#0F0F0F]/60">{{ __('locations/web-development-company-barcelona.text_49') }}</span>
+                                        class="text-sm text-[#0F0F0F]/60">{{ __('locations/web-development-company-barcelona.cmp_varies') }}</span>
                                 </div>
                             </div>
                             <div

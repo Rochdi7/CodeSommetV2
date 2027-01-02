@@ -343,9 +343,7 @@
                                         </div>
                                     </div>
                                     <h3 class="text-xl font-bold text-gray-900 mb-3 flex-shrink-0">{{ __('locations/web-development-company-san-francisco.x_modern_tech_stack') }}</h3>
-                                    <p class="text-gray-600 text-sm leading-relaxed flex-grow">Next.js 15, React,
-                                        TypeScript, Supabase, OpenAI, Claude - technologies that attract San
-                                        Francisco&#x27;s top engineering talent.</p>
+                                    <p class="text-gray-600 text-sm leading-relaxed flex-grow">{{ __('locations/web-development-company-san-francisco.stack_text') }}</p>
                                     <div class="mt-6 pt-6 border-t border-gray-50 flex-shrink-0"></div>
                                 </div>
                             </div>
@@ -364,10 +362,22 @@
                         class="flex flex-wrap items-center justify-center gap-3 md:gap-6 lg:gap-8 text-sm md:text-base lg:text-lg mb-6">
                         <div class="flex items-center gap-2">
                             <div class="w-1.5 h-1.5 md:w-2 md:h-2 rounded-full bg-[#00AEEF] flex-shrink-0"></div><span
-                                class="font-semibold text-[#0F0F0F] whitespace-nowrap">{{ __('locations/web-development-company-san-francisco.text_8') }}
-                                </p>
+                                class="font-semibold text-[#0F0F0F] whitespace-nowrap">{{ __('locations/web-development-company-san-francisco.text_8') }}</span>
+                        </div>
+                        <div class="hidden sm:block w-px h-4 bg-[#0F0F0F]/20"></div>
+                        <div class="flex items-center gap-2">
+                            <div class="w-1.5 h-1.5 md:w-2 md:h-2 rounded-full bg-[#00AEEF] flex-shrink-0"></div><span
+                                class="font-semibold text-[#0F0F0F] whitespace-nowrap">{{ __('locations/web-development-company-san-francisco.band_conversion') }}</span>
+                        </div>
+                        <div class="hidden sm:block w-px h-4 bg-[#0F0F0F]/20"></div>
+                        <div class="flex items-center gap-2">
+                            <div class="w-1.5 h-1.5 md:w-2 md:h-2 rounded-full bg-[#00AEEF] flex-shrink-0"></div><span
+                                class="font-semibold text-[#0F0F0F] whitespace-nowrap">{{ __('locations/web-development-company-san-francisco.band_countries') }}</span>
                         </div>
                     </div>
+                    <p class="text-xs md:text-sm text-[#0F0F0F]/60 max-w-xl mx-auto px-4">{{ __('locations/web-development-company-san-francisco.att_trusted_sub') }}</p>
+                </div>
+            </div>
         </section>
         <section class="w-full py-24 md:py-32 bg-[#F8F8F8]">
             <div class="w-full mx-auto px-[var(--container-padding)] max-w-[var(--container-max)]">
@@ -399,7 +409,7 @@
                                 <div class="relative h-72 overflow-hidden rounded-[14px] bg-[#F3F4F6] flex-shrink-0">
                                     <div
                                         class="absolute top-0 left-0 right-0 h-[115%] flex items-end justify-center translate-y-[10%]">
-                                        <img alt="FinTech illustration" loading="lazy" width="500" height="500"
+                                        <img alt="{{ __('locations/web-development-company-san-francisco.ind1_alt') }}" loading="lazy" width="500" height="500"
                                             decoding="async" class="w-full h-full object-contain object-bottom px-4"
                                             src="{{ asset('images/new-flyers/fintech-website-development-secure-payments.webp') }}" style="color: transparent;">
                                     </div>
@@ -418,7 +428,7 @@
                                         <li class="flex items-start text-xs text-[var(--text-secondary)]"><span
                                                 class="mr-2" style="color: rgb(255, 101, 0);">•</span><span>{{ __('locations/web-development-company-san-francisco.x_wallet_apps') }}</span></li>
                                     </ul><a class="inline-flex items-center text-sm font-medium hover:underline mt-auto"
-                                        href="{{ lurl('/our-work/glamworlds') }}"
+                                        href="{{ lurl('/our-work/hssabek') }}"
                                         style="color: rgb(255, 101, 0);">{{ __('locations/web-development-company-san-francisco.text_11') }}<svg
                                             class="w-4 h-4 ml-1" fill="none" viewBox="0 0 24 24"
                                             stroke="currentColor">
@@ -436,7 +446,7 @@
                                 <div class="relative h-72 overflow-hidden rounded-[14px] bg-[#F3F4F6] flex-shrink-0">
                                     <div
                                         class="absolute top-0 left-0 right-0 h-[115%] flex items-end justify-center translate-y-[10%]">
-                                        <img alt="Legal Practice illustration" loading="lazy" width="500"
+                                        <img alt="{{ __('locations/web-development-company-san-francisco.ind2_alt') }}" loading="lazy" width="500"
                                             height="500" decoding="async"
                                             class="w-full h-full object-contain object-bottom px-4"
                                             src="{{ asset('images/new-flyers/legal-practice-website-development.webp') }}"
@@ -467,7 +477,7 @@
                                 <div class="relative h-72 overflow-hidden rounded-[14px] bg-[#F3F4F6] flex-shrink-0">
                                     <div
                                         class="absolute top-0 left-0 right-0 h-[115%] flex items-end justify-center translate-y-[10%]">
-                                        <img alt="Consulting Firms illustration" loading="lazy" width="500"
+                                        <img alt="{{ __('locations/web-development-company-san-francisco.ind3_alt') }}" loading="lazy" width="500"
                                             height="500" decoding="async"
                                             class="w-full h-full object-contain object-bottom px-4"
                                             src="{{ asset('images/new-flyers/consulting-firm-website-development.webp') }}" style="color: transparent;">
@@ -501,7 +511,7 @@
                                 <div class="relative h-72 overflow-hidden rounded-[14px] bg-[#F3F4F6] flex-shrink-0">
                                     <div
                                         class="absolute top-0 left-0 right-0 h-[115%] flex items-end justify-center translate-y-[10%]">
-                                        <img alt="Healthcare illustration" loading="lazy" width="500" height="500"
+                                        <img alt="{{ __('locations/web-development-company-san-francisco.ind4_alt') }}" loading="lazy" width="500" height="500"
                                             decoding="async" class="w-full h-full object-contain object-bottom px-4"
                                             src="{{ asset('images/new-flyers/healthcare-website-development-doctor.webp') }}" style="color: transparent;">
                                     </div>
@@ -536,7 +546,7 @@
                                 <div class="relative h-72 overflow-hidden rounded-[14px] bg-[#F3F4F6] flex-shrink-0">
                                     <div
                                         class="absolute top-0 left-0 right-0 h-[115%] flex items-end justify-center translate-y-[10%]">
-                                        <img alt="Real Estate illustration" loading="lazy" width="500" height="500"
+                                        <img alt="{{ __('locations/web-development-company-san-francisco.ind5_alt') }}" loading="lazy" width="500" height="500"
                                             decoding="async" class="w-full h-full object-contain object-bottom px-4"
                                             src="{{ asset('images/new-flyers/real-estate-website-development.webp') }}" style="color: transparent;">
                                     </div>
@@ -567,7 +577,7 @@
                                 <div class="relative h-72 overflow-hidden rounded-[14px] bg-[#F3F4F6] flex-shrink-0">
                                     <div
                                         class="absolute top-0 left-0 right-0 h-[115%] flex items-end justify-center translate-y-[10%]">
-                                        <img alt="SaaS Platforms illustration" loading="lazy" width="500"
+                                        <img alt="{{ __('locations/web-development-company-san-francisco.ind6_alt') }}" loading="lazy" width="500"
                                             height="500" decoding="async"
                                             class="w-full h-full object-contain object-bottom px-4"
                                             src="{{ asset('images/new-flyers/saas-platform-development.webp') }}"
@@ -618,7 +628,7 @@
                             stroke-linejoin="round" class="lucide lucide-briefcase w-4 h-4 mr-2" aria-hidden="true">
                             <path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
                             <rect width="20" height="14" x="2" y="6" rx="2"></rect>
-                        </svg>{{ __('locations/web-development-company-san-francisco.text_15') }} <!-- -->San Francisco
+                        </svg>{{ __('locations/web-development-company-san-francisco.pf_label') }}
                     </div>
                     <h2 class="font-heading font-semibold tracking-tight text-[var(--text-3xl)] md:text-[var(--text-4xl)] lg:text-[var(--text-5xl)] mb-4"
                         style="font-family:var(--font-heading)">
@@ -1021,8 +1031,7 @@
                             <div class="mb-6">
                                 <div class="flex flex-col"><span
                                         class="text-lg md:text-xl font-medium text-white/70 mb-1">{{ __('locations/web-development-company-san-francisco.text_30') }}</span>
-                                    <div class="flex items-end gap-2"><span class="text-5xl md:text-6xl font-bold">{{ __('locations/web-development-company-san-francisco.x_custom_pricing') }}</span><span
-                                            class="text-white/50 text-xl mb-2">{{ __('locations/web-development-company-san-francisco.text_31') }}</span>
+                                    <div class="flex items-end gap-2"><span class="text-3xl md:text-4xl font-bold">{{ __('locations/web-development-company-san-francisco.x_custom_pricing') }}</span>
                                     </div>
                                     <p class="text-white/60 text-sm mt-2">
                                         {{ __('locations/web-development-company-san-francisco.ml_1119') }}</p>
@@ -1179,8 +1188,8 @@
                                         class="text-lg md:text-xl font-medium text-black/60 mb-1">{{ __('locations/web-development-company-san-francisco.text_40') }}</span>
                                     <div class="flex items-end gap-2">
                                         <div class="relative overflow-hidden" style="height:fit-content"><span
-                                                class="text-5xl md:text-6xl font-bold block transition-all duration-500 ease-in-out translate-y-full opacity-0 absolute top-0 left-0">{{ __('locations/web-development-company-san-francisco.x_custom_pricing_2') }}</span><span
-                                                class="text-5xl md:text-6xl font-bold block transition-all duration-500 ease-in-out translate-y-0 opacity-100">{{ __('locations/web-development-company-san-francisco.x_custom_pricing_2') }}</span></div>
+                                                class="text-3xl md:text-4xl font-bold block transition-all duration-500 ease-in-out translate-y-full opacity-0 absolute top-0 left-0">{{ __('locations/web-development-company-san-francisco.price_on_request') }}</span><span
+                                                class="text-3xl md:text-4xl font-bold block transition-all duration-500 ease-in-out translate-y-0 opacity-100">{{ __('locations/web-development-company-san-francisco.price_on_request') }}</span></div>
                                     </div>
                                     <p class="text-black/60 text-sm mt-2">
                                         {{ __('locations/web-development-company-san-francisco.text_41') }}</p>
@@ -1278,8 +1287,7 @@
                                     <div
                                         class="inline-flex items-center justify-center gap-1 md:gap-2 px-2 md:px-3 py-1 md:py-1.5 bg-[#00AEEF]/10 rounded-full max-w-full">
                                         <div class="w-1.5 h-1.5 md:w-2 md:h-2 rounded-full bg-[#00AEEF] flex-shrink-0"></div><span
-                                            class="font-bold text-xs md:text-sm text-[#00AEEF] text-center leading-tight break-words">CodeSommet
-                                            <!-- -->San Francisco</span>
+                                            class="font-bold text-xs md:text-sm text-[#00AEEF] text-center leading-tight break-words">CodeSommet</span>
                                     </div>
                                 </div>
                                 <div class="p-3 md:p-4 text-center font-semibold text-[#0F0F0F]/60 text-xs md:text-sm break-words leading-tight">
@@ -1399,12 +1407,12 @@
                                 <div class="p-3 md:p-4 font-medium text-xs md:text-sm text-[#0F0F0F]">
                                     {{ __('locations/web-development-company-san-francisco.text_46') }}</div>
                                 <div class="p-3 md:p-4 text-center bg-[#00AEEF]/5"><span
-                                        class="text-sm font-bold text-[#0F0F0F]">{{ __('locations/web-development-company-san-francisco.text_167') }}</span>
+                                        class="text-sm font-bold text-[#0F0F0F]">{{ __('locations/web-development-company-san-francisco.price_on_request') }}</span>
                                 </div>
                                 <div class="p-3 md:p-4 text-center"><span
-                                        class="text-sm text-[#0F0F0F]/60">Premium</span></div>
+                                        class="text-sm text-[#0F0F0F]/60">{{ __('locations/web-development-company-san-francisco.cmp_varies') }}</span></div>
                                 <div class="p-3 md:p-4 text-center"><span
-                                        class="text-sm text-[#0F0F0F]/60">Premium</span></div>
+                                        class="text-sm text-[#0F0F0F]/60">{{ __('locations/web-development-company-san-francisco.cmp_varies') }}</span></div>
                             </div>
                             <div
                                 class="grid grid-cols-4 border-b border-[#0F0F0F]/5 hover:bg-[#F8F8F8]/50 transition-colors bg-[#F8F8F8]/30">

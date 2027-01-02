@@ -79,7 +79,7 @@
                     <div>
                         <h2 class="text-2xl md:text-3xl font-semibold text-[#0F0F0F] mb-6"
                             style="font-family:var(--font-heading);opacity:0;transform:translateY(30px)">{{ __('locations.x_country_morocco') }}<span
-                                class="text-[#0F0F0F]/40 ml-2 text-lg font-normal">(4<!-- --> <!-- -->{{ __('locations.x_cities') }}<!-- -->)</span>
+                                class="text-[#0F0F0F]/40 ml-2 text-lg font-normal">(5<!-- --> <!-- -->{{ __('locations.x_cities') }}<!-- -->)</span>
                         </h2>
                         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4"
                             style="opacity:0;transform:translateY(30px)" data-delay="1"><div class="cs-plain group bg-white rounded-2xl p-5 hover:shadow-xl transition-all duration-300 hover:-translate-y-1 border border-gray-100 card-link">
@@ -288,9 +288,9 @@
                                             </svg></div>
                                         <div>
                                             <div class="text-base font-semibold text-[#0F0F0F] group-hover:text-[#00AEEF] transition-colors hd-3"><a href="{{ route('location', 'dubai') }}" class="stretched-link">
-                                                Dubai</a></div>
+                                                {{ __('locations.x_city_dubai') }}</a></div>
                                             <p class="text-sm text-[#0F0F0F]/60 flex items-center gap-1">
-                                                <span>{{ __('locations.text_426') }}</span><span>UAE</span></p>
+                                                <span>{{ __('locations.text_426') }}</span><span>{{ __('locations.x_country_uae') }}</span></p>
                                         </div>
                                     </div><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
                                         viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
@@ -386,7 +386,7 @@
                                             </svg></div>
                                         <div>
                                             <div class="text-base font-semibold text-[#0F0F0F] group-hover:text-[#00AEEF] transition-colors hd-3"><a href="{{ route('location', 'cairo') }}" class="stretched-link">
-                                                Cairo</a></div>
+                                                {{ __('locations.x_city_cairo') }}</a></div>
                                             <p class="text-sm text-[#0F0F0F]/60 flex items-center gap-1">
                                                 <span>{{ __('locations.text_429') }}</span><span>{{ __('locations.text_5') }}</span>
                                             </p>
@@ -489,7 +489,7 @@
                                             <div class="text-base font-semibold text-[#0F0F0F] group-hover:text-[#00AEEF] transition-colors hd-3"><a href="{{ route('location', 'barcelona') }}" class="stretched-link">
                                                 {{ __('locations.x_city_barcelona') }}</a></div>
                                             <p class="text-sm text-[#0F0F0F]/60 flex items-center gap-1">
-                                                <span>{{ __('locations.text_432') }}</span><span>Spain</span></p>
+                                                <span>{{ __('locations.text_432') }}</span><span>{{ __('locations.x_country_spain') }}</span></p>
                                         </div>
                                     </div><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
                                         viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
@@ -579,7 +579,7 @@
                                             <div class="text-base font-semibold text-[#0F0F0F] group-hover:text-[#00AEEF] transition-colors hd-3"><a href="{{ route('location', 'milan') }}" class="stretched-link">
                                                 Milan</a></div>
                                             <p class="text-sm text-[#0F0F0F]/60 flex items-center gap-1">
-                                                <span>{{ __('locations.text_435') }}</span><span>Italy</span></p>
+                                                <span>{{ __('locations.text_435') }}</span><span>{{ __('locations.x_country_italy') }}</span></p>
                                         </div>
                                     </div><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
                                         viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"

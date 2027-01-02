@@ -63,7 +63,7 @@
                                     <circle cx="12" cy="10" r="3"></circle>
                                 </svg><span
                                     class="text-xs sm:text-sm text-[#0F0F0F]/70">{{ __('locations/web-development-company-london.text_666') }}<!-- -->
-                                    <!-- -->{{ __('locations/web-development-company-london.x_londres') }}<!-- -->, <!-- -->United Kingdom</span>
+                                    <!-- -->{{ __('locations/web-development-company-london.x_londres') }}<!-- -->, <!-- -->{{ __('locations/web-development-company-london.hero_country') }}</span>
                             </div>
                         </div>
                         <div class="space-y-6">
@@ -374,7 +374,7 @@
                                 class="font-semibold text-[#0F0F0F] whitespace-nowrap">{{ __('locations/web-development-company-london.x_clients_dans_plusieurs_pays') }}</span>
                         </div>
                     </div>
-                    <p class="text-xs md:text-sm text-[#0F0F0F]/60 max-w-xl mx-auto px-4">{{ __('locations/web-development-company-london.seo_fix_7d4c4b6b') }}</p>
+                    <p class="text-xs md:text-sm text-[#0F0F0F]/60 max-w-xl mx-auto px-4">{{ __('locations/web-development-company-london.att_trusted_sub') }}</p>
                 </div>
             </div>
         </section>
@@ -427,7 +427,7 @@
                                         <li class="flex items-start text-xs text-[var(--text-secondary)]"><span
                                                 class="mr-2" style="color: rgb(255, 101, 0);">•</span><span>{{ __('locations/web-development-company-london.x_applications_wallet') }}</span></li>
                                     </ul><a class="inline-flex items-center text-sm font-medium hover:underline mt-auto"
-                                        href="{{ lurl('/our-work/glamworlds') }}"
+                                        href="{{ lurl('/our-work/hssabek') }}"
                                         style="color: rgb(255, 101, 0);">{{ __('locations/web-development-company-london.text_8') }}<svg
                                             class="w-4 h-4 ml-1" fill="none" viewBox="0 0 24 24"
                                             stroke="currentColor">
@@ -628,7 +628,7 @@
                             stroke-linejoin="round" class="lucide lucide-briefcase w-4 h-4 mr-2" aria-hidden="true">
                             <path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
                             <rect width="20" height="14" x="2" y="6" rx="2"></rect>
-                        </svg>{{ __('locations/web-development-company-london.text_12') }} <!-- -->{{ __('locations/web-development-company-london.x_londres') }}
+                        </svg>{{ __('locations/web-development-company-london.pf_label') }}
                     </div>
                     <h2 class="font-heading font-semibold tracking-tight text-[var(--text-3xl)] md:text-[var(--text-4xl)] lg:text-[var(--text-5xl)] mb-4"
                         style="font-family:var(--font-heading)">{{ __('locations/web-development-company-london.att_stories_h2') }}</h2>
@@ -1022,8 +1022,7 @@
                             <div class="mb-6">
                                 <div class="flex flex-col"><span
                                         class="text-lg md:text-xl font-medium text-white/70 mb-1">{{ __('locations/web-development-company-london.text_27') }}</span>
-                                    <div class="flex items-end gap-2"><span class="text-5xl md:text-6xl font-bold">{{ __('locations/web-development-company-london.x_sur_mesure') }}</span><span
-                                            class="text-white/50 text-xl mb-2">{{ __('locations/web-development-company-london.text_28') }}</span>
+                                    <div class="flex items-end gap-2"><span class="text-3xl md:text-4xl font-bold">{{ __('locations/web-development-company-london.price_on_request') }}</span>
                                     </div>
                                     <p class="text-white/60 text-sm mt-2">
                                         {{ __('locations/web-development-company-london.ml_1113') }}</p>
@@ -1179,8 +1178,8 @@
                                         class="text-lg md:text-xl font-medium text-black/60 mb-1">{{ __('locations/web-development-company-london.text_37') }}</span>
                                     <div class="flex items-end gap-2">
                                         <div class="relative overflow-hidden" style="height:fit-content"><span
-                                                class="text-5xl md:text-6xl font-bold block transition-all duration-500 ease-in-out translate-y-full opacity-0 absolute top-0 left-0">{{ __('locations/web-development-company-london.x_sur_mesure') }}</span><span
-                                                class="text-5xl md:text-6xl font-bold block transition-all duration-500 ease-in-out translate-y-0 opacity-100">{{ __('locations/web-development-company-london.x_sur_mesure') }}</span></div>
+                                                class="text-3xl md:text-4xl font-bold block transition-all duration-500 ease-in-out translate-y-full opacity-0 absolute top-0 left-0">{{ __('locations/web-development-company-london.price_on_request') }}</span><span
+                                                class="text-3xl md:text-4xl font-bold block transition-all duration-500 ease-in-out translate-y-0 opacity-100">{{ __('locations/web-development-company-london.price_on_request') }}</span></div>
                                     </div>
                                     <p class="text-black/60 text-sm mt-2">
                                         {{ __('locations/web-development-company-london.text_38') }}</p>
@@ -1263,8 +1262,7 @@
                         </svg>{{ __('locations/web-development-company-london.x_pourquoi_nous_choisir') }}
                     </div>
                     <h2 class="font-heading font-semibold tracking-tight text-[var(--text-3xl)] md:text-[var(--text-4xl)] lg:text-[var(--text-5xl)] mb-4"
-                        style="font-family:var(--font-heading)">CodeSommet <!-- -->{{ __('locations/web-development-company-london.x_londres') }}<!-- -->
-                        {{ __('locations/web-development-company-london.text_40') }}</h2>
+                        style="font-family:var(--font-heading)">{{ __('locations/web-development-company-london.text_40') }}</h2>
                     <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">{{ __('locations/web-development-company-london.att_why_intro') }}</p>
                 </div>
                 <div class="max-w-5xl mx-auto">
@@ -1278,8 +1276,7 @@
                                     <div
                                         class="inline-flex items-center justify-center gap-1 md:gap-2 px-2 md:px-3 py-1 md:py-1.5 bg-[#00AEEF]/10 rounded-full max-w-full">
                                         <div class="w-1.5 h-1.5 md:w-2 md:h-2 rounded-full bg-[#00AEEF] flex-shrink-0"></div><span
-                                            class="font-bold text-xs md:text-sm text-[#00AEEF] text-center leading-tight break-words">CodeSommet
-                                            <!-- -->{{ __('locations/web-development-company-london.x_londres') }}</span>
+                                            class="font-bold text-xs md:text-sm text-[#00AEEF] text-center leading-tight break-words">CodeSommet</span>
                                     </div>
                                 </div>
                                 <div class="p-3 md:p-4 text-center font-semibold text-[#0F0F0F]/60 text-xs md:text-sm break-words leading-tight">
@@ -1399,12 +1396,11 @@
                                 <div class="p-3 md:p-4 font-medium text-xs md:text-sm text-[#0F0F0F]">
                                     {{ __('locations/web-development-company-london.text_43') }}</div>
                                 <div class="p-3 md:p-4 text-center bg-[#00AEEF]/5"><span
-                                        class="text-sm font-bold text-[#0F0F0F]">£1,200 - £2,000</span></div>
+                                        class="text-sm font-bold text-[#0F0F0F]">{{ __('locations/web-development-company-london.price_on_request') }}</span></div>
                                 <div class="p-3 md:p-4 text-center"><span
-                                        class="text-sm text-[#0F0F0F]/60">{{ __('locations/web-development-company-london.text_163') }}</span>
+                                        class="text-sm text-[#0F0F0F]/60">{{ __('locations/web-development-company-london.cmp_varies') }}</span>
                                 </div>
-                                <div class="p-3 md:p-4 text-center"><span class="text-sm text-[#0F0F0F]/60">£6
-                                        500+</span></div>
+                                <div class="p-3 md:p-4 text-center"><span class="text-sm text-[#0F0F0F]/60">{{ __('locations/web-development-company-london.cmp_varies') }}</span></div>
                             </div>
                             <div
                                 class="grid grid-cols-4 border-b border-[#0F0F0F]/5 hover:bg-[#F8F8F8]/50 transition-colors bg-[#F8F8F8]/30">

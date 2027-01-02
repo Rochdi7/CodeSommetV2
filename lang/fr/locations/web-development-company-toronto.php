@@ -9,7 +9,7 @@ return [
     'og_description' => 'Développement web pour les entreprises de Toronto : sites sur mesure, tableaux de bord SaaS et e-commerce, livrés à distance par CodeSommet.',
     'twitter_description' => 'Développement web pour les entreprises de Toronto : sites sur mesure, SaaS et e-commerce, livrés à distance.',
     'text_0' => 'Entreprises de Toronto : nous créons des sites web qui génèrent',
-    'text_1' => 'Équipe basée au Maroc',
+    'text_1' => 'Équipe basée à Marrakech',
     'text_2' => 'Livraison en 2 à 5 jours',
     'text_3' => 'Au service des entreprises à',
     'text_4' => 'Pourquoi Choisir CodeSommet in',
@@ -18,11 +18,10 @@ return [
     'text_7' => 'Projets livrés à distance',
     'text_8' => 'avec lesquelles nous avons collaboré',
     'text_9' => 'Nos Secteurs de Spécialisation',
-    'text_10' => 'Voir l\'Étude de Cas',
+    'text_10' => 'Étude de cas : Hssabek, SaaS de facturation',
     'text_11' => 'Santé',
     'text_12' => 'Développement API',
     'text_13' => 'Discuter de vos besoins sectoriels',
-    'text_14' => 'Nos réalisations à',
     'text_15' => 'Histoires de réussite à',
     'text_16' => 'Éducation',
     'text_17' => 'Plateforme d\'inscription en ligne',
@@ -33,14 +32,13 @@ return [
     'text_22' => 'Campagnes e-mail personnalisées selon le comportement de navigation',
     'text_23' => 'Architecture conçue pour absorber les pics de trafic',
     'text_24' => 'Technologies Utilisées',
-    'text_25' => 'Solutions sur mesure, tarification transparente',
+    'text_25' => 'Solutions sur mesure, devis clair et détaillé',
     'text_26' => 'Développement Web',
     'text_27' => 'Contenu professionnel & rédaction',
     'text_28' => 'SEO avancé & optimisation des performances',
     'text_29' => 'Prêt pour l\'intégration des paiements',
     'text_30' => 'Analytique & suivi des conversions',
     'text_31' => 'Demander un Devis',
-    'text_32' => 'par projet',
     'text_33' => 'Obtenir un devis personnalisé',
     'text_34' => '1 projet actif à la fois',
     'text_35' => 'Développement de tableau de bord sur mesure',
@@ -63,7 +61,7 @@ return [
     'text_52' => 'Vous voulez voir plus d\'études de cas ?',
     'text_53' => 'Vous avez encore des questions ?',
     'text_54' => 'Nous Desservons Également',
-    'text_55' => 'Voir Tout Locations',
+    'text_55' => 'Voir Toutes les Villes',
     'text_56' => 'En savoir plus',
     'text_57' => 'En savoir plus',
     'text_58' => 'En savoir plus',
@@ -74,13 +72,12 @@ return [
     'aria_63' => 'Précédent testimonials',
     'text_161' => 'Experts en IA',
     'text_162' => 'Immobilier',
-    'text_163' => 'Prise de rendez-vous en ligne',
+    'text_163' => 'Boutique en ligne et CMS dentaire',
     'text_164' => 'Délai adapté à la portée du projet',
     'text_166' => 'Revue de design',
-    'text_167' => 'Contactez-Nous',
     'text_168' => 'Cliquez ici',
-    'text_368' => 'Créez des chatbots intelligents, des workflows d\'automatisation, une recherche alimentée par l\'IA et des moteurs de recommandation adaptés à Toronto\'s tech-savvy audience.',
-    'text_369' => 'Lancez votre MVP en 2 à 5 jours avec révisions illimitées. Parfait pour Toronto\'s fast-paced startup ecosystem.',
+    'text_368' => 'Recommandations de produits, recherche visuelle et relance de paniers pour les boutiques en ligne de Toronto.',
+    'text_369' => 'Lancez votre MVP en 2 à 5 jours avec révisions illimitées. Une bonne base pour tester votre idée, puis la faire évoluer.',
     'text_370' => 'Plateforme de personnalisation e-commerce propulsée par l\'IA',
     'text_371' => 'Les détaillants et commerçants en ligne de Toronto cherchent à augmenter leurs conversions grâce aux recommandations en temps réel, à la tarification dynamique et aux campagnes personnalisées, sans dépendre d\'une seule grande agence.',
     'text_372' => 'Nous construisons des plateformes de commerce IA en Next.js avec moteur de recommandation en temps réel, personnalisation d\'email par IA, recherche visuelle, récupération de panier abandonné, tests A/B et intégration Shopify/WooCommerce/Magento.',
@@ -106,7 +103,7 @@ return [
     'ml_1091' => 'Axé Génération de Prospects',
     'ml_1092' => 'Sites web optimisés SEO et axés conversion qui transforment les visiteurs de Toronto en clients payants.',
     'ml_1093' => 'Spécialistes Sectoriels',
-    'ml_1094' => 'Expertise approfondie dans la fintech, la santé et l\'éducation, les secteurs à la croissance la plus rapide de Toronto.',
+    'ml_1094' => 'Commerce en ligne, finance et SaaS : à Toronto, la clientèle est multiculturelle et compare vite, d\'où l\'importance d\'un parcours simple.',
     'ml_1095' => '. Nous comprenons les défis propres à votre secteur et ses exigences de conformité.',
     'ml_1096' => 'Plateformes financières sécurisées avec traitement des paiements, conformité et fonctionnalités réglementaires',
     'ml_1097' => 'Systèmes de paiement',
@@ -173,25 +170,13 @@ return [
     'qb_1757' => '"Une collaboration professionnelle du début à la fin. Je recommande sans hésiter."',
     'qb_1758' => '"Un travail sérieux et une équipe vraiment à l\'écoute. Le résultat correspond à ce que nous avions imaginé."',
     'qb_1759' => '"Excellent accompagnement et un vrai souci du détail. Nous sommes très satisfaits du résultat."',
-    'sw_2559' => 'L\'expertise locale rencontre les standards mondiaux. Voici ce qui fait de nous le partenaire idéal en développement web à Toronto.',
+    'sw_2559' => 'Basés à Marrakech, nous travaillons à distance avec les commerçants et startups de Toronto, en anglais comme en français.',
     'sw_2560' => 'Vous ne voyez pas votre secteur ? Nous travaillons avec des entreprises de tous les secteurs à Toronto.',
-    'sw_2561' => '* Comparaison indicative basée sur les tarifs et offres de services généralement pratiqués par les agences web',
+    'sw_2561' => '* Comparaison indicative, basée sur les offres de services habituelles du marché',
     'sw_2562' => 'Des questions ? Nous avons les réponses. Voici les questions les plus fréquentes des entreprises de Toronto.',
     'sw_2563' => 'Questions fréquemment posées sur le Développement Web à Toronto',
-    'sw_2564' => 'Découvrir ce projet',
-    'sw_2565' => 'Contactez notre équipe Toronto',
-    'sw_2566' => ') }}</span>
-                    </div>
-                    <div class="hidden sm:block w-px h-4 bg-[#0F0F0F]/20"></div>
-                    <div class="flex items-center gap-2">
-                        <div class="w-1.5 h-1.5 md:w-2 md:h-2 rounded-full bg-[#00AEEF]"></div><span class="font-semibold text-[#0F0F0F] whitespace-nowrap">Prospects générés</span>
-                    </div>
-                    <div class="hidden sm:block w-px h-4 bg-[#0F0F0F]/20"></div>
-                    <div class="flex items-center gap-2">
-                        <div class="w-1.5 h-1.5 md:w-2 md:h-2 rounded-full bg-[#00AEEF]"></div><span class="font-semibold text-[#0F0F0F] whitespace-nowrap">Clients accompagnés</span>
-                    </div>
-                </div>
-                <p class="text-xs md:text-sm text-[#0F0F0F]/60 max-w-xl mx-auto px-4">Résultats concrets d',
+    'sw_2564' => 'Étude de cas : Dental Pro, boutique et CMS dentaires',
+    'sw_2565' => 'Contactez notre équipe',
     'faq_a1' => 'Parce que nous combinons un design soigné, des technologies modernes et une livraison rapide : la plupart des sites vitrines sont en ligne en 2 à 5 jours après validation du périmètre (et en 2 jours seulement avec notre formule express), avec des révisions illimitées. Notre offre s\'adresse aux entreprises de Toronto comme à celles d\'autres marchés, avec une expertise full-stack qui va du site vitrine aux tableaux de bord et aux chatbots IA.',
     'faq_a2' => 'Absolument. Nous travaillons avec des entreprises de toutes tailles, des startups en démarrage aux structures établies. Notre tarification flexible et nos forfaits mensuels sont pensés pour évoluer avec votre croissance, avec des délais courts et la possibilité de mettre en pause ou d\'annuler à tout moment.',
     'faq_a3' => 'Nous utilisons des technologies modernes comme Next.js, React, TypeScript, Node.js et Laravel pour le développement web. Côté IA, nous intégrons des chatbots sur mesure et des automatisations intelligentes. Cette stack garantit des performances rapides, un bon référencement et une vraie évolutivité.',
@@ -200,15 +185,15 @@ return [
     'faq_a6' => 'Oui. Nous proposons un support continu complet : hébergement, maintenance, mises à jour de sécurité, surveillance des performances et mises à jour de contenu. Nos forfaits incluent une collaboration en temps réel sur Slack, ainsi que la correction de bugs et les évolutions après le lancement.',
     'faq_q1' => 'Pourquoi choisir CodeSommet parmi les nombreuses agences de développement web de Toronto ?',
     'faq_q2' => 'Travaillez-vous avec les startups et entreprises early-stage de Toronto ?',
-    'faq_q3' => 'Quelles technologies utilisez-vous pour les projets ? Toronto ?',
+    'faq_q3' => 'Quelles technologies utilisez-vous pour les projets à Toronto ?',
     'faq_q4' => 'Pouvez-vous vous intégrer aux systèmes existants utilisés par les entreprises de Toronto ?',
     'faq_q5' => 'Comment fonctionne le modèle de révisions illimitées pour les clients de Toronto ?',
     'faq_q6' => 'Fournissez-vous un support continu après le lancement à Toronto ?',
     'ama_tag' => 'Tourisme',
     'ama_badge' => 'Circuits privés au Maroc',
     'seo_fix_8c04a19f' => 'Découvrez pourquoi les entreprises de Toronto choisissent CodeSommet plutôt que d\'autres agences locales et internationales.',
-    'seo_fix_2920c1ca' => 'CodeSommet Toronto vs Autres',
-    'seo_fix_40b9509f' => 'Une expertise approfondie dans les secteurs clés de Toronto. Nous comprenons les défis propres à votre secteur et ses exigences de conformité.',
+    'seo_fix_2920c1ca' => 'CodeSommet vs Autres Agences à Toronto',
+    'seo_fix_40b9509f' => 'Détaillants, startups et services financiers : pour Toronto, nous travaillons d\'abord la recherche de produits, la vitesse et la conversion.',
     'seo_fix_3eba56b4' => 'Nos secteurs de spécialisation à Toronto',
     'seo_fix_1dae7b24' => 'Pourquoi Choisir CodeSommet à Toronto ?',
     'x_aria_home' => 'Accueil',
@@ -216,16 +201,13 @@ return [
     'x_hero_badge' => 'Nouveaux projets acceptés
                                     à Toronto',
     'x_h1_rotator' => 'des Tableaux de Bord SaaS',
-    'x_view_pricing' => 'Voir Nos
-                                    Tarifs',
+    'x_view_pricing' => 'Voir nos Offres',
     'x_why_choose_us' => 'Pourquoi Nous Choisir',
     'x_modern_tech_stack' => 'Stack Technologique
                                         Moderne',
     'x_industry_expertise' => 'Expertise Sectorielle',
-    'x_trading_platforms' => 'Plateformes
-                                                de trading',
-    'x_wallet_apps' => 'Applications
-                                                wallet',
+    'x_trading_platforms' => 'Suivi des paiements',
+    'x_wallet_apps' => 'Devis et factures en ligne',
     'x_legal_practice' => 'Cabinet Juridique',
     'x_legal_desc' => 'Sites
                                         web professionnels pour cabinets d\'avocats avec gestion des dossiers et portails
@@ -252,7 +234,7 @@ return [
                                                 par abonnement',
     'x_portfolio_intro' => 'Des projets réels, des résultats concrets.
                         Découvrez comment nous avons aidé des entreprises basées à',
-    'x_germany' => 'Allemagne',
+    'x_germany' => 'Maroc',
     'x_india' => 'E-commerce',
     'x_morocco' => 'Maroc',
     'x_case_title' => 'Notre approche pour des plateformes e-commerce propulsées par l\'IA',
@@ -260,7 +242,7 @@ return [
     'x_case_title_2' => 'Notre approche pour des plateformes e-commerce propulsées par l\'IA',
     'x_our_solution' => 'Notre
                                 Solution',
-    'x_measurable_impact' => 'Impact Mesurable',
+    'x_measurable_impact' => 'Ce Que Vous Obtenez',
     'x_conversion_sites' => 'Sites conçus pour améliorer le taux de conversion',
     'x_ml_recommendations' => 'Recommandations
                             ML',
@@ -271,11 +253,8 @@ return [
     'x_mobile_first_design' => 'Design responsive mobile-first',
     'x_auth_user_management' => 'Authentification &amp; gestion des
                                         utilisateurs',
-    'x_custom_pricing' => 'Sur
-                                            Mesure',
+    'x_custom_pricing' => 'Prix sur demande',
     'x_flat_fee' => 'Forfait',
-    'x_custom_pricing_2' => 'Sur
-                                                Mesure',
     'x_seo_audit' => 'Audit SEO',
     'x_analyze_website_free' => 'Analyser Votre Site Web - 100 %
                                 Gratuit',
@@ -310,4 +289,17 @@ return [
     'att_why_intro' => 'Découvrez pourquoi nos clients choisissent CodeSommet plutôt que des agences locales ou internationales.',
     'att_testi_h2' => 'Ce que nos clients disent de nous',
     'att_testi_intro' => 'Ne nous croyez pas sur parole. Écoutez nos clients, qui ont obtenu des résultats remarquables avec CodeSommet.',
+    'stack_text' => 'Next.js, React, TypeScript, Laravel, Supabase, OpenAI et Claude : une stack éprouvée, rapide sur mobile et simple à faire évoluer.',
+    'ind1_alt' => 'Illustration d\'un site FinTech et de paiement sécurisé',
+    'ind2_alt' => 'Illustration d\'un site de cabinet juridique',
+    'ind3_alt' => 'Illustration d\'un site de cabinet de conseil',
+    'ind4_alt' => 'Illustration d\'un site de santé',
+    'ind5_alt' => 'Illustration d\'un site immobilier',
+    'ind6_alt' => 'Illustration d\'une plateforme SaaS',
+    'price_on_request' => 'Prix sur demande',
+    'cmp_varies' => 'Variable',
+    'band_conversion' => 'Sites pensés pour la conversion',
+    'band_countries' => 'Clients dans plusieurs pays',
+    'att_trusted_sub' => 'De vrais résultats obtenus pour nos clients',
+    'pf_label' => 'Nos Réalisations',
 ];
