@@ -7,7 +7,7 @@ return [
     'text_2' => 'Tell us about your project and we will send you a custom quote based on your needs.',
     'text_3' => 'Free quote',
     'text_4' => 'No commitment',
-    'text_5' => 'Custom pricing',
+    'text_5' => 'Price on request',
     'text_6' => 'Your Project',
     'text_7' => 'Company / Brand name',
     'text_8' => 'A website whose design or features you admire',

@@ -91,8 +91,7 @@
                                 class="text-sm sm:text-base lg:text-lg text-[var(--text-secondary)] leading-relaxed max-w-3xl mx-auto">
                                 {{ __('services/university-website-development-agency.ml_937') }}</p>
                         </div>
-                        <div class="flex flex-col sm:flex-row justify-center gap-3 sm:gap-4"><a target="_blank"
-                                rel="noopener noreferrer"
+                        <div class="flex flex-col sm:flex-row justify-center gap-3 sm:gap-4"><a
                                 class="group relative inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full overflow-hidden w-full sm:w-auto bg-black hover:bg-black/90 transition-colors"
                                 style="border-radius:118px;box-shadow:rgba(0, 0, 0, 0.1) 0px 2.51941px 2.51941px -0.46875px,
                     rgba(0, 0, 0, 0.1) 0px 5.97144px 5.97144px -0.9375px,
@@ -102,7 +101,7 @@
                     rgba(0, 0, 0, 0.05) 0px 47.8699px 47.8699px -2.8125px,
                     rgba(0, 0, 0, 0.04) 0px 82.4287px 82.4287px -3.28125px,
                     rgba(0, 0, 0, 0.02) 0px 150px 150px -3.75px"
-                                href="https://app.eu.cal.com/code-sommet/new-client-meeting"><span
+                                data-cal-link="code-sommet/new-client-meeting" data-cal-namespace="new-client-meeting" data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}' href="https://app.eu.cal.com/code-sommet/new-client-meeting"><span
                                     class="relative text-[15px] font-semibold text-white z-10">{{ __('services/university-website-development-agency.ml_938') }}</span><svg
                                     xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
                                     fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
@@ -161,7 +160,7 @@
                     </div>
                     <h2 class="font-heading font-semibold tracking-tight text-[var(--text-3xl)] md:text-[var(--text-4xl)] lg:text-[var(--text-5xl)] mb-4"
                         style="font-family:var(--font-heading)">{{ __('services/university-website-development-agency.x_pourquoi_choisir_codesommet_dans_le') }}
-                        <!-- -->{{ __('services/university-website-development-agency.text_6') }}<!-- -->?
+                        <!-- -->{{ __('services/university-website-development-agency.text_6') }}<!-- -->{{ app()->isLocale('fr') ? "\u{00A0}?" : '?' }}
                     </h2>
                     <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">{{ __('services/university-website-development-agency.x_une_expertise_locale_alliee_a') }}
                         <!-- -->{{ __('services/university-website-development-agency.text_7') }}<!-- -->.
@@ -351,7 +350,7 @@
                 <div class="text-center">
                     <h2 class="font-heading font-semibold tracking-tight text-[var(--text-3xl)] md:text-[var(--text-4xl)] lg:text-[var(--text-5xl)] mb-8"
                         style="font-family:var(--font-heading)">
-                        {{ __('services/university-website-development-agency.text_8') }} <!-- -->{!! __('services/university-website-development-agency.x_universites_amp_enseignement_superieur_l3') !!}<!-- --> {{ __('services/university-website-development-agency.x_entreprises') }}</h2>
+                        {{ __('services/university-website-development-agency.text_8') }} <!-- -->{!! __('services/university-website-development-agency.x_universites_amp_enseignement_superieur_l3') !!}<!-- --> {{ __('services/university-website-development-agency.x_adopte_entreprises') }}</h2>
                     <div
                         class="flex flex-wrap items-center justify-center gap-3 md:gap-6 lg:gap-8 text-sm md:text-base lg:text-lg mb-6">
                         <div class="flex items-center gap-2">
@@ -540,7 +539,7 @@
                     </p>
                     <a class="h-10 px-6 text-base rounded-full inline-flex items-center justify-center font-medium transition-all duration-200 bg-gradient-to-r from-[var(--color-primary-orange)] to-[var(--color-orange-hover)] text-white hover:text-white shadow-[0_4px_16px_rgba(0,174,239,0.25)] hover:shadow-[0_6px_24px_rgba(0,174,239,0.35)] hover:-translate-y-0.5 [&amp;&gt;*]:text-white [&amp;&gt;*]:hover:text-white h-11 md:h-12 px-6 md:px-8 text-sm md:text-base"
                         style="color:white"
-                        href="https://app.eu.cal.com/code-sommet/new-client-meeting">{{ __('services/university-website-development-agency.text_24') }}</a>
+                        data-cal-link="code-sommet/new-client-meeting" data-cal-namespace="new-client-meeting" data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}' href="https://app.eu.cal.com/code-sommet/new-client-meeting">{{ __('services/university-website-development-agency.text_24') }}</a>
                 </div>
             </div>
         </section>
@@ -875,7 +874,7 @@
                         <!-- -->{{ __('services/university-website-development-agency.ml_972') }}
                     </h2>
                     <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">{{ __('services/university-website-development-agency.x_projets_reels_resultats_reels_decouvrez') }}
-                        <!-- -->{{ __('services/university-website-development-agency.text_40') }}<!-- -->{{ __('services/university-website-development-agency.ml_973') }}
+                        <!-- -->{{ __('services/university-website-development-agency.text_40') }}<!-- --> {{ __('services/university-website-development-agency.ml_973') }}
                     </p>
                 </div>
                 <div class="grid md:grid-cols-2 gap-8 lg:gap-10 mb-10">
@@ -1351,7 +1350,7 @@
                     </p><a
                         class="h-10 px-6 text-base rounded-full inline-flex items-center justify-center font-medium transition-all duration-200 bg-gradient-to-r from-[var(--color-primary-orange)] to-[var(--color-orange-hover)] text-white hover:text-white shadow-[0_4px_16px_rgba(0,174,239,0.25)] hover:shadow-[0_6px_24px_rgba(0,174,239,0.35)] hover:-translate-y-0.5 [&amp;&gt;*]:text-white [&amp;&gt;*]:hover:text-white h-11 md:h-12 px-6 md:px-8 text-sm md:text-base"
                         style="color:white"
-                        href="https://app.eu.cal.com/code-sommet/new-client-meeting">{{ __('services/university-website-development-agency.ml_984') }}</a>
+                        data-cal-link="code-sommet/new-client-meeting" data-cal-namespace="new-client-meeting" data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}' href="https://app.eu.cal.com/code-sommet/new-client-meeting">{{ __('services/university-website-development-agency.ml_984') }}</a>
                 </div>
             </div>
         </section>
@@ -1652,9 +1651,9 @@
                                 <div class="flex flex-col"><span
                                         class="text-lg md:text-xl font-medium text-black/60 mb-1">{{ __('services/university-website-development-agency.text_67') }}</span>
                                     <div class="flex items-end gap-2">
-                                        <div class="relative overflow-hidden" style="height:fit-content"><span
-                                                class="text-5xl md:text-6xl font-bold block transition-all duration-500 ease-in-out translate-y-full opacity-0 absolute top-0 left-0">{{ __('services/university-website-development-agency.x_obtenir_votre_devis_gratuit') }}</span><span
-                                                class="text-5xl md:text-6xl font-bold block transition-all duration-500 ease-in-out translate-y-0 opacity-100">{{ __('services/university-website-development-agency.x_obtenir_votre_devis_gratuit') }}</span></div>
+                                        <div class="relative overflow-hidden" style="height:fit-content"><span aria-hidden="true"
+                                                class="text-3xl md:text-4xl font-bold block transition-all duration-500 ease-in-out translate-y-full opacity-0 absolute top-0 left-0">{{ __('services/university-website-development-agency.x_obtenir_votre_devis_gratuit') }}</span> <span
+                                                class="text-3xl md:text-4xl font-bold block transition-all duration-500 ease-in-out translate-y-0 opacity-100">{{ __('services/university-website-development-agency.x_obtenir_votre_devis_gratuit') }}</span></div>
                                     </div>
                                     <p class="text-black/60 text-sm mt-2">
                                         {{ __('services/university-website-development-agency.text_68') }}</p>
@@ -1737,7 +1736,7 @@
                     <h2 class="font-heading font-semibold tracking-tight text-[var(--text-3xl)] md:text-[var(--text-4xl)] lg:text-[var(--text-5xl)] mb-4"
                         style="font-family:var(--font-heading)">CodeSommet <!-- -->{!! __('services/university-website-development-agency.x_universites_amp_enseignement_superieur_l5') !!}<!-- --> {{ __('services/university-website-development-agency.text_71') }}</h2>
                     <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">
-                        {{ __('services/university-website-development-agency.text_72') }} <!-- -->{!! __('services/university-website-development-agency.x_universites_amp_enseignement_superieur_l2') !!}<!-- -->{{ __('services/university-website-development-agency.ml_1000') }}
+                        {{ __('services/university-website-development-agency.text_72') }} <!-- -->{!! __('services/university-website-development-agency.x_universites_amp_enseignement_superieur_l2') !!}<!-- --> {{ __('services/university-website-development-agency.ml_1000') }}
                     </p>
                 </div>
                 <div class="max-w-5xl mx-auto">
@@ -1756,7 +1755,7 @@
                                     </div>
                                 </div>
                                 <div class="p-3 md:p-4 text-center font-semibold text-[#0F0F0F]/60 text-xs md:text-sm break-words leading-tight">
-                                    Other
+                                    {{ __('services/university-website-development-agency.x_autres') }}
                                     <!-- -->{{ __('services/university-website-development-agency.text_74') }}<!-- -->
                                     {{ __('services/university-website-development-agency.x_agences') }}
                                 </div>
@@ -1898,7 +1897,7 @@
                         style="font-family:var(--font-heading)">
                         {{ __('services/university-website-development-agency.ml_1016') }}</h2>
                     <p class="text-[#0F0F0F]/70 text-lg max-w-2xl mx-auto">{{ __('services/university-website-development-agency.x_ne_nous_croyez_pas_sur') }}
-                        <!-- -->{{ __('services/university-website-development-agency.text_86') }}<!-- -->{{ __('services/university-website-development-agency.ml_1017') }}
+                        <!-- -->{{ __('services/university-website-development-agency.text_86') }}<!-- --> {{ __('services/university-website-development-agency.ml_1017') }}
                     </p>
                 </div>
                 <div class="relative max-w-5xl mx-auto"><button
@@ -2506,7 +2505,7 @@
                                             {{ __('services/university-website-development-agency.ml_1029') }}</a></div>
                                         <p class="text-xs md:text-sm text-[#0F0F0F]/60 flex items-center gap-1 truncate">
                                             <span>{{ __('services/university-website-development-agency.text_523') }}</span><span
-                                                class="truncate">UAE</span>
+                                                class="truncate">{{ app()->isLocale('fr') ? 'EAU' : 'UAE' }}</span>
                                         </p>
                                     </div>
                                 </div><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
@@ -2642,7 +2641,7 @@
                                             Paris</a></div>
                                         <p class="text-xs md:text-sm text-[#0F0F0F]/60 flex items-center gap-1 truncate">
                                             <span>{{ __('services/university-website-development-agency.text_527') }}</span><span
-                                                class="truncate">Paris</span>
+                                                class="truncate">France</span>
                                         </p>
                                     </div>
                                 </div><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
@@ -3103,8 +3102,7 @@
                             {{ __('services/university-website-development-agency.ml_1047') }}</h2>
                         <p class="cta-elite__sub">{{ __('services/university-website-development-agency.x_rejoignez_les_entreprises_visionnaires_q') }}</p>
                         <div class="cta-elite__actions flex flex-col items-center gap-4">
-                            <div class="flex flex-col sm:flex-row items-center gap-4 md:hidden"><a target="_blank"
-                                    rel="noopener noreferrer"
+                            <div class="flex flex-col sm:flex-row items-center gap-4 md:hidden"><a
                                     class="group relative inline-flex items-center gap-3 px-8 py-4 rounded-full overflow-hidden w-full sm:w-auto"
                                     style="background-color:rgba(0, 0, 0, 0.11);border-radius:118px;box-shadow:rgba(0, 0, 0, 0.067) 0px 2.51941px 2.51941px -0.46875px,
                 rgba(0, 0, 0, 0.067) 0px 5.97144px 5.97144px -0.9375px,
@@ -3114,7 +3112,7 @@
                 rgba(0, 0, 0, 0.055) 0px 47.8699px 47.8699px -2.8125px,
                 rgba(0, 0, 0, 0.043) 0px 82.4287px 82.4287px -3.28125px,
                 rgba(0, 0, 0, 0.024) 0px 150px 150px -3.75px"
-                                    href="https://app.eu.cal.com/code-sommet/new-client-meeting">
+                                    data-cal-link="code-sommet/new-client-meeting" data-cal-namespace="new-client-meeting" data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}' href="https://app.eu.cal.com/code-sommet/new-client-meeting">
                                     <div class="shine-wrapper">
                                         <div class="shine-element"></div>
                                     </div>

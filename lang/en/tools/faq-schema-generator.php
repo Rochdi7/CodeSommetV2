@@ -64,7 +64,7 @@ Q: How do I add FAQ markup to my website?
 A: Copy the generated JSON-LD code and paste it into the <head> section of your web page, or use a plugin if you are on WordPress or Shopify.',
     'text_143' => 'Load an Example',
     'sample_faq' => 'Q: How much does a professional website cost?
-A: A professional website usually costs between €1,500 and €10,000 depending on its complexity, the number of pages and the features you need.
+A: The price of a professional website depends on its complexity, the number of pages and the features you need. It is provided on request, in a written quote.
 
 Q: How long does it take to build a website?
 A: The timeline depends on the project scope: a brochure website is usually faster to deliver than a full e-commerce store.

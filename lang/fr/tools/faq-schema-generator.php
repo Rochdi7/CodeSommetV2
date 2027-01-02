@@ -64,7 +64,7 @@ Q : Comment ajouter le balisage FAQ à mon site web ?
 R : Copiez le code JSON-LD généré et collez-le dans la section <head> de votre page web, ou utilisez un plugin si vous êtes sur WordPress ou Shopify.',
     'text_143' => 'Charger un Exemple',
     'sample_faq' => 'Q : Combien coûte la création d\'un site web professionnel ?
-R : Le prix d\'un site web professionnel varie généralement entre 1 500 € et 10 000 € selon la complexité, le nombre de pages et les fonctionnalités souhaitées.
+R : Le prix d\'un site web professionnel dépend de la complexité, du nombre de pages et des fonctionnalités souhaitées. Il est communiqué sur demande, dans un devis écrit.
 
 Q : Combien de temps faut-il pour créer un site web ?
 R : Le délai dépend de la portée du projet : un site vitrine est généralement plus rapide à livrer qu\'un site e-commerce complet.

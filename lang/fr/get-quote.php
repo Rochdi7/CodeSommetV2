@@ -7,7 +7,7 @@ return [
     'text_2' => 'Parlez-nous de votre projet et nous vous fournirons un devis personnalisé selon vos besoins.',
     'text_3' => 'Devis gratuit',
     'text_4' => 'Sans engagement',
-    'text_5' => 'Tarification sur mesure',
+    'text_5' => 'Prix sur demande',
     'text_6' => 'Votre Projet',
     'text_7' => 'Nom de l\'entreprise / Marque',
     'text_8' => 'Un site web dont vous admirez le design ou les fonctionnalités',
