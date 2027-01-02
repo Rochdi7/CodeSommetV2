@@ -43,12 +43,11 @@
 
 @section('structured_data')
 @php
-    $postUrl = rtrim(config('app.url'), '/') . '/blog/' . $post->slug;
-    // Articles signés par la marque : on référence l'Organization (même @id que le
-    // schéma global) au lieu de typer « CodeSommet » comme une Person.
-    $blogAuthor = (blank($post->author) || strcasecmp(trim($post->author), 'CodeSommet') === 0)
-        ? ['@type' => 'Organization', '@id' => rtrim(config('app.url'), '/') . '/#organization', 'name' => 'CodeSommet']
-        : ['@type' => 'Person', 'name' => $post->author];
+    // URL de l'article dans sa propre langue (identique au canonical).
+    $postUrl = \App\Support\Localizer::absolute($post->path());
+    // Tous les articles sont signés par la marque : on référence l'Organization
+    // (même @id que le schéma global), jamais une Person.
+    $blogAuthor = ['@type' => 'Organization', '@id' => rtrim(config('app.url'), '/') . '/#organization', 'name' => $post->author];
     $blogSchema = [
         '@context' => 'https://schema.org',
         '@type' => 'BlogPosting',

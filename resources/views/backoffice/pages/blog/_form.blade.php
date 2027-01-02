@@ -178,7 +178,7 @@
             <div class="admin-card-body space-y-4">
                 <div>
                     <label class="admin-label">Nom de l'auteur</label>
-                    <input type="text" name="author" value="{{ old('author', $post->author ?? 'CodeSommet') }}" class="admin-input" placeholder="CodeSommet" />
+                    <input type="text" value="{{ \App\Models\BlogPost::AUTHOR }}" class="admin-input" aria-label="Nom de l'auteur" disabled />
                 </div>
                 <div>
                     <label class="admin-label">Temps de lecture</label>

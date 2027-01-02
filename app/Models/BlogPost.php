@@ -12,6 +12,27 @@ class BlogPost extends Model
 {
     use HasFactory;
 
+    /** Signature unique du blog : tous les articles sont signés par la marque. */
+    public const AUTHOR = 'CodeSommet';
+
+    protected static function booted(): void
+    {
+        static::saving(function (self $post): void {
+            $post->author = self::AUTHOR;
+        });
+    }
+
+    /** Toujours la marque, quelle que soit la valeur stockée. */
+    public function getAuthorAttribute(): string
+    {
+        return self::AUTHOR;
+    }
+
+    public function setAuthorAttribute($value): void
+    {
+        $this->attributes['author'] = self::AUTHOR;
+    }
+
     /**
      * Build a slug that does not collide with an existing post. Mirrors the
      * Category/Tag helpers. The base is constrained to the public route regex

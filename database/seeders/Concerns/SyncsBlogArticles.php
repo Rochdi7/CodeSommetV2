@@ -20,7 +20,7 @@ use Carbon\CarbonImmutable;
  * - Translations ('translation_of' => slug of the original): skipped when the original
  *   does not exist. Both posts share translation_group (the original's slug unless it
  *   already has a group). A new translation takes the original's category, status and
- *   publish date; image, author, read time, tags and sponsored flag fall back to the
+ *   publish date; image, read time, tags and sponsored flag fall back to the
  *   original's when the article does not set them.
  */
 trait SyncsBlogArticles
@@ -67,7 +67,7 @@ trait SyncsBlogArticles
                 'content'          => $article['content'],
                 'meta_title'       => $article['meta_title'],
                 'meta_description' => $article['meta_description'],
-                'author'           => $article['author'] ?? $original?->author ?? 'CodeSommet',
+                'author'           => BlogPost::AUTHOR,
             ];
             foreach (['featured_image', 'featured_image_alt', 'featured_image_caption', 'featured_image_description'] as $key) {
                 $fields[$key] = $article[$key] ?? $original?->{$key};

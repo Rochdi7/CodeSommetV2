@@ -99,7 +99,7 @@ class BlogTranslationsTest extends TestCase
         $this->assertSame('fr', $vetFr->language);
         $this->assertSame('vet-morocco-tour-companies', $vetFr->translation_group);
         $this->assertSame('vet-morocco-tour-companies', $vet->translation_group);
-        $this->assertSame('Guest Author', $vetFr->author);
+        $this->assertSame('CodeSommet', $vetFr->author);
         $this->assertSame('Desert road', $vetFr->featured_image_alt);
         $this->assertSame($vet->category_id, $vetFr->category_id);
         $this->assertSame($vet->has_sponsored_links, $vetFr->has_sponsored_links);

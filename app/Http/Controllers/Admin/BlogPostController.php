@@ -111,7 +111,6 @@ class BlogPostController extends Controller
             'category_id'                => 'required|exists:categories,id',
             'tag_ids'                    => 'nullable|array',
             'tag_ids.*'                  => 'integer|exists:tags,id',
-            'author'                     => 'nullable|string|max:255',
             'read_time'                  => 'nullable|string|max:50',
             'meta_title'                 => 'nullable|string|max:255',
             'meta_description'           => 'nullable|string|max:500',
@@ -169,7 +168,7 @@ class BlogPostController extends Controller
         $validated['slug'] = empty($validated['slug'])
             ? BlogPost::uniqueSlug($validated['title'], $ignoreId)
             : BlogPost::uniqueSlug($validated['slug'], $ignoreId);
-        $validated['author'] = empty($validated['author']) ? 'CodeSommet' : $validated['author'];
+        $validated['author'] = BlogPost::AUTHOR;
         $validated['language'] = $validated['language'] ?? 'fr';
         // Case décochée = champ absent de la requête.
         $validated['has_sponsored_links'] = $request->boolean('has_sponsored_links');
