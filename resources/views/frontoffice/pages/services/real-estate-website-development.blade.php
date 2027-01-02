@@ -1478,7 +1478,7 @@
                             <div class="svc-cta-row flex flex-col sm:flex-row gap-3"><a
                                     class="flex-1 h-11 px-5 rounded-full inline-flex items-center justify-center whitespace-nowrap bg-white text-black text-sm font-semibold hover:bg-white/90 transition-colors"
                                     href="{{ route('get-quote') }}">{{ __('services/real-estate-website-development-agency.text_38') }}</a><a
-                                    href="https://api.whatsapp.com/send?phone=212632582096&amp;text=Hi%20CodeSommet!%20I'm%20interested%20in%20learning%20more%20about%20your%20web%20development%20services."
+                                    href="https://api.whatsapp.com/send?phone=212632582096&amp;text={{ rawurlencode(__('shared.x_wa_services')) }}"
                                     target="_blank" rel="noopener noreferrer"
                                     class="flex-1 h-11 px-5 rounded-full inline-flex items-center justify-center whitespace-nowrap border-2 border-white/20 text-white text-sm font-semibold hover:bg-white/10 transition-colors">{{ __('services/real-estate-website-development-agency.x_connectez_sur_whatsapp') }}</a></div>
                         </div>
@@ -1636,7 +1636,7 @@
                             <div class="svc-cta-row flex flex-col sm:flex-row gap-3"><button data-cal-link="code-sommet/new-client-meeting" data-cal-namespace="new-client-meeting"
                                     data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}'
                                     class="flex-1 h-11 px-5 rounded-full inline-flex items-center justify-center whitespace-nowrap bg-black text-white text-sm font-semibold hover:bg-black/90 transition-colors">{{ __('services/real-estate-website-development-agency.ml_992') }}</button><a
-                                    href="https://api.whatsapp.com/send?phone=212632582096&amp;text=Hi%20CodeSommet!%20I'm%20interested%20in%20learning%20more%20about%20your%20web%20development%20services."
+                                    href="https://api.whatsapp.com/send?phone=212632582096&amp;text={{ rawurlencode(__('shared.x_wa_services')) }}"
                                     target="_blank" rel="noopener noreferrer"
                                     class="flex-1 h-11 px-5 rounded-full inline-flex items-center justify-center whitespace-nowrap border-2 border-black/20 text-black text-sm font-semibold hover:bg-black/5 transition-colors">{{ __('services/real-estate-website-development-agency.x_connectez_sur_whatsapp') }}</a></div>
                         </div>
@@ -2034,11 +2034,11 @@
                                     <blockquote class="text-[#0F0F0F]/80 leading-relaxed mb-6 text-base">
                                         {{ __('services/real-estate-website-development-agency.qb_1650') }}</blockquote>
                                     <div class="flex items-start gap-4 pt-6 border-t border-[#0F0F0F]/5"><img width="256" height="256"
-                                            src="{{ asset('images/testimonials/mounira-kajia.webp') }}"
-                                            alt="Mounira Kajia"
+                                            src="{{ asset('images/testimonials/mounir-akajia.webp') }}"
+                                            alt="Mounir Akajia"
                                             class="w-12 h-12 rounded-full object-cover flex-shrink-0 border-2 border-[#00AEEF]/20" />
                                         <div class="flex-1 min-w-0">
-                                            <div class="font-semibold text-[#0F0F0F] mb-0.5">Mounira Kajia</div>
+                                            <div class="font-semibold text-[#0F0F0F] mb-0.5">Mounir Akajia</div>
                                             
                                             
                                         </div>

@@ -22,7 +22,6 @@
             'url' => $sdSiteUrl,
             'logo' => asset('logo.svg'),
             'description' => __('layout.org_description'),
-            'foundingDate' => '2018',
             'address' => ['@type' => 'PostalAddress', 'addressCountry' => 'MA'],
             'areaServed' => 'Worldwide',
             'knowsAbout' => explode('|', __('sd.knows_about')),

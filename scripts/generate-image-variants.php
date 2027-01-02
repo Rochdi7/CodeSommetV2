@@ -31,7 +31,7 @@ $jobs = [
     ],
     // Testimonial avatars (256×256, rendered 33–48 CSS px)
     'images/testimonials' => [
-        'files' => ['mounira-kajia', 'dental-pro', 'gls-ceo', 'mohammed-chajia', 'mohammed-al-raba', 'sarah-al-mansouri', 'mednoukhal'],
+        'files' => ['mounir-akajia', 'dental-pro', 'gls-ceo', 'mohammed-chajia', 'mohammed-al-raba', 'sarah-al-mansouri', 'mednoukhal'],
         'widths' => [96],
     ],
     // Case-study mockups (640×983/991, rendered 146–300 CSS px)

@@ -4,7 +4,7 @@ Only decisions that need you. Nothing here has been acted on. Volumes are per da
 
 ## 1. Are the testimonials on the city pages really from clients in those cities?
 
-**Why it matters:** All 35 city pages say "Hear from businesses in {city}" above the same names (e.g. Mohammed Chajia, Mounira Kajia), and "helped businesses in {city}" above the same case studies. This is live and in French too.
+**Why it matters:** All 35 city pages say "Hear from businesses in {city}" above the same names (e.g. Mohammed Chajia, Mounir Akajia), and "helped businesses in {city}" above the same case studies. This is live and in French too.
 
 **Options:**
 - Reword to neutral text on all city pages

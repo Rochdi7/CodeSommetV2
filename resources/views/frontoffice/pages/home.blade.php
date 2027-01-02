@@ -69,8 +69,7 @@
                             <a href="{{ route('contact') }}" class="underline hover:no-underline text-[var(--text-secondary)]">{{ __('home.x_hero_talk_project') }}</a>.
                         </p>
                     </div>
-                    <div class="flex flex-col sm:flex-row justify-center lg:justify-start gap-3 sm:gap-4"><a target="_blank"
-                            rel="noopener noreferrer"
+                    <div class="flex flex-col sm:flex-row justify-center lg:justify-start gap-3 sm:gap-4"><a
                             class="md:hidden group relative inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full overflow-hidden w-full sm:w-auto"
                             style="background-color:rgba(0, 0, 0, 0.08);border-radius:118px;box-shadow:rgba(0, 0, 0, 0.1) 0px 2.51941px 2.51941px -0.46875px,
                       rgba(0, 0, 0, 0.1) 0px 5.97144px 5.97144px -0.9375px,
@@ -2036,9 +2035,9 @@
                                     width="32" height="32" decoding="async"
                                     class="w-8 h-8 rounded-full border-2 border-gray-900 object-cover"
                                     style="color:transparent"
-                                    srcset="{{ asset('images/testimonials/mounira-kajia-96w.webp') }} 96w, {{ asset('images/testimonials/mounira-kajia.webp') }} 256w"
+                                    srcset="{{ asset('images/testimonials/mounir-akajia-96w.webp') }} 96w, {{ asset('images/testimonials/mounir-akajia.webp') }} 256w"
                                     sizes="32px"
-                                    src="{{ asset('images/testimonials/mounira-kajia-96w.webp') }}" /><img
+                                    src="{{ asset('images/testimonials/mounir-akajia-96w.webp') }}" /><img
                                     alt="{{ __('home.attr_1083') }}" loading="lazy" width="32" height="32"
                                     decoding="async" class="w-8 h-8 rounded-full border-2 border-gray-900 object-cover"
                                     style="color:transparent"
@@ -2148,9 +2147,9 @@
                                     width="40" height="40" decoding="async"
                                     class="w-10 h-10 rounded-full border-2 border-gray-900 object-cover"
                                     style="color:transparent"
-                                    srcset="{{ asset('images/testimonials/mounira-kajia-96w.webp') }} 96w, {{ asset('images/testimonials/mounira-kajia.webp') }} 256w"
+                                    srcset="{{ asset('images/testimonials/mounir-akajia-96w.webp') }} 96w, {{ asset('images/testimonials/mounir-akajia.webp') }} 256w"
                                     sizes="32px"
-                                    src="{{ asset('images/testimonials/mounira-kajia-96w.webp') }}" /><img
+                                    src="{{ asset('images/testimonials/mounir-akajia-96w.webp') }}" /><img
                                     alt="{{ __('home.attr_1088') }}" loading="lazy" width="40" height="40"
                                     decoding="async"
                                     class="w-10 h-10 rounded-full border-2 border-gray-900 object-cover"

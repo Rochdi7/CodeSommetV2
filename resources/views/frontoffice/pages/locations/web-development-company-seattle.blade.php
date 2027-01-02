@@ -90,8 +90,7 @@
                                 class="text-sm sm:text-base lg:text-lg text-[var(--text-secondary)] leading-relaxed max-w-3xl mx-auto">
                                 {{ __('locations/web-development-company-seattle.ml_1087') }}</p>
                         </div>
-                        <div class="flex flex-col sm:flex-row justify-center gap-3 sm:gap-4"><a target="_blank"
-                                rel="noopener noreferrer"
+                        <div class="flex flex-col sm:flex-row justify-center gap-3 sm:gap-4"><a
                                 class="group relative inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full overflow-hidden w-full sm:w-auto bg-black hover:bg-black/90 transition-colors"
                                 style="border-radius:118px;box-shadow:rgba(0, 0, 0, 0.1) 0px 2.51941px 2.51941px -0.46875px,
                     rgba(0, 0, 0, 0.1) 0px 5.97144px 5.97144px -0.9375px,
@@ -1027,7 +1026,7 @@
                             <div class="svc-cta-row flex flex-col sm:flex-row gap-3"><a
                                     class="flex-1 h-11 px-5 rounded-full inline-flex items-center justify-center whitespace-nowrap bg-white text-black text-sm font-semibold hover:bg-white/90 transition-colors"
                                     href="{{ route('get-quote') }}">{{ __('locations/web-development-company-seattle.text_33') }}</a><a
-                                    href="https://api.whatsapp.com/send?phone=212632582096&amp;text=Hi%20CodeSommet!%20I'm%20interested%20in%20learning%20more%20about%20your%20web%20development%20services."
+                                    href="https://api.whatsapp.com/send?phone=212632582096&amp;text={{ rawurlencode(__('shared.x_wa_services')) }}"
                                     target="_blank" rel="noopener noreferrer"
                                     class="flex-1 h-11 px-5 rounded-full inline-flex items-center justify-center whitespace-nowrap border-2 border-white/20 text-white text-sm font-semibold hover:bg-white/10 transition-colors">{{ __('locations/web-development-company-seattle.ml_1119') }}</a>
                             </div>
@@ -1187,7 +1186,7 @@
                                     data-cal-namespace="new-client-meeting"
                                     data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}'
                                     class="flex-1 h-11 px-5 rounded-full inline-flex items-center justify-center whitespace-nowrap bg-black text-white text-sm font-semibold hover:bg-black/90 transition-colors">{{ __('locations/web-development-company-seattle.ml_1122') }}</button><a
-                                    href="https://api.whatsapp.com/send?phone=212632582096&amp;text=Hi%20CodeSommet!%20I'm%20interested%20in%20learning%20more%20about%20your%20web%20development%20services."
+                                    href="https://api.whatsapp.com/send?phone=212632582096&amp;text={{ rawurlencode(__('shared.x_wa_services')) }}"
                                     target="_blank" rel="noopener noreferrer"
                                     class="flex-1 h-11 px-5 rounded-full inline-flex items-center justify-center whitespace-nowrap border-2 border-black/20 text-black text-sm font-semibold hover:bg-black/5 transition-colors">{{ __('locations/web-development-company-seattle.ml_1123') }}</a>
                             </div>
@@ -1681,11 +1680,11 @@
                                     <blockquote class="text-[#0F0F0F]/80 leading-relaxed mb-6 text-base">
                                         {{ __('locations/web-development-company-seattle.qb_1762') }}</blockquote>
                                     <div class="flex items-start gap-4 pt-6 border-t border-[#0F0F0F]/5"><img width="256" height="256"
-                                            src="{{ asset('images/testimonials/mounira-kajia.webp') }}"
-                                            alt="Mounira Kajia"
+                                            src="{{ asset('images/testimonials/mounir-akajia.webp') }}"
+                                            alt="Mounir Akajia"
                                             class="w-12 h-12 rounded-full object-cover flex-shrink-0 border-2 border-[#00AEEF]/20" />
                                         <div class="flex-1 min-w-0">
-                                            <div class="font-semibold text-[#0F0F0F] mb-0.5">Mounira Kajia</div>
+                                            <div class="font-semibold text-[#0F0F0F] mb-0.5">Mounir Akajia</div>
                                             
                                             
                                         </div>
@@ -2435,8 +2434,7 @@
                             {{ __('locations/web-development-company-seattle.text_61') }}</h2>
                         <p class="cta-elite__sub">{{ __('locations/web-development-company-seattle.text_380') }}</p>
                         <div class="cta-elite__actions flex flex-col items-center gap-4">
-                            <div class="flex flex-col sm:flex-row items-center gap-4 md:hidden"><a target="_blank"
-                                    rel="noopener noreferrer"
+                            <div class="flex flex-col sm:flex-row items-center gap-4 md:hidden"><a
                                     class="group relative inline-flex items-center gap-3 px-8 py-4 rounded-full overflow-hidden w-full sm:w-auto"
                                     style="background-color:rgba(0, 0, 0, 0.11);border-radius:118px;box-shadow:rgba(0, 0, 0, 0.067) 0px 2.51941px 2.51941px -0.46875px,
                 rgba(0, 0, 0, 0.067) 0px 5.97144px 5.97144px -0.9375px,

@@ -67,7 +67,7 @@ Rome/Tunis and Lagos/Milan are not similar markets. If duplication were driven b
 
 ```
 [34/34] "Une collaboration professionnelle du début à la fin. Je recommande sans hésiter." Mohammed Chajia
-[34/34] "Un travail sérieux et une équipe vraiment à l'écoute…" Mounira Kajia
+[34/34] "Un travail sérieux et une équipe vraiment à l'écoute…" Mounir Akajia
 [34/34] "Le site reflète parfaitement notre activité." Samir, Propriétaire de Dental Pro
 [34/34] Nous aidons les entreprises à développer leur présence en ligne…
 [34/34] Devis gratuit sous 24 h, sans engagement.

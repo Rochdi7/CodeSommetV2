@@ -8,7 +8,7 @@
             'bottom' => 'mockups/morocco-quest-bottom.webp',
             'bottom_alt' => __('shared.x_testi_mqd_bottom_alt'),
             'quote' => __('shared.x_testi_mqd_quote'),
-            'avatar' => 'images/testimonials/mounira-kajia.webp',
+            'avatar' => 'images/testimonials/mounir-akajia.webp',
             'avatar_alt' => __('shared.x_testi_mqd_avatar_alt'),
             'initials' => null,
             'author' => 'Mounir Akajia',

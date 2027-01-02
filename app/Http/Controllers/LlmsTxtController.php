@@ -68,14 +68,15 @@ class LlmsTxtController extends Controller
         return <<<TXT
 # CodeSommet
 
-> Agence digitale basée au Maroc (depuis 2018), spécialisée en développement
+> Agence digitale basée à Marrakech, au Maroc, spécialisée en développement
 > web sur mesure, plateformes SaaS, e-commerce, design UI/UX et SEO. Clients
 > dans le monde entier, livraison à distance.
 
 ## Company
 
 - Name: CodeSommet
-- Founded: 2018
+- Based in: Marrakech
+- Web development experience since: 2018
 - Country: Morocco (Maroc)
 - Website: {$base}
 - Contact: codesommet@gmail.com / +212 632 582 096

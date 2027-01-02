@@ -65,7 +65,7 @@ This extends the earlier Moroccan-city fix to the **30 international cities and 
 - **Scale:** 142 elements across 35 city blades.
 - **Method:** each element was replaced only when its whole rendered sentence matched one of these templates. Each now uses one `att_*` key per city.
 - **What stays:** service claims ("Serving businesses in X", "Why Choose CodeSommet in X?") and FAQ questions are unchanged.
-- **Testimonial cards:** they show real client names (Mohammed Chajia, Mounira Kajia, Samir from Dental Pro, GLS) with no city label, so the page is now consistent.
+- **Testimonial cards:** they show real client names (Mohammed Chajia, Mounir Akajia, Samir from Dental Pro, GLS) with no city label, so the page is now consistent.
 
 ### 2.4 Case-study cards with the wrong facts
 

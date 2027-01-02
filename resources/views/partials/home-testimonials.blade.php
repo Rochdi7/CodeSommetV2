@@ -31,7 +31,7 @@
                             <p class="relative text-[var(--text-primary)] text-xs md:text-sm leading-relaxed italic mb-0">"Travailler avec CodeSommet a complètement transformé notre présence en ligne. Au-delà de la création d'un site moderne et rapide, ils ont géré toute notre stratégie SEO avec un professionnalisme exceptionnel. Les résultats ont dépassé nos attentes."</p>
                         </div>
                         <div class="flex items-start gap-2.5 md:gap-3">
-                            <img src="{{ asset('images/testimonials/mounira-kajia.webp') }}" alt="Mounir Akajia, Fondateur de Morocco Quest DMC" loading="lazy" width="48" height="48" class="w-10 h-10 md:w-12 md:h-12 rounded-full object-cover flex-shrink-0 border border-[#0F0F0F]/5" />
+                            <img src="{{ asset('images/testimonials/mounir-akajia.webp') }}" alt="Mounir Akajia, Fondateur de Morocco Quest DMC" loading="lazy" width="48" height="48" class="w-10 h-10 md:w-12 md:h-12 rounded-full object-cover flex-shrink-0 border border-[#0F0F0F]/5" />
                             <div class="flex flex-col justify-center min-h-[40px] md:min-h-[48px]">
                                 <p class="font-semibold text-[var(--text-primary)] text-sm md:text-base leading-tight mb-0.5">Mounir Akajia</p>
                                 <p class="text-xs md:text-sm text-[var(--text-secondary)] leading-tight">Fondateur &bull; Morocco Quest DMC</p>

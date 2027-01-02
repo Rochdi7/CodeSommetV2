@@ -767,8 +767,7 @@
                         style="font-family:var(--font-display)">{{ __('our-work/mon-asso.text_39') }}</h2>
                         <p class="cta-elite__sub">{{ __('our-work/mon-asso.text_44') }}</p>
                     <div class="cta-elite__actions flex flex-col items-center gap-4">
-                        <div class="flex flex-col sm:flex-row items-center gap-4 md:hidden"><a target="_blank"
-                                rel="noopener noreferrer"
+                        <div class="flex flex-col sm:flex-row items-center gap-4 md:hidden"><a
                                 class="group relative inline-flex items-center gap-3 px-8 py-4 rounded-full overflow-hidden w-full sm:w-auto"
                                 style="background-color:rgba(0, 0, 0, 0.11);border-radius:118px;box-shadow:rgba(0, 0, 0, 0.067) 0px 2.51941px 2.51941px -0.46875px,
                 rgba(0, 0, 0, 0.067) 0px 5.97144px 5.97144px -0.9375px,

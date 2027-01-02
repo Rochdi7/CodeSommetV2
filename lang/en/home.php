@@ -165,7 +165,7 @@ return [
     'x_feat_smart_search' => 'Smart Search',
     'x_feat_cdn' => 'Global CDN',
     'x_team_question' => 'Want to learn more about our team?',
-    'x_team_story' => 'Discover our story since 2018',
+    'x_team_story' => 'Discover our story and our team',
     'x_benefits_h2' => 'Why Industry Leaders Choose CodeSommet',
     'x_industry_expertise' => 'Industry Expertise',
     'x_industry_expertise_alt' => 'Illustration of CodeSommet’s industry expertise in web development',

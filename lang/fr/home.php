@@ -185,7 +185,7 @@ Intelligente',
     'x_feat_cdn' => 'CDN
 Mondial',
     'x_team_question' => 'Envie d\'en savoir plus sur notre équipe ?',
-    'x_team_story' => 'Découvrir notre histoire depuis 2018',
+    'x_team_story' => 'Découvrir notre histoire et notre équipe',
     'x_benefits_h2' => 'Pourquoi les Leaders du Secteur Choisissent CodeSommet',
     'x_industry_expertise' => 'Expertise Sectorielle',
     'x_industry_expertise_alt' => 'Illustration de l\'expertise sectorielle de CodeSommet dans le développement web',
