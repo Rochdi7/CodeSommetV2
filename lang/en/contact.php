@@ -25,8 +25,8 @@ return [
     'text_14' => 'Our Location',
     'text_15' => 'Where to Find Us',
     'text_16' => 'Based in Morocco, we bring local expertise and international standards to every project we take on.',
-    'text_17' => 'Morocco Headquarters',
-    'text_18' => 'Head Office',
+    'text_17' => 'Based in Marrakech',
+    'text_18' => 'Projects in Morocco and abroad',
     'text_19' => 'We would love to hear more about your project. Get in touch and let us help you build something great.',
     'text_20' => 'Chat on WhatsApp',
     'text_21' => 'Quick questions? Prefer to chat? Send us a message directly on WhatsApp for a fast reply.',
@@ -115,4 +115,5 @@ return [
     'x_err_message_required' => 'Please describe your project or question.',
     'x_err_message_min' => 'Almost there: at least 20 characters ({count}/20).',
     'x_err_fix_fields' => 'Please fix the highlighted fields.',
+    'x_wa_project' => 'Hi CodeSommet! I\'d like to discuss a project with you.',
 ];

@@ -203,7 +203,7 @@
                             </svg></div>
                         <h2 class="text-base font-semibold text-[var(--text-primary)] mb-2">WhatsApp</h2>
                         <p class="text-sm text-[var(--text-secondary)] mb-3">{{ __('contact.text_12') }}</p><a
-                            href="https://api.whatsapp.com/send?phone=212632582096&amp;text=Hi%20CodeSommet!%20I'm%20interested%20in%20discussing%20a%20project%20with%20you."
+                            href="https://api.whatsapp.com/send?phone=212632582096&amp;text={{ rawurlencode(__('contact.x_wa_project')) }}"
                             target="_blank" rel="noopener noreferrer"
                             class="text-[#25D366] font-medium hover:text-[#20BA5A] transition-colors inline-flex items-center gap-2 group text-sm">{{ __('contact.text_13') }}<svg
                                 xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
@@ -321,7 +321,7 @@
                             </svg></div>
                         <h3 class="font-semibold text-lg text-[var(--text-primary)] mb-2">{{ __('contact.text_20') }}</h3>
                         <p class="text-sm text-[var(--text-secondary)] mb-4">{{ __('contact.text_21') }}</p><a
-                            href="https://api.whatsapp.com/send?phone=212632582096&amp;text=Hi%20CodeSommet!%20I'm%20interested%20in%20discussing%20a%20project."
+                            href="https://api.whatsapp.com/send?phone=212632582096&amp;text={{ rawurlencode(__('contact.x_wa_project')) }}"
                             target="_blank" rel="noopener noreferrer"
                             class="text-[#25D366] font-medium hover:text-[#20BA5A] transition-colors text-sm inline-flex items-center gap-2">{{ __('contact.text_22') }}<svg
                                 xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"

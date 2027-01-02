@@ -118,7 +118,7 @@ class AnalyticsController extends Controller
                 ->map(fn ($m) => [
                     'type' => 'contact', 'id' => $m->id, 'at' => $m->created_at,
                     'name' => $m->name, 'email' => $m->email, 'phone' => $m->phone, 'company' => $m->company,
-                    'detail' => trim(($m->inquiry_type ? $m->inquiry_type . ' · ' : '') . ($m->budget ?? '')),
+                    'detail' => implode(' · ', array_filter([$m->inquiry_type, $m->budget])),
                     'message' => $m->message, 'status' => $m->status,
                     'session_id' => $m->analytics_session_id, 'visitor_id' => $m->visitor_id, 'ip' => $m->ip_address,
                 ]));
@@ -247,7 +247,7 @@ class AnalyticsController extends Controller
             'phone' => $model->phone ?? null,
             'company' => $model->company ?? null,
             'detail' => match ($session->lead_type) {
-                'contact' => trim(($model->inquiry_type ? $model->inquiry_type . ' · ' : '') . ($model->budget ?? '')),
+                'contact' => implode(' · ', array_filter([$model->inquiry_type, $model->budget])),
                 'quote' => trim(implode(' · ', array_filter([$model->project_type, $model->budget, $model->timeline]))),
                 'tool_report' => trim(implode(' · ', array_filter([$model->report['tool'] ?? $model->tool_slug, $model->target_url, $model->score !== null ? $model->score . '/100' : null]))),
                 default => $model->source,
