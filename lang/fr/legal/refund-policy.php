@@ -155,7 +155,7 @@ return [
     'text_145' => 'Agence Premium de Développement Web',
     'text_146' => 'Téléphone :',
     'text_147' => 'WhatsApp :',
-    'text_148' => 'Siège social :',
+    'text_148' => 'Agence basée à :',
     'text_149' => 'Opérations :',
     'text_150' => 'Pour les demandes de remboursement, veuillez utiliser l\'objet "Demande de remboursement - [Votre nom]" pour un traitement plus rapide.',
     'text_151' => 'Notre engagement :',
@@ -195,7 +195,7 @@ return [
     'text_483' => 'codesommet@gmail.com',
     'text_783' => 'Virement bancaire :',
     'x_label_email' => 'Email :',
-    'x_location_morocco' => 'Maroc',
+    'x_location_morocco' => 'Marrakech, Maroc',
     'x_location_worldwide' => 'Monde entier',
     'x_related_docs' => 'Documents juridiques connexes :',
     'x_nav_retainer_refunds' => 'Remboursements

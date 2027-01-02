@@ -957,19 +957,16 @@
         var btn    = document.getElementById('fun-fact-btn');
         if (!textEl || !btn) return;
 
-        var facts = [
-            "We deliver websites in 2-5 days while most agencies take 8-12 weeks! \u26A1",
-            "Our AI-assisted development process is 3x faster than traditional coding! \uD83E\uDD16",
-            "We\u2019ve delivered 95+ successful projects across 15+ countries worldwide! \uD83C\uDF0D",
-            "Every website we build is conversion-optimized from day one - not just pretty! \uD83D\uDCC8",
-            "Our team operates across 3 continents: Dubai, USA, and Morocco! \uD83C\uDF0F",
-            "We provide unlimited revisions on retainer plans - yes, truly unlimited! \uD83D\uDD04",
-            "Our average client sees their first lead within 48 hours of launch! \uD83C\uDFAF",
-            "We use the latest AI tools to deliver enterprise-quality at startup speed! \u2728",
-            "48-hour task delivery on retainer - we\u2019re obsessed with speed without compromising quality! \u23F1\uFE0F",
-            "Every project includes professional content writing and SEO optimization built-in! \uD83D\uDCDD",
-            "We\u2019ve helped businesses across education, healthcare, SaaS, and e-commerce sectors! \uD83D\uDCBC",
-            "Our websites are built mobile-first because 70% of your visitors are on phones! \uD83D\uDCF1"
+        var facts = window.CS_LOCALE === 'en' ? [
+            "With web development experience since 2018, we help businesses across Morocco and beyond build their digital presence.",
+            "Explore 11 detailed case studies in our portfolio.",
+            "We have built websites in French, English, Arabic and German, including right-to-left layouts.",
+            "Our projects cover education, healthcare, tourism, architecture, sports and e-commerce."
+        ] : [
+            "Avec une expérience en développement web depuis 2018, nous aidons des entreprises au Maroc et à l'étranger à construire leur présence digitale.",
+            "Découvrez 11 études de cas détaillées dans notre portfolio.",
+            "Nous avons créé des sites en français, anglais, arabe et allemand, y compris en lecture de droite à gauche.",
+            "Nos projets couvrent l'éducation, la santé, le tourisme, l'architecture, le sport et l'e-commerce."
         ];
 
         var currentIdx = 0;

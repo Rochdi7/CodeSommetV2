@@ -511,7 +511,7 @@
                         style="font-family:var(--font-heading)">{{ __('about.text_31') }}</h2>
                     <p class="font-body leading-relaxed font-normal text-[var(--text-secondary)] max-w-2xl mx-auto">
                         {{ __('about.text_32') }} <a href="{{ route('contact') }}"
-                            class="text-[#00AEEF] hover:underline">{{ __('about.text_142') }}</a>{{ __('about.ml_1068') }}
+                            class="text-[#00AEEF] hover:underline">{{ __('about.text_142') }}</a> {{ __('about.ml_1068') }}
                     </p>
                 </div>
                 <div class="grid grid-cols-1 max-w-lg mx-auto gap-6">
@@ -532,8 +532,8 @@
                                         <h3 class="text-lg md:text-xl font-semibold mb-1.5 text-white drop-shadow-lg">
                                             {{ __('about.x_hq') }}</h3>
                                         <address class="not-italic text-gray-200 text-xs md:text-sm leading-snug"><span
-                                                class="block">{{ __('about.x_city_country') }}</span><span
-                                                class="block">{{ __('about.text_33') }}</span>
+                                                class="block">{{ __('about.x_city_country') }}</span>
+                                                <span class="block">{{ __('about.text_33') }}</span>
                                         </address>
                                     </div>
                                 </div>
